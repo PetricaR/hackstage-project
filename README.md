@@ -22,23 +22,44 @@ The agent follows a seven-step workflow. It can also run a single step, such as 
 
 **Talent matching is computed in code, not by the model.** The score combines category fit (50%), PageRank in the graph (25%), recency (15%) and Instagram audience (10%). Talents who worked with a competitor in the same subcategory this year or last year are removed and listed separately with the reason.
 
-The agent uses the v3 graph in [`graph3/`](graph3): 2,420 entities (565 talents, 157 brands, 63 campaigns, 45 agencies, plus posts, deals, events, people and topics) and 7,149 relations. The screenshot shows the earlier, smaller version.
+The agent uses the v3 graph in [`data/graph/`](data/graph): 2,420 entities (565 talents, 157 brands, 63 campaigns, 45 agencies, plus posts, deals, events, people and topics) and 7,149 relations. The screenshot shows the earlier, smaller version.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    R[Campaign deep research<br/>services/] --> D[(Campaign datasets<br/>data_campaigns/)]
-    G[Offline graph build<br/>graph3/scripts/] --> K[(Graph export<br/>kg_graph.json)]
-    K --> A[Agent API<br/>wbt_agent/]
+    R[Campaign deep research<br/>pipelines/campaign_research/] --> D[(Campaign datasets<br/>data/campaigns/)]
+    S[Scrapers<br/>pipelines/scrapers/] --> T[(Talent data<br/>data/talents/)]
+    T --> G[Graph build<br/>pipelines/graph/]
+    D --> G
+    G --> K[(Knowledge graph<br/>data/graph/)]
+    K --> A[Agent API<br/>src/wbt_agent/]
     D --> A
     A <--> M[Gemini]
-    A <-->|SSE| U[React UI<br/>agent/]
+    A <-->|SSE| U[React UI<br/>src/web/]
 ```
 
 - **Agent:** Google ADK and FastAPI. The tools read the exported graph from memory, so running the app doesn't need BigQuery. Web search runs in a separate sub-agent.
 - **UI:** React, Vite and Tailwind. Answers, tool calls and graph focus are streamed over SSE.
 - **Research pipeline:** Gemini Deep Research reconstructs past campaigns. Post-processing then aligns IDs with the graph and drops rows that fail its evidence checks.
+
+## Repository layout
+
+The folders follow the lifecycle: design, then build, test and deploy. Data has a folder of its own. [`docs/README.md`](docs/README.md) says which folders and commands belong to each stage.
+
+| Path | Stage | Contents |
+|---|---|---|
+| [`docs/`](docs) | Plan and design | Architecture, [data model](docs/design/data-model.md) (Romanian), operations notes |
+| [`src/wbt_agent/`](src/wbt_agent) | Build | Agent backend. Start with [`agent.py`](src/wbt_agent/agent.py), [`workflow.py`](src/wbt_agent/workflow.py) and [`kg.py`](src/wbt_agent/kg.py) |
+| [`src/services/`](src/services) | Build | Shared library: campaign research, post-processing, YouTube radar, [repository paths](src/services/paths.py) |
+| [`src/web/`](src/web) | Build | React UI (unit tests sit next to the components) |
+| [`prompts/`](prompts) | Build | Prompts for the agent and for campaign research |
+| [`pipelines/`](pipelines) | Build (data) | Offline jobs that produce `data/`: campaign research, graph build, scrapers |
+| [`tests/`](tests) | Test | Backend tests (pytest) |
+| [`.github/workflows/`](.github/workflows) | Test | CI: backend tests, UI tests and UI build on every pull request |
+| [`pipelines/*/deploy.sh`](pipelines/campaign_research/cloud_job) | Deploy | Cloud Run jobs for research and the Instagram scraper |
+| [`data/`](data) | Data | Versioned datasets: `campaigns/`, `talents/`, `graph/` (v3, current), `graph_v1/` (legacy) |
+| `var/` | Run | Local runtime state: sessions, caches, prospects, private brand feedback. Not in git |
 
 ## Run it locally
 
@@ -46,37 +67,19 @@ You need Python 3.12, Node.js and a [Gemini API key](https://aistudio.google.com
 
 ```bash
 cp .env.example .env          # then set GEMINI_API_KEY
-
-python3.12 -m venv wbt_agent/.venv
-wbt_agent/.venv/bin/pip install -r wbt_agent/requirements.txt
-
-./agent/start.sh              # API on :8090, UI on http://localhost:3010
+make setup                    # .venv + backend and UI dependencies
+make dev                      # API on :8090, UI on http://localhost:3010
 ```
 
-The first start also installs the UI's npm packages.
+Run `make help` to list every command.
 
 ## Tests
 
-Neither suite needs an API key.
+Neither suite needs an API key. CI runs both on every pull request.
 
 ```bash
-wbt_agent/.venv/bin/python -m pytest wbt_agent/tests
-cd agent && npm test
+make test                     # = make test-api (pytest) + make test-web (vitest)
 ```
-
-## Where to look
-
-| Path | Contents |
-|---|---|
-| [`wbt_agent/`](wbt_agent) | Agent backend. Start with [`agent.py`](wbt_agent/agent.py), [`workflow.py`](wbt_agent/workflow.py) and [`kg.py`](wbt_agent/kg.py) |
-| [`agent/`](agent) | React UI |
-| [`prompts/`](prompts) | Prompts for the agent and for campaign research |
-| [`graph3/`](graph3) | The knowledge graph the agent and the UI use: data, build script and page |
-| [`graph/`](graph) | Earlier version. It still holds the BigQuery scripts and the [data model](graph/docs/talent_knowledge_graph_model.md) (Romanian) |
-| [`services/`](services), [`run_campaign_research.py`](run_campaign_research.py) | Campaign research pipeline and its command line |
-| [`data_campaigns/`](data_campaigns) | Nine researched campaigns: reports, CSV tables and sources ([example](data_campaigns/MMB26-COKE-TOUR/report/report.md)) |
-| [`ig_scraper/`](ig_scraper) | Instagram scraper packaged as a Cloud Run job |
-| [`one-brief-main/`](one-brief-main/app) | One-Brief, a separate app that turns a brief into a campaign visual |
 
 ## Known limits
 
