@@ -1238,6 +1238,39 @@ def add_follows(kg: KG) -> dict:
     return d.get("pics", {})
 
 
+def add_ig_profiles(kg: KG, acc: Accounts, pics: dict) -> None:
+    """Light Instagram profile read (data_talents/ig_profiles_light.py): followers, following, posts, badge, bio and the
+    profile picture (embedded, CDN links expire). Run after every Instagram account is known (agency-tagged talents too)."""
+    import base64
+    for r in read(TALENTS / "collected/ig_profiles_light.csv"):
+        aid = acc.find("instagram", r["handle"])
+        if not aid:
+            continue
+        a = acc.rows[aid]
+        if r["status"] != "ok":
+            a.setdefault("profile_check", "not found on Instagram " + r["fetched_at"][:10])
+            continue
+        a["verified_badge"] = truthy(r["verified"])
+        for k, v in (("display_name", clean(r["full_name"])), ("platform_id", clean(r["ig_id"]))):
+            if v and not a.get(k):
+                a[k] = v
+        if truthy(r["private"]):
+            a["private"] = True
+        acc.snap(aid, clean(r["fetched_at"]), r["followers"], "platform: Instagram profile (Apify)",
+                 posts_total=intn(r["posts"]), following=intn(r["following"]))
+        owner = a["owner_id"]
+        n = kg.nodes.get(owner)
+        if n and n["type"] == "talent":
+            if r["biography"] and not n["p"].get("bio"):
+                n["p"]["bio"] = r["biography"]
+                n["p"]["bio_as_of"] = r["fetched_at"][:10]
+            if r["category"] and not n["p"].get("instagram_category"):
+                n["p"]["instagram_category"] = r["category"]
+        pic = TALENTS / r["pic_file"] if r["pic_file"] else None
+        if owner not in pics and pic and pic.exists():
+            pics[owner] = "data:image/jpeg;base64," + base64.b64encode(pic.read_bytes()).decode()
+
+
 def add_collaborations(kg: KG, acc: Accounts, contents: dict[str, dict]) -> None:
     """Talent ↔ talent: co-authored or tagged posts between talents, and songs performed together."""
     pair: dict[tuple[str, str], dict] = defaultdict(lambda: {"n": 0, "urls": [], "dates": [], "how": set()})
@@ -2205,6 +2238,7 @@ def build() -> dict:
     add_topics(kg)
     add_markets(kg, acc)
     pics = add_follows(kg)
+    add_ig_profiles(kg, acc, pics)
     add_collaborations(kg, acc, contents)
     add_deals(kg, deals)
     # drop facts whose ends were never declared as nodes (content handled separately)
