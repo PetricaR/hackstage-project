@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 from google.adk import Agent
 from google.adk.tools import google_search
 from google.adk.tools.agent_tool import AgentTool
+from google.genai import types
 
 from wbt_agent import config
 from wbt_agent.tools import WORKFLOW_TOOLS
@@ -29,17 +30,23 @@ def build_instruction(ctx) -> str:
     return f"{base}\n\n## Context\nAcum: {now} (Europe/Bucharest).\n\n## Starea workflow-ului\n{progress_line(wf)}\n"
 
 
+def _thinking(level: str) -> types.GenerateContentConfig:
+    return types.GenerateContentConfig(thinking_config=types.ThinkingConfig(thinking_level=level, include_thoughts=True))
+
+
 def build_web_research_agent() -> Agent:
     return Agent(
         name="web_research",
-        model=config.MODEL,
+        model=config.WEB_MODEL,
+        generate_content_config=_thinking("LOW"),
         description=(
-            "Caută pe web informații publice și recente despre un brand, o campanie sau un talent: canale active, "
-            "campanii recente, presă, parteneriate. Primește o întrebare precisă și răspunde cu fapte și surse."
+            "Căutare Google, lentă. Se folosește DOAR când utilizatorul cere explicit o căutare online sau când uneltele "
+            "de graf au fost deja întrebate și nu au entitatea ori informația cerută. Nu se folosește pentru a completa "
+            "sau a confirma un audit. Primește o întrebare precisă și răspunde cu fapte și surse."
         ),
         instruction=(
             "Răspunzi în română, concis, doar cu fapte găsite prin google_search, fiecare cu sursa (URL). "
-            "Dacă nu găsești ceva, spui că nu ai găsit. Nu speculezi."
+            "Cel mult 4 căutări și 6 puncte scurte. Dacă nu găsești ceva, spui că nu ai găsit. Nu speculezi."
         ),
         tools=[google_search],
     )
@@ -50,6 +57,7 @@ def get_agent() -> Agent:
     return Agent(
         name=config.APP_NAME,
         model=config.MODEL,
+        generate_content_config=_thinking(config.THINKING),
         description="Strategul WBT Influence Room: brief, audit, hartă de influență, talente, strategie, campanie, raport.",
         instruction=build_instruction,
         tools=[*WORKFLOW_TOOLS, AgentTool(agent=build_web_research_agent())],

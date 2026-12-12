@@ -174,15 +174,15 @@ export const Composer = forwardRef(function Composer(
       ? 'Te ascult…'
       : selection
         ? `Întreabă despre ${selection.label}…`
-        : 'Întreabă despre un brand, un talent…';
+        : 'Scrie un mesaj…';
 
   return (
-    <div ref={rootRef} className="shrink-0 bg-surface px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-1">
+    <div ref={rootRef} className="shrink-0 bg-surface px-4 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2">
       <form aria-label="Compune mesajul" onSubmit={handleSubmit}>
         <div
           {...dragProps}
           className={cx(
-            'relative rounded-3xl border border-outline-variant/75 bg-surface-container-low p-2 shadow-elevation-1 transition-[background-color,border-color,box-shadow] duration-200 ease-standard focus-within:border-primary/45 focus-within:bg-surface-container focus-within:shadow-elevation-2',
+            'relative rounded-3xl border border-outline-variant/75 bg-surface-container-low p-1.5 transition-[background-color,border-color,box-shadow] duration-200 ease-standard focus-within:border-primary/45 focus-within:bg-surface-container focus-within:shadow-elevation-1',
             'has-[textarea:focus-visible]:outline has-[textarea:focus-visible]:outline-2 has-[textarea:focus-visible]:outline-primary/40',
             dragging && 'outline-dashed outline-2 outline-primary'
           )}
@@ -194,8 +194,8 @@ export const Composer = forwardRef(function Composer(
           )}
 
           {selection && (
-            <div className="flex px-2 pb-1 pt-1">
-              <span className="inline-flex h-8 min-w-0 items-center gap-1.5 rounded-xl bg-secondary-container pl-2.5 pr-1 text-label-md text-on-secondary-container">
+            <div className="flex px-0.5 pb-1">
+              <span className="inline-flex h-7 min-w-0 items-center gap-1.5 rounded-full bg-secondary-container pl-2.5 pr-1 text-label-md text-on-secondary-container">
                 <Share2 aria-hidden="true" className="h-4 w-4 shrink-0" />
                 <span className="truncate">Din graf: {selection.label}</span>
                 <button
@@ -203,7 +203,7 @@ export const Composer = forwardRef(function Composer(
                   onClick={onClearSelection}
                   aria-label={`Nu mai întreba despre ${selection.label}`}
                   data-tooltip="Scoate din mesaj"
-                  className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg hover:bg-on-secondary-container/10"
+                  className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full hover:bg-on-secondary-container/10"
                 >
                   <X aria-hidden="true" className="h-3.5 w-3.5" />
                 </button>
@@ -225,23 +225,7 @@ export const Composer = forwardRef(function Composer(
             </ul>
           )}
 
-          <label htmlFor={inputId} className="sr-only">
-            Mesaj către agent
-          </label>
-          <textarea
-            ref={setRefs}
-            id={inputId}
-            rows={1}
-            value={value}
-            onChange={(e) => onChange(e.target.value)}
-            onKeyDown={handleKeyDown}
-            onPaste={handlePaste}
-            placeholder={placeholder}
-            enterKeyHint="send"
-            className="scroll-thin block max-h-[12.5rem] min-h-[2.75rem] w-full resize-none overflow-y-auto bg-transparent px-3 py-2.5 text-body-lg text-on-surface placeholder:text-on-surface-variant focus:outline-none [field-sizing:content]"
-          />
-
-          <div className="flex items-center gap-1">
+          <div className="flex items-end gap-0.5 [&>button]:my-2 [@media(pointer:coarse)]:[&>button]:my-1">
             <input
               ref={fileInputRef}
               type="file"
@@ -255,13 +239,29 @@ export const Composer = forwardRef(function Composer(
               }}
             />
             <IconButton
+              size="sm"
               icon={Paperclip}
               label="Atașează fișiere (PDF, Word, imagini, CSV)"
               onClick={() => fileInputRef.current?.click()}
             />
-            <span className="flex-1" />
+          <label htmlFor={inputId} className="sr-only">
+            Mesaj către agent
+          </label>
+          <textarea
+            ref={setRefs}
+            id={inputId}
+            rows={1}
+            value={value}
+            onChange={(e) => onChange(e.target.value)}
+            onKeyDown={handleKeyDown}
+            onPaste={handlePaste}
+            placeholder={placeholder}
+            enterKeyHint="send"
+            className="scroll-thin block max-h-[10rem] min-h-12 min-w-0 flex-1 resize-none overflow-y-auto bg-transparent px-1 py-3.5 text-body-md [@media(pointer:coarse)]:py-[0.6875rem] [@media(pointer:coarse)]:text-body-lg text-on-surface placeholder:whitespace-nowrap placeholder:text-on-surface-variant focus:outline-none [field-sizing:content]"
+          />
             {SpeechRecognition && (
               <IconButton
+                size="sm"
                 icon={recording ? Square : Mic}
                 label={recording ? 'Oprește dictarea' : 'Dictează în română'}
                 variant={recording ? 'selected' : 'standard'}
@@ -272,6 +272,7 @@ export const Composer = forwardRef(function Composer(
             )}
             {isStreaming ? (
               <IconButton
+                size="sm"
                 icon={Square}
                 label="Oprește răspunsul"
                 variant="inverse"
@@ -279,12 +280,12 @@ export const Composer = forwardRef(function Composer(
                 onClick={onStop}
               />
             ) : (
-              <IconButton type="submit" icon={ArrowUp} label="Trimite" variant="filled" softDisabled={!canSend} />
+              <IconButton type="submit" size="sm" icon={ArrowUp} label="Trimite" variant="filled" softDisabled={!canSend} />
             )}
           </div>
         </div>
-        <p className="mt-2 px-4 text-center text-body-sm text-on-surface-variant">
-          Agentul poate greși. Verifică exclusivitățile și bugetele.
+        <p className="mt-1.5 truncate text-center text-label-sm font-normal text-on-surface-variant">
+          Agentul poate greși. Verifică datele importante.
         </p>
       </form>
     </div>

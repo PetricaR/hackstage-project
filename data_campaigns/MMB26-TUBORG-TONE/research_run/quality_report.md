@@ -35,6 +35,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: talent:irina-rimes (https://www.nexlev.io/youtube-stats/@irinarimesofficial)
 - relationships.csv: talent:irina-rimes (https://chartmetric.com/artist/93483)
 
+## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+- none
+
 ## Rows excluded (9) – full rows in excluded_rows.csv
 - financials.csv: financial item without a value
 - kpis.csv: KPI without a value

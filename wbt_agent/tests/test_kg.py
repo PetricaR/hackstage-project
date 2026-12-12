@@ -57,3 +57,17 @@ def test_ui_payload_has_no_pictures():
     p = get_kg().ui_payload()
     assert len(p["nodes"]) == 490 and len(p["edges"]) == 1061
     assert "pics" not in p
+
+
+def test_category_names_are_matched_loosely_and_never_crash():
+    from wbt_agent.kg import get_kg
+    from wbt_agent.tools.graph_tools import match_talents
+
+    kg = get_kg()
+    assert kg.resolve_category("beauty", None) == ("Beauty & personal care", None)
+    assert kg.resolve_category("Cosmetics", None) == ("Beauty & personal care", "cosmetics")
+    assert kg.resolve_category(None, "bank") == ("Finance", "bank")
+    assert match_talents(category="beauty")["talents"]
+    assert match_talents(category="xyz")["status"] == "error"
+    empty = match_talents(category="NGO", roster="wbt")
+    assert empty["status"] == "success" and "excluded_conflicts" in empty

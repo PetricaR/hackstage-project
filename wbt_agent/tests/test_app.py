@@ -75,9 +75,24 @@ def test_stream_contract(client, monkeypatch):
     assert types.index("tool_call") < i < types.index("workflow_state") < types.index("talents") < types.index("graph_focus")
     done = events[-1]
     assert done["message"]["talents"][0]["name"] == "Selly"
+    assert done["message"]["tool_calls"][0]["graph_focus"]["nodes"] == ["talent:selly"]  # replayed step by step in the graph
     # persisted: a reopened session gets its workflow and talents back
     s = client.get(f"/api/agent/sessions/{sid}").json()
     assert s["talents"][0]["id"] == "talent:selly" and s["messages"][-1]["role"] == "assistant"
+
+
+def test_parallel_calls_to_one_tool_all_finish(client, monkeypatch):
+    class Runner(FakeRunner):
+        async def run_async(self, **_):
+            yield _ev([_part(function_call=SimpleNamespace(id=i, name="save_step_notes", args={})) for i in ("a", "b")])
+            yield _ev([_part(function_response=SimpleNamespace(id=i, name="save_step_notes", response={"status": "success"})) for i in ("a", "b")])
+            yield _ev([_part(text="Gata.")], final=True)
+
+    monkeypatch.setattr(app_module, "get_runner", lambda: Runner(""))
+    sid = client.post("/api/agent/sessions").json()["session_id"]
+    client.post("/api/agent/stream", json={"session_id": sid, "message": "x"})
+    calls = client.get(f"/api/agent/sessions/{sid}").json()["messages"][-1]["tool_calls"]
+    assert [(c["id"], c["status"]) for c in calls] == [("a", "done"), ("b", "done")]
 
 
 def test_stream_tells_the_agent_what_is_selected_in_the_graph(client, monkeypatch):

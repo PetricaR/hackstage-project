@@ -76,7 +76,9 @@ def _client():
 def _generate(system: str, prompt: str, schema: type[BaseModel] | None = None) -> Any:
     from google.genai import types
 
-    cfg = types.GenerateContentConfig(system_instruction=system, temperature=0.2)
+    cfg = types.GenerateContentConfig(
+        system_instruction=system, temperature=0.2, thinking_config=types.ThinkingConfig(thinking_level=config.THINKING)
+    )
     if schema is not None:
         cfg.response_mime_type = "application/json"
         cfg.response_schema = schema

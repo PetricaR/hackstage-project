@@ -24,7 +24,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `timeline.csv` | 5 |
 
 ## CSV repairs
-- none
+- awards.csv: award:mmb-2026-best-use-of-sound set to SHORTLIST UNKNOWN (official MMB list)
 
 ## IDs mapped to the existing graph (4)
 - `campaign:MMB26-AVON-COLORUP` → `campaign:color-up-your-summer-look` (campaign_key)
@@ -34,6 +34,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:irina-rimes-dulce-amara spotify_url removed, not a valid link (https://open.spotify.com/artist/1OQa8...)
+
+## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+- none
 
 ## Rows excluded (12) – full rows in excluded_rows.csv
 - relationships.csv: shoot crew credited on a video, not an employee of the company

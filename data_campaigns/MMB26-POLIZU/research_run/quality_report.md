@@ -33,6 +33,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:sa-fim-supereroi spotify_url removed, not a valid link (https://music.apple.com/us/album/s%C4%83-fim-supereroi-singl)
 
+## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+- none
+
 ## Rows excluded (10) – full rows in excluded_rows.csv
 - events.csv: event not part of this campaign (e.g. award gala)
 - entities.csv: orphan context entity (referenced by no other row)

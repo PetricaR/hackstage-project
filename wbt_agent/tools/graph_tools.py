@@ -34,7 +34,7 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
 
     Returns:
         {"status", "brand", "category", "subcategory", "campaigns", "group_campaigns", "talents",
-        "agencies", "festivals", "competitors", ...}. "not_found" = brandul nu e în graf: fă auditul din web.
+        "agencies", "festivals", "competitors", ...}. "not_found" = brandul nu e în graf: spune-i utilizatorului; web_research doar dacă e nevoie.
     """
     kg = get_kg()
     brand = _brand_default(brand, tool_context)
@@ -43,7 +43,7 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
     res = kg.audit_brand(brand)
     if res["status"] != "success":
         if tool_context is not None:
-            set_step(tool_context, "audit", status="running", summary="Brand absent din graf: audit din web", data={"in_graph": False})
+            set_step(tool_context, "audit", status="running", summary="Brand absent din graf", data={"in_graph": False})
         return res
     bid = res["brand_id"]
     summary = (
@@ -77,8 +77,8 @@ def build_influence_map(
 
     Args:
         brand: Brandul (lipsă = cel din brief).
-        category: Categoria, dacă brandul nu e în graf.
-        subcategory: Subcategoria, dacă brandul nu e în graf.
+        category: Categoria (ex. "Beauty & personal care", "Finance"), dacă nu ai un brand din graf. Merge și „beauty”.
+        subcategory: Subcategoria (ex. "cosmetics", "bank"), dacă nu ai un brand din graf.
         external_vectors: Vectori pe care îi propui TU din afara grafului (media, ONG-uri, comunități).
             Sunt marcați ca ipoteze în livrabil.
 
@@ -139,8 +139,8 @@ def match_talents(
 
     Args:
         brand: Brandul (lipsă = cel din brief).
-        category: Categoria, dacă brandul nu e în graf.
-        subcategory: Subcategoria, dacă brandul nu e în graf.
+        category: Categoria (ex. "Beauty & personal care", "Finance"), dacă nu ai un brand din graf. Merge și „beauty”.
+        subcategory: Subcategoria (ex. "cosmetics", "bank"), dacă nu ai un brand din graf.
         k: Câte talente să propui (implicit 6).
         roster: "wbt" = doar rosterul WBT (implicit); "all" = toată piața din graf.
 

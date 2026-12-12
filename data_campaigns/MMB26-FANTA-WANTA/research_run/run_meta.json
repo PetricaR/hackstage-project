@@ -1,0 +1,48 @@
+{
+  "campaign_id": "MMB26-FANTA-WANTA",
+  "campaign_title": "Wanta Fanta",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T18:23:34+00:00",
+  "interaction_id": "v1_ChdKNUVkYTZpX0stX3p2ZElQOVBlQi1RWRIXSjVFZGE2aV9LLV96dmRJUDlQZUItUVk",
+  "finished_at": "2026-12-12T18:34:38+00:00",
+  "elapsed_seconds": 664.2,
+  "status": "completed",
+  "chars": 56908,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 3,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:wanta-fanta",
+    "ids_mapped": 1,
+    "rows_excluded": 23,
+    "confidence_downgraded": 1,
+    "graph_enrichments": 1,
+    "entities_added": 3,
+    "unresolved_ids": [
+      "song:omule-esti-muritor"
+    ],
+    "shape_repairs": []
+  }
+}

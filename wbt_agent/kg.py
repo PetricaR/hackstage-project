@@ -137,6 +137,28 @@ class KnowledgeGraph:
                 tax[n["p"]["category"]].add(n["p"].get("subcategory") or "")
         return {c: sorted(s - {""}) for c, s in sorted(tax.items())}
 
+    def resolve_category(self, category: str | None, subcategory: str | None) -> tuple[str | None, str | None]:
+        """The graph's own names for what was asked ("beauty" -> "Beauty & personal care"); None for what it does not have."""
+        tax = self.taxonomy()
+        subs = {s: c for c, ss in tax.items() for s in ss}
+
+        def find(text: str | None, names: Iterable[str]) -> str | None:
+            words = set(normalize(text or "").split())
+            if not words:
+                return None
+            names = list(names)
+            exact = next((n for n in names if normalize(n) == normalize(text)), None)
+            # Otherwise the name that shares most words, the shortest one on a tie.
+            near = [(len(words & set(normalize(n).split())), -len(n), n) for n in names]
+            best = max(near, default=(0, 0, None))
+            return exact or (best[2] if best[0] else None)
+
+        sub = find(subcategory, subs)
+        cat = find(category, tax)
+        if not cat and not sub:  # a subcategory given as the category, or the other way round
+            sub, cat = find(category, subs), find(subcategory, tax)
+        return (subs[sub] if sub else cat), sub
+
     def group_of(self, brand_id: str) -> str | None:
         gid = self.props(brand_id).get("group_id")
         if gid:
@@ -340,10 +362,11 @@ class KnowledgeGraph:
         exclude_conflicts: bool = True,
     ) -> dict[str, Any]:
         bid = self.resolve(brand, "brand") if brand else None
+        category, subcategory = self.resolve_category(category, subcategory)
         if bid and not (category or subcategory):
             category, subcategory = self.props(bid).get("category"), self.props(bid).get("subcategory")
         if not (category or subcategory):
-            return {"status": "error", "error_message": "Dă un brand din graf sau o categorie/subcategorie.", "taxonomy": self.taxonomy()}
+            return {"status": "error", "error_message": "Dă un brand din graf sau o categorie/subcategorie din taxonomie.", "taxonomy": self.taxonomy()}
 
         rows: dict[str, dict] = {}
         for e in self.edges:
@@ -368,7 +391,11 @@ class KnowledgeGraph:
             r["edges"].append({"s": e["s"], "o": e["o"], "pred": e["pred"]})
 
         if not rows:
-            return {"status": "success", "talents": [], "note": "Niciun talent cu istoric în această categorie."}
+            return {
+                "status": "success", "brand_id": bid, "category": category, "subcategory": subcategory, "roster": roster, "scoring": "",
+                "talents": [], "excluded_conflicts": [], "n_candidates": 0, "wbt_roster_without_history": len(self.wbt_roster) if roster == "wbt" else 0,
+                "note": "Niciun talent cu istoric în această categorie.",
+            }
 
         max_cat = max(r["cat"] for r in rows.values()) or 1
         max_pr = max((self.algo.get(t, {}).get("pagerank") or 0) for t in rows) or 1
@@ -494,6 +521,8 @@ class KnowledgeGraph:
         if bid:
             category = category or self.props(bid).get("category")
             subcategory = subcategory or self.props(bid).get("subcategory")
+        else:
+            category, subcategory = self.resolve_category(category, subcategory)
         match = self.match_talents(brand=bid, category=category, subcategory=subcategory, k=8, roster="all")
         talents = match.get("talents", [])
         tids = [t["talent_id"] for t in talents]

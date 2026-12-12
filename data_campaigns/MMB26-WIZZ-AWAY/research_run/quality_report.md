@@ -24,7 +24,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `timeline.csv` | 2 |
 
 ## CSV repairs
-- none
+- awards.csv: award:mmb-2026-silver-live set to SHORTLIST UNKNOWN (official MMB list)
 
 ## IDs mapped to the existing graph (2)
 - `campaign:MMB26-WIZZ-AWAY` → `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass` (campaign_key)
@@ -36,6 +36,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - kpis.csv: YouTube Music Plays (https://music.youtube.com/search?q=Inna+Wizz+Away)
 - sources.csv: source:66 (https://music.youtube.com/search?q=Inna+Wizz+Away)
 - talent_brand_history.csv: talent:inna (https://bookingagentinfo.com/celebrity/inna/endorsements/)
+
+## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+- none
 
 ## Rows excluded (54) – full rows in excluded_rows.csv
 - financials.csv: company turnover/profit, not a campaign financial
@@ -52,12 +55,12 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talents.csv: talent not part of this campaign (context only)
 - relationships.csv: edge of an excluded person/event/song/content item
 - relationships.csv: edge of an excluded person/event/song/content item
-- awards.csv: award not linked to this campaign or its brand/talents
-- awards.csv: award not linked to this campaign or its brand/talents
-- awards.csv: award not linked to this campaign or its brand/talents
-- awards.csv: award not linked to this campaign or its brand/talents
-- awards.csv: award not linked to this campaign or its brand/talents
-- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: duplicate of the same MMB category
+- awards.csv: duplicate of the same MMB category
+- awards.csv: duplicate of the same MMB category
+- awards.csv: duplicate of the same MMB category
+- awards.csv: duplicate of the same MMB category
+- awards.csv: duplicate of the same MMB category
 - relationships.csv: Global Records is the label, not the management agency
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)

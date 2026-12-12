@@ -37,6 +37,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talents.csv: talent:marius-moga (https://www.viberate.com/artist/marius-moga/)
 - songs.csv: song:irina-rimes-in-palme youtube_url removed, not a valid link (https://adia.ro/ecstasy/oxipum)
 
+## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+- none
+
 ## Rows excluded (16) – full rows in excluded_rows.csv
 - financials.csv: financial item without a value
 - kpis.csv: proxy figure from another edition/campaign, not a result of this one

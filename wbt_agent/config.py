@@ -22,8 +22,10 @@ if os.environ.get("GEMINI_API_KEY") and not os.environ.get("GOOGLE_API_KEY"):
     os.environ["GOOGLE_API_KEY"] = os.environ["GEMINI_API_KEY"]
 
 APP_NAME = "wbt_influence_room"
-MODEL = os.environ.get("WBT_MODEL", "gemini-3.8-flash")
+MODEL = os.environ.get("WBT_MODEL", "gemini-4-neon")
 TOOL_MODEL = os.environ.get("WBT_TOOL_MODEL", MODEL)  # brief refinement / extraction
+WEB_MODEL = os.environ.get("WBT_WEB_MODEL", "gemini-3.8-flash")  # Google Search sub-agent: facts and sources, fast
+THINKING = os.environ.get("WBT_THINKING", "LOW")  # LOW | MEDIUM | HIGH: more thinking, slower steps
 MAX_LLM_CALLS = int(os.environ.get("WBT_MAX_LLM_CALLS", "30"))
 
 GRAPH_PAGE = Path(os.environ.get("WBT_GRAPH_PAGE", ROOT / "graph/data/wbt/kg_bq/index.html"))

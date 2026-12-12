@@ -23,6 +23,7 @@ from pathlib import Path
 from typing import Callable, Dict, List, Optional
 
 from services.kg_postprocess import known_entities_for_prompt, postprocess, slug
+from services.youtube_check import check_videos
 
 logger = logging.getLogger(__name__)
 
@@ -298,6 +299,12 @@ def save_outputs(out_dir: Path, text: str, interaction=None, campaign_key: Optio
     if table_issues:
         out["table_issues"] = table_issues
     if tables and campaign_key:
+        try:
+            videos = check_videos(tables.values(), sub_dir(out_dir, RUN_SUBDIR))
+            out["youtube_videos"] = {s: sum(v["status"] == s for v in videos.values()) for s in ("ok", "missing", "unreadable")}
+        except Exception as e:
+            logger.warning(f"YouTube check failed: {e}")
+            out["youtube_error"] = str(e)
         try:
             out["postprocess"] = postprocess(out_dir, campaign_key)
         except Exception as e:  # never lose the raw output because of post-processing

@@ -325,14 +325,19 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
                     resp = fr.response if isinstance(fr.response, dict) else {"result": str(fr.response)}
                     is_err = resp.get("status") == "error" or bool(resp.get("error_message"))
                     t0 = started.get(cid)
-                    entry = next((e for e in reversed(tool_log) if e["id"] == cid or (e["name"] == name and e["status"] == "running")), None)
+                    # By id first: calls to the same tool can run in parallel and finish in any order.
+                    entry = next((e for e in tool_log if cid and e["id"] == cid), None) or next(
+                        (e for e in reversed(tool_log) if e["name"] == name and e["status"] == "running"), None)
                     ui_items = drain_ui(sid, cid or None)
                     turn_talents, turn_artifacts = [], []
                     for it in ui_items:
                         ui = it.get("ui") or {}
                         turn_talents += ui.get("talents") or []
                         turn_artifacts += [{**a, "created_at": now_iso} for a in ui.get("artifacts") or []]
+                    touched = next((it["ui"]["graph_focus"] for it in reversed(ui_items) if (it.get("ui") or {}).get("graph_focus")), None)
                     if entry is not None:
+                        if touched:  # what this step looked at, so the UI can replay it on the graph
+                            entry["graph_focus"] = {k: touched.get(k) for k in ("nodes", "primary", "conflicts", "mode", "label")}
                         entry.update(
                             status="error" if is_err else "done",
                             duration_ms=int((time.perf_counter() - t0) * 1000) if t0 else None,

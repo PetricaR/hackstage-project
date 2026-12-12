@@ -4,7 +4,7 @@
 #   ./start.sh            backend + UI
 #   ./start.sh --ui-only  only the Vite dev server (backend already running)
 #
-# Env overrides: AGENT_UI_PORT=3010, AGENT_API_PROXY_TARGET=http://localhost:8090, WBT_MODEL=gemini-3.8-flash
+# Env overrides: AGENT_UI_PORT=3010, AGENT_API_PROXY_TARGET=http://localhost:8090, WBT_MODEL=gemini-4-neon
 set -euo pipefail
 
 UI_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

@@ -1,5 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ExternalLink, Info, SlidersHorizontal, X } from 'lucide-react';
+import { STAGE_CSS, createGraphStage, namedEntities } from '../lib/graphStage.js';
+import { AgentTrace } from './AgentTrace.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
 // The talent knowledge-graph page (graph/data/wbt/kg_bq/index.html), served by the backend as is.
@@ -24,19 +26,93 @@ html[data-overview] .insp,.app:has(#back) .insp{top:16px}
 @media(max-width:600px){.ctitle{padding-right:170px}.ctitle p{display:none}.ttl p,.ttl .eng{display:none}.ttl{max-width:45%}}
 `;
 
+const MIN_STEP_MS = 900; // graph queries take milliseconds: hold each step long enough to be seen
+
 /**
- * The knowledge graph: the main area on desktop, a drawer on small screens. The agent steers it
- * through the page's own deep link (`#<entity id>` selects that entity and lights its neighbourhood).
+ * The knowledge graph: the main area on desktop, a drawer on small screens. `trace` is the agent's
+ * last turn, { id, live, steps }: each step is played on the graph as it happens, one after another.
  */
-export function GraphPanel({ mode, onClose, focus, onSelect }) {
+export function GraphPanel({ mode, onClose, trace, onSelect }) {
   const frameRef = useRef(null);
+  const stageRef = useRef(null);
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
-  const steeredRef = useRef(''); // the entity the agent is selecting, so it is not taken for a click
+  const playRef = useRef({ id: null, seen: new Set(), queue: [], timer: 0 });
+  const steeringRef = useRef(false); // the stage is changing the page's selection, not the user
+  const [currentId, setCurrentId] = useState('');
+  const [traceHidden, setTraceHidden] = useState(false);
   const [panels, setPanels] = useState({ filters: false, overview: false });
   const [status, setStatus] = useState('loading'); // loading | ready | error
   const isModal = mode === 'modal';
-  const target = focus?.select || focus?.nodes?.[0] || '';
+
+  const stopPlaying = () => {
+    clearTimeout(playRef.current.timer);
+    playRef.current.timer = 0;
+    playRef.current.queue = [];
+  };
+  const leaveStage = () => {
+    stopPlaying();
+    stageRef.current?.clear();
+    setCurrentId('');
+  };
+
+  const play = ({ step, focus, scan }) => {
+    steeringRef.current = true;
+    const ms = stageRef.current.show(focus, { scan });
+    steeringRef.current = false;
+    setCurrentId(step.id);
+    playRef.current.timer = setTimeout(() => {
+      playRef.current.timer = 0;
+      pump();
+    }, Math.max(MIN_STEP_MS, ms + (scan ? 0 : 700)));
+  };
+  const pump = () => {
+    if (playRef.current.timer) return;
+    const next = playRef.current.queue.shift();
+    if (next) play(next);
+  };
+  const replay = (step) => {
+    stopPlaying();
+    play({ step, focus: step.graph_focus });
+  };
+
+  useEffect(() => {
+    if (status !== 'ready') return;
+    const p = playRef.current;
+    if (!trace) {
+      if (p.id) leaveStage();
+      p.id = null;
+      return;
+    }
+    if (!trace.steps.length) return; // still thinking: leave the previous step on screen
+    if (p.id !== trace.id) {
+      stopPlaying();
+      p.id = trace.id;
+      p.seen = new Set();
+      setTraceHidden(false);
+      if (!trace.live) {
+        // A reopened conversation: only where the agent ended up.
+        trace.steps.forEach((s) => p.seen.add(`${s.id}:scan`).add(`${s.id}:done`));
+        const last = trace.steps.filter((s) => s.graph_focus?.nodes?.length).pop();
+        if (last) p.queue.push({ step: last, focus: last.graph_focus });
+        else leaveStage();
+      }
+    }
+    for (const step of trace.steps) {
+      if (!p.seen.has(`${step.id}:scan`)) {
+        p.seen.add(`${step.id}:scan`);
+        const nodes = namedEntities(step.args, stageRef.current.nodes);
+        if (nodes.length) p.queue.push({ step, focus: { nodes }, scan: true });
+      }
+      if (step.status !== 'running' && !p.seen.has(`${step.id}:done`)) {
+        p.seen.add(`${step.id}:done`);
+        if (step.graph_focus?.nodes?.length) p.queue.push({ step, focus: step.graph_focus });
+      }
+    }
+    pump();
+  }, [trace, status]);
+
+  useEffect(() => () => clearTimeout(playRef.current.timer), []);
 
   const applyPanels = (next) => {
     const root = frameRef.current?.contentDocument?.documentElement;
@@ -56,7 +132,7 @@ export function GraphPanel({ mode, onClose, focus, onSelect }) {
       return;
     }
     const style = doc.createElement('style');
-    style.textContent = EMBED_CSS;
+    style.textContent = EMBED_CSS + STAGE_CSS;
     doc.head.append(style);
     applyPanels(panels);
     // The page records every selection with history.replaceState, which fires no event: listen there.
@@ -64,28 +140,15 @@ export function GraphPanel({ mode, onClose, focus, onSelect }) {
     const replaceState = history.replaceState.bind(history);
     history.replaceState = (...args) => {
       replaceState(...args);
+      if (steeringRef.current) return;
       const id = decodeURIComponent(location.hash.slice(1));
-      const steered = id && id === steeredRef.current;
-      steeredRef.current = '';
       const label = doc.querySelector('#insp .nm')?.textContent.trim() || id;
-      onSelectRef.current?.(id && !steered ? { id, label } : null);
+      leaveStage(); // the user took over
+      onSelectRef.current?.(id ? { id, label } : null);
     };
-    if (target && decodeURIComponent(location.hash.slice(1)) !== target) steer(target);
+    stageRef.current = createGraphStage(frameRef.current.contentWindow);
     setStatus('ready');
   };
-
-  const steer = (id) => {
-    const frame = frameRef.current;
-    // Same origin: change only the hash, so the page selects without reloading.
-    if (!frame?.contentWindow || decodeURIComponent(frame.contentWindow.location.hash.slice(1)) === id) return;
-    steeredRef.current = id;
-    frame.contentWindow.location.hash = `#${encodeURIComponent(id)}`;
-  };
-
-  // Before the page has loaded, handleLoad does this.
-  useEffect(() => {
-    if (target && status === 'ready') steer(target);
-  }, [target, focus?.seq]);
 
   const Root = isModal ? 'div' : 'section';
 
@@ -122,7 +185,7 @@ export function GraphPanel({ mode, onClose, focus, onSelect }) {
           onClick={() => toggle('overview')}
         />
         <a
-          href={`${GRAPH_URL}${target ? `#${encodeURIComponent(target)}` : ''}`}
+          href={GRAPH_URL}
           target="_blank"
           rel="noreferrer"
           aria-label="Deschide graful într-un tab nou"
@@ -133,6 +196,20 @@ export function GraphPanel({ mode, onClose, focus, onSelect }) {
         </a>
         {isModal && <IconButton size="sm" icon={X} label="Închide graful" onClick={onClose} />}
       </div>
+      {status === 'ready' && trace && !traceHidden && (trace.live || trace.steps.some((s) => s.graph_focus)) && (
+        <AgentTrace
+          steps={trace.steps}
+          live={trace.live}
+          currentId={currentId}
+          onPlay={replay}
+          onClose={() => {
+            leaveStage();
+            stageRef.current.fitAll();
+            setTraceHidden(true);
+          }}
+          className={cx('top-4', panels.filters ? 'left-[20rem]' : 'left-4')}
+        />
+      )}
     </Root>
   );
 }

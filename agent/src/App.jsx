@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ArrowDown, CloudOff, Coins, Pencil, RotateCcw, Trash2 } from 'lucide-react';
 import {
   addCustomMcpServer,
@@ -146,7 +146,6 @@ export default function App() {
   const [graphSelection, setGraphSelection] = useState(null); // { id, label } clicked by the user in the graph
   const [graphOpen, setGraphOpen] = useState(false); // graph drawer (small screens; always visible on desktop)
   const [workflow, setWorkflow] = useState(null); // the seven steps, from brief to report
-  const [graphFocus, setGraphFocus] = useState(null); // { nodes, label, mode, seq } from the agent's last graph_focus
 
   const [snack, setSnack] = useState(null);
   const [dialog, setDialog] = useState(null); // { type: 'rename' | 'delete', session }
@@ -207,7 +206,6 @@ export default function App() {
   };
 
   const clearConversation = () => {
-    setGraphFocus(null);
     setGraphSelection(null);
     setWorkflow(null);
     setMessages([]);
@@ -250,8 +248,6 @@ export default function App() {
       setMessages(msgs);
       setSessionTitle(withLocalTitle(data).title || '');
       setWorkflow(data.workflow || null);
-      const lastFocus = [...msgs].reverse().find((m) => m.graph_focus)?.graph_focus;
-      setGraphFocus(lastFocus ? { ...lastFocus, seq: Date.now() } : null);
     } catch (err) {
       if (seq !== loadSeqRef.current) return;
       showSnack(err.message || 'Nu am putut deschide conversația.', {
@@ -485,10 +481,6 @@ export default function App() {
 
     const visible = activeSessionRef.current === live.sessionId;
     if ((evt.type === 'workflow_state' || evt.type === 'done') && visible && evt.workflow) setWorkflow(evt.workflow);
-    if (evt.type === 'graph_focus' && visible && evt.focus) {
-      setGraphFocus({ ...evt.focus, seq: Date.now() });
-      return;
-    }
     if (evt.type === 'done') {
       if (evt.account) setAgentInfo((prev) => (prev ? { ...prev, account: evt.account } : prev));
       const title = evt.session_title;
@@ -897,6 +889,19 @@ export default function App() {
   // Layout
   // ---------------------------------------------------------------------
 
+  // The agent's last turn, as the graph plays it. Older conversations kept only the final focus.
+  const lastAgentMsg = messages.findLast((m) => m.role === 'assistant');
+  const trace = useMemo(() => {
+    if (!lastAgentMsg) return null;
+    let steps = lastAgentMsg.tool_calls || [];
+    const focus = lastAgentMsg.graph_focus;
+    if (!lastAgentMsg.streaming && focus && !steps.some((s) => s.graph_focus)) {
+      steps = [...steps, { id: 'final', name: 'graph_focus', label: focus.label, status: 'done', graph_focus: focus }];
+    }
+    // Ids change when the server's copy replaces the streamed message; the first step's does not.
+    return { id: steps[0]?.id || lastAgentMsg.id, live: Boolean(lastAgentMsg.streaming), steps };
+  }, [lastAgentMsg?.tool_calls, lastAgentMsg?.streaming, lastAgentMsg?.graph_focus, lastAgentMsg?.id]);
+
   const graphModalOpen = !isDesktop && graphOpen;
   const streamingHere = Boolean(streaming) && streaming.sessionId === activeSessionId;
   const busyElsewhere = Boolean(streaming) && !streamingHere;
@@ -1063,12 +1068,12 @@ export default function App() {
         </div>
 
         {isDesktop && (
-          <GraphPanel mode="main" onSelect={setGraphSelection} focus={graphFocus} />
+          <GraphPanel mode="main" onSelect={setGraphSelection} trace={trace} />
         )}
         </div>
         {!isDesktop && (
 <SwipeDrawer side="right" open={graphOpen} onClose={() => setGraphOpen(false)} label="Graful de cunoștințe" width="92dvw">
-            <GraphPanel mode="modal" onSelect={setGraphSelection} onClose={() => setGraphOpen(false)} focus={graphFocus} />
+            <GraphPanel mode="modal" onSelect={setGraphSelection} onClose={() => setGraphOpen(false)} trace={trace} />
           </SwipeDrawer>
         )}
 

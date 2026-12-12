@@ -1,47 +1,98 @@
 import React from 'react';
 import { act, fireEvent, render, screen } from '@testing-library/react';
-import { expect, it, vi } from 'vitest';
+import userEvent from '@testing-library/user-event';
+import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { GraphPanel } from './GraphPanel.jsx';
 
-// Stands in for the graph page: `select` does what the page's own select() does.
+const NODES = [
+  { id: 'talent:inna', label: 'INNA' },
+  { id: 'brand:avon', label: 'Avon' },
+  { id: 'brand:lidl', label: 'Lidl' },
+];
+
+// Stands in for the graph page: D3 records on the elements, and the page's own select().
 function fakePage() {
   const doc = document.implementation.createHTMLDocument();
-  doc.body.innerHTML = '<main class="app"><aside id="insp"><div class="nm"></div></aside></main>';
-  const win = { history: { replaceState: (_s, _t, url) => (win.hash = url.startsWith('#') ? url : '') }, hash: '' };
+  doc.body.innerHTML = `<main class="app"><section id="fig" data-view="cols"><button data-v="map"></button><button id="zFit"></button>
+    <svg id="svg"><g><line class="edge"></line>${NODES.map(() => '<g class="node"><text class="lbl"></text></g>').join('')}</g></svg></section>
+    <aside id="insp"><div class="nm"></div></aside></main>`;
+  const records = NODES.map((n, i) => ({ ...n, x: i * 100, y: 0, r: 8, vis: true }));
+  doc.querySelectorAll('.node').forEach((el, i) => (el.__data__ = records[i]));
+  doc.querySelector('.edge').__data__ = { source: records[0], target: records[1] };
+  const win = {
+    document: doc,
+    MutationObserver,
+    setTimeout: (...a) => setTimeout(...a),
+    clearTimeout: (...a) => clearTimeout(...a),
+    location: { hash: '' },
+    history: { replaceState: (_s, _t, url) => (win.location.hash = url.startsWith('#') ? url : '') },
+  };
   win.select = (id, label) => {
     doc.querySelector('.nm').textContent = label;
     win.history.replaceState(null, '', id ? `#${encodeURIComponent(id)}` : '/graph/kg/');
   };
-  win.location = {
-    get hash() {
-      return win.hash;
-    },
-    set hash(h) {
-      win.hash = h;
-      win.select(decodeURIComponent(h.slice(1)), 'Ales de agent');
-    },
-  };
-  return { doc, win };
+  const onStage = () => [...doc.querySelectorAll('.node.agent')].map((el) => el.__data__.id);
+  return { doc, win, onStage };
 }
 
-it("reports the user's clicks in the graph, but not the agent's selections", () => {
-  const { doc, win } = fakePage();
-  const onSelect = vi.fn();
-  const { rerender } = render(<GraphPanel mode="main" onSelect={onSelect} />);
+function mount(props) {
+  const page = fakePage();
+  const view = render(<GraphPanel mode="main" {...props} />);
   const frame = screen.getByTitle('Graful de cunoștințe WBT');
-  Object.defineProperty(frame, 'contentDocument', { value: doc });
-  Object.defineProperty(frame, 'contentWindow', { value: win });
+  Object.defineProperty(frame, 'contentDocument', { value: page.doc });
+  Object.defineProperty(frame, 'contentWindow', { value: page.win });
   fireEvent.load(frame);
+  return { ...page, update: (next) => view.rerender(<GraphPanel mode="main" {...props} {...next} />) };
+}
 
+const step = (id, extra) => ({ id, name: 'audit_brand', label: 'Audit de comunicare', category: 'audit', args: {}, status: 'done', ...extra });
+const wait = (ms) => act(() => vi.advanceTimersByTime(ms));
+
+beforeEach(() => {
+  vi.useFakeTimers({ shouldAdvanceTime: true });
+  Element.prototype.scrollIntoView = () => Promise.resolve(); // as in current Chrome
+});
+afterEach(() => {
+  vi.useRealTimers();
+  delete Element.prototype.scrollIntoView;
+});
+
+it("reports the user's selections in the graph", () => {
+  const onSelect = vi.fn();
+  const { win } = mount({ onSelect });
   act(() => win.select('talent:inna', 'INNA'));
   expect(onSelect).toHaveBeenLastCalledWith({ id: 'talent:inna', label: 'INNA' });
-
-  rerender(<GraphPanel mode="main" onSelect={onSelect} focus={{ nodes: ['brand:avon'], seq: 1 }} />);
-  expect(win.hash).toBe('#brand%3Aavon');
-  expect(onSelect).toHaveBeenLastCalledWith(null);
-
-  act(() => win.select('brand:avon', 'Avon'));
-  expect(onSelect).toHaveBeenLastCalledWith({ id: 'brand:avon', label: 'Avon' });
   act(() => win.select('', ''));
   expect(onSelect).toHaveBeenLastCalledWith(null);
+});
+
+it('plays the agent steps one after another, and hands the graph back when the user clicks', async () => {
+  const { doc, win, onStage, update } = mount({ trace: { id: 't', live: true, steps: [] } });
+  expect(screen.getByRole('region', { name: 'Ce face agentul în graf' })).toHaveTextContent('Se gândește…');
+
+  // The call names Avon: it lights up while the tool runs.
+  const running = step('a', { status: 'running', args: { brand: 'avon' } });
+  update({ trace: { id: 'a', live: true, steps: [running] } });
+  wait(600);
+  expect(onStage()).toEqual(['brand:avon']);
+  expect(doc.documentElement.getAttribute('data-agent')).toBe('scan');
+
+  const done = step('a', { args: { brand: 'avon' }, graph_focus: { label: 'Audit · Avon', nodes: ['brand:avon', 'talent:inna'], primary: ['brand:avon'], conflicts: [{ s: 'talent:inna', o: 'brand:avon', pred: 'CONFLICT' }] } });
+  const second = step('b', { graph_focus: { label: 'Lidl', nodes: ['brand:lidl'], primary: [], conflicts: [] } });
+  update({ trace: { id: 'a', live: false, steps: [done, second] } });
+  wait(1000);
+  expect(onStage().sort()).toEqual(['brand:avon', 'talent:inna']);
+  expect(doc.querySelector('.edge').classList.contains('conflict')).toBe(true);
+  wait(3000);
+  expect(onStage()).toEqual(['brand:lidl']);
+  expect(doc.querySelector('.node').__data__.vis).toBe(true); // framing leaves the page's own state alone
+
+  const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
+  await user.click(screen.getByRole('button', { name: /Audit · Avon/ }));
+  wait(1500);
+  expect(onStage()).toContain('talent:inna');
+
+  act(() => win.select('brand:lidl', 'Lidl'));
+  expect(onStage()).toEqual([]);
+  expect(doc.documentElement.hasAttribute('data-agent')).toBe(false);
 });

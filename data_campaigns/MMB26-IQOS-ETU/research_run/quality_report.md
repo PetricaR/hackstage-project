@@ -7,16 +7,16 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | Table | Rows |
 |---|---:|
 | `accounts.csv` | 4 |
-| `awards.csv` | 2 |
+| `awards.csv` | 3 |
 | `competitor_campaigns.csv` | 3 |
 | `content.csv` | 0 |
-| `entities.csv` | 56 |
+| `entities.csv` | 57 |
 | `events.csv` | 5 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
 | `kpis.csv` | 1 |
 | `people.csv` | 14 |
-| `relationships.csv` | 38 |
+| `relationships.csv` | 39 |
 | `songs.csv` | 2 |
 | `sources.csv` | 5 |
 | `talent_brand_history.csv` | 11 |
@@ -36,13 +36,15 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: brand:burn-energy (https://vidiq.com/youtube-stats/channel/@irinarimesofficial/)
 - talent_brand_history.csv: talent:irina-rimes (https://vidiq.com/youtube-stats/channel/@irinarimesofficial/)
 
-## Rows excluded (6) – full rows in excluded_rows.csv
+## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+- none
+
+## Rows excluded (5) – full rows in excluded_rows.csv
 - financials.csv: company turnover/profit, not a campaign financial
 - financials.csv: company turnover/profit, not a campaign financial
 - financials.csv: company turnover/profit, not a campaign financial
 - financials.csv: company turnover/profit, not a campaign financial
 - content.csv: content item without URL
-- awards.csv: award not linked to this campaign or its brand/talents
 
 ## Added from the graph (11)
 - account instagram:irinarimes for talent:irina-rimes (+followers)
@@ -58,6 +60,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - account instagram:romantolici for talent:roman-tolici (+followers)
 
 ## Entities added for referenced IDs
+- award:mmb-2026-shortlist-artist-collab (from awards.csv)
 - brand:banca-transilvania (from graph)
 - brand:daar-lab-created-diamonds (from graph)
 - brand:emag (from graph)
