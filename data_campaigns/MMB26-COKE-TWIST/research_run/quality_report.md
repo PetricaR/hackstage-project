@@ -35,8 +35,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:rares-azi-pot-sa-mor-fericit youtube_url removed, not a valid link (https://www.youtube.com/channel/UC0fFhAcvNI5cRgZODXN_29Q?app)
 
-## YouTube pages read ("CHECK" needs a manual look) (0 notes)
-- none
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (2 notes)
+- CHECK `agency:essence-mediacom` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:ogilvy-romania` CREDITED_ON: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (65) – full rows in excluded_rows.csv
 - financials.csv: money attached to a talent/person, not to the campaign

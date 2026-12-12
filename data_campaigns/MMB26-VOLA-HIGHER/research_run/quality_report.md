@@ -26,16 +26,19 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (1)
 - `campaign:MMB26-VOLA-HIGHER` → `campaign:higher-standards` (campaign_key)
-- `unclear:overground-music` → `company:overground-music` (unclear prefix, typed from entity_type)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
 - none
 
-## YouTube pages read ("CHECK" needs a manual look) (2 notes)
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (6 notes)
 - `content:youtube:dancing-and-falling`: date 2019 → 2019-02-02
 - `content:youtube:gold`: date UNKNOWN → 2025-02-17
+- CHECK `agency:rxm-creative` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:better` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `company:2029-productions` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:radu-osaciuc` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (18) – full rows in excluded_rows.csv
 - financials.csv: company turnover/profit, not a campaign financial

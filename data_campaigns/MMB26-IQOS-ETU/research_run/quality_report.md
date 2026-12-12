@@ -36,8 +36,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: brand:burn-energy (https://vidiq.com/youtube-stats/channel/@irinarimesofficial/)
 - talent_brand_history.csv: talent:irina-rimes (https://vidiq.com/youtube-stats/channel/@irinarimesofficial/)
 
-## YouTube pages read ("CHECK" needs a manual look) (0 notes)
-- none
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (4 notes)
+- CHECK `agency:the-brunch-affair` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:kristal-groove` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:ironic` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:barna-nemethi` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (5) – full rows in excluded_rows.csv
 - financials.csv: company turnover/profit, not a campaign financial

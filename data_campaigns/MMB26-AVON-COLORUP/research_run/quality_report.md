@@ -35,8 +35,12 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:irina-rimes-dulce-amara spotify_url removed, not a valid link (https://open.spotify.com/artist/1OQa8...)
 
-## YouTube pages read ("CHECK" needs a manual look) (0 notes)
-- none
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (5 notes)
+- CHECK `company:loops-production` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:cezara-cristescu` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:olivia-addams` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:miruna-bogdan` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:alex-cotoi` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (12) – full rows in excluded_rows.csv
 - relationships.csv: shoot crew credited on a video, not an employee of the company

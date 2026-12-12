@@ -33,8 +33,30 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:sa-fim-supereroi spotify_url removed, not a valid link (https://music.apple.com/us/album/s%C4%83-fim-supereroi-singl)
 
-## YouTube pages read ("CHECK" needs a manual look) (0 notes)
-- none
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (23 notes)
+- CHECK `agency:the-drop` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:um-romania` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:diud` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:adi-istrate` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:alessandra` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:alina-eremia` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:ami` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:andrei-banuta` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:bianca-dragomir` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:dayana` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:florian-rus` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:holy-molly` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:iraida` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:liviu-teodorescu` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:mira` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:nicole-cherry` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:olivia-addams` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:randi` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:roxen` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:theo-rose` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:yuka` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:alex-cotoi` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:omid-ghannadi` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (10) – full rows in excluded_rows.csv
 - events.csv: event not part of this campaign (e.g. award gala)

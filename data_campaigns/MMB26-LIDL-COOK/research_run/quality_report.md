@@ -34,11 +34,17 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: talent:dj-ma-ta (https://infludata.com/rankings/top-20-influencer-romania-spo)
 - talents.csv: talent:amy-claire (https://mocapp.net/in/amy-claire)
 
-## YouTube pages read ("CHECK" needs a manual look) (4 notes)
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (10 notes)
 - `content:lidl-yt-ep2-short1`: date 2026-06-01 → 2026-06-19
 - `content:lidl-yt-ep2-full`: date 2026-06-01 → 2026-06-08
 - `content:lidl-yt-ep3-full`: date 2026-07-01 → 2026-07-04
 - CHECK `content:coca-cola-adam-ad`: uploaded by "Chefi la furculițe", not a channel of this campaign's brand, talents or label
+- CHECK `company:studioset` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:dragos-neacsa` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:amy-claire` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:maria-zvinca` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:bianca-adam` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:beatheice` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (9) – full rows in excluded_rows.csv
 - financials.csv: company turnover/profit, not a campaign financial

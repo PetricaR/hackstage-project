@@ -35,8 +35,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: talent:irina-rimes (https://www.nexlev.io/youtube-stats/@irinarimesofficial)
 - relationships.csv: talent:irina-rimes (https://chartmetric.com/artist/93483)
 
-## YouTube pages read ("CHECK" needs a manual look) (0 notes)
-- none
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (4 notes)
+- CHECK `agency:wefflermark` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:graure` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:ana-gum` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:andrei-niculae` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (9) – full rows in excluded_rows.csv
 - financials.csv: financial item without a value

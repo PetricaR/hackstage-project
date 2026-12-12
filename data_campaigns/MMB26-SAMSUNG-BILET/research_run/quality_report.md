@@ -34,7 +34,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - sources.csv: source:89 (https://creatordb.app/creatorstats/inna/)
 - talents.csv: talent:inna (https://en.wikipedia.org/wiki/Inna)
 
-## YouTube pages read ("CHECK" needs a manual look) (0 notes)
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (0 notes)
 - none
 
 ## Rows excluded (7) – full rows in excluded_rows.csv

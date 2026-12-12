@@ -32,8 +32,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:omule-esti-muritor (https://radiostats.com/track/9plgxnde/omule-esti-muritor?sou)
 
-## YouTube pages read ("CHECK" needs a manual look) (1 notes)
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (2 notes)
 - `content:youtube-wanta-wanta-fanta`: date 2025-04-30 → 2025-05-06
+- CHECK `agency:mediaposte-hit-mail` CREDITED_ON: not in the official MMB credit line, needs its own source
 
 ## Rows excluded (23) – full rows in excluded_rows.csv
 - events.csv: award show/gala, not a campaign event
