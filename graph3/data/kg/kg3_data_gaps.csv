@@ -1,17 +1,7 @@
 priority,entity_type,entity_id,name,gap,detail,questions
-3,agency,agency:agentia-de-vise,Agenția de Vise,agency type unknown,,Q5
-3,agency,agency:cohn-and-jansen,Cohn & Jansen,agency type unknown,,Q5
-3,agency,agency:demduo-agency,Demduo Agency,agency type unknown,,Q5
-3,agency,agency:digitas,Digitas,agency type unknown,,Q5
-3,agency,agency:golin-ketchum,Golin Ketchum,agency type unknown,,Q5
 3,agency,agency:line-agency,Line Agency,agency type unknown,,Q5
 3,agency,agency:mullen,Mullen,agency type unknown,,Q5
-3,agency,agency:ngm-creative,NGM Creative,agency type unknown,,Q5
 3,agency,agency:nrg-publicis-moldova,NRG Publicis Moldova,agency type unknown,,Q5
-3,agency,agency:oxygen,Oxygen,agency type unknown,,Q5
-3,agency,agency:strategic-events-and-communication,Strategic Events & Communication,agency type unknown,,Q5
-3,agency,agency:the-drop,The Drop,agency type unknown,,Q5
-3,agency,agency:upset-agency,Upset Agency,agency type unknown,,Q5
 3,agency,agency:watermelon-agency,Watermelon Agency,agency type unknown,,Q5
 3,agency,agency:zenith,Zenith,agency type unknown,,Q5
 3,brand,brand:always,Always,classification to review,"general knowledge, high confidence",Q2
@@ -101,7 +91,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 3,brand,brand:vinted,Vinted,classification to review,"general knowledge, high confidence",Q2
 3,brand,brand:xtb,XTB,classification to review,"evidence note, high confidence",Q2
 1,brand,brand:yabbadabbadoo,YabbaDabbaDoo,brand category unknown,,Q2 Q4
-3,campaign,campaign:18-ani-the-parents-anthem-sung-for-their-kids,"18 ani: The Parents' Anthem, Sung for Their Kids",campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:5gang-x-garnier-x-graure,5Gang x Garnier x Graure,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:alina-ceusan-x-avon,Alina Ceusan x Avon,campaign KPIs / budget unknown,,Q4
 2,campaign,campaign:beach-please-festival,"BEACH, PLEASE! Festival",campaign dates unknown,undated,Q2 Q7
@@ -109,7 +98,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 3,campaign,campaign:beach-please-festival,"BEACH, PLEASE! Festival",campaign KPIs / budget unknown,,Q4
 2,campaign,campaign:beatagora,BeatAgora,campaign without talents,,Q1
 3,campaign,campaign:beatagora,BeatAgora,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:bilet-doar-dus-a-christmas-song-for-everyone-far-from-home,Bilet doar dus – A Christmas Song for Everyone Far From Home,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:bromania-x-antonia-x-vodafone,BRomania x Antonia x Vodafone,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:buzz-house-summer-2022-first-edition,"Buzz House (summer 2022, first edition)",campaign KPIs / budget unknown,,Q4
 2,campaign,campaign:buzz-house-summer-edition-third-edition,Buzz House Summer Edition (third edition),campaign without brand,,Q3
@@ -117,9 +105,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 3,campaign,campaign:buzz-house-winter-edition-second-edition,Buzz House Winter Edition (second edition),campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:carmen-grebenisan-x-estee-lauder,Carmen Grebenisan x Estee Lauder,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:chosen-to-be-believed,Chosen to Be Believed,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:color-up-your-summer-look,Color-Up Your Summer Look,campaign KPIs / budget unknown,,Q4
-2,campaign,campaign:cantec-de-leagan-pentru-polizu,Cântec de leagăn pentru Polizu,campaign without talents,,Q1
-3,campaign,campaign:cantec-de-leagan-pentru-polizu,Cântec de leagăn pentru Polizu,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:de-azi-paaaana-de-craciun-favorina-christmas,De azi pâââână de Crăciun (Favorina Christmas),campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:echoes-a-drum-and-bass-writing-camp,ECHOES – a drum & bass writing camp,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:friends-of-bt,Friends of BT,campaign KPIs / budget unknown,,Q4
@@ -128,8 +113,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,campaign,campaign:fugiti-de-acasa-youtube-series,Fugiți de acasă (YouTube series),campaign without talents,,Q1
 3,campaign,campaign:fugiti-de-acasa-youtube-series,Fugiți de acasă (YouTube series),campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:gethomesafe-ro,gethomesafe.ro,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:higher-standards,Higher Standards,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:how-are-you-feeling-untold-cum-te-simti-untold,"How are you feeling, UNTOLD? (Cum te simți, UNTOLD?)",campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:inna-x-samsung-brand-ambassador,INNA X SAMSUNG (Brand Ambassador),campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:ionut-rusu-x-pate-ardealul,Ionut Rusu x Pate Ardealul,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi,Irina Deaconescu x Laura Giurcanu x Toortitzi,campaign KPIs / budget unknown,,Q4
@@ -139,21 +122,17 @@ priority,entity_type,entity_id,name,gap,detail,questions
 3,campaign,campaign:irina-rimes-pe-drumul-meu-documentary-miniseries,Irina Rimes: Pe drumul meu (documentary miniseries),campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:latent-giving-a-generation-its-own-voice,Latent: Giving a Generation Its Own Voice,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:laura-giurcanu-x-lidl-like-in-bucatarie,"Laura Giurcanu x Lidl ""Like in bucatarie""",campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:let-us-cook,Let Us Cook,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:maggi-recovery-booth-the-day-after-soup,Maggi Recovery Booth – The Day-After Soup,campaign KPIs / budget unknown,,Q4
 2,campaign,campaign:maib-visa-electric-spring,maib | Visa Electric Spring,campaign without talents,,Q1
 3,campaign,campaign:maib-visa-electric-spring,maib | Visa Electric Spring,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:micutzu-x-catmobile,Micutzu X CatMobile,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:setting-the-tone-season-after-season,"Setting the Tone, Season After Season",campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:sustinem-cele-mai-grele-inceputuri,Susținem cele mai grele începuturi,campaign KPIs / budget unknown,,Q4
 2,campaign,campaign:untold-creators-by-visa-from-first-step-to-mainstage,UNTOLD Creators by Visa – From First Step to Mainstage,campaign without talents,,Q1
 3,campaign,campaign:untold-creators-by-visa-from-first-step-to-mainstage,UNTOLD Creators by Visa – From First Step to Mainstage,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare,Viața de familie nu e cum te aștepți. E mai tare,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:vlad-and-cristi-munteanu-x-chupa-chups,Vlad & Cristi Munteanu x Chupa Chups,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:vunk-si-ing-o-prietenie-si-mai-si,VUNK și ING – O prietenie și mai și,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:wanta-fanta,Wanta Fanta,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:when-one-twist-isnt-enough,When one twist isn't enough,campaign KPIs / budget unknown,,Q4
-3,campaign,campaign:wizz-away-a-summer-anthem-with-a-boarding-pass,Wizz Away – A Summer Anthem With a Boarding Pass,campaign KPIs / budget unknown,,Q4
 3,campaign,campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi,"În familie, facem mereu loc (Lidl, song „3 inimi”)",campaign KPIs / budget unknown,,Q4
 1,talent,talent:5gang,5Gang,niche / topics unknown,,Q1
 1,talent,talent:theodoraa,@__.theodoraa_,no brand or campaign evidence,,Q1
@@ -284,7 +263,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:adi,ADI,price tier unknown,no rate card in the data,Q1
 2,talent,talent:adi-istrate,Adi Istrate,no social account,,Q1 Q6
 2,talent,talent:adi-istrate,Adi Istrate,no audience snapshot,,Q1 Q6
-1,talent,talent:adi-istrate,Adi Istrate,niche / topics unknown,,Q1
 2,talent,talent:adi-istrate,Adi Istrate,price tier unknown,no rate card in the data,Q1
 1,talent,talent:adnana-adam,Adnana Adam,no brand or campaign evidence,,Q1
 2,talent,talent:adnana-adam,Adnana Adam,price tier unknown,no rate card in the data,Q1
@@ -318,7 +296,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:alina-eremia,Alina Eremia,price tier unknown,no rate card in the data,Q1
 1,talent,talent:alina-sorescu,Alina Sorescu,no brand or campaign evidence,,Q1
 2,talent,talent:alina-sorescu,Alina Sorescu,price tier unknown,no rate card in the data,Q1
-1,talent,talent:ami,AMI,no brand or campaign evidence,,Q1
 2,talent,talent:ami,AMI,price tier unknown,no rate card in the data,Q1
 1,talent,talent:amok,AMOK,no brand or campaign evidence,,Q1
 1,talent,talent:amok,AMOK,niche / topics unknown,,Q1
@@ -350,7 +327,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:andreea-vlad,Andreea Vlad,no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:andreea-vlad,Andreea Vlad,niche / topics unknown,,Q1
 2,talent,talent:andreea-vlad,Andreea Vlad,price tier unknown,no rate card in the data,Q1
-1,talent,talent:andrei-banuta,Andrei Banuta,no brand or campaign evidence,,Q1
 2,talent,talent:andrei-banuta,Andrei Banuta,price tier unknown,no rate card in the data,Q1
 1,talent,talent:andrei-chiri,Andrei Chiri,no brand or campaign evidence,,Q1
 2,talent,talent:andrei-chiri,Andrei Chiri,price tier unknown,no rate card in the data,Q1
@@ -369,7 +345,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:babasha,Babasha,price tier unknown,no rate card in the data,Q1
 1,talent,talent:bakeoliv,Bakeoliv,no brand or campaign evidence,,Q1
 2,talent,talent:bakeoliv,Bakeoliv,price tier unknown,no rate card in the data,Q1
-1,talent,talent:balkandreea,Balkandreea,niche / topics unknown,,Q1
 1,talent,talent:bartisimo,Bartisimo,no brand or campaign evidence,,Q1
 1,talent,talent:bartisimo,Bartisimo,niche / topics unknown,,Q1
 2,talent,talent:bartisimo,Bartisimo,price tier unknown,no rate card in the data,Q1
@@ -377,10 +352,8 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:bastien,Bastien,no social account,,Q1 Q6
 2,talent,talent:bastien,Bastien,no audience snapshot,,Q1 Q6
 1,talent,talent:bastien,Bastien,niche / topics unknown,,Q1
-1,talent,talent:bianca-dragomir,Bianca Dragomir,no brand or campaign evidence,,Q1
 2,talent,talent:bianca-dragomir,Bianca Dragomir,no social account,,Q1 Q6
 2,talent,talent:bianca-dragomir,Bianca Dragomir,no audience snapshot,,Q1 Q6
-1,talent,talent:bianca-dragomir,Bianca Dragomir,niche / topics unknown,,Q1
 2,talent,talent:bisoi,Bisoi,price tier unknown,no rate card in the data,Q1
 2,talent,talent:bromania,BRomania,price tier unknown,no rate card in the data,Q1
 2,talent,talent:cabral-ibaka,Cabral Ibaka,no social account,,Q1 Q6
@@ -417,9 +390,7 @@ priority,entity_type,entity_id,name,gap,detail,questions
 1,talent,talent:chef-malai,Chef Malai,no brand or campaign evidence,,Q1
 2,talent,talent:chef-malai,Chef Malai,price tier unknown,no rate card in the data,Q1
 1,talent,talent:claudisky,Claudisky,niche / topics unknown,,Q1
-2,talent,talent:cojo,Cojo,no social account,,Q1 Q6
 2,talent,talent:cojo,Cojo,no audience snapshot,,Q1 Q6
-1,talent,talent:cojo,Cojo,niche / topics unknown,,Q1
 1,talent,talent:corina-hendler,Corina Hendler,no brand or campaign evidence,,Q1
 2,talent,talent:corina-hendler,Corina Hendler,price tier unknown,no rate card in the data,Q1
 2,talent,talent:costi-max,Costi Max,price tier unknown,no rate card in the data,Q1
@@ -459,8 +430,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:daviiidenko,Daviiidenko,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:daviiidenko,Daviiidenko,no audience snapshot,,Q1 Q6
 2,talent,talent:daviiidenko,Daviiidenko,price tier unknown,no rate card in the data,Q1
-1,talent,talent:dayana,Dayana,no brand or campaign evidence,,Q1
-1,talent,talent:dayana,Dayana,niche / topics unknown,,Q1
 1,talent,talent:delia-degan,Delia Degan,niche / topics unknown,,Q1
 2,talent,talent:delia-degan,Delia Degan,price tier unknown,no rate card in the data,Q1
 2,talent,talent:deliric,Deliric,price tier unknown,no rate card in the data,Q1
@@ -475,15 +444,11 @@ priority,entity_type,entity_id,name,gap,detail,questions
 1,talent,talent:diana-bart,Diana Bart,no brand or campaign evidence,,Q1
 2,talent,talent:diana-bart,Diana Bart,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:diana-bart,Diana Bart,price tier unknown,no rate card in the data,Q1
-2,talent,talent:dimitris-bats,Dimitri's Bats,no social account,,Q1 Q6
 2,talent,talent:dimitris-bats,Dimitri's Bats,no audience snapshot,,Q1 Q6
 1,talent,talent:dimitris-bats,Dimitri's Bats,niche / topics unknown,,Q1
 2,talent,talent:dj-christian-thomson,Dj Christian Thomson,no social account,,Q1 Q6
 2,talent,talent:dj-christian-thomson,Dj Christian Thomson,no audience snapshot,,Q1 Q6
 1,talent,talent:dj-christian-thomson,Dj Christian Thomson,niche / topics unknown,,Q1
-2,talent,talent:dj-ma-ta,DJ Mă-ta,no social account,,Q1 Q6
-2,talent,talent:dj-ma-ta,DJ Mă-ta,no audience snapshot,,Q1 Q6
-1,talent,talent:dj-ma-ta,DJ Mă-ta,niche / topics unknown,,Q1
 1,talent,talent:dj-project,Dj Project,no brand or campaign evidence,,Q1
 2,talent,talent:dj-project,Dj Project,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:dj-project,Dj Project,no audience snapshot,,Q1 Q6
@@ -521,7 +486,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:flavia-popescu,Flavia Popescu,no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:flavia-popescu,Flavia Popescu,niche / topics unknown,,Q1
 2,talent,talent:flavia-popescu,Flavia Popescu,price tier unknown,no rate card in the data,Q1
-1,talent,talent:florian-rus,Florian Rus,no brand or campaign evidence,,Q1
 2,talent,talent:florian-rus,Florian Rus,price tier unknown,no rate card in the data,Q1
 1,talent,talent:florin-balan,Florin Bălan,no brand or campaign evidence,,Q1
 2,talent,talent:florin-balan,Florin Bălan,no external platform id,handles only: deduplication not safe,Q10
@@ -560,7 +524,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:idk,IDK,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:inna,INNA,price tier unknown,no rate card in the data,Q1
 2,talent,talent:ionut-rusu,Ionut Rusu,price tier unknown,no rate card in the data,Q1
-1,talent,talent:iraida,IRAIDA,no brand or campaign evidence,,Q1
 2,talent,talent:iraida,IRAIDA,price tier unknown,no rate card in the data,Q1
 2,talent,talent:irina-deaconescu,Irina Deaconescu,price tier unknown,no rate card in the data,Q1
 1,talent,talent:irina-noaptes,Irina Noaptes,no brand or campaign evidence,,Q1
@@ -698,7 +661,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:quite-lucky,Quite Lucky,no social account,,Q1 Q6
 2,talent,talent:quite-lucky,Quite Lucky,no audience snapshot,,Q1 Q6
 1,talent,talent:quite-lucky,Quite Lucky,niche / topics unknown,,Q1
-1,talent,talent:randi,RANDI,no brand or campaign evidence,,Q1
 2,talent,talent:randi,RANDI,price tier unknown,no rate card in the data,Q1
 2,talent,talent:rares-maris,Rares Maris,price tier unknown,no rate card in the data,Q1
 1,talent,talent:raris-crisan,Raris Crișan,no brand or campaign evidence,,Q1
@@ -762,7 +724,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:tina-duceac,Tina Duceac,price tier unknown,no rate card in the data,Q1
 1,talent,talent:trading-institutional-by-rares-gabriel,Trading Institutional by Rares Gabriel,no brand or campaign evidence,,Q1
 2,talent,talent:trading-institutional-by-rares-gabriel,Trading Institutional by Rares Gabriel,price tier unknown,no rate card in the data,Q1
-1,talent,talent:tudor-chirila,Tudor Chirilă,niche / topics unknown,,Q1
 1,talent,talent:valentin-gusturoi,Valentin Gusturoi,no brand or campaign evidence,,Q1
 2,talent,talent:valentin-gusturoi,Valentin Gusturoi,no social account,,Q1 Q6
 2,talent,talent:valentin-gusturoi,Valentin Gusturoi,no audience snapshot,,Q1 Q6
@@ -785,18 +746,17 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:yasmin-awad,Yasmin Awad,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:yasmin-awad,Yasmin Awad,no audience snapshot,,Q1 Q6
 2,talent,talent:yasmin-awad,Yasmin Awad,price tier unknown,no rate card in the data,Q1
-1,talent,talent:yuka,YUKA,no brand or campaign evidence,,Q1
 2,talent,talent:yuka,YUKA,price tier unknown,no rate card in the data,Q1
 1,talent,talent:zodier,Zodier,no brand or campaign evidence,,Q1
 2,talent,talent:zodier,Zodier,price tier unknown,no rate card in the data,Q1
 1,unclear,unclear:4awl,4AWL,entity type unknown,,Q10
-1,unclear,unclear:dan-opris,Dan Opriș,entity type unknown,,Q10
-1,unclear,unclear:grf,GRF+,entity type unknown,,Q10
-1,unclear,unclear:ironic-distors,iRonic Distors,entity type unknown,,Q10
-1,unclear,unclear:overground-music,Overground Music,entity type unknown,,Q10
+1,unclear,unclear:dan-opris,Dan Opriș,entity type unknown,Music producer,Q10
+1,unclear,unclear:grf,GRF+,entity type unknown,"PR and corporate communication agency, listed on AeRO.",Q10
+1,unclear,unclear:ironic-distors,iRonic Distors,entity type unknown,Music producer,Q10
+1,unclear,unclear:overground-music,Overground Music,entity type unknown,"Performing arts, indie record label, and talent management agency",Q10
 1,unclear,unclear:star-education-association,Star Education Association,entity type unknown,,Q10
-1,unclear,unclear:vama-veche,Vama Veche,entity type unknown,,Q10
-1,unclear,unclear:zbor,ZBOR,entity type unknown,,Q10
+1,unclear,unclear:vama-veche,Vama Veche,entity type unknown,Original band of the track 18 ani. Credited historically in award.,Q10
+1,unclear,unclear:zbor,ZBOR,entity type unknown,"BCR's national youth hub network, active in 9 cities.",Q10
 3,agency,agency:influence-room,Influence Room,agency type unknown,,Q5
 1,talent,talent:mihai-bendeac,Mihai Bendeac,no brand or campaign evidence,,Q1
 2,talent,talent:mihai-bendeac,Mihai Bendeac,no external platform id,handles only: deduplication not safe,Q10
@@ -806,8 +766,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 1,talent,talent:ruby,RUBY,niche / topics unknown,,Q1
 1,talent,talent:speak,Speak,no brand or campaign evidence,,Q1
 1,talent,talent:speak,Speak,niche / topics unknown,,Q1
-1,talent,talent:theo-rose,Theo Rose,no brand or campaign evidence,,Q1
-1,talent,talent:theo-rose,Theo Rose,niche / topics unknown,,Q1
 1,talent,talent:vlad-munteanu,Vlad Munteanu,no brand or campaign evidence,,Q1
 2,talent,talent:vlad-munteanu,Vlad Munteanu,no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:vlad-munteanu,Vlad Munteanu,niche / topics unknown,,Q1
@@ -998,8 +956,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 1,talent,talent:emi,Emi (Noaptea Tarziu),no brand or campaign evidence,,Q1
 2,talent,talent:emi,Emi (Noaptea Tarziu),no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:emi,Emi (Noaptea Tarziu),niche / topics unknown,,Q1
-1,talent,talent:alessandra,Alessandra,no brand or campaign evidence,,Q1
-1,talent,talent:alessandra,Alessandra,niche / topics unknown,,Q1
 1,talent,talent:cristina-belciu,Cristina Belciu,no brand or campaign evidence,,Q1
 2,talent,talent:cristina-belciu,Cristina Belciu,no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:cristina-belciu,Cristina Belciu,niche / topics unknown,,Q1
@@ -1048,8 +1004,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 1,talent,talent:vlad-burghelea,Vlad Burghelea,no brand or campaign evidence,,Q1
 2,talent,talent:vlad-burghelea,Vlad Burghelea,no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:vlad-burghelea,Vlad Burghelea,niche / topics unknown,,Q1
-1,talent,talent:andrei-niculae,Andrei Niculae,no brand or campaign evidence,,Q1
-1,talent,talent:andrei-niculae,Andrei Niculae,niche / topics unknown,,Q1
 1,talent,talent:stefan-iancu,Stefan Iancu,no brand or campaign evidence,,Q1
 2,talent,talent:stefan-iancu,Stefan Iancu,no external platform id,handles only: deduplication not safe,Q10
 1,talent,talent:stefan-iancu,Stefan Iancu,niche / topics unknown,,Q1
@@ -1111,11 +1065,23 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,campaign,campaign:lidl-manifesto,Lidl Manifesto,campaign without brand,,Q3
 2,campaign,campaign:lidl-manifesto,Lidl Manifesto,campaign without talents,,Q1
 3,campaign,campaign:lidl-manifesto,Lidl Manifesto,campaign KPIs / budget unknown,,Q4
+2,song,song:irina-rimes-dulce-amara,Dulce amară,song without ISRC,,Q8
+2,talent,talent:miruna-bogdan,Miruna Bogdan,no social account,,Q1 Q6
+2,talent,talent:miruna-bogdan,Miruna Bogdan,no audience snapshot,,Q1 Q6
+2,talent,talent:alex-cotoi,Alex Cotoi,no social account,,Q1 Q6
+2,talent,talent:alex-cotoi,Alex Cotoi,no audience snapshot,,Q1 Q6
+2,song,song:tudor-chirila-cojo-generatii,Generații,song without ISRC,,Q8
+2,song,song:vama-veche-18-ani,18 ani,song without ISRC,,Q8
 2,song,song:dar-ar-naiba-dragoste-in-tine,Dar-ar naiba dragoste în tine,song without ISRC,,Q8
 2,song,song:idk-nr-1,NR 1,song without ISRC,,Q8
 2,song,song:idk-cleopatra,CLEOPATRA,song without ISRC,,Q8
 2,song,song:erika-isac-macarena,Macarena,song without ISRC,,Q8
 2,campaign,campaign:pepsi-webstock-gold-best-influencer-marketing-campaign,"Pepsi – Webstock Gold, Best Influencer Marketing Campaign",campaign dates unknown,,Q2 Q7
+3,brand,brand:teilor,TEILOR,classification to review,"general knowledge, high confidence",Q2
+2,song,song:wanta-fanta-mira,Wanta Fanta,song without ISRC,,Q8
+3,brand,brand:ploom,Ploom,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:glo,glo,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:spotify,Spotify,classification to review,"general knowledge, high confidence",Q2
 2,song,song:irina-rimes-cat-face-un-zambet,Cât face un zâmbet,song without ISRC,,Q8
 2,song,song:irina-rimes-vara-asta,Vara asta,song without ISRC,,Q8
 2,talent,talent:emil-vergazov,Emil Vergazov,no social account,,Q1 Q6
@@ -1127,54 +1093,76 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:cristian-comaroni,Cristian Comaroni,no social account,,Q1 Q6
 2,talent,talent:cristian-comaroni,Cristian Comaroni,no audience snapshot,,Q1 Q6
 1,talent,talent:cristian-comaroni,Cristian Comaroni,niche / topics unknown,,Q1
-1,talent,talent:fenner-elias,@fenner_elias,no brand or campaign evidence,,Q1
-2,talent,talent:fenner-elias,@fenner_elias,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:fenner-elias,@fenner_elias,no audience snapshot,,Q1 Q6
-1,talent,talent:fenner-elias,@fenner_elias,niche / topics unknown,,Q1
-1,talent,talent:peruze-the-turkish,@peruze.the.turkish,no brand or campaign evidence,,Q1
-2,talent,talent:peruze-the-turkish,@peruze.the.turkish,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:peruze-the-turkish,@peruze.the.turkish,no audience snapshot,,Q1 Q6
-1,talent,talent:peruze-the-turkish,@peruze.the.turkish,niche / topics unknown,,Q1
-1,talent,talent:carla-adamovici,@carla.adamovici,no brand or campaign evidence,,Q1
-2,talent,talent:carla-adamovici,@carla.adamovici,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:carla-adamovici,@carla.adamovici,no audience snapshot,,Q1 Q6
-1,talent,talent:carla-adamovici,@carla.adamovici,niche / topics unknown,,Q1
-1,talent,talent:lobontb,@lobontb,no brand or campaign evidence,,Q1
-2,talent,talent:lobontb,@lobontb,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:lobontb,@lobontb,no audience snapshot,,Q1 Q6
-1,talent,talent:lobontb,@lobontb,niche / topics unknown,,Q1
-1,talent,talent:alexa-dumbrava,@alexa.dumbrava,no brand or campaign evidence,,Q1
-2,talent,talent:alexa-dumbrava,@alexa.dumbrava,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:alexa-dumbrava,@alexa.dumbrava,no audience snapshot,,Q1 Q6
-1,talent,talent:alexa-dumbrava,@alexa.dumbrava,niche / topics unknown,,Q1
-1,talent,talent:vladd-mihai,@vladd.mihai,no brand or campaign evidence,,Q1
-2,talent,talent:vladd-mihai,@vladd.mihai,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:vladd-mihai,@vladd.mihai,no audience snapshot,,Q1 Q6
-1,talent,talent:vladd-mihai,@vladd.mihai,niche / topics unknown,,Q1
-1,talent,talent:anne-s-world007,@anne.s_world007,no brand or campaign evidence,,Q1
-2,talent,talent:anne-s-world007,@anne.s_world007,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:anne-s-world007,@anne.s_world007,no audience snapshot,,Q1 Q6
-1,talent,talent:anne-s-world007,@anne.s_world007,niche / topics unknown,,Q1
+3,brand,brand:kaufland,Kaufland,classification to review,"general knowledge, high confidence",Q2
+2,talent,talent:dragos-neacsa,Dragoș Neacșa,no social account,,Q1 Q6
+2,talent,talent:dragos-neacsa,Dragoș Neacșa,no audience snapshot,,Q1 Q6
+2,talent,talent:amy-claire,Amy Claire,no social account,,Q1 Q6
+2,talent,talent:amy-claire,Amy Claire,no audience snapshot,,Q1 Q6
+2,talent,talent:maria-zvinca,Maria Zvinca,no social account,,Q1 Q6
+2,talent,talent:maria-zvinca,Maria Zvinca,no audience snapshot,,Q1 Q6
+2,talent,talent:bianca-adam,Bianca Adam,no social account,,Q1 Q6
+2,talent,talent:bianca-adam,Bianca Adam,no audience snapshot,,Q1 Q6
+2,talent,talent:beatheice,BEATHEICE,no social account,,Q1 Q6
+2,talent,talent:beatheice,BEATHEICE,no audience snapshot,,Q1 Q6
+3,brand,brand:daruieste-viata,Dăruiește Viață,classification to review,"general knowledge, high confidence",Q2
+2,talent,talent:roxen,Roxen,no social account,,Q1 Q6
+2,talent,talent:roxen,Roxen,no audience snapshot,,Q1 Q6
+2,talent,talent:omid-ghannadi,Omid Ghannadi,no social account,,Q1 Q6
+2,talent,talent:omid-ghannadi,Omid Ghannadi,no audience snapshot,,Q1 Q6
+2,song,song:sa-fim-supereroi,Să Fim Supereroi,song without ISRC,,Q8
+3,brand,brand:notino,Notino,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:trendyol,Trendyol,classification to review,"general knowledge, medium confidence",Q2
+3,brand,brand:honor,HONOR,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:hope-and-homes,Hope and Homes for Children,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:medlife,MedLife,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:dedeman,Dedeman,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:rospin,ROSPIN,classification to review,"general knowledge, medium confidence",Q2
+3,brand,brand:xiaomi,Xiaomi,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:huawei,Huawei,classification to review,"general knowledge, high confidence",Q2
+2,song,song:inna-bilet-doar-dus,Bilet doar dus,song without ISRC,,Q8
+2,talent,talent:ana-gum,Ana Țârlea,no social account,,Q1 Q6
+2,talent,talent:ana-gum,Ana Țârlea,no audience snapshot,,Q1 Q6
+3,brand,brand:zalando,Zalando,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:moldtelecom,Moldtelecom,classification to review,"general knowledge, high confidence",Q2
+2,song,song:dau-tonul,Dau tonul,song without ISRC,,Q8
+2,song,song:tuborg-christmas-brew,Tuborg Christmas Brew,song without ISRC,,Q8
+3,brand,brand:esky,eSky,classification to review,"general knowledge, high confidence",Q2
+2,song,song:dimitris-bats-kitchen-arrangement,Dimitri's Bats Kitchen Arrangement,song without ISRC,,Q8
+3,brand,brand:hisky,HiSky,classification to review,"general knowledge, high confidence",Q2
+3,brand,brand:ryanair,Ryanair,classification to review,"general knowledge, high confidence",Q2
+2,song,song:inna-wizz-away,Wizz Away,song without ISRC,,Q8
 1,talent,talent:eusuntkvn,@eusuntkvn,no brand or campaign evidence,,Q1
 2,talent,talent:eusuntkvn,@eusuntkvn,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:eusuntkvn,@eusuntkvn,no audience snapshot,,Q1 Q6
 1,talent,talent:eusuntkvn,@eusuntkvn,niche / topics unknown,,Q1
-1,talent,talent:ozgul-buse,@ozgul__buse,no brand or campaign evidence,,Q1
-2,talent,talent:ozgul-buse,@ozgul__buse,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:ozgul-buse,@ozgul__buse,no audience snapshot,,Q1 Q6
-1,talent,talent:ozgul-buse,@ozgul__buse,niche / topics unknown,,Q1
-1,talent,talent:teddytodayy,@teddytodayy,no brand or campaign evidence,,Q1
-2,talent,talent:teddytodayy,@teddytodayy,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:teddytodayy,@teddytodayy,no audience snapshot,,Q1 Q6
-1,talent,talent:teddytodayy,@teddytodayy,niche / topics unknown,,Q1
 1,talent,talent:irina-gologan,@irina_gologan,no brand or campaign evidence,,Q1
 2,talent,talent:irina-gologan,@irina_gologan,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:irina-gologan,@irina_gologan,no audience snapshot,,Q1 Q6
 1,talent,talent:irina-gologan,@irina_gologan,niche / topics unknown,,Q1
-1,talent,talent:alexandra-bumbu,@alexandra_bumbu,no brand or campaign evidence,,Q1
-2,talent,talent:alexandra-bumbu,@alexandra_bumbu,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:alexandra-bumbu,@alexandra_bumbu,no audience snapshot,,Q1 Q6
-1,talent,talent:alexandra-bumbu,@alexandra_bumbu,niche / topics unknown,,Q1
+1,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,no brand or campaign evidence,,Q1
+2,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,no audience snapshot,,Q1 Q6
+1,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,niche / topics unknown,,Q1
+1,talent,talent:lobontb,@lobontb,no brand or campaign evidence,,Q1
+2,talent,talent:lobontb,@lobontb,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:lobontb,@lobontb,no audience snapshot,,Q1 Q6
+1,talent,talent:lobontb,@lobontb,niche / topics unknown,,Q1
+1,talent,talent:fenner-elias,@fenner_elias,no brand or campaign evidence,,Q1
+2,talent,talent:fenner-elias,@fenner_elias,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:fenner-elias,@fenner_elias,no audience snapshot,,Q1 Q6
+1,talent,talent:fenner-elias,@fenner_elias,niche / topics unknown,,Q1
+1,talent,talent:anne-s-world007,@anne.s_world007,no brand or campaign evidence,,Q1
+2,talent,talent:anne-s-world007,@anne.s_world007,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:anne-s-world007,@anne.s_world007,no audience snapshot,,Q1 Q6
+1,talent,talent:anne-s-world007,@anne.s_world007,niche / topics unknown,,Q1
+1,talent,talent:teddytodayy,@teddytodayy,no brand or campaign evidence,,Q1
+2,talent,talent:teddytodayy,@teddytodayy,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:teddytodayy,@teddytodayy,no audience snapshot,,Q1 Q6
+1,talent,talent:teddytodayy,@teddytodayy,niche / topics unknown,,Q1
+1,talent,talent:vladd-mihai,@vladd.mihai,no brand or campaign evidence,,Q1
+2,talent,talent:vladd-mihai,@vladd.mihai,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:vladd-mihai,@vladd.mihai,no audience snapshot,,Q1 Q6
+1,talent,talent:vladd-mihai,@vladd.mihai,niche / topics unknown,,Q1
 1,talent,talent:pia-ioana,@pia_ioana,no brand or campaign evidence,,Q1
 2,talent,talent:pia-ioana,@pia_ioana,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:pia-ioana,@pia_ioana,no audience snapshot,,Q1 Q6
@@ -1183,42 +1171,46 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:yoyorelalala,@yoyorelalala,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:yoyorelalala,@yoyorelalala,no audience snapshot,,Q1 Q6
 1,talent,talent:yoyorelalala,@yoyorelalala,niche / topics unknown,,Q1
-1,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,no brand or campaign evidence,,Q1
-2,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,no audience snapshot,,Q1 Q6
-1,talent,talent:alexandra-radu-manciu,@alexandra_radu_manciu,niche / topics unknown,,Q1
+1,talent,talent:ozgul-buse,@ozgul__buse,no brand or campaign evidence,,Q1
+2,talent,talent:ozgul-buse,@ozgul__buse,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:ozgul-buse,@ozgul__buse,no audience snapshot,,Q1 Q6
+1,talent,talent:ozgul-buse,@ozgul__buse,niche / topics unknown,,Q1
+1,talent,talent:alexandra-bumbu,@alexandra_bumbu,no brand or campaign evidence,,Q1
+2,talent,talent:alexandra-bumbu,@alexandra_bumbu,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:alexandra-bumbu,@alexandra_bumbu,no audience snapshot,,Q1 Q6
+1,talent,talent:alexandra-bumbu,@alexandra_bumbu,niche / topics unknown,,Q1
+1,talent,talent:carla-adamovici,@carla.adamovici,no brand or campaign evidence,,Q1
+2,talent,talent:carla-adamovici,@carla.adamovici,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:carla-adamovici,@carla.adamovici,no audience snapshot,,Q1 Q6
+1,talent,talent:carla-adamovici,@carla.adamovici,niche / topics unknown,,Q1
+1,talent,talent:peruze-the-turkish,@peruze.the.turkish,no brand or campaign evidence,,Q1
+2,talent,talent:peruze-the-turkish,@peruze.the.turkish,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:peruze-the-turkish,@peruze.the.turkish,no audience snapshot,,Q1 Q6
+1,talent,talent:peruze-the-turkish,@peruze.the.turkish,niche / topics unknown,,Q1
+1,talent,talent:alexa-dumbrava,@alexa.dumbrava,no brand or campaign evidence,,Q1
+2,talent,talent:alexa-dumbrava,@alexa.dumbrava,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:alexa-dumbrava,@alexa.dumbrava,no audience snapshot,,Q1 Q6
+1,talent,talent:alexa-dumbrava,@alexa.dumbrava,niche / topics unknown,,Q1
 1,talent,talent:roxana-oarga,@roxana.oarga,no brand or campaign evidence,,Q1
 2,talent,talent:roxana-oarga,@roxana.oarga,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:roxana-oarga,@roxana.oarga,no audience snapshot,,Q1 Q6
 1,talent,talent:roxana-oarga,@roxana.oarga,niche / topics unknown,,Q1
-1,talent,talent:iuliaandrei,@iuliaandrei,no brand or campaign evidence,,Q1
-2,talent,talent:iuliaandrei,@iuliaandrei,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:iuliaandrei,@iuliaandrei,no audience snapshot,,Q1 Q6
-1,talent,talent:iuliaandrei,@iuliaandrei,niche / topics unknown,,Q1
 1,talent,talent:marimosor,@marimosor,no brand or campaign evidence,,Q1
 2,talent,talent:marimosor,@marimosor,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:marimosor,@marimosor,no audience snapshot,,Q1 Q6
 1,talent,talent:marimosor,@marimosor,niche / topics unknown,,Q1
-1,talent,talent:dariapentelie,@dariapentelie,no brand or campaign evidence,,Q1
-2,talent,talent:dariapentelie,@dariapentelie,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:dariapentelie,@dariapentelie,no audience snapshot,,Q1 Q6
-1,talent,talent:dariapentelie,@dariapentelie,niche / topics unknown,,Q1
-1,talent,talent:roxanasandu,@roxanasandu_,no brand or campaign evidence,,Q1
-2,talent,talent:roxanasandu,@roxanasandu_,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:roxanasandu,@roxanasandu_,no audience snapshot,,Q1 Q6
-1,talent,talent:roxanasandu,@roxanasandu_,niche / topics unknown,,Q1
-1,talent,talent:itss-sheryy,@itss.sheryy,no brand or campaign evidence,,Q1
-2,talent,talent:itss-sheryy,@itss.sheryy,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:itss-sheryy,@itss.sheryy,no audience snapshot,,Q1 Q6
-1,talent,talent:itss-sheryy,@itss.sheryy,niche / topics unknown,,Q1
-1,talent,talent:lailaahafiz,@lailaahafiz,no brand or campaign evidence,,Q1
-2,talent,talent:lailaahafiz,@lailaahafiz,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:lailaahafiz,@lailaahafiz,no audience snapshot,,Q1 Q6
-1,talent,talent:lailaahafiz,@lailaahafiz,niche / topics unknown,,Q1
 1,talent,talent:horiabrenciu,@horiabrenciu,no brand or campaign evidence,,Q1
 2,talent,talent:horiabrenciu,@horiabrenciu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:horiabrenciu,@horiabrenciu,no audience snapshot,,Q1 Q6
 1,talent,talent:horiabrenciu,@horiabrenciu,niche / topics unknown,,Q1
+1,talent,talent:sideea,@sideea,no brand or campaign evidence,,Q1
+2,talent,talent:sideea,@sideea,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:sideea,@sideea,no audience snapshot,,Q1 Q6
+1,talent,talent:sideea,@sideea,niche / topics unknown,,Q1
+1,talent,talent:dariapentelie,@dariapentelie,no brand or campaign evidence,,Q1
+2,talent,talent:dariapentelie,@dariapentelie,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:dariapentelie,@dariapentelie,no audience snapshot,,Q1 Q6
+1,talent,talent:dariapentelie,@dariapentelie,niche / topics unknown,,Q1
 1,talent,talent:alexiasimionn,@alexiasimionn,no brand or campaign evidence,,Q1
 2,talent,talent:alexiasimionn,@alexiasimionn,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:alexiasimionn,@alexiasimionn,no audience snapshot,,Q1 Q6
@@ -1227,14 +1219,26 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:caiuscovrig,@caiuscovrig,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:caiuscovrig,@caiuscovrig,no audience snapshot,,Q1 Q6
 1,talent,talent:caiuscovrig,@caiuscovrig,niche / topics unknown,,Q1
-1,talent,talent:sideea,@sideea,no brand or campaign evidence,,Q1
-2,talent,talent:sideea,@sideea,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:sideea,@sideea,no audience snapshot,,Q1 Q6
-1,talent,talent:sideea,@sideea,niche / topics unknown,,Q1
+1,talent,talent:itss-sheryy,@itss.sheryy,no brand or campaign evidence,,Q1
+2,talent,talent:itss-sheryy,@itss.sheryy,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:itss-sheryy,@itss.sheryy,no audience snapshot,,Q1 Q6
+1,talent,talent:itss-sheryy,@itss.sheryy,niche / topics unknown,,Q1
+1,talent,talent:roxanasandu,@roxanasandu_,no brand or campaign evidence,,Q1
+2,talent,talent:roxanasandu,@roxanasandu_,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:roxanasandu,@roxanasandu_,no audience snapshot,,Q1 Q6
+1,talent,talent:roxanasandu,@roxanasandu_,niche / topics unknown,,Q1
+1,talent,talent:iuliaandrei,@iuliaandrei,no brand or campaign evidence,,Q1
+2,talent,talent:iuliaandrei,@iuliaandrei,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:iuliaandrei,@iuliaandrei,no audience snapshot,,Q1 Q6
+1,talent,talent:iuliaandrei,@iuliaandrei,niche / topics unknown,,Q1
 1,talent,talent:surorilecalatoare,@surorilecalatoare,no brand or campaign evidence,,Q1
 2,talent,talent:surorilecalatoare,@surorilecalatoare,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:surorilecalatoare,@surorilecalatoare,no audience snapshot,,Q1 Q6
 1,talent,talent:surorilecalatoare,@surorilecalatoare,niche / topics unknown,,Q1
+1,talent,talent:lailaahafiz,@lailaahafiz,no brand or campaign evidence,,Q1
+2,talent,talent:lailaahafiz,@lailaahafiz,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:lailaahafiz,@lailaahafiz,no audience snapshot,,Q1 Q6
+1,talent,talent:lailaahafiz,@lailaahafiz,niche / topics unknown,,Q1
 1,talent,talent:m1shamiller,@m1shamiller,no brand or campaign evidence,,Q1
 2,talent,talent:m1shamiller,@m1shamiller,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:m1shamiller,@m1shamiller,no audience snapshot,,Q1 Q6
@@ -1243,18 +1247,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:emilyistrate,@emilyistrate,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:emilyistrate,@emilyistrate,no audience snapshot,,Q1 Q6
 1,talent,talent:emilyistrate,@emilyistrate,niche / topics unknown,,Q1
-1,talent,talent:mariapeia,@mariapeia,no brand or campaign evidence,,Q1
-2,talent,talent:mariapeia,@mariapeia,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:mariapeia,@mariapeia,no audience snapshot,,Q1 Q6
-1,talent,talent:mariapeia,@mariapeia,niche / topics unknown,,Q1
-1,talent,talent:annnaheart,@annnaheart,no brand or campaign evidence,,Q1
-2,talent,talent:annnaheart,@annnaheart,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:annnaheart,@annnaheart,no audience snapshot,,Q1 Q6
-1,talent,talent:annnaheart,@annnaheart,niche / topics unknown,,Q1
-1,talent,talent:eliza-tanasie,@eliza.tanasie,no brand or campaign evidence,,Q1
-2,talent,talent:eliza-tanasie,@eliza.tanasie,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:eliza-tanasie,@eliza.tanasie,no audience snapshot,,Q1 Q6
-1,talent,talent:eliza-tanasie,@eliza.tanasie,niche / topics unknown,,Q1
 1,talent,talent:sebastian-cotofana,@sebastian_cotofana,no brand or campaign evidence,,Q1
 2,talent,talent:sebastian-cotofana,@sebastian_cotofana,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:sebastian-cotofana,@sebastian_cotofana,no audience snapshot,,Q1 Q6
@@ -1263,42 +1255,54 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:lidiabuble,@lidiabuble,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:lidiabuble,@lidiabuble,no audience snapshot,,Q1 Q6
 1,talent,talent:lidiabuble,@lidiabuble,niche / topics unknown,,Q1
-1,talent,talent:ccristinasev,@ccristinasev,no brand or campaign evidence,,Q1
-2,talent,talent:ccristinasev,@ccristinasev,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:ccristinasev,@ccristinasev,no audience snapshot,,Q1 Q6
-1,talent,talent:ccristinasev,@ccristinasev,niche / topics unknown,,Q1
 1,talent,talent:medanaa,@medanaa_,no brand or campaign evidence,,Q1
 2,talent,talent:medanaa,@medanaa_,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:medanaa,@medanaa_,no audience snapshot,,Q1 Q6
 1,talent,talent:medanaa,@medanaa_,niche / topics unknown,,Q1
-1,talent,talent:blossom-ella5,@blossom_ella5,no brand or campaign evidence,,Q1
-2,talent,talent:blossom-ella5,@blossom_ella5,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:blossom-ella5,@blossom_ella5,no audience snapshot,,Q1 Q6
-1,talent,talent:blossom-ella5,@blossom_ella5,niche / topics unknown,,Q1
+1,talent,talent:annnaheart,@annnaheart,no brand or campaign evidence,,Q1
+2,talent,talent:annnaheart,@annnaheart,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:annnaheart,@annnaheart,no audience snapshot,,Q1 Q6
+1,talent,talent:annnaheart,@annnaheart,niche / topics unknown,,Q1
+1,talent,talent:eliza-tanasie,@eliza.tanasie,no brand or campaign evidence,,Q1
+2,talent,talent:eliza-tanasie,@eliza.tanasie,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:eliza-tanasie,@eliza.tanasie,no audience snapshot,,Q1 Q6
+1,talent,talent:eliza-tanasie,@eliza.tanasie,niche / topics unknown,,Q1
+1,talent,talent:mariapeia,@mariapeia,no brand or campaign evidence,,Q1
+2,talent,talent:mariapeia,@mariapeia,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:mariapeia,@mariapeia,no audience snapshot,,Q1 Q6
+1,talent,talent:mariapeia,@mariapeia,niche / topics unknown,,Q1
+1,talent,talent:ccristinasev,@ccristinasev,no brand or campaign evidence,,Q1
+2,talent,talent:ccristinasev,@ccristinasev,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:ccristinasev,@ccristinasev,no audience snapshot,,Q1 Q6
+1,talent,talent:ccristinasev,@ccristinasev,niche / topics unknown,,Q1
 1,talent,talent:silviasilll,@silviasilll,no brand or campaign evidence,,Q1
 2,talent,talent:silviasilll,@silviasilll,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:silviasilll,@silviasilll,no audience snapshot,,Q1 Q6
 1,talent,talent:silviasilll,@silviasilll,niche / topics unknown,,Q1
+1,talent,talent:blossom-ella5,@blossom_ella5,no brand or campaign evidence,,Q1
+2,talent,talent:blossom-ella5,@blossom_ella5,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:blossom-ella5,@blossom_ella5,no audience snapshot,,Q1 Q6
+1,talent,talent:blossom-ella5,@blossom_ella5,niche / topics unknown,,Q1
 1,talent,talent:hands-on-fireee,@hands.on.fireee,no brand or campaign evidence,,Q1
 2,talent,talent:hands-on-fireee,@hands.on.fireee,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:hands-on-fireee,@hands.on.fireee,no audience snapshot,,Q1 Q6
 1,talent,talent:hands-on-fireee,@hands.on.fireee,niche / topics unknown,,Q1
-1,talent,talent:adicindrea,@adicindrea,no brand or campaign evidence,,Q1
-2,talent,talent:adicindrea,@adicindrea,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:adicindrea,@adicindrea,no audience snapshot,,Q1 Q6
-1,talent,talent:adicindrea,@adicindrea,niche / topics unknown,,Q1
 1,talent,talent:minculavinia,@minculavinia,no brand or campaign evidence,,Q1
 2,talent,talent:minculavinia,@minculavinia,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:minculavinia,@minculavinia,no audience snapshot,,Q1 Q6
 1,talent,talent:minculavinia,@minculavinia,niche / topics unknown,,Q1
-1,talent,talent:ambarnoschi,@ambarnoschi,no brand or campaign evidence,,Q1
-2,talent,talent:ambarnoschi,@ambarnoschi,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:ambarnoschi,@ambarnoschi,no audience snapshot,,Q1 Q6
-1,talent,talent:ambarnoschi,@ambarnoschi,niche / topics unknown,,Q1
+1,talent,talent:adicindrea,@adicindrea,no brand or campaign evidence,,Q1
+2,talent,talent:adicindrea,@adicindrea,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:adicindrea,@adicindrea,no audience snapshot,,Q1 Q6
+1,talent,talent:adicindrea,@adicindrea,niche / topics unknown,,Q1
 1,talent,talent:franci-radulescu,@franci.radulescu,no brand or campaign evidence,,Q1
 2,talent,talent:franci-radulescu,@franci.radulescu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:franci-radulescu,@franci.radulescu,no audience snapshot,,Q1 Q6
 1,talent,talent:franci-radulescu,@franci.radulescu,niche / topics unknown,,Q1
+1,talent,talent:ambarnoschi,@ambarnoschi,no brand or campaign evidence,,Q1
+2,talent,talent:ambarnoschi,@ambarnoschi,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:ambarnoschi,@ambarnoschi,no audience snapshot,,Q1 Q6
+1,talent,talent:ambarnoschi,@ambarnoschi,niche / topics unknown,,Q1
 1,talent,talent:estera-buble,@estera.buble,no brand or campaign evidence,,Q1
 2,talent,talent:estera-buble,@estera.buble,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:estera-buble,@estera.buble,no audience snapshot,,Q1 Q6
@@ -1307,14 +1311,14 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:fane-popescu,@fane_popescu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:fane-popescu,@fane_popescu,no audience snapshot,,Q1 Q6
 1,talent,talent:fane-popescu,@fane_popescu,niche / topics unknown,,Q1
-1,talent,talent:stefantipulcuusile,@stefantipulcuusile,no brand or campaign evidence,,Q1
-2,talent,talent:stefantipulcuusile,@stefantipulcuusile,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:stefantipulcuusile,@stefantipulcuusile,no audience snapshot,,Q1 Q6
-1,talent,talent:stefantipulcuusile,@stefantipulcuusile,niche / topics unknown,,Q1
 1,talent,talent:cameliaamaria,@cameliaamaria,no brand or campaign evidence,,Q1
 2,talent,talent:cameliaamaria,@cameliaamaria,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:cameliaamaria,@cameliaamaria,no audience snapshot,,Q1 Q6
 1,talent,talent:cameliaamaria,@cameliaamaria,niche / topics unknown,,Q1
+1,talent,talent:stefantipulcuusile,@stefantipulcuusile,no brand or campaign evidence,,Q1
+2,talent,talent:stefantipulcuusile,@stefantipulcuusile,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:stefantipulcuusile,@stefantipulcuusile,no audience snapshot,,Q1 Q6
+1,talent,talent:stefantipulcuusile,@stefantipulcuusile,niche / topics unknown,,Q1
 1,talent,talent:dar-1892,@dar__1892,no brand or campaign evidence,,Q1
 2,talent,talent:dar-1892,@dar__1892,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:dar-1892,@dar__1892,no audience snapshot,,Q1 Q6
@@ -1323,30 +1327,18 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:alina-linnaaa,@alina_linnaaa,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:alina-linnaaa,@alina_linnaaa,no audience snapshot,,Q1 Q6
 1,talent,talent:alina-linnaaa,@alina_linnaaa,niche / topics unknown,,Q1
-1,talent,talent:radumarcel-m,@radumarcel.m,no brand or campaign evidence,,Q1
-2,talent,talent:radumarcel-m,@radumarcel.m,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:radumarcel-m,@radumarcel.m,no audience snapshot,,Q1 Q6
-1,talent,talent:radumarcel-m,@radumarcel.m,niche / topics unknown,,Q1
-1,talent,talent:ronteamaria,@ronteamaria,no brand or campaign evidence,,Q1
-2,talent,talent:ronteamaria,@ronteamaria,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:ronteamaria,@ronteamaria,no audience snapshot,,Q1 Q6
-1,talent,talent:ronteamaria,@ronteamaria,niche / topics unknown,,Q1
-1,talent,talent:20bianca-armasu02,@20bianca.armasu02,no brand or campaign evidence,,Q1
-2,talent,talent:20bianca-armasu02,@20bianca.armasu02,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:20bianca-armasu02,@20bianca.armasu02,no audience snapshot,,Q1 Q6
-1,talent,talent:20bianca-armasu02,@20bianca.armasu02,niche / topics unknown,,Q1
-1,talent,talent:raisa-mo,@raisa.mo,no brand or campaign evidence,,Q1
-2,talent,talent:raisa-mo,@raisa.mo,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:raisa-mo,@raisa.mo,no audience snapshot,,Q1 Q6
-1,talent,talent:raisa-mo,@raisa.mo,niche / topics unknown,,Q1
-1,talent,talent:theodoramacedon,@theodoramacedon,no brand or campaign evidence,,Q1
-2,talent,talent:theodoramacedon,@theodoramacedon,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:theodoramacedon,@theodoramacedon,no audience snapshot,,Q1 Q6
-1,talent,talent:theodoramacedon,@theodoramacedon,niche / topics unknown,,Q1
 1,talent,talent:iris-fati,@iris_fati,no brand or campaign evidence,,Q1
 2,talent,talent:iris-fati,@iris_fati,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:iris-fati,@iris_fati,no audience snapshot,,Q1 Q6
 1,talent,talent:iris-fati,@iris_fati,niche / topics unknown,,Q1
+1,talent,talent:theodoramacedon,@theodoramacedon,no brand or campaign evidence,,Q1
+2,talent,talent:theodoramacedon,@theodoramacedon,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:theodoramacedon,@theodoramacedon,no audience snapshot,,Q1 Q6
+1,talent,talent:theodoramacedon,@theodoramacedon,niche / topics unknown,,Q1
+1,talent,talent:ronteamaria,@ronteamaria,no brand or campaign evidence,,Q1
+2,talent,talent:ronteamaria,@ronteamaria,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:ronteamaria,@ronteamaria,no audience snapshot,,Q1 Q6
+1,talent,talent:ronteamaria,@ronteamaria,niche / topics unknown,,Q1
 1,talent,talent:andreeahg,@andreeahg,no brand or campaign evidence,,Q1
 2,talent,talent:andreeahg,@andreeahg,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:andreeahg,@andreeahg,no audience snapshot,,Q1 Q6
@@ -1355,6 +1347,18 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:rebeccagr,@rebeccagr,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:rebeccagr,@rebeccagr,no audience snapshot,,Q1 Q6
 1,talent,talent:rebeccagr,@rebeccagr,niche / topics unknown,,Q1
+1,talent,talent:raisa-mo,@raisa.mo,no brand or campaign evidence,,Q1
+2,talent,talent:raisa-mo,@raisa.mo,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:raisa-mo,@raisa.mo,no audience snapshot,,Q1 Q6
+1,talent,talent:raisa-mo,@raisa.mo,niche / topics unknown,,Q1
+1,talent,talent:radumarcel-m,@radumarcel.m,no brand or campaign evidence,,Q1
+2,talent,talent:radumarcel-m,@radumarcel.m,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:radumarcel-m,@radumarcel.m,no audience snapshot,,Q1 Q6
+1,talent,talent:radumarcel-m,@radumarcel.m,niche / topics unknown,,Q1
+1,talent,talent:20bianca-armasu02,@20bianca.armasu02,no brand or campaign evidence,,Q1
+2,talent,talent:20bianca-armasu02,@20bianca.armasu02,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:20bianca-armasu02,@20bianca.armasu02,no audience snapshot,,Q1 Q6
+1,talent,talent:20bianca-armasu02,@20bianca.armasu02,niche / topics unknown,,Q1
 1,talent,talent:anda-milea,@anda_milea,no brand or campaign evidence,,Q1
 2,talent,talent:anda-milea,@anda_milea,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:anda-milea,@anda_milea,no audience snapshot,,Q1 Q6
@@ -1371,69 +1375,69 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:sergheistandup,@sergheistandup,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:sergheistandup,@sergheistandup,no audience snapshot,,Q1 Q6
 1,talent,talent:sergheistandup,@sergheistandup,niche / topics unknown,,Q1
-1,talent,talent:ralukaofficial,@ralukaofficial,no brand or campaign evidence,,Q1
-2,talent,talent:ralukaofficial,@ralukaofficial,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:ralukaofficial,@ralukaofficial,no audience snapshot,,Q1 Q6
-1,talent,talent:ralukaofficial,@ralukaofficial,niche / topics unknown,,Q1
 1,talent,talent:anisia-gafton,@anisia.gafton,no brand or campaign evidence,,Q1
 2,talent,talent:anisia-gafton,@anisia.gafton,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:anisia-gafton,@anisia.gafton,no audience snapshot,,Q1 Q6
 1,talent,talent:anisia-gafton,@anisia.gafton,niche / topics unknown,,Q1
-1,talent,talent:bianca-tilici,@bianca_tilici,no brand or campaign evidence,,Q1
-2,talent,talent:bianca-tilici,@bianca_tilici,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:bianca-tilici,@bianca_tilici,no audience snapshot,,Q1 Q6
-1,talent,talent:bianca-tilici,@bianca_tilici,niche / topics unknown,,Q1
-1,talent,talent:viostandup,@viostandup,no brand or campaign evidence,,Q1
-2,talent,talent:viostandup,@viostandup,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:viostandup,@viostandup,no audience snapshot,,Q1 Q6
-1,talent,talent:viostandup,@viostandup,niche / topics unknown,,Q1
+1,talent,talent:ralukaofficial,@ralukaofficial,no brand or campaign evidence,,Q1
+2,talent,talent:ralukaofficial,@ralukaofficial,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:ralukaofficial,@ralukaofficial,no audience snapshot,,Q1 Q6
+1,talent,talent:ralukaofficial,@ralukaofficial,niche / topics unknown,,Q1
 1,talent,talent:bitzaofficial,@bitzaofficial,no brand or campaign evidence,,Q1
 2,talent,talent:bitzaofficial,@bitzaofficial,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:bitzaofficial,@bitzaofficial,no audience snapshot,,Q1 Q6
 1,talent,talent:bitzaofficial,@bitzaofficial,niche / topics unknown,,Q1
+1,talent,talent:viostandup,@viostandup,no brand or campaign evidence,,Q1
+2,talent,talent:viostandup,@viostandup,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:viostandup,@viostandup,no audience snapshot,,Q1 Q6
+1,talent,talent:viostandup,@viostandup,niche / topics unknown,,Q1
+1,talent,talent:bianca-tilici,@bianca_tilici,no brand or campaign evidence,,Q1
+2,talent,talent:bianca-tilici,@bianca_tilici,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:bianca-tilici,@bianca_tilici,no audience snapshot,,Q1 Q6
+1,talent,talent:bianca-tilici,@bianca_tilici,niche / topics unknown,,Q1
 1,talent,talent:otilia-official,@otilia.official,no brand or campaign evidence,,Q1
 2,talent,talent:otilia-official,@otilia.official,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:otilia-official,@otilia.official,no audience snapshot,,Q1 Q6
 1,talent,talent:otilia-official,@otilia.official,niche / topics unknown,,Q1
 3,brand,brand:ninja-kitchen,Ninja Kitchen,classification to review,"analyst (from Instagram handle), medium confidence",Q2
-1,talent,talent:dragosbuzzi,@dragosbuzzi,no brand or campaign evidence,,Q1
-2,talent,talent:dragosbuzzi,@dragosbuzzi,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:dragosbuzzi,@dragosbuzzi,no audience snapshot,,Q1 Q6
-1,talent,talent:dragosbuzzi,@dragosbuzzi,niche / topics unknown,,Q1
-2,talent,talent:sinzianasooper,@sinzianasooper,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:sinzianasooper,@sinzianasooper,no audience snapshot,,Q1 Q6
-1,talent,talent:sinzianasooper,@sinzianasooper,niche / topics unknown,,Q1
-1,talent,talent:kristaurmanczy,@kristaurmanczy,no brand or campaign evidence,,Q1
-2,talent,talent:kristaurmanczy,@kristaurmanczy,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:kristaurmanczy,@kristaurmanczy,no audience snapshot,,Q1 Q6
-1,talent,talent:kristaurmanczy,@kristaurmanczy,niche / topics unknown,,Q1
 2,talent,talent:elacraciun,@elacraciun,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:elacraciun,@elacraciun,no audience snapshot,,Q1 Q6
 1,talent,talent:elacraciun,@elacraciun,niche / topics unknown,,Q1
-1,talent,talent:doctor-mihail,@doctor.mihail,no brand or campaign evidence,,Q1
-2,talent,talent:doctor-mihail,@doctor.mihail,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:doctor-mihail,@doctor.mihail,no audience snapshot,,Q1 Q6
-1,talent,talent:doctor-mihail,@doctor.mihail,niche / topics unknown,,Q1
-2,talent,talent:sterpileana,@sterpileana,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:sterpileana,@sterpileana,no audience snapshot,,Q1 Q6
-1,talent,talent:sterpileana,@sterpileana,niche / topics unknown,,Q1
-1,talent,talent:getasterp,@getasterp,no brand or campaign evidence,,Q1
-2,talent,talent:getasterp,@getasterp,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:getasterp,@getasterp,no audience snapshot,,Q1 Q6
-1,talent,talent:getasterp,@getasterp,niche / topics unknown,,Q1
-2,talent,talent:tori-stroe,@tori.stroe,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:tori-stroe,@tori.stroe,no audience snapshot,,Q1 Q6
-1,talent,talent:tori-stroe,@tori.stroe,niche / topics unknown,,Q1
 1,talent,talent:andreea-lapterra,@andreea.lapterra,no brand or campaign evidence,,Q1
 2,talent,talent:andreea-lapterra,@andreea.lapterra,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:andreea-lapterra,@andreea.lapterra,no audience snapshot,,Q1 Q6
 1,talent,talent:andreea-lapterra,@andreea.lapterra,niche / topics unknown,,Q1
+1,talent,talent:dragosbuzzi,@dragosbuzzi,no brand or campaign evidence,,Q1
+2,talent,talent:dragosbuzzi,@dragosbuzzi,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:dragosbuzzi,@dragosbuzzi,no audience snapshot,,Q1 Q6
+1,talent,talent:dragosbuzzi,@dragosbuzzi,niche / topics unknown,,Q1
+2,talent,talent:tori-stroe,@tori.stroe,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:tori-stroe,@tori.stroe,no audience snapshot,,Q1 Q6
+1,talent,talent:tori-stroe,@tori.stroe,niche / topics unknown,,Q1
+1,talent,talent:kristaurmanczy,@kristaurmanczy,no brand or campaign evidence,,Q1
+2,talent,talent:kristaurmanczy,@kristaurmanczy,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:kristaurmanczy,@kristaurmanczy,no audience snapshot,,Q1 Q6
+1,talent,talent:kristaurmanczy,@kristaurmanczy,niche / topics unknown,,Q1
+2,talent,talent:sinzianasooper,@sinzianasooper,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:sinzianasooper,@sinzianasooper,no audience snapshot,,Q1 Q6
+1,talent,talent:sinzianasooper,@sinzianasooper,niche / topics unknown,,Q1
 2,talent,talent:prajiturela,@prajiturela,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:prajiturela,@prajiturela,no audience snapshot,,Q1 Q6
 1,talent,talent:prajiturela,@prajiturela,niche / topics unknown,,Q1
+1,talent,talent:getasterp,@getasterp,no brand or campaign evidence,,Q1
+2,talent,talent:getasterp,@getasterp,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:getasterp,@getasterp,no audience snapshot,,Q1 Q6
+1,talent,talent:getasterp,@getasterp,niche / topics unknown,,Q1
+1,talent,talent:doctor-mihail,@doctor.mihail,no brand or campaign evidence,,Q1
+2,talent,talent:doctor-mihail,@doctor.mihail,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:doctor-mihail,@doctor.mihail,no audience snapshot,,Q1 Q6
+1,talent,talent:doctor-mihail,@doctor.mihail,niche / topics unknown,,Q1
 2,talent,talent:ioanagrama,@ioanagrama,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:ioanagrama,@ioanagrama,no audience snapshot,,Q1 Q6
 1,talent,talent:ioanagrama,@ioanagrama,niche / topics unknown,,Q1
+2,talent,talent:sterpileana,@sterpileana,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:sterpileana,@sterpileana,no audience snapshot,,Q1 Q6
+1,talent,talent:sterpileana,@sterpileana,niche / topics unknown,,Q1
 1,talent,talent:imreddysh,@imreddysh,no brand or campaign evidence,,Q1
 2,talent,talent:imreddysh,@imreddysh,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:imreddysh,@imreddysh,no audience snapshot,,Q1 Q6
@@ -1441,7 +1445,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:claudiapredoana,@claudiapredoana,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:claudiapredoana,@claudiapredoana,no audience snapshot,,Q1 Q6
 1,talent,talent:claudiapredoana,@claudiapredoana,niche / topics unknown,,Q1
-3,brand,brand:zalando,Zalando,classification to review,"analyst (from Instagram handle), medium confidence",Q2
 3,brand,brand:dove,Dove,classification to review,"analyst (from Instagram handle), medium confidence",Q2
 3,brand,brand:la-roche-posay,La Roche-Posay,classification to review,"analyst (from Instagram handle), medium confidence",Q2
 3,brand,brand:budureasca,Budureasca,classification to review,"analyst (from Instagram handle), medium confidence",Q2
@@ -1464,39 +1467,38 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:bogdan-iancu,@bogdan_iancu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:bogdan-iancu,@bogdan_iancu,no audience snapshot,,Q1 Q6
 1,talent,talent:bogdan-iancu,@bogdan_iancu,niche / topics unknown,,Q1
-2,talent,talent:soreonline,@soreonline,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:soreonline,@soreonline,no audience snapshot,,Q1 Q6
-1,talent,talent:soreonline,@soreonline,niche / topics unknown,,Q1
-2,talent,talent:oana-zamfir,@oana.zamfir,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:oana-zamfir,@oana.zamfir,no audience snapshot,,Q1 Q6
-1,talent,talent:oana-zamfir,@oana.zamfir,niche / topics unknown,,Q1
-1,talent,talent:annabodea,@annabodea,no brand or campaign evidence,,Q1
 2,talent,talent:annabodea,@annabodea,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:annabodea,@annabodea,no audience snapshot,,Q1 Q6
 1,talent,talent:annabodea,@annabodea,niche / topics unknown,,Q1
+2,talent,talent:oana-zamfir,@oana.zamfir,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:oana-zamfir,@oana.zamfir,no audience snapshot,,Q1 Q6
+1,talent,talent:oana-zamfir,@oana.zamfir,niche / topics unknown,,Q1
+2,talent,talent:soreonline,@soreonline,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:soreonline,@soreonline,no audience snapshot,,Q1 Q6
+1,talent,talent:soreonline,@soreonline,niche / topics unknown,,Q1
 2,talent,talent:adagales,@adagales,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:adagales,@adagales,no audience snapshot,,Q1 Q6
 1,talent,talent:adagales,@adagales,niche / topics unknown,,Q1
-1,talent,talent:aiciastat,@aiciastat,no brand or campaign evidence,,Q1
-2,talent,talent:aiciastat,@aiciastat,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:aiciastat,@aiciastat,no audience snapshot,,Q1 Q6
-1,talent,talent:aiciastat,@aiciastat,niche / topics unknown,,Q1
 2,talent,talent:adriandespot,@adriandespot,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:adriandespot,@adriandespot,no audience snapshot,,Q1 Q6
 1,talent,talent:adriandespot,@adriandespot,niche / topics unknown,,Q1
 2,talent,talent:lizasabau,@lizasabau,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:lizasabau,@lizasabau,no audience snapshot,,Q1 Q6
 1,talent,talent:lizasabau,@lizasabau,niche / topics unknown,,Q1
-2,talent,talent:lilisandu-official,@lilisandu_official,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:lilisandu-official,@lilisandu_official,no audience snapshot,,Q1 Q6
-1,talent,talent:lilisandu-official,@lilisandu_official,niche / topics unknown,,Q1
-2,talent,talent:theshurubel,@theshurubel,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:theshurubel,@theshurubel,no audience snapshot,,Q1 Q6
-1,talent,talent:theshurubel,@theshurubel,niche / topics unknown,,Q1
+1,talent,talent:aiciastat,@aiciastat,no brand or campaign evidence,,Q1
+2,talent,talent:aiciastat,@aiciastat,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:aiciastat,@aiciastat,no audience snapshot,,Q1 Q6
+1,talent,talent:aiciastat,@aiciastat,niche / topics unknown,,Q1
 1,talent,talent:razvanexarhu,@razvanexarhu,no brand or campaign evidence,,Q1
 2,talent,talent:razvanexarhu,@razvanexarhu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:razvanexarhu,@razvanexarhu,no audience snapshot,,Q1 Q6
 1,talent,talent:razvanexarhu,@razvanexarhu,niche / topics unknown,,Q1
+2,talent,talent:theshurubel,@theshurubel,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:theshurubel,@theshurubel,no audience snapshot,,Q1 Q6
+1,talent,talent:theshurubel,@theshurubel,niche / topics unknown,,Q1
+2,talent,talent:lilisandu-official,@lilisandu_official,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:lilisandu-official,@lilisandu_official,no audience snapshot,,Q1 Q6
+1,talent,talent:lilisandu-official,@lilisandu_official,niche / topics unknown,,Q1
 2,talent,talent:silviu-tolu,@silviu.tolu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:silviu-tolu,@silviu.tolu,no audience snapshot,,Q1 Q6
 1,talent,talent:silviu-tolu,@silviu.tolu,niche / topics unknown,,Q1
@@ -1542,6 +1544,10 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:tonymott,@tonymott_,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:tonymott,@tonymott_,no audience snapshot,,Q1 Q6
 1,talent,talent:tonymott,@tonymott_,niche / topics unknown,,Q1
+1,talent,talent:flaviabanu,@flaviabanu,no brand or campaign evidence,,Q1
+2,talent,talent:flaviabanu,@flaviabanu,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:flaviabanu,@flaviabanu,no audience snapshot,,Q1 Q6
+1,talent,talent:flaviabanu,@flaviabanu,niche / topics unknown,,Q1
 1,talent,talent:neacsu-alexandra,@neacsu.alexandra,no brand or campaign evidence,,Q1
 2,talent,talent:neacsu-alexandra,@neacsu.alexandra,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:neacsu-alexandra,@neacsu.alexandra,no audience snapshot,,Q1 Q6
@@ -1550,10 +1556,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:luanahonig,@luanahonig,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:luanahonig,@luanahonig,no audience snapshot,,Q1 Q6
 1,talent,talent:luanahonig,@luanahonig,niche / topics unknown,,Q1
-1,talent,talent:flaviabanu,@flaviabanu,no brand or campaign evidence,,Q1
-2,talent,talent:flaviabanu,@flaviabanu,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:flaviabanu,@flaviabanu,no audience snapshot,,Q1 Q6
-1,talent,talent:flaviabanu,@flaviabanu,niche / topics unknown,,Q1
 1,talent,talent:ioanaciurlea,@ioanaciurlea,no brand or campaign evidence,,Q1
 2,talent,talent:ioanaciurlea,@ioanaciurlea,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:ioanaciurlea,@ioanaciurlea,no audience snapshot,,Q1 Q6
@@ -1582,7 +1584,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:miki-buzarnescu,@miki.buzarnescu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:miki-buzarnescu,@miki.buzarnescu,no audience snapshot,,Q1 Q6
 1,talent,talent:miki-buzarnescu,@miki.buzarnescu,niche / topics unknown,,Q1
-1,talent,talent:fabmusealina,@fabmusealina,no brand or campaign evidence,,Q1
 2,talent,talent:fabmusealina,@fabmusealina,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:fabmusealina,@fabmusealina,no audience snapshot,,Q1 Q6
 1,talent,talent:fabmusealina,@fabmusealina,niche / topics unknown,,Q1
@@ -1599,13 +1600,13 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:y-o-y-o,@__y.o.y.o__,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:y-o-y-o,@__y.o.y.o__,no audience snapshot,,Q1 Q6
 1,talent,talent:y-o-y-o,@__y.o.y.o__,niche / topics unknown,,Q1
+2,talent,talent:serbanlorena,@serbanlorena,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:serbanlorena,@serbanlorena,no audience snapshot,,Q1 Q6
+1,talent,talent:serbanlorena,@serbanlorena,niche / topics unknown,,Q1
 1,talent,talent:mario-rosu,@mario_rosu,no brand or campaign evidence,,Q1
 2,talent,talent:mario-rosu,@mario_rosu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:mario-rosu,@mario_rosu,no audience snapshot,,Q1 Q6
 1,talent,talent:mario-rosu,@mario_rosu,niche / topics unknown,,Q1
-2,talent,talent:serbanlorena,@serbanlorena,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:serbanlorena,@serbanlorena,no audience snapshot,,Q1 Q6
-1,talent,talent:serbanlorena,@serbanlorena,niche / topics unknown,,Q1
 2,talent,talent:patriciastammer,@patriciastammer,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:patriciastammer,@patriciastammer,no audience snapshot,,Q1 Q6
 1,talent,talent:patriciastammer,@patriciastammer,niche / topics unknown,,Q1
@@ -1613,10 +1614,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:alexrdavid,@alexrdavid,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:alexrdavid,@alexrdavid,no audience snapshot,,Q1 Q6
 1,talent,talent:alexrdavid,@alexrdavid,niche / topics unknown,,Q1
-1,talent,talent:heyits-dia,@heyits_dia,no brand or campaign evidence,,Q1
-2,talent,talent:heyits-dia,@heyits_dia,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:heyits-dia,@heyits_dia,no audience snapshot,,Q1 Q6
-1,talent,talent:heyits-dia,@heyits_dia,niche / topics unknown,,Q1
 1,talent,talent:gabriela-munteanu,@gabriela_munteanu_,no brand or campaign evidence,,Q1
 2,talent,talent:gabriela-munteanu,@gabriela_munteanu_,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:gabriela-munteanu,@gabriela_munteanu_,no audience snapshot,,Q1 Q6
@@ -1625,34 +1622,38 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:ruxuleee,@ruxuleee,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:ruxuleee,@ruxuleee,no audience snapshot,,Q1 Q6
 1,talent,talent:ruxuleee,@ruxuleee,niche / topics unknown,,Q1
-1,talent,talent:sofybaicu,@sofybaicu,no brand or campaign evidence,,Q1
-2,talent,talent:sofybaicu,@sofybaicu,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:sofybaicu,@sofybaicu,no audience snapshot,,Q1 Q6
-1,talent,talent:sofybaicu,@sofybaicu,niche / topics unknown,,Q1
-1,talent,talent:liviu-olteanu,@liviu.olteanu,no brand or campaign evidence,,Q1
-2,talent,talent:liviu-olteanu,@liviu.olteanu,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:liviu-olteanu,@liviu.olteanu,no audience snapshot,,Q1 Q6
-1,talent,talent:liviu-olteanu,@liviu.olteanu,niche / topics unknown,,Q1
-1,talent,talent:marinaa-4ndre,@marinaa.4ndre,no brand or campaign evidence,,Q1
-2,talent,talent:marinaa-4ndre,@marinaa.4ndre,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:marinaa-4ndre,@marinaa.4ndre,no audience snapshot,,Q1 Q6
-1,talent,talent:marinaa-4ndre,@marinaa.4ndre,niche / topics unknown,,Q1
+1,talent,talent:heyits-dia,@heyits_dia,no brand or campaign evidence,,Q1
+2,talent,talent:heyits-dia,@heyits_dia,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:heyits-dia,@heyits_dia,no audience snapshot,,Q1 Q6
+1,talent,talent:heyits-dia,@heyits_dia,niche / topics unknown,,Q1
 1,talent,talent:ruxandraxyr,@ruxandraxyr,no brand or campaign evidence,,Q1
 2,talent,talent:ruxandraxyr,@ruxandraxyr,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:ruxandraxyr,@ruxandraxyr,no audience snapshot,,Q1 Q6
 1,talent,talent:ruxandraxyr,@ruxandraxyr,niche / topics unknown,,Q1
-1,talent,talent:sevi-neoficial,@sevi.neoficial,no brand or campaign evidence,,Q1
-2,talent,talent:sevi-neoficial,@sevi.neoficial,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:sevi-neoficial,@sevi.neoficial,no audience snapshot,,Q1 Q6
-1,talent,talent:sevi-neoficial,@sevi.neoficial,niche / topics unknown,,Q1
-1,talent,talent:johnbammm,@johnbammm,no brand or campaign evidence,,Q1
-2,talent,talent:johnbammm,@johnbammm,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:johnbammm,@johnbammm,no audience snapshot,,Q1 Q6
-1,talent,talent:johnbammm,@johnbammm,niche / topics unknown,,Q1
 1,talent,talent:anahitafarrehi,@anahitafarrehi,no brand or campaign evidence,,Q1
 2,talent,talent:anahitafarrehi,@anahitafarrehi,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:anahitafarrehi,@anahitafarrehi,no audience snapshot,,Q1 Q6
 1,talent,talent:anahitafarrehi,@anahitafarrehi,niche / topics unknown,,Q1
+1,talent,talent:sofybaicu,@sofybaicu,no brand or campaign evidence,,Q1
+2,talent,talent:sofybaicu,@sofybaicu,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:sofybaicu,@sofybaicu,no audience snapshot,,Q1 Q6
+1,talent,talent:sofybaicu,@sofybaicu,niche / topics unknown,,Q1
+1,talent,talent:sevi-neoficial,@sevi.neoficial,no brand or campaign evidence,,Q1
+2,talent,talent:sevi-neoficial,@sevi.neoficial,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:sevi-neoficial,@sevi.neoficial,no audience snapshot,,Q1 Q6
+1,talent,talent:sevi-neoficial,@sevi.neoficial,niche / topics unknown,,Q1
+1,talent,talent:liviu-olteanu,@liviu.olteanu,no brand or campaign evidence,,Q1
+2,talent,talent:liviu-olteanu,@liviu.olteanu,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:liviu-olteanu,@liviu.olteanu,no audience snapshot,,Q1 Q6
+1,talent,talent:liviu-olteanu,@liviu.olteanu,niche / topics unknown,,Q1
+1,talent,talent:johnbammm,@johnbammm,no brand or campaign evidence,,Q1
+2,talent,talent:johnbammm,@johnbammm,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:johnbammm,@johnbammm,no audience snapshot,,Q1 Q6
+1,talent,talent:johnbammm,@johnbammm,niche / topics unknown,,Q1
+1,talent,talent:marinaa-4ndre,@marinaa.4ndre,no brand or campaign evidence,,Q1
+2,talent,talent:marinaa-4ndre,@marinaa.4ndre,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:marinaa-4ndre,@marinaa.4ndre,no audience snapshot,,Q1 Q6
+1,talent,talent:marinaa-4ndre,@marinaa.4ndre,niche / topics unknown,,Q1
 2,talent,talent:vanessaloreenn,@vanessaloreenn,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:vanessaloreenn,@vanessaloreenn,no audience snapshot,,Q1 Q6
 1,talent,talent:vanessaloreenn,@vanessaloreenn,niche / topics unknown,,Q1
@@ -1662,6 +1663,9 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:marybooks22,@marybooks22,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:marybooks22,@marybooks22,no audience snapshot,,Q1 Q6
 1,talent,talent:marybooks22,@marybooks22,niche / topics unknown,,Q1
+2,talent,talent:valeriuilisie,@valeriuilisie,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:valeriuilisie,@valeriuilisie,no audience snapshot,,Q1 Q6
+1,talent,talent:valeriuilisie,@valeriuilisie,niche / topics unknown,,Q1
 2,talent,talent:antonescu-alex-titus,@antonescu_alex_titus,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:antonescu-alex-titus,@antonescu_alex_titus,no audience snapshot,,Q1 Q6
 1,talent,talent:antonescu-alex-titus,@antonescu_alex_titus,niche / topics unknown,,Q1
@@ -1671,9 +1675,6 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:adrian-gabriel-anghel,@adrian.gabriel.anghel,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:adrian-gabriel-anghel,@adrian.gabriel.anghel,no audience snapshot,,Q1 Q6
 1,talent,talent:adrian-gabriel-anghel,@adrian.gabriel.anghel,niche / topics unknown,,Q1
-2,talent,talent:valeriuilisie,@valeriuilisie,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:valeriuilisie,@valeriuilisie,no audience snapshot,,Q1 Q6
-1,talent,talent:valeriuilisie,@valeriuilisie,niche / topics unknown,,Q1
 2,talent,talent:nataliaamesina,@nataliaamesina,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:nataliaamesina,@nataliaamesina,no audience snapshot,,Q1 Q6
 1,talent,talent:nataliaamesina,@nataliaamesina,niche / topics unknown,,Q1
@@ -1686,12 +1687,12 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:mariaalexandra-croitoru,@mariaalexandra.croitoru,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:mariaalexandra-croitoru,@mariaalexandra.croitoru,no audience snapshot,,Q1 Q6
 1,talent,talent:mariaalexandra-croitoru,@mariaalexandra.croitoru,niche / topics unknown,,Q1
-2,talent,talent:ehg-maria,@ehg_maria,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:ehg-maria,@ehg_maria,no audience snapshot,,Q1 Q6
-1,talent,talent:ehg-maria,@ehg_maria,niche / topics unknown,,Q1
 2,talent,talent:valentinn-p,@valentinn.p,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:valentinn-p,@valentinn.p,no audience snapshot,,Q1 Q6
 1,talent,talent:valentinn-p,@valentinn.p,niche / topics unknown,,Q1
+2,talent,talent:ehg-maria,@ehg_maria,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:ehg-maria,@ehg_maria,no audience snapshot,,Q1 Q6
+1,talent,talent:ehg-maria,@ehg_maria,niche / topics unknown,,Q1
 2,talent,talent:razvan-uvt,@razvan_uvt,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:razvan-uvt,@razvan_uvt,no audience snapshot,,Q1 Q6
 1,talent,talent:razvan-uvt,@razvan_uvt,niche / topics unknown,,Q1
@@ -1713,15 +1714,15 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:claudiaa-nita,@claudiaa_nita,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:claudiaa-nita,@claudiaa_nita,no audience snapshot,,Q1 Q6
 1,talent,talent:claudiaa-nita,@claudiaa_nita,niche / topics unknown,,Q1
-2,talent,talent:christianbalazs,@christianbalazs,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:christianbalazs,@christianbalazs,no audience snapshot,,Q1 Q6
-1,talent,talent:christianbalazs,@christianbalazs,niche / topics unknown,,Q1
-2,talent,talent:renatabota,@renatabota,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:renatabota,@renatabota,no audience snapshot,,Q1 Q6
-1,talent,talent:renatabota,@renatabota,niche / topics unknown,,Q1
 2,talent,talent:aalexiamihai,@aalexiamihai,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:aalexiamihai,@aalexiamihai,no audience snapshot,,Q1 Q6
 1,talent,talent:aalexiamihai,@aalexiamihai,niche / topics unknown,,Q1
+2,talent,talent:renatabota,@renatabota,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:renatabota,@renatabota,no audience snapshot,,Q1 Q6
+1,talent,talent:renatabota,@renatabota,niche / topics unknown,,Q1
+2,talent,talent:christianbalazs,@christianbalazs,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:christianbalazs,@christianbalazs,no audience snapshot,,Q1 Q6
+1,talent,talent:christianbalazs,@christianbalazs,niche / topics unknown,,Q1
 2,talent,talent:lidiajalabi,@lidiajalabi,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:lidiajalabi,@lidiajalabi,no audience snapshot,,Q1 Q6
 1,talent,talent:lidiajalabi,@lidiajalabi,niche / topics unknown,,Q1
@@ -1762,14 +1763,14 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:hedepyro,@hedepyro,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:hedepyro,@hedepyro,no audience snapshot,,Q1 Q6
 1,talent,talent:hedepyro,@hedepyro,niche / topics unknown,,Q1
-1,talent,talent:redflag-899,@redflag.899,no brand or campaign evidence,,Q1
-2,talent,talent:redflag-899,@redflag.899,no external platform id,handles only: deduplication not safe,Q10
-2,talent,talent:redflag-899,@redflag.899,no audience snapshot,,Q1 Q6
-1,talent,talent:redflag-899,@redflag.899,niche / topics unknown,,Q1
 1,talent,talent:isabelbotezatu,@isabelbotezatu,no brand or campaign evidence,,Q1
 2,talent,talent:isabelbotezatu,@isabelbotezatu,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:isabelbotezatu,@isabelbotezatu,no audience snapshot,,Q1 Q6
 1,talent,talent:isabelbotezatu,@isabelbotezatu,niche / topics unknown,,Q1
+1,talent,talent:redflag-899,@redflag.899,no brand or campaign evidence,,Q1
+2,talent,talent:redflag-899,@redflag.899,no external platform id,handles only: deduplication not safe,Q10
+2,talent,talent:redflag-899,@redflag.899,no audience snapshot,,Q1 Q6
+1,talent,talent:redflag-899,@redflag.899,niche / topics unknown,,Q1
 1,talent,talent:iamicatalina,@iamicatalina,no brand or campaign evidence,,Q1
 2,talent,talent:iamicatalina,@iamicatalina,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:iamicatalina,@iamicatalina,no audience snapshot,,Q1 Q6
@@ -1819,6 +1820,29 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,talent,talent:denisastavar,@denisastavar,no external platform id,handles only: deduplication not safe,Q10
 2,talent,talent:denisastavar,@denisastavar,no audience snapshot,,Q1 Q6
 1,talent,talent:denisastavar,@denisastavar,niche / topics unknown,,Q1
+1,deal,deal:irina-rimes--avon--hydramatic-launch,Irina Rimes × Avon (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--avon--color-up-your-summer-look,Irina Rimes × Avon (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--daar--unknown,Irina Rimes × DAAR (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--burn-energy--irina-rimes-x-burn,Irina Rimes × Burn Energy (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--lidl--lidl-family-campaign,Irina Rimes × Lidl (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--always--unknown,Cezara Cristescu × Always (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--takko-fashion--unknown,Cezara Cristescu × Takko Fashion (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--lamborghini--unknown,Cezara Cristescu × Lamborghini (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--byd--unknown,Cezara Cristescu × BYD (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--victorias-secret--unknown,Cezara Cristescu × Victoria's Secret (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--brd--unknown,Cezara Cristescu × BRD (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--kitkat--unknown,Cezara Cristescu × KitKat (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--pantene--unknown,Cezara Cristescu × Pantene (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cezara-cristescu--dior-beauty--unknown,Cezara Cristescu × Dior Beauty (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--banca-transilvania--unknown,Irina Rimes × Banca Transilvania (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--iqos--unknown,Irina Rimes × IQOS (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--daar-lab-created-diamonds--unknown,Irina Rimes × DAAR lab-created diamonds (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--tuborg--unknown,Irina Rimes × Tuborg (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--emag--unknown,Irina Rimes × eMAG (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--lego--unknown,Irina Rimes × Lego (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:tudor-chirila--bcr--generatii,Tudor Chirilă × BCR (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:cojo--bcr--generatii,Cojo × BCR (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:tudor-chirila--bcr--generatii-mmb26-bcr-18ani,Tudor Chirilă × BCR (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:selly--coca-cola--coca-cola-on-tour,Selly × Coca-Cola (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:selly--emag--izi-to-win-nibiru,Selly × eMAG (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:selly--banca-transilvania--unknown,Selly × Banca Transilvania (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
@@ -1840,19 +1864,50 @@ priority,entity_type,entity_id,name,gap,detail,questions
 1,deal,deal:rares-maris--coca-cola--when-one-twist-isn-t-enough,Rares Maris × Coca-Cola (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:rares-maris--mcdonalds--oameni-cu-experiente,Rares Maris × McDonald's (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:rares-maris--the-coca-cola-company--unknown,Rares Maris × The Coca-Cola Company (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
-1,deal,deal:irina-rimes--daar--unknown,Irina Rimes × DAAR (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:mira--teilor--unknown,Mira × TEILOR (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:mira--fanta--wanta-fanta,Mira × Fanta (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--avon--hydramatic,Irina Rimes × Avon (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--spotify--equal,Irina Rimes × Spotify (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--burn-energy--electric-castle-activation,Irina Rimes × Burn Energy (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
-1,deal,deal:irina-rimes--banca-transilvania--unknown,Irina Rimes × Banca Transilvania (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--lidl--unknown,Irina Rimes × Lidl (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
-1,deal,deal:irina-rimes--iqos--unknown,Irina Rimes × IQOS (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
-1,deal,deal:irina-rimes--daar-lab-created-diamonds--unknown,Irina Rimes × DAAR lab-created diamonds (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
-1,deal,deal:irina-rimes--emag--unknown,Irina Rimes × eMAG (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
-1,deal,deal:irina-rimes--lego--unknown,Irina Rimes × Lego (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--tuborg--setting-the-tone-season-after-season-mmb-2026-bronze,Irina Rimes × Tuborg (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--avon--color-up-your-summer-look-mmb-2026-silver-with-oxygen,Irina Rimes × Avon (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--regina-maria--how-are-you-feeling-untold-mmb-2026-bronze-music-for-good,Irina Rimes × Regina Maria (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:bianca-adam--coca-cola--adauga-zero-retetamomentelormagice,Bianca Adam × Coca-Cola (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:dragos-neacsa--banca-transilvania--intreaba-ma-de-toti-banii-bt-pay,Dragoș Neacșa × Banca Transilvania (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:alina-eremia--spotify--spotify-equal,Alina Eremia × Spotify (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:alina-eremia--loreal-paris--lessons-of-worth,Alina Eremia × L'Oréal Paris (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:alina-eremia--pepsi--unknown,Alina Eremia × Pepsi (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:theo-rose--notino--today-is-yours-feel-good,Theo Rose × Notino (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:theo-rose--trendyol--black-friday-2025,Theo Rose × Trendyol (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:theo-rose--honor--unknown,Theo Rose × HONOR (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:florian-rus--hope-and-homes--unknown,Florian Rus × Hope and Homes for Children (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:alina-eremia--dyson--unknown,Alina Eremia × Dyson (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:holy-molly--brd--unknown,Holy Molly × BRD (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:liviu-teodorescu--dorna--unknown,Liviu Teodorescu × Dorna (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:nicole-cherry--coca-cola--unknown,Nicole Cherry × Coca-Cola (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--avon--unknown,Irina Rimes × Avon (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--burn-energy--unknown,Irina Rimes × Burn Energy (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:marius-moga--dedeman--unknown,Marius Moga × Dedeman (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:marius-moga--rospin--unknown,Marius Moga × ROSPIN (supporter),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:marius-moga--honor--unknown,Marius Moga × HONOR (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--wizz-air--wizz-away,INNA × Wizz Air (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--banca-transilvania--unknown,INNA × Banca Transilvania (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--lidl--plusul-care-conteaza-lidl-plus-5-years,INNA × Lidl (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--huawei--unknown,INNA × Huawei (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--coca-cola--music-cans-album,INNA × Coca-Cola (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--pepsi--unknown,INNA × Pepsi (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--spotify--equal,INNA × Spotify (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--maybelline--unknown,INNA × Maybelline (sponsored_post),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--samsung--team-galaxy,INNA × Samsung (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--samsung--bilet-doar-dus,INNA × Samsung (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--zalando--unknown,Irina Rimes × Zalando (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--moldtelecom--unknown,Irina Rimes × Moldtelecom (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:irina-rimes--pepsi--pepsi-space,Irina Rimes × Pepsi (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--lidl--plusul-care-conteaza-lidl-plus-5-years-mccann-worldgroup-romania,INNA × Lidl (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--coca-cola--inna-music-cans-album-coca-cola-zero-sugar-mccann-worldgroup-romania,INNA × Coca-Cola (product_collab),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--wizz-air--wizz-away-a-summer-anthem-with-a-boarding-pass,INNA × Wizz Air (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
+1,deal,deal:inna--samsung--bilet-doar-dus-a-christmas-song-for-everyone-far-from-home-mmb-2026-bronze,INNA × Samsung (campaign),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:inna--samsung--ambassador,INNA × Samsung (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
 1,deal,deal:irina-rimes--avon--ambassador,Irina Rimes × Avon (ambassador),deal value and exclusivity unknown,public evidence only,Q2 Q3
 2,fact,talent:isabel-anghel|WORKED_WITH|brand:banca-transilvania,Isabel Anghel × Banca Transilvania,collaboration only on an agency post,find the talent's own disclosed post,Q10
@@ -1889,40 +1944,40 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,fact,talent:dan-ciripan|WORKED_WITH|brand:fanta,Dan Ciripan × Fanta,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:teodora-stoica|WORKED_WITH|brand:igienol,Teodora Stoica × Igienol,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:elacraciun|WORKED_WITH|brand:samsung,@elacraciun × Samsung,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:sterpileana|WORKED_WITH|brand:pantene,@sterpileana × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:claudiapredoana|WORKED_WITH|brand:pantene,@claudiapredoana × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:ioanagrama|WORKED_WITH|brand:pantene,@ioanagrama × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:sterpileana|WORKED_WITH|brand:pantene,@sterpileana × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:sinzianasooper|WORKED_WITH|brand:pantene,@sinzianasooper × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:sterpileana|WORKED_WITH|brand:sephora,@sterpileana × Sephora,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:ioanagrama|WORKED_WITH|brand:pantene,@ioanagrama × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:claudiapredoana|WORKED_WITH|brand:sephora,@claudiapredoana × Sephora,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:ioanagrama|WORKED_WITH|brand:sephora,@ioanagrama × Sephora,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:sterpileana|WORKED_WITH|brand:sephora,@sterpileana × Sephora,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:sinzianasooper|WORKED_WITH|brand:sephora,@sinzianasooper × Sephora,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:ioanagrama|WORKED_WITH|brand:sephora,@ioanagrama × Sephora,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:ioanagrama|WORKED_WITH|brand:garnier,@ioanagrama × Garnier,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:prajiturela|WORKED_WITH|brand:ninja-kitchen,@prajiturela × Ninja Kitchen,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:elacraciun|WORKED_WITH|brand:loreal-paris,@elacraciun × L'Oréal Paris,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:tori-stroe|WORKED_WITH|brand:lancome,@tori.stroe × Lancôme,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:jasmine-iantu|WORKED_WITH|brand:garnier,@jasmine.iantu × Garnier,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:adriandespot|WORKED_WITH|brand:mcdonalds,@adriandespot × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:soreonline|WORKED_WITH|brand:mcdonalds,@soreonline × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:thatramona|WORKED_WITH|brand:mcdonalds,@thatramona × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:adriandespot|WORKED_WITH|brand:zalando,@adriandespot × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:soreonline|WORKED_WITH|brand:zalando,@soreonline × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:theshurubel|WORKED_WITH|brand:zalando,@theshurubel × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:lizasabau|WORKED_WITH|brand:zalando,@lizasabau × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:adriandespot|WORKED_WITH|brand:dove,@adriandespot × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:soreonline|WORKED_WITH|brand:dove,@soreonline × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:soreonline|WORKED_WITH|brand:mcdonalds,@soreonline × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:adriandespot|WORKED_WITH|brand:mcdonalds,@adriandespot × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:thatramona|WORKED_WITH|brand:dove,@thatramona × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:theshurubel|WORKED_WITH|brand:dove,@theshurubel × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:soreonline|WORKED_WITH|brand:dove,@soreonline × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:adriandespot|WORKED_WITH|brand:dove,@adriandespot × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:lizasabau|WORKED_WITH|brand:dove,@lizasabau × Dove,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:theshurubel|WORKED_WITH|brand:zalando,@theshurubel × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:soreonline|WORKED_WITH|brand:zalando,@soreonline × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:adriandespot|WORKED_WITH|brand:zalando,@adriandespot × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:lizasabau|WORKED_WITH|brand:zalando,@lizasabau × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:bogdan-iancu|WORKED_WITH|brand:zalando,@bogdan_iancu × Zalando,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:lilisandu-official|WORKED_WITH|brand:samsung,@lilisandu_official × Samsung,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:virgiliantuofficial|WORKED_WITH|brand:la-roche-posay,@virgiliantuofficial × La Roche-Posay,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:jasmine-iantu|WORKED_WITH|brand:la-roche-posay,@jasmine.iantu × La Roche-Posay,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:virgiliantuofficial|WORKED_WITH|brand:la-roche-posay,@virgiliantuofficial × La Roche-Posay,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:sherbssss|WORKED_WITH|brand:budureasca,@sherbssss × Budureasca,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:soreonline|WORKED_WITH|brand:schweppes,@soreonline × Schweppes,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:soreonline|WORKED_WITH|brand:nivea,@soreonline × NIVEA,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:thatramona|WORKED_WITH|brand:netflix,@thatramona × Netflix,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:silviu-tolu|WORKED_WITH|brand:netflix,@silviu.tolu × Netflix,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:thatramona|WORKED_WITH|brand:netflix,@thatramona × Netflix,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:virgiliantuofficial|WORKED_WITH|brand:netflix,@virgiliantuofficial × Netflix,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:lizasabau|WORKED_WITH|brand:netflix,@lizasabau × Netflix,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:bogdan-iancu|WORKED_WITH|brand:coca-cola,@bogdan_iancu × Coca-Cola,collaboration only on an agency post,find the talent's own disclosed post,Q10
@@ -1934,6 +1989,7 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,fact,talent:bogdanciudoiu|WORKED_WITH|brand:nivea,@bogdanciudoiu × NIVEA,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:thatramona|WORKED_WITH|brand:dorna,@thatramona × Dorna,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:virgiliantuofficial|WORKED_WITH|brand:schweppes,@virgiliantuofficial × Schweppes,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:fabmusealina|WORKED_WITH|brand:xiaomi,@fabmusealina × Xiaomi,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:bogdanciudoiu|WORKED_WITH|brand:mcdonalds,@bogdanciudoiu × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:flavia-mihasan|WORKED_WITH|brand:mcdonalds,@flavia_mihasan × McDonald's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:soreonline|WORKED_WITH|brand:netflix,@soreonline × Netflix,collaboration only on an agency post,find the talent's own disclosed post,Q10
@@ -1945,16 +2001,17 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,fact,talent:andreeaagape|WORKED_WITH|brand:lidl,@andreeaagape × Lidl,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:madalina-grigore|WORKED_WITH|brand:lidl,Madalina Grigore × Lidl,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:martaherascu|WORKED_WITH|brand:lidl,@martaherascu × Lidl,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:aalexiamihai|WORKED_WITH|brand:handm,@aalexiamihai × H&M,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:christianbalazs|WORKED_WITH|brand:handm,@christianbalazs × H&M,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:renatabota|WORKED_WITH|brand:handm,@renatabota × H&M,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:christianbalazs|WORKED_WITH|brand:handm,@christianbalazs × H&M,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:seforasulea|WORKED_WITH|brand:handm,@seforasulea × H&M,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:aalexiamihai|WORKED_WITH|brand:handm,@aalexiamihai × H&M,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:lidiajalabi|WORKED_WITH|brand:primark,@lidiajalabi × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:ehg-maria|WORKED_WITH|brand:primark,@ehg_maria × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:seforasulea|WORKED_WITH|brand:primark,@seforasulea × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:aalexiamihai|WORKED_WITH|brand:primark,@aalexiamihai × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:mariaalexandra-croitoru|WORKED_WITH|brand:primark,@mariaalexandra.croitoru × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:seforasulea|WORKED_WITH|brand:primark,@seforasulea × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:ehg-maria|WORKED_WITH|brand:primark,@ehg_maria × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:lidiajalabi|WORKED_WITH|brand:primark,@lidiajalabi × Primark,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:baderm-j|WORKED_WITH|brand:maybelline,@baderm.j × Maybelline,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:adrian-gabriel-anghel|WORKED_WITH|brand:notino,@adrian.gabriel.anghel × Notino,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:stefaniaolariu|WORKED_WITH|brand:maybelline,@stefaniaolariu × Maybelline,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:andreeaagape|WORKED_WITH|brand:maybelline,@andreeaagape × Maybelline,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:seforasulea|WORKED_WITH|brand:garnier,@seforasulea × Garnier,collaboration only on an agency post,find the talent's own disclosed post,Q10
@@ -1974,6 +2031,7 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,fact,talent:ehg-maria|WORKED_WITH|brand:loreal-paris,@ehg_maria × L'Oréal Paris,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:claudiaa-nita|WORKED_WITH|brand:nivea,@claudiaa_nita × NIVEA,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:adrian-gabriel-anghel|WORKED_WITH|brand:nivea,@adrian.gabriel.anghel × NIVEA,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:baderm-j|WORKED_WITH|brand:kaufland,@baderm.j × Kaufland,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:antonescu-alex-titus|WORKED_WITH|brand:nivea,@antonescu_alex_titus × NIVEA,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:denisa-bica|WORKED_WITH|brand:garnier,@denisa.bica × Garnier,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:ehg-maria|WORKED_WITH|brand:nuii,@ehg_maria × Nuii,collaboration only on an agency post,find the talent's own disclosed post,Q10
@@ -2014,12 +2072,13 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,fact,talent:serbanlorena|WORKED_WITH|brand:la-roche-posay,@serbanlorena × La Roche-Posay,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:seforasulea|WORKED_WITH|brand:vichy,@seforasulea × Vichy,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:y-o-y-o|WORKED_WITH|brand:maybelline,@__y.o.y.o__ × Maybelline,collaboration only on an agency post,find the talent's own disclosed post,Q10
-2,fact,talent:aalexiamihai|WORKED_WITH|brand:chilis,@aalexiamihai × Chili's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:lidiajalabi|WORKED_WITH|brand:chilis,@lidiajalabi × Chili's,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:aalexiamihai|WORKED_WITH|brand:chilis,@aalexiamihai × Chili's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:cristinalecse|WORKED_WITH|brand:chilis,@cristinalecse × Chili's,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:y-o-y-o|WORKED_WITH|brand:loreal-paris,@__y.o.y.o__ × L'Oréal Paris,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:razvan-uvt|WORKED_WITH|brand:nivea,@razvan_uvt × NIVEA,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:claudiaa-nita|WORKED_WITH|brand:loreal-paris,@claudiaa_nita × L'Oréal Paris,collaboration only on an agency post,find the talent's own disclosed post,Q10
+2,fact,talent:vanessaloreenn|WORKED_WITH|brand:notino,@vanessaloreenn × Notino,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:ehg-maria|WORKED_WITH|brand:pantene,@ehg_maria × Pantene,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:lemnaruiulian|WORKED_WITH|brand:lidl,@lemnaruiulian × Lidl,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:renatabota|WORKED_WITH|brand:lenor,@renatabota × Lenor,collaboration only on an agency post,find the talent's own disclosed post,Q10
@@ -2038,6 +2097,17 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,fact,talent:geanina-radulescu|WORKED_WITH|brand:loreal-paris,@geanina.radulescu × L'Oréal Paris,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:geanina-radulescu|WORKED_WITH|brand:rcvry,@geanina.radulescu × RCVRY,collaboration only on an agency post,find the talent's own disclosed post,Q10
 2,fact,talent:y-o-y-o|WORKED_WITH|brand:rcvry,@__y.o.y.o__ × RCVRY,collaboration only on an agency post,find the talent's own disclosed post,Q10
+1,campaign,campaign:color-up-your-summer-look,Color-Up Your Summer Look,Exact campaign budget and media spend,Prevents assessment of exact ROI and revenue generated for the agency/talent. · source: Confidential agency reports or client marketing spend disclosures.,Q3
+1,talent,talent:irina-rimes,Irina Rimes,Individual talent fees for Irina Rimes and TikTok squad,Cannot accurately price similar tier talent packages without baseline data. · source: Global Records booking or Oxygen agency commercial contracts.,Q3
+2,campaign,campaign:color-up-your-summer-look,Color-Up Your Summer Look,Final TikTok metrics for the influencer squad videos,Inhibits evaluation of the micro vs. macro influencer performance impact. · source: TikTok Creative Center or creator analytics.,Q4
+2,talent,talent:miruna-bogdan,Miruna Bogdan,Miruna Bogdan or Miruna Simina,"MIXX says Miruna Bogdan, the press release says Miruna Simina · source: Oxygen",Q1
+2,campaign,campaign:color-up-your-summer-look,Color-Up Your Summer Look,The other 13 content creators,MIXX mentions 13 more creators without names · source: Oxygen / Avon,Q1
+1,campaign,campaign:18-ani-the-parents-anthem-sung-for-their-kids,"18 ani: The Parents' Anthem, Sung for Their Kids",Exact Campaign Duration and Media Buy Timeline,Limits the ability to confirm precise non-compete/exclusivity windows for Tudor Chirilă and Cojo with other financial sector brands. · source: Request the 'Regulament Oficial' or media plan directly from Digitas.,Q2
+1,talent,talent:tudor-chirila,Tudor Chirilă,Talent Fees and Total Production Deal Values,Prevents the calculation of true ROI for the BCR campaign and limits benchmarking baselines for future talent procurement in the banking sector. · source: Confidential agency contracts via Agenția de Vise.,Q3
+2,campaign research,content:UNKNOWN,content:UNKNOWN,Individual Paid Social Post URLs,"While primary YouTube video URLs are verified, native influencer posts (e.g., Instagram Reels, TikToks) tagged properly with exact engagement metrics are missing, blocking organic vs. paid performance analysis. · source: Manual scrape of Tudor Chirilă and Cojo's social media timelines for the active window of Dec 2025 - Jan 2026.",Q4
+2,song,song:tudor-chirila-cojo-generatii,Generații,Record label of 'Generații',"Universal Music is in the MMB credit line, but the videos name no label · source: Universal Music România",Q8
+2,campaign,campaign:chosen-to-be-believed,Chosen to Be Believed,What the campaign was,"No public source describes 'Chosen to Be Believed'; dates, assets and results are unknown · source: BCR / GRF+ / Agenția de Vise",Q1
+2,campaign,campaign:chosen-to-be-believed,Chosen to Be Believed,Relation to 'Generații',"Same bank and artist, separate MMB entry, Cojo not credited here · source: BCR",Q4
 1,talent,talent:selly,Selly,"Talent fees and contract terms (exclusivity, term)",Needed for exclusivity checks and revenue · source: Internal contracts (WBT / Global Records),Q2;Q3
 2,campaign,campaign:coca-cola-on-tour,Coca-Cola on Tour,Exact deliverables and role of each talent,Only award credits; roles for Erika Isac and Rareș are not public · source: WBT campaign brief; McCann case study,Q1;Q4
 2,campaign research,content:ig-selly-2026-05-25-cokeontour,content:ig-selly-2026-05-25-cokeontour,"Per-post metrics (views, likes, comments)",Content performance by category · source: YouTube Data API; Instagram Graph API with talent consent,Q4
@@ -2058,6 +2128,12 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,award,award:effie-2025-finalist,Effie Awards Romania 2025 Finalist,Effie 2025 finalist status,Finalists PDF unreadable · source: effie.ro,Q10
 2,brand,brand:coca-cola,Coca-Cola,Competitor campaigns in the same period,Only a vague 'Pepsi 2024' row was found; removed · source: Internetics / Effie lists,Q5
 2,campaign,campaign:when-one-twist-isnt-enough,When one twist isn't enough,Campaign end date,Launch April 2024; end not published · source: Coca-Cola România,Q10
+1,talent,talent:mira,Mira,MIRA Ambassador Fee,Financials and ROI cannot be fully calculated without talent acquisition costs. · source: Ask Global Records or VML Romania.,Q3
+1,campaign,campaign:wanta-fanta,Wanta Fanta,Total Media Spend,Required to map exact campaign scale and calculate CPMs. · source: Ask WPP Media.,Q3
+2,campaign,campaign:wanta-fanta,Wanta Fanta,Sales/Code Redemption KPIs,Needed to prove direct commercial impact of the gaming activations. · source: Internal Coca-Cola Post-Campaign Analysis.,Q4
+1,talent,talent:mira,Mira,Exclusivity Clause Terms,Determines if MIRA is blocked from working with competitor beverage brands post-2026. · source: Contractual review by Global Records legal.,Q2
+1,talent,talent:mira,Mira,End of MIRA's ambassadorship,Only the announcement (July 2025) is public · source: Coca-Cola / Global Records,Q2
+2,campaign,campaign:wanta-fanta,Wanta Fanta,2026 gaming promotion under the same name,"A 'Wanta Fanta' gaming contest ran April-June 2026; no source links it to MIRA, so it is left out · source: Coca-Cola România",Q4
 1,campaign,campaign:iqos-enjoy-the-unexpected,IQOS Enjoy the Unexpected,Talent Fees (Rimes & Tolici),Critical for accurately assessing the budget impact of Tier-1 artist collaborations for ROI modeling and future negotiations. · source: Direct confidential inquiry with Global Records (WBT) and Mobius Gallery.,Q3
 2,agency,agency:wbt,WBT,Micro-Influencer Amplification List,WBT's core service is large-scale influencer marketing. The secondary layer of creators who amplified the Romaero event is missing from the public record. · source: Meta Ad Library and TikTok hashtag search for #EnjoyTheUnexpected isolating June 2025.,Q1
 1,talent,talent:irina-rimes,Irina Rimes,Exact Exclusivity Window,Tobacco category exclusions are highly restrictive. Legal start and end dates of the contractual black-out period are required to prevent breach in future bookings. · source: Official Campaign Rules (Regulament Oficial) PDF available via Philip Morris Romania corporate records.,Q2
@@ -2068,6 +2144,44 @@ priority,entity_type,entity_id,name,gap,detail,questions
 2,agency,agency:wbt,WBT,WBT company registration number,Raw research gave cui:52883850; not verified · source: ONRC / termene.ro,Q10
 2,campaign research,content:yt-iqos-enjoy-the-unexpected-film,content:yt-iqos-enjoy-the-unexpected-film,Campaign film date and views,Video page not readable · source: YouTube Data API,Q4
 2,campaign,campaign:iqos-enjoy-the-unexpected,IQOS Enjoy the Unexpected,Campaign end date,Last confirmed event is 16 August 2025; DIPLOMA Show link not re-checked · source: Philip Morris / Godmother,Q10
+1,campaign,campaign:let-us-cook,Let Us Cook,Campaign Official Budget,Financials missing; required to calculate ROI and brand investment. · source: Agency PR team or client financial statements,Q3
+1,campaign,campaign:let-us-cook,Let Us Cook,Talent Fees,"Unable to determine the revenue UpSet Agency or WBT generated from this campaign. · source: Talent manager contracts (Stefan Derscariu, WBT)",Q3
+2,campaign,campaign:let-us-cook,Let Us Cook,Campaign Song Tracklist,Missing actual audio tracks mixed by DJ Mă-ta during the episodes to map catalogue usage. · source: StudioSet sound editor (Andrei Nechifor) or DJ Mă-ta's tracklists,Q8
+2,campaign,campaign:let-us-cook,Let Us Cook,Total Campaign Reach,Only views for Ep 2 are available; total impact on Gen Z segment unknown. · source: Golin Ketchum case study wrap report,Q4
+2,campaign,campaign:let-us-cook,Let Us Cook,"Management of Amy Claire, Maria Zvinca and Bianca Adam",The cited roster pages do not list them · source: WBT / HITalent,Q9
+2,campaign,campaign:cantec-de-leagan-pentru-polizu,Cântec de leagăn pentru Polizu,Individual talent follower metrics during campaign,"To evaluate historical growth correctly, baseline follower counts at campaign launch are needed. · source: Third-party historical trackers like Social Blade",Q6
+2,campaign research,content:youtube:9mqp8zhltm4,content:youtube:9mqp8zhltm4,Content views and likes,"Video links exist, but specific views/engagements were not detailed in the press releases. · source: YouTube API or direct URL observation",Q4
+1,talent,talent:theo-rose,Theo Rose,Detailed Exclusivity Terms for Theo Rose,She holds major ambassador roles with Notino and Trendyol; exact charity carve-outs in contracts are unknown. · source: Agency talent manager,Q2
+2,campaign,campaign:cantec-de-leagan-pentru-polizu,Cântec de leagăn pentru Polizu,Result at Gala Societății Civile 2025,Page only shows the entry · source: galasocietatiicivile.ro,Q8
+1,campaign,campaign:cantec-de-leagan-pentru-polizu,Cântec de leagăn pentru Polizu,Donation amounts per company,Partners are named without amounts · source: Salvați Copiii,Q3
+1,talent,talent:irina-rimes,Irina Rimes,Talent Fees,Prevents precise ROI modeling and future budget estimations for equivalent talent tiers. · source: Inquire with Global Records commercial department or Regina Maria procurement.,Q3
+1,talent,talent:marius-moga,Marius Moga,Talent Fees,Prevents precise ROI modeling and future budget estimations. · source: Inquire with Global Records or DeMoga Music.,Q3
+2,campaign,campaign:how-are-you-feeling-untold-cum-te-simti-untold,"How are you feeling, UNTOLD? (Cum te simți, UNTOLD?)",2024 Specific KPIs,"Only 2023 session proxies (200 sessions, 3,000 prizes) are available. 2024 engagement metrics are obscured. · source: Request post-campaign wrap report from Regina Maria or The Drop.",Q4
+2,agency,agency:punk,Punk,Creative agency,Punk appears only in LBB search results; The Drop is named as 2024 partner · source: Punk / Regina Maria,Q5
+1,campaign,campaign:bilet-doar-dus-a-christmas-song-for-everyone-far-from-home,Bilet doar dus – A Christmas Song for Everyone Far From Home,Campaign Budget and Talent Fee,Prevents calculation of exact ROI and revenue impact for the agency and brand. · source: Direct inquiry with WBT or Global Records.,Q3
+1,talent,talent:inna,INNA,Exact Expiry of Ambassador Contract,Limits capability to answer if the talent can sign with a competitor brand without breaking exclusivity. · source: WBT booking contact (adela@wbt.ro).,Q2
+2,campaign research,content:UNKNOWN,content:UNKNOWN,Direct URLs for Social Media Posts,"Without individual TikTok/IG reel links for the specific paid partnership, cross-platform engagement metrics cannot be fully quantified. · source: Manual scrape of the talent's historic Instagram feeds using specific date parameters.",Q4
+2,campaign,campaign:bilet-doar-dus-a-christmas-song-for-everyone-far-from-home,Bilet doar dus – A Christmas Song for Everyone Far From Home,Agency and Samsung team on this campaign,"Only INNA, Samsung and Global Records are credited · source: Samsung România / Global Records",Q5
+1,talent,talent:inna,INNA,Current status of the Samsung ambassadorship,"Announced in 2022, active in Dec 2024; no end date found · source: WBT",Q2
+1,campaign,campaign:setting-the-tone-season-after-season,"Setting the Tone, Season After Season",Exact campaign budget and individual talent fees,Needed to calculate ROI and commercial value of the talent. · source: Ask Global Records or URBB Marketing Team,Q3
+2,talent,talent:graure,Graure,Specific social post URLs and their metrics for Graure and Ana Gum,Cannot evaluate which creator drove more engagement without post-level data. · source: Manual scrape of Graure/Ana Gum TikTok/Instagram for Aug 2024,Q4
+1,talent,talent:irina-rimes,Irina Rimes,Exclusivity clauses in Tuborg contract,Determines if Rimes can sign with non-alcoholic beverage competitors. · source: Review legal contract via management,Q2
+2,brand,brand:tuborg,Tuborg,Identification of media buying agency,Needed to understand who distributed the digital ad spend. · source: Trade press inquiries or media pitch documents,Q5
+2,talent,talent:irina-rimes,Irina Rimes,Start of the partnership,Press says four years; first dated asset is Nov 2023 · source: WBT / Tuborg România,Q10
+1,talent,talent:irina-rimes,Irina Rimes,"Irina Rimes × Zalando, Moldtelecom, Pepsi Space",Cited pages do not mention Irina Rimes or were not readable · source: WBT,Q2
+2,campaign,campaign:higher-standards,Higher Standards,Missing Influencer Identities,"Over 12 macro/micro influencers were utilized but remain unnamed, blocking exclusivity checks, ROI audits, and audience sizing mapping. · source: RXM Creative post-campaign media reporting or Vola.ro social media archives from August 2025",Q1
+1,campaign,campaign:higher-standards,Higher Standards,Exact Campaign Budget and Talent Fees,Lack of public financial data prevents calculating ROI or benchmarking the acquisition cost for emerging talent like Dimitri's Bats. · source: Direct corporate inquiry with Overground Music or Demduo Agency,Q3
+2,song,song:dimitris-bats-kitchen-arrangement,Dimitri's Bats Kitchen Arrangement,Exact Name of the Track Used,"The song rearranged for the kitchen utensils performance is not explicitly named, leaving the sonic catalogue and sync history incomplete. · source: Demduo raw video asset review or direct artist inquiry",Q8
+1,campaign,campaign:higher-standards,Higher Standards,Exact Launch Date Calendar Day,Only the launch month (August 2025) is confirmed; precise dating is required for accurate contract timelines and exclusivity parameters. · source: Meta Ad Library historic search or timestamp audits on Vola.ro YouTube uploads,Q2
+2,talent,talent:dimitris-bats,Dimitri's Bats,Date and public link of the pots-and-pans concert,Only Demduo's case page describes it · source: Demduo / Overground Music,Q8
+1,campaign,campaign:wizz-away-a-summer-anthem-with-a-boarding-pass,Wizz Away – A Summer Anthem With a Boarding Pass,Financial Deal Value & Fees,Necessary to calculate commercial revenue derived from the talent and estimate brand budget allocation. · source: Direct inquiry with Global Records.,Q3
+2,campaign,campaign:wizz-away-a-summer-anthem-with-a-boarding-pass,Wizz Away – A Summer Anthem With a Boarding Pass,Official Rules / Prize Fund (Regulament Oficial),"The tagline mentions 'With a Boarding Pass', implying a ticket giveaway or contest, but no official mechanics are public. · source: Wizz Air Romania website archives.",Q1
+1,brand,brand:wizz-air,Wizz Air,Paid Media Spend,Determines if views were driven organically by INNA or inflated through media budget. · source: Media buying agencies linked to Wizz Air.,Q3
+2,campaign,campaign:wizz-away-a-summer-anthem-with-a-boarding-pass,Wizz Away – A Summer Anthem With a Boarding Pass,Agency and crew credits,"NGM Creative, Loops Production and the crew come only from the Wizz Air release, unreadable at re-check · source: wizzair.com press release; video description",Q5
+2,campaign,campaign:wizz-away-a-summer-anthem-with-a-boarding-pass,Wizz Away – A Summer Anthem With a Boarding Pass,Campaign mechanic ('boarding pass'),How the boarding-pass element worked is not documented in a readable source · source: Wizz Air,Q4
+2,campaign research,content:youtube:wizz-away-official,content:youtube:wizz-away-official,Video views and engagement,YouTube page not readable; figures came from a search page · source: YouTube Data API,Q4
+1,talent,talent:inna,INNA,INNA × Banca Transilvania role,Bank blog not readable (403); only a third-party tracker · source: Banca Transilvania,Q2
+2,talent,talent:inna,INNA,Year of INNA Music Cans (Coca-Cola Zero Sugar),Effie page gives no year · source: effie.ro archive,Q10
 2,model,model:Pitch / Opportunity,Pitch / Opportunity,no data source yet,export the sales CRM or pitch sheets,Q5 Q7
 1,model,model:Contract value,Contract value,no data source yet,internal contracts / invoicing,Q3
 2,model,model:Audience demographics,Audience demographics,no data source yet,"platform insights with talent consent, or a paid provider (aggregates only)",Q1
@@ -2106,8 +2220,8 @@ priority,entity_type,entity_id,name,gap,detail,questions
 3,instagram handle,handle:kitchen.360.ro,@kitchen.360.ro,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:tedi_romania_,@tedi_romania_,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:pepco_ro,@pepco_ro,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
-3,instagram handle,handle:salonprovider,@salonprovider,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:citrikabeauty,@citrikabeauty,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
+3,instagram handle,handle:salonprovider,@salonprovider,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:cineplexx.romania,@cineplexx.romania,"handle tagged by an agency, not identified","Squad Influencers, 3 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:izvorul_minunilor_romania,@izvorul_minunilor_romania,"handle tagged by an agency, not identified","Iconic Talents United, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:voyo.ro,@voyo.ro,"handle tagged by an agency, not identified","Iconic Talents United, 2 posts: brand, venue or person?",Q5 Q9
@@ -2116,17 +2230,15 @@ priority,entity_type,entity_id,name,gap,detail,questions
 3,instagram handle,handle:carrefourromania,@carrefourromania,"handle tagged by an agency, not identified","It Girls Media, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:digitaldivasro,@digitaldivasro,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:mtchalab,@mtchalab,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
-3,instagram handle,handle:muvtemple,@muvtemple,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:casatimis,@casatimis,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
+3,instagram handle,handle:muvtemple,@muvtemple,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:fjordthefilm,@fjordthefilm,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:msl_thepractice,@msl_thepractice,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:tineco.romania,@tineco.romania,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
-3,instagram handle,handle:notino_ro,@notino_ro,"handle tagged by an agency, not identified","Romanian Artists Agency, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:bucharestgamingweek,@bucharestgamingweek,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:foodcontentcreatorsro,@foodcontentcreatorsro,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:ikearomania,@ikearomania,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:always.romania,@always.romania,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
-3,instagram handle,handle:notino_ro,@notino_ro,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:pradabeauty,@pradabeauty,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:arielromania,@arielromania,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9
 3,instagram handle,handle:kik.romania,@kik.romania,"handle tagged by an agency, not identified","Squad Influencers, 2 posts: brand, venue or person?",Q5 Q9

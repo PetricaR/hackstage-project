@@ -1205,6 +1205,34 @@ def add_markets(kg: KG, acc: Accounts) -> None:
                                                       "origin": "collected/youtube_channel_profiles.csv"})
 
 
+def apply_brand_seed(kg: KG) -> None:
+    """kg_seed/brand_category.csv decides a brand's category. The campaign files carry free text ("beauty", "Fashion"),
+    which would split the taxonomy and hide competitors: exclusivity compares subcategories by exact name."""
+    seed = {r["brand_id"]: r for r in read(GRAPH1 / "data/wbt/kg_seed/brand_category.csv")}
+    missing = []
+    for nid, n in list(kg.nodes.items()):
+        if n["type"] != "brand":
+            continue
+        s = seed.get(nid)
+        if not s:
+            if n["p"].get("category"):
+                missing.append(f"{nid} ({n['p']['category']} / {n['p'].get('subcategory')})")
+            continue
+        if s["category"] != "Unknown":
+            kg.node(nid, "brand", None, override=True, category=clean(s["category"]), subcategory=clean(s["subcategory"]),
+                    classification_source=clean(s["source"]), classification_confidence=clean(s["confidence"]),
+                    classification_needs_review=s["source"] != "data" or s["confidence"] != "high")
+        group = clean(s["parent_group"])
+        if group and not n["p"].get("group_id"):
+            gid = f"group:{slug(group)}"
+            kg.node(nid, "brand", None, parent_group=group, group_id=gid)
+            kg.node(gid, "brand_group", group)
+            kg.fact(nid, "IN_GROUP", gid, {"evidence_level": "analyst", "evidence_type": clean(s["source"]),
+                                           "note": "kg_seed/brand_category.csv", "origin": "brand_category"})
+    if missing:
+        log(f"WARNING: not in brand_category.csv, free-text category kept: {', '.join(sorted(missing))}")
+
+
 def add_categories(kg: KG) -> None:
     for nid, n in list(kg.nodes.items()):
         if n["type"] != "brand":
@@ -1503,7 +1531,7 @@ def indicators(kg: KG, acc: Accounts, contents: dict[str, dict], extra_gaps: lis
                 ka, kb = pa.get("same_as_brand_id") or a["o"], pb.get("same_as_brand_id") or b["o"]
                 if ka == kb or (pa.get("group_id") or ka) == (pb.get("group_id") or kb):
                     continue
-                fa, ta, fb, tb = lo(a["p"]["valid_from"]), hi(a["p"]["valid_to"]), lo(b["p"]["valid_from"]), hi(b["p"]["valid_to"])
+                fa, ta, fb, tb = lo(a["p"].get("valid_from")), hi(a["p"].get("valid_to")), lo(b["p"].get("valid_from")), hi(b["p"].get("valid_to"))
                 if not (fa and fb):
                     timing, gap_days = "unknown", None
                 elif max(fa, fb) <= min(ta, tb):
@@ -1514,11 +1542,11 @@ def indicators(kg: KG, acc: Accounts, contents: dict[str, dict], extra_gaps: lis
                             "one direct" if a["p"]["direct"] or b["p"]["direct"] else "campaigns only")
                 conflicts.append({"talent_id": tid, "talent": name(tid), "category": pa.get("category"), "subcategory": sub,
                                   "brand_1_id": a["o"], "brand_1": name(a["o"]), "route_1": a["p"]["routes"],
-                                  "from_1": a["p"]["valid_from"], "to_1": a["p"]["valid_to"],
+                                  "from_1": a["p"].get("valid_from"), "to_1": a["p"].get("valid_to"),
                                   "brand_2_id": b["o"], "brand_2": name(b["o"]), "route_2": b["p"]["routes"],
-                                  "from_2": b["p"]["valid_from"], "to_2": b["p"]["valid_to"], "strength": strength,
+                                  "from_2": b["p"].get("valid_from"), "to_2": b["p"].get("valid_to"), "strength": strength,
                                   "timing": timing, "days_apart": gap_days,
-                                  "latest": max(filter(None, [a["p"]["valid_to"], b["p"]["valid_to"]]), default=None)})
+                                  "latest": max(filter(None, [a["p"].get("valid_to"), b["p"].get("valid_to")]), default=None)})
     order = {"overlapping": 0, "unknown": 1, "separate": 2}
     R["conflicts"] = sorted(conflicts, key=lambda c: (order[c["timing"]], c["strength"], -(int((c["latest"] or "0")[:4]))))
 
@@ -2194,6 +2222,7 @@ def build() -> dict:
                 f = kg.facts.pop((s, pred, o))
                 for e in f["ev"]:
                     kg.fact(cid if s == alias else s, pred, cid if o == alias else o, e, **f["p"])
+    apply_brand_seed(kg)
     add_categories(kg)
     matcher = BrandMatcher(kg)
     load_bundles(kg, acc, contents, matcher)

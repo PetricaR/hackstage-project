@@ -22,7 +22,7 @@ The agent follows a seven-step workflow. It can also run a single step, such as 
 
 **Talent matching is computed in code, not by the model.** The score combines category fit (50%), PageRank in the graph (25%), recency (15%) and Instagram audience (10%). Talents who worked with a competitor in the same subcategory this year or last year are removed and listed separately with the reason.
 
-The agent uses the v3 graph in [`graph3/`](graph3): 2,082 entities (555 talents, 141 brands, 51 campaigns, 32 agencies, plus posts, deals, events, people and topics) and 6,008 relations. The screenshot shows the earlier, smaller version.
+The agent uses the v3 graph in [`graph3/`](graph3): 2,420 entities (565 talents, 157 brands, 63 campaigns, 45 agencies, plus posts, deals, events, people and topics) and 7,149 relations. The screenshot shows the earlier, smaller version.
 
 ## How it works
 
