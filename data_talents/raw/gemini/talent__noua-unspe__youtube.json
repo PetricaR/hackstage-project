@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:noua-unspe",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: NOUA UNSPE\nInternal id: talent:noua-unspe\nAgency (Global Talent United) profile: Artists. NOUA UNSPE is a young and fresh artist, also a producator that hit you up with an original style. His artistry transcends conventional boundaries, inviting you to explore the depths of his soul and experience of emotions woven into every verse. The vibes emanating from his music are an electrifying blend of gritty basslines and infectious rhythms that pulse with energy, transporting you to a realm where every note resonates with intensity and emotion. He has knowledge about classical music, violin and piano because he studied for nine years, which influenced his diverse musical style that inco\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/nouaunspe\n- facebook: https://www.facebook.com/theofficial911\n- tiktok: https://www.tiktok.com/@nouaunspe (NOUA UNSPE), followers 136600\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/@911-nouaunspe [not_found; followers=?; name on profile=?; gtu_site_link (agency-provided, not checked by a person); stale count on GTU page: 14K sub]  [the link we have no longer resolves on the platform]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@NOUAUNSPE\", \"url\": \"https://www.youtube.com/@NOUAUNSPE\", \"display_name\": \"NOUA UNSPE\", \"followers\": 61800, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Official YouTube channel @NOUAUNSPE (61.8K subscribers, joined Sep 3, 2020) links directly to the confirmed Instagram account instagram.com/nouaunspe in its About section. It hosts both his earlier 911 releases (e.g., Bonnie & Clyde) and his newer NOUA UNSPE Global Records music videos, confirming it is the renamed channel formerly at @911-nouaunspe. Video descriptions on the channel explicitly prompt 'Subscribe: @NOUAUNSPE' and cross-link to his confirmed Instagram and TikTok (@nouaunspe) accounts.\", \"sources\": [\"https://www.youtube.com/@NOUAUNSPE\", \"https://www.youtube.com/watch?v=Ub8EjeNX9-4\", \"https://www.youtube.com/watch?v=yMp5Dk0XlMA\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 11,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1477
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 925
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1477,
+  "total_output_tokens": 925,
+  "total_thought_tokens": 2669,
+  "total_tokens": 5071,
+  "total_tool_use_tokens": 0
+ }
+}

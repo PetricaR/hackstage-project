@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:ana-maria-calita",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Ana-Maria Calița\nInternal id: talent:ana-maria-calita\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- tiktok: https://www.tiktok.com/@anamaria.calita (Calița Ana-Maria), followers 162600\n\nFind this person's OWN official account on each of these platforms: instagram, youtube, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/anamaria.calita/ [review; followers=?; name on profile=?; iUmor winner, Metropola TV host]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- youtube: https://www.youtube.com/channel/UCWMp3D0FPhqTyDGakKSKLHA [review; followers=8380; name on profile=Calita Ana-Maria; YouTube API search; title 'Calita Ana-Maria' matches name; 8380 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- facebook: https://www.facebook.com/anamaria.calita/ [review; followers=?; name on profile=?; name match; a second page anamariacalitaart also exists]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"instagram\",\"status\":\"found\",\"handle\":\"anamaria.calita\",\"url\":\"https://www.instagram.com/anamaria.calita/\",\"display_name\":\"Ana-Maria Calița\",\"followers\":70309,\"verified_badge\":true,\"confidence\":\"high\",\"evidence\":\"Verified Instagram account (@anamaria.calita, ~70,309 followers) with the exact same handle, bio ('Comedian. Actress. Writer. Dreamer. Human.'), and booking email (anamariacalitav@gmail.com) as her confirmed TikTok account, identifying her as iUmor winner and Metropola TV host; also linked in podcast descriptions and credited by Romanian press.\",\"sources\":[\"https://www.instagram.com/anamaria.calita/\",\"https://www.tiktok.com/@anamaria.calita\"]},{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"Calitaanamaria\",\"url\":\"https://www.youtube.com/channel/UCWMp3D0FPhqTyDGakKSKLHA\",\"display_name\":\"Calita Ana-Maria\",\"followers\":8380,\"verified_badge\":false,\"confidence\":\"medium\",\"evidence\":\"Active YouTube channel (@Calitaanamaria, 8.38K subscribers, 372 videos) using the same surname-first display name format as her confirmed TikTok (Calița Ana-Maria). Hosts her original stand-up clips, her interview series 'E'nA! Cu Ana-Maria Calița', and active comedy Shorts through December 2026 using #anamariacalita.\",\"sources\":[\"https://www.youtube.com/channel/UCWMp3D0FPhqTyDGakKSKLHA\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"anamariacalitaart\",\"url\":\"https://www.facebook.com/anamariacalitaart/\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"medium\",\"evidence\":\"Explicitly listed as Ana-Maria Calița's official Facebook page alongside her confirmed Instagram (@anamaria.calita) in the description of her podcast interview on Ceva Interesant, matching the artist page noted in prior review, whereas facebook.com/anamaria.calita has no external verification as her public page; direct Facebook profile access was blocked so current display name, follower count, and badge could not be read.\",\"sources\":[\"https://www.facebook.com/anamariacalitaart/\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 54,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1487
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 2267
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1487,
+  "total_output_tokens": 2267,
+  "total_thought_tokens": 7558,
+  "total_tokens": 11312,
+  "total_tool_use_tokens": 0
+ }
+}

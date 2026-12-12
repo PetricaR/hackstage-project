@@ -1,0 +1,3062 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "cedy2003v"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "XmaamLWgmSISq4tjh",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7718380498015243542",
+      "text": "Nu uitati ca fiecare zi cu codul “CEDY” va aduce cate un cadou pe @Mobilfox_România ",
+      "textLanguage": "ro",
+      "createTime": 1797075507,
+      "createTimeISO": "2026-12-12T11:38:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/32630b0d4711fb958f28eca2fbcb6f66/6b1dc1a5/video/tos/no1a/tos-no1a-v-2370-no/oEDxIeBrFgAIkAJmAEtGfAvC602DHF1ITkTZKU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=anFueHQ5cmdtZjMzbzU8NUBpanFueHQ5cmdtZjMzbzU8NUBtZzFkMmQ0MWJhLS1kMTFzYSNtZzFkMmQ0MWJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7718380521411742486"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7718380498015243542",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 33,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEYtMpNcBIQjgdxkAbiAyKICRAfj1yCEi1w6Cj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ZGFkHD2QrhgwXPlsU2jrbIy4E64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261212113827-7718380498015243542-ron-RO.vtt?signature=1FhkREpelTQrwzjmhSVwB",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/17571236a19dcc4e4cf2b0687c020d44/6b201045/video/tos/useast5/tos-useast5-v-0068c799-tx/0dc4f48adc104ee09e1c40739ddae600/?a=1988&bti=ODszNWYuMDE6&&bt=6890&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2tvaGs5cjRtZjMzbzczNUBpM2tvaGs5cjRtZjMzbzczNUBkamliMmRjMWJhLS1kMTFzYSNkamliMmRjMWJhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEYtMpNcBIQjgdxkAbiAyKICRAfj1yCEi1w6Cj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ZGFkHD2QrhgwXPlsU2jrbIy4E64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 181,
+      "shareCount": 1,
+      "playCount": 2111,
+      "collectCount": 1,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [
+        "@Mobilfox_România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6951762951619806213",
+          "name": "mobilfox__ro",
+          "nickName": "Mobilfox_România",
+          "profileUrl": "https://www.tiktok.com/@6951762951619806213"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718169883002932502",
+      "text": "#amintire ",
+      "textLanguage": "un",
+      "createTime": 1797026470,
+      "createTimeISO": "2026-12-11T22:01:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d168f4200f7196a45dbc6e7f6127c962/6b1dc193/video/tos/no1a/tos-no1a-v-2370-no/ogU4JrARHABEU5j4FCIAQkKfnCegTFIDAlkB8H/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzs4O2w5cjw6ZjMzbzU8NUBpMzs4O2w5cjw6ZjMzbzU8NUBjMjExMmRzMmJhLS1kMTFzYSNjMjExMmRzMmJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7718169906428709654"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7718169883002932502",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfAq4yhAzUIOFIWjEUDLHhjpIgegGLxzRuOeG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=qSwV%2FvEmxIxCDVoAmGf5MeW3Ouk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261211220110-7718169883002932502-ron-RO.vtt?signature=nc36EzoG08BTFPjxOSN4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5222616a49f25bfc384e9cc3bdae7d5f/6b201033/video/tos/useast5/tos-useast5-v-0068c799-tx/eb574b73df6a467491a445b52b909591/?a=1988&bti=ODszNWYuMDE6&&bt=2178&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=ang0aGs5cjc6ZjMzbzczNUBpang0aGs5cjc6ZjMzbzczNUAvMGliMmQ0MmJhLS1kMTFzYSMvMGliMmQ0MmJhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfAq4yhAzUIOFIWjEUDLHhjpIgegGLxzRuOeG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=qSwV%2FvEmxIxCDVoAmGf5MeW3Ouk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 13800,
+      "shareCount": 3400,
+      "playCount": 184600,
+      "collectCount": 1084,
+      "commentCount": 94,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "amintire",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718006066352606486",
+      "text": "… COD CEDY Ca mi-a stricat Craciunul Roni iara…:(",
+      "textLanguage": "ro",
+      "createTime": 1796988327,
+      "createTimeISO": "2026-12-11T11:25:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/f2c7e24b4a2f74b08610e23709e5a448/6b1dc1b6/video/tos/no1a/tos-no1a-v-2370-no/oMAJDEgVEDrAY3UtEBbAnkFAmGut3Ff9eCCM7T/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzpvc3g5cm53ZjMzbzU8NUBpMzpvc3g5cm53ZjMzbzU8NUBrZWYuMmRzcWFhLS1kMTFzYSNrZWYuMmRzcWFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7718007374564559639"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7718006066352606486",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 50,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM6byFeiJCVvFI6IIBirA3YBgdkv3FqsPeGC9x~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Zr%2ById5HBOgXlXdUK9gE%2BRMN6hc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM6byFeiJCVvFI6IIBirA3YBgdkv3FqsPeGC9x~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Zr%2ById5HBOgXlXdUK9gE%2BRMN6hc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 558,
+      "shareCount": 8,
+      "playCount": 5545,
+      "collectCount": 15,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716956598110833942",
+      "text": "Noua Campanie de Craciun unde beneficiati de 61% reducere, si inca 15% Cu Codul “CEDY” si cadouri zilnice de pana la 30.000€",
+      "textLanguage": "ro",
+      "createTime": 1796743979,
+      "createTimeISO": "2026-12-08T15:32:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Seventhu",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/aff6a3bc5dee2ba3f04b5a21b047028f/6b1dc1c0/video/tos/useast5/tos-useast5-v-27dcd7-tx/o8AeMTEeTKIpDkHeCTGZryLSAJc2AEGItPLAIo/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=M3ltbms5cmw8bzMzZzU8NEBpM3ltbms5cmw8bzMzZzU8NEAuaWxpMmRjYGpgLS1kMS9zYSMuaWxpMmRjYGpgLS1kMS9zcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/9dff0ce8484a36593f05c6b6c2f4aa98~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2da08fc9&x-expires=1797260400&x-signature=yrSwDUrl3aCVSRSka9qwmQzsjG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/9dff0ce8484a36593f05c6b6c2f4aa98~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2da08fc9&x-expires=1797260400&x-signature=yrSwDUrl3aCVSRSka9qwmQzsjG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7308381518072990506"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 41,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooIlzzQAIfAL6IERI0jRfMelOSG7LDGQEOlWGw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=jER1sOnLbQG20W7tHP3SO1NoxJ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261208153259-7716956598110833942-ron-RO.vtt?signature=yhR17U6B9vbftEKdX1A4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b27be61c03564a2864d85d607fa4224a/6b20104d/video/tos/useast5/tos-useast5-v-0068c799-tx/b5f34b052c3541a2bdf77cbe46bcd1b7/?a=1988&bti=ODszNWYuMDE6&&bt=2984&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=ajtkbnk5cnA1ZjMzbzczNUBpajtkbnk5cnA1ZjMzbzczNUByMWplMmRjMWBhLS1kMTFzYSNyMWplMmRjMWBhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooIlzzQAIfAL6IERI0jRfMelOSG7LDGQEOlWGw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=jER1sOnLbQG20W7tHP3SO1NoxJ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 351,
+      "shareCount": 1,
+      "playCount": 6320,
+      "collectCount": 16,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716622346232024342",
+      "text": "Yny shaggy",
+      "textLanguage": "cy",
+      "createTime": 1796666157,
+      "createTimeISO": "2026-12-07T17:55:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e419a03ac5e65a3935999d2ce79947a9/6b1dc193/video/tos/no1a/tos-no1a-v-2370-no/oILvZANyal9xW7z5iEYAH8a8BCEA3BD36iAAb/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=anVxd3Y5cmVpZjMzbzU8NUBpanVxd3Y5cmVpZjMzbzU8NUAzY3MuMmRrM19hLS1kMTFzYSMzY3MuMmRrM19hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7716622370479426326"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7716622346232024342",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEyEFFykQIAvB8H7ed8LWfD9OgEucBDYrIsREF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FWmSrcy8tmv2SRVRuernziiIu3U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEyEFFykQIAvB8H7ed8LWfD9OgEucBDYrIsREF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FWmSrcy8tmv2SRVRuernziiIu3U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 13000,
+      "shareCount": 1635,
+      "playCount": 170300,
+      "collectCount": 583,
+      "commentCount": 210,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716179876717268246",
+      "text": "@Mobilfox_România pentru cadouri tari , folositi codul CEDY!😄",
+      "textLanguage": "ro",
+      "createTime": 1796563133,
+      "createTimeISO": "2026-12-06T13:18:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Christmas Theme",
+        "musicAuthor": "Sound Gallery by Dmitry Taras",
+        "musicOriginal": false,
+        "musicAlbum": "Christmas Music",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0lw7VBqBKMWI5oysJSAA3u6liM0IOiJkh1pfB",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4Xt5DFcVIDeMxACCYAgfCEqlnIhZiYBQAR4AB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4Xt5DFcVIDeMxACCYAgfCEqlnIhZiYBQAR4AB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7298129966171179009"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 57,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEE4zRCr0FVYCFdueQADLgAEkaFfA8YAJIAvEW~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ooAVYruUBIALuV0BAWiASTIdOBfQ1ACEiWwqCi.image?dr=9634&x-expires=1797260400&x-signature=iQHQFOmjPKc6kNZ5%2BtKCDYueTBo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261206131853-7716179876717268246-ron-RO.vtt?signature=1CRM1sTvhFQ2vBvvwHQQy",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "8:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4e0f5aecf372dd848a6a7e2331c486ab/6b20105d/video/tos/useast5/tos-useast5-v-0068c799-tx/54d65c0978d44167b9b66937a68578c0/?a=1988&bti=ODszNWYuMDE6&&bt=3511&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=anE0eWs5cmtvZjMzbzczNUBpanE0eWs5cmtvZjMzbzczNUBvaDIwMmRzc15hLS1kMTFzYSNvaDIwMmRzc15hLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEE4zRCr0FVYCFdueQADLgAEkaFfA8YAJIAvEW~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ooAVYruUBIALuV0BAWiASTIdOBfQ1ACEiWwqCi.image?dr=9634&x-expires=1797260400&x-signature=iQHQFOmjPKc6kNZ5%2BtKCDYueTBo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 383,
+      "shareCount": 3,
+      "playCount": 8179,
+      "collectCount": 11,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [
+        "@Mobilfox_România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6951762951619806213",
+          "name": "mobilfox__ro",
+          "nickName": "Mobilfox_România",
+          "profileUrl": "https://www.tiktok.com/@6951762951619806213"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715791082553969942",
+      "text": "Nu e frig deloc…",
+      "textLanguage": "ro",
+      "createTime": 1796472611,
+      "createTimeISO": "2026-12-05T12:10:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denis Avram",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/410ca6b406c66c93f237e99ad9bbf06f/6b1dc1b9/video/tos/no1a/tos-no1a-v-2370-no/ogeDAKnfDvGPiLE8Ee02T7kBAihoI8AB903PEA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=MzdqanY5cm14eTMzbzU8NUBpMzdqanY5cm14eTMzbzU8NUBvaWJyMmRzcmtgLS1kMTFzYSNvaWJyMmRzcmtgLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/30da913c7441a2f355192ee11d0d27fd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3ca61058&x-expires=1797260400&x-signature=CsQcWCfKic%2F0BODFxhWbueJs4%2BM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/30da913c7441a2f355192ee11d0d27fd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3ca61058&x-expires=1797260400&x-signature=CsQcWCfKic%2F0BODFxhWbueJs4%2BM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7489467777533233942"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7715791082553969942",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogAfyBbOWAL0W4mnD8FEA8DGIJAjLQNQQLfYIf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xDILoQ8oZM%2Flq%2FuHzQVcuXv3e%2Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261205121011-7715791082553969942-ron-RO.vtt?signature=HZ8wtBmojXGN3gF3zS4J",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/48eeaa8e16019c10989012d625521171/6b20102a/video/tos/useast5/tos-useast5-v-0068c799-tx/411454ff4d67476dbf22a24ba6d4b9bf/?a=1988&bti=ODszNWYuMDE6&&bt=602&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=anZmcng5cjR5ZjMzbzczNUBpanZmcng5cjR5ZjMzbzczNUAwbC8vMmRrcjZhLS1kMTFzYSMwbC8vMmRrcjZhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogAfyBbOWAL0W4mnD8FEA8DGIJAjLQNQQLfYIf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xDILoQ8oZM%2Flq%2FuHzQVcuXv3e%2Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 5689,
+      "shareCount": 453,
+      "playCount": 73900,
+      "collectCount": 364,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715067885533547798",
+      "text": "Este un nou skill deblocat…",
+      "textLanguage": "ro",
+      "createTime": 1796304227,
+      "createTimeISO": "2026-12-03T13:23:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denis Avram",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/410ca6b406c66c93f237e99ad9bbf06f/6b1dc1b9/video/tos/no1a/tos-no1a-v-2370-no/ogeDAKnfDvGPiLE8Ee02T7kBAihoI8AB903PEA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=MzdqanY5cm14eTMzbzU8NUBpMzdqanY5cm14eTMzbzU8NUBvaWJyMmRzcmtgLS1kMTFzYSNvaWJyMmRzcmtgLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/30da913c7441a2f355192ee11d0d27fd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3ca61058&x-expires=1797260400&x-signature=CsQcWCfKic%2F0BODFxhWbueJs4%2BM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/30da913c7441a2f355192ee11d0d27fd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3ca61058&x-expires=1797260400&x-signature=CsQcWCfKic%2F0BODFxhWbueJs4%2BM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7489467777533233942"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7715067885533547798",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okrNgDkBrBU0DojiiKp1iAIjCFYTfEMgSVI4Yf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WqoIPIC6umdF4XrA%2FK9M8yNra5Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okrNgDkBrBU0DojiiKp1iAIjCFYTfEMgSVI4Yf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WqoIPIC6umdF4XrA%2FK9M8yNra5Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 2033,
+      "shareCount": 225,
+      "playCount": 21700,
+      "collectCount": 97,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713751195227278614",
+      "text": "Cauți cadouri de Crăciun unice, create cu dragoste? 🎄 Pe Artynos.ro găsești mii de produse lucrate manual, multe dintre ele personalizate. Pentru că adevăratele cadouri nu sunt făcute în fabrici! 🎁 @Artynos.ro ",
+      "textLanguage": "ro",
+      "createTime": 1795997668,
+      "createTimeISO": "2026-11-30T00:14:28.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Christmas",
+        "musicAuthor": "neozilla",
+        "musicOriginal": false,
+        "musicAlbum": "Christmas",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8Ttkb4n4gcZnBCMQpKDCyBQiBJeIY2XlikeUI",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocQ1nXgZeFAZGmMwQ8fKAAAAQe3eYJ8PNA5KmJ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocQ1nXgZeFAZGmMwQ8fKAAAAQe3eYJ8PNA5KmJ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7288944607224023042"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osXWDyZGQzeWlQfAvALQGIyKj7LGMLGwI8QgfI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=AOd7ApBiH9epW%2FVfWQfQlnMt8Mw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261130001428-7713751195227278614-eng-US.vtt?signature=eiXAZXvmen7Guh1OTEw9",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/602d1fde489ea63b8e298524dd3030d5/6b201062/video/tos/useast5/tos-useast5-v-0068c799-tx/bfcef5c10f6f4b0c8a24f7a363752f31/?a=1988&bti=ODszNWYuMDE6&&bt=2459&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2k2N3A5cnhlZjMzbzczNUBpM2k2N3A5cnhlZjMzbzczNUBtNl8wMmRjcjNhLS1kMTFzYSNtNl8wMmRjcjNhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261130001428-7713751195227278614-ron-RO.vtt?signature=1pOK08ZtlxRvBDR7nGWr8",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/070ba947932493209253ca7dbc7a6070/6b201062/video/tos/useast5/tos-useast5-v-0068c799-tx/fc10552903a948f2b4f0042a945030a2/?a=1988&bti=ODszNWYuMDE6&&bt=2459&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2k2N3A5cnhlZjMzbzczNUBpM2k2N3A5cnhlZjMzbzczNUBtNl8wMmRjcjNhLS1kMTFzYSNtNl8wMmRjcjNhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osXWDyZGQzeWlQfAvALQGIyKj7LGMLGwI8QgfI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=AOd7ApBiH9epW%2FVfWQfQlnMt8Mw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 860,
+      "shareCount": 12,
+      "playCount": 45000,
+      "collectCount": 66,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [
+        "@Artynos.ro"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7260495693889766427",
+          "name": "artynos",
+          "nickName": "Artynos.ro",
+          "profileUrl": "https://www.tiktok.com/@7260495693889766427"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711381861158620438",
+      "text": "Voi stiati?",
+      "textLanguage": "it",
+      "createTime": 1795446010,
+      "createTimeISO": "2026-11-23T15:00:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Originalton",
+        "musicAuthor": "𝓕𝓱01",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/534536c1a89bd192d0f744a85d6d4939/6b1dc1bf/video/tos/useast2a/tos-useast2a-v-2370-euttp/oEZKmAigQEBAJ7ABjwAofcio1BENEsVBzAZLcA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=M2pwOnU5cjdxZjMzZjU8NUBpM2pwOnU5cjdxZjMzZjU8NUBsYC9oMmRzMC1hLS1kMTNzYSNsYC9oMmRzMC1hLS1kMTNzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7abcf6666aaa17b74432cce5afc9f9fa~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d3aee8c1&x-expires=1797260400&x-signature=mvmXpXCxI0LT4p3X47JJpotceDE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7abcf6666aaa17b74432cce5afc9f9fa~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d3aee8c1&x-expires=1797260400&x-signature=mvmXpXCxI0LT4p3X47JJpotceDE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7710568897333693216"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7711381861158620438",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 53,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/os7EAFfEEgBPriYkXQBSRlARccQ3F4EfD4UFVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Z1U8iT0h11BgZYY2nWbK%2FEepdkI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261123150010-7711381861158620438-ron-RO.vtt?signature=1SfBixXZLT95AwjRkjmwb",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3ff979b0ec140290f10e5f3ebc37072b/6b201059/video/tos/useast5/tos-useast5-v-0068c799-tx/97a519c4a1594e7ababb625b79df07e9/?a=1988&bti=ODszNWYuMDE6&&bt=2733&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=MzNrdXY5cjs4ZjMzbzczNUBpMzNrdXY5cjs4ZjMzbzczNUAzMmcyMmRrNi9hLS1kMTFzYSMzMmcyMmRrNi9hLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/os7EAFfEEgBPriYkXQBSRlARccQ3F4EfD4UFVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Z1U8iT0h11BgZYY2nWbK%2FEepdkI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 9860,
+      "shareCount": 1504,
+      "playCount": 196000,
+      "collectCount": 2837,
+      "commentCount": 64,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709499999691853078",
+      "text": "#amintire ce vremuri…",
+      "textLanguage": "ro",
+      "createTime": 1795007858,
+      "createTimeISO": "2026-11-18T13:17:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c6388e7ab9eae10aa90ddd616ab3cbf0/6b1dc18f/video/tos/no1a/tos-no1a-v-2370-no/oAFVXACVfEBxL0zAE1baDTpDIO9fENvAozfAED/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=anR5dXQ5cnZ0ZTMzbzU8NUBpanR5dXQ5cnZ0ZTMzbzU8NUBjZWJwMmRzXnJhLS1kMTFzYSNjZWJwMmRzXnJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7709500020269058839"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7709499999691853078",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAEjneQ72HO7AlDLDAf4FRAIAVIau8LhLafVSI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=l1doc3YluGcGXWVrYYP0g3XaKZA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261118131738-7709499999691853078-ron-RO.vtt?signature=YUnHLaqTfAt124pMFp8E",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/517a9334b95f6e426f81cbaa1d6965cf/6b20102f/video/tos/useast5/tos-useast5-v-0068c799-tx/6a9b6f0b86ac4541aceed62b0e2b5b1f/?a=1988&bti=ODszNWYuMDE6&&bt=744&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2doaXU5cnJ0ZTMzbzczNUBpM2doaXU5cnJ0ZTMzbzczNUBiX2IxMmRjXnJhLS1kMTFzYSNiX2IxMmRjXnJhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAEjneQ72HO7AlDLDAf4FRAIAVIau8LhLafVSI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=l1doc3YluGcGXWVrYYP0g3XaKZA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 59900,
+      "shareCount": 16900,
+      "playCount": 978900,
+      "collectCount": 4969,
+      "commentCount": 387,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "amintire",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709384507308264726",
+      "text": "#amintire ce vremuri chat…",
+      "textLanguage": "ro",
+      "createTime": 1794980981,
+      "createTimeISO": "2026-11-18T05:49:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/99440998d76e3318f16225aeb0d2d68d/6b1dc18e/video/tos/no1a/tos-no1a-v-2370-no/o4CiHAa8W4vAYmlblVEAB0vvlA9bidBDP6Z0E/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=amlxOXQ5cndtZTMzbzU8NUBpamlxOXQ5cndtZTMzbzU8NUBmNm5nMmRrbHJhLS1kMTFzYSNmNm5nMmRrbHJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7709384590292585238"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7709384507308264726",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owEcXnjIQLAfHQ39BVeAiwdZIDFx4PfDTLQYs2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UVIrWJbby9tdI3UVFiwZvXQ471E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261118054941-7709384507308264726-ron-RO.vtt?signature=2nm0dFetMyiCRacZcBBw",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2065ef0ca8167cbc1e0bb381d031e3fd/6b20102e/video/tos/useast5/tos-useast5-v-0068c799-tx/8cd9b6ffd6ba409695026ddb5a0c893d/?a=1988&bti=ODszNWYuMDE6&&bt=734&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M3ZoZnU5cnBtZTMzbzczNUBpM3ZoZnU5cnBtZTMzbzczNUBgbTY0MmQ0bHJhLS1kMTFzYSNgbTY0MmQ0bHJhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owEcXnjIQLAfHQ39BVeAiwdZIDFx4PfDTLQYs2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UVIrWJbby9tdI3UVFiwZvXQ471E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 41200,
+      "shareCount": 7561,
+      "playCount": 542700,
+      "collectCount": 3900,
+      "commentCount": 210,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "amintire",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708763259981073686",
+      "text": "Mafia exista…",
+      "textLanguage": "ro",
+      "createTime": 1794836320,
+      "createTimeISO": "2026-11-16T13:38:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𝒜𝓅ℴ𝓁𝓁ℴ𝓃𝒾𝒶",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/47f3caa0e517f761134dd5e48c0dfd1f/6b1dc1a0/video/tos/useast2a/tos-useast2a-v-2370-euttp/oYAv70JhZvV7s9TJAA7AwDc8CmcAiPlEBAxiE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=am9paGs5cjlqdTMzZjU8M0Bpam9paGs5cjlqdTMzZjU8M0BrbnNiMmQ0LnFgLS1kMWNzYSNrbnNiMmQ0LnFgLS1kMWNzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/16b409084d6a56645fe1427ffe1dc31e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce38dbbb&x-expires=1797260400&x-signature=FUD1Z%2BJxHc2M4O2v8s9HIvgurRY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/16b409084d6a56645fe1427ffe1dc31e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce38dbbb&x-expires=1797260400&x-signature=FUD1Z%2BJxHc2M4O2v8s9HIvgurRY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7420525430658059040"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7708763259981073686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIfVIbcQyA6hDj2PAIFYeBIDYfWXn2wELIDj7I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=fYb%2B1eI1tcA%2FwTJsnRm2cLZc%2BHE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261116133840-7708763259981073686-ron-RO.vtt?signature=1QHeNbCdeELEwg6no6VLt",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7eaeee581aed42b4c95ba7b3c1369b9f/6b201037/video/tos/useast5/tos-useast5-v-0068c799-tx/97649bb80edb4d6494f21f6a1b10d85e/?a=1988&bti=ODszNWYuMDE6&&bt=2132&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M3E1b2o5cjlqZTMzbzczNUBpM3E1b2o5cjlqZTMzbzczNUBgYmZzMmQ0YnFhLS1kMTFzYSNgYmZzMmQ0YnFhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIfVIbcQyA6hDj2PAIFYeBIDYfWXn2wELIDj7I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=fYb%2B1eI1tcA%2FwTJsnRm2cLZc%2BHE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 22500,
+      "shareCount": 4988,
+      "playCount": 186200,
+      "collectCount": 1280,
+      "commentCount": 56,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708762208859098390",
+      "text": "Ce trece timpul:(",
+      "textLanguage": "ro",
+      "createTime": 1794836072,
+      "createTimeISO": "2026-11-16T13:34:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Originalton",
+        "musicAuthor": "𝑀𝑜𝓇𝒾",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/eee6119f0e62a3345ff1478bb75c2500/6b1dc196/video/tos/useast2a/tos-useast2a-v-2370-euttp/owPAsiwElgAYiTkxukCJDa0sN6AtEDAZGBwiJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=MzczbXQ5cjdlZTMzZjU8NUBpMzczbXQ5cjdlZTMzZjU8NUBrYWJsMmQ0LmBhLS1kMTNzYSNrYWJsMmQ0LmBhLS1kMTNzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/12fcf64b917867e14776c7b0c11499de~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=42eef1e4&x-expires=1797260400&x-signature=%2BN0KXTdoRLJjfkhZkJp3lQ61M3Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/12fcf64b917867e14776c7b0c11499de~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=42eef1e4&x-expires=1797260400&x-signature=%2BN0KXTdoRLJjfkhZkJp3lQ61M3Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7699097691632044833"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7708762208859098390",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8f4954d06462467aba88d49448563461~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=OB%2BY3LdjY3eZnOKjHsKmtcKUpDw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8f4954d06462467aba88d49448563461~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=OB%2BY3LdjY3eZnOKjHsKmtcKUpDw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+      },
+      "diggCount": 3189,
+      "shareCount": 25,
+      "playCount": 57400,
+      "collectCount": 153,
+      "commentCount": 24,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8f4954d06462467aba88d49448563461~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=9Knhb%2BlMtTRIzWbxbg6GgwW0DWQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8f4954d06462467aba88d49448563461~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=9Knhb%2BlMtTRIzWbxbg6GgwW0DWQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6961ad8a40f14189861f35188af5d32f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=uNMfMNWhZL0jfQtRdw3EfTCYHiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6961ad8a40f14189861f35188af5d32f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=uNMfMNWhZL0jfQtRdw3EfTCYHiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a7b2a700eb644c469e658c250810b44e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=neQ3pkKocVV3wZsPMJqvPx9nSUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a7b2a700eb644c469e658c250810b44e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=neQ3pkKocVV3wZsPMJqvPx9nSUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6222fed5b9254828927e11d9f57cf55d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=XB41Yys3gGLOEfF2mYfLg6oD0eY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6222fed5b9254828927e11d9f57cf55d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=XB41Yys3gGLOEfF2mYfLg6oD0eY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707915995247070486",
+      "text": "Nu o sa devin niciodata mafiot…",
+      "textLanguage": "ro",
+      "createTime": 1794639061,
+      "createTimeISO": "2026-11-14T06:51:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𝒜𝓅ℴ𝓁𝓁ℴ𝓃𝒾𝒶",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/47f3caa0e517f761134dd5e48c0dfd1f/6b1dc1a0/video/tos/useast2a/tos-useast2a-v-2370-euttp/oYAv70JhZvV7s9TJAA7AwDc8CmcAiPlEBAxiE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=am9paGs5cjlqdTMzZjU8M0Bpam9paGs5cjlqdTMzZjU8M0BrbnNiMmQ0LnFgLS1kMWNzYSNrbnNiMmQ0LnFgLS1kMWNzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/16b409084d6a56645fe1427ffe1dc31e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce38dbbb&x-expires=1797260400&x-signature=FUD1Z%2BJxHc2M4O2v8s9HIvgurRY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/16b409084d6a56645fe1427ffe1dc31e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce38dbbb&x-expires=1797260400&x-signature=FUD1Z%2BJxHc2M4O2v8s9HIvgurRY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7420525430658059040"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7707915995247070486",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 20,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEmwiZBziVdjJB4DYEAB6baWgBIcvpMywINEv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=F%2FdnpKg3%2FT7hLIxA2brZpIqsaB0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261114065101-7707915995247070486-ron-RO.vtt?signature=1vjfZjfLuzIQlBeDEs6OY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/219dc259c3956ebc32e426800b2b1c6b/6b201038/video/tos/useast5/tos-useast5-v-0068c799-tx/305189a548864a9fb81fe28613653ed7/?a=1988&bti=ODszNWYuMDE6&&bt=2414&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2w0OXQ5cmozZTMzbzczNUBpM2w0OXQ5cmozZTMzbzczNUAzYXJnMmRrNnBhLS1kMTFzYSMzYXJnMmRrNnBhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEmwiZBziVdjJB4DYEAB6baWgBIcvpMywINEv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=F%2FdnpKg3%2FT7hLIxA2brZpIqsaB0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 50800,
+      "shareCount": 11000,
+      "playCount": 419900,
+      "collectCount": 3352,
+      "commentCount": 183,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707567689266564375",
+      "text": "Nu m-as incadra la mafioti…",
+      "textLanguage": "ro",
+      "createTime": 1794557958,
+      "createTimeISO": "2026-11-13T08:19:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𝒜𝓅ℴ𝓁𝓁ℴ𝓃𝒾𝒶",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/47f3caa0e517f761134dd5e48c0dfd1f/6b1dc1a0/video/tos/useast2a/tos-useast2a-v-2370-euttp/oYAv70JhZvV7s9TJAA7AwDc8CmcAiPlEBAxiE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=am9paGs5cjlqdTMzZjU8M0Bpam9paGs5cjlqdTMzZjU8M0BrbnNiMmQ0LnFgLS1kMWNzYSNrbnNiMmQ0LnFgLS1kMWNzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/16b409084d6a56645fe1427ffe1dc31e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce38dbbb&x-expires=1797260400&x-signature=FUD1Z%2BJxHc2M4O2v8s9HIvgurRY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/16b409084d6a56645fe1427ffe1dc31e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce38dbbb&x-expires=1797260400&x-signature=FUD1Z%2BJxHc2M4O2v8s9HIvgurRY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7420525430658059040"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7707567689266564375",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 25,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0fputAjYV8zIAEiybuFFIdDD5hd7Ij2feIADL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ED10c5HUTnIJjUNHoIdK2a4%2FsTI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261113081918-7707567689266564375-eng-US.vtt?signature=2q9oliaa00erC6yTxTBH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c0621766d4e0f57fafd27ab03798ad43/6b20103d/video/tos/useast5/tos-useast5-v-0068c799-tx/3f4fcbc83c66496eaac08f612b4dadd5/?a=1988&bti=ODszNWYuMDE6&&bt=2064&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=amdoeXg5cnRmZTMzbzczNUBpamdoeXg5cnRmZTMzbzczNUBicTAvMmRjY29hLS1kMTFzYSNicTAvMmRjY29hLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261113081918-7707567689266564375-ron-RO.vtt?signature=1M2j874igYETxchMKL9mH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a1a58b3821a2bfd42f2f758d4e8c7b47/6b20103d/video/tos/useast5/tos-useast5-v-0068c799-tx/418b06b44d4e4960bab91797b8c57991/?a=1988&bti=ODszNWYuMDE6&&bt=2064&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=amdoeXg5cnRmZTMzbzczNUBpamdoeXg5cnRmZTMzbzczNUBicTAvMmRjY29hLS1kMTFzYSNicTAvMmRjY29hLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0fputAjYV8zIAEiybuFFIdDD5hd7Ij2feIADL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ED10c5HUTnIJjUNHoIdK2a4%2FsTI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 78400,
+      "shareCount": 27600,
+      "playCount": 618200,
+      "collectCount": 6519,
+      "commentCount": 513,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707254106938739990",
+      "text": "…nu e frumos asa:(",
+      "textLanguage": "ro",
+      "createTime": 1794484940,
+      "createTimeISO": "2026-11-12T12:02:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Iasmina Craiu",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3f02bf67f08b9cfc5f59d6d94a9dc3f4/6b1dc1a6/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/d5a7272ccb3745019c32cd45a601af71/?a=1233&bti=ODszNWYuMDE6&&bt=102&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=video_mp4&rc=M21xdWU6Zjo3aDMzNzU8M0BpM21xdWU6Zjo3aDMzNzU8M0AxYnBxcjRnaTRgLS1kMTZzYSMxYnBxcjRnaTRgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/ee2aa91c717b109a5cad563b7dd59797~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4a20642f&x-expires=1797260400&x-signature=9DAnTlA8rjmD3LFUKdwwQURQZIk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/ee2aa91c717b109a5cad563b7dd59797~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4a20642f&x-expires=1797260400&x-signature=9DAnTlA8rjmD3LFUKdwwQURQZIk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7173753292069407493"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7707254106938739990",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMfQgE2GRqwQqAqf1BS9LatgQ2FDEBFNkpBFmk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ryz2mzv%2FNoibU%2Fkx49fgVL11VYM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMfQgE2GRqwQqAqf1BS9LatgQ2FDEBFNkpBFmk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ryz2mzv%2FNoibU%2Fkx49fgVL11VYM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 12300,
+      "shareCount": 3624,
+      "playCount": 168500,
+      "collectCount": 641,
+      "commentCount": 290,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707250664845577474",
+      "text": "Daca va ajuta cu ceva s-a semnat tratatul de la Versailles",
+      "textLanguage": "ro",
+      "createTime": 1794484143,
+      "createTimeISO": "2026-11-12T11:49:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Lautareasca De Bucuresti",
+        "musicAuthor": "Mihai de la Ciocanesti",
+        "musicOriginal": false,
+        "musicAlbum": "Petrecere La Acordeon",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/okBaZYDGguhfu1XHCOJ8Qc0EOHuFItntBMgC7e",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/77948a98c5224c72ac1c8f1876db1205~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/77948a98c5224c72ac1c8f1876db1205~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "6903921673318172673"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7707250664845577474",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUH1Rt3BqIkVEEF8pBeipPPiITBDDLApEgfJ73~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=TEuQq9Az5iiFEMnXehX8%2B014JNM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUH1Rt3BqIkVEEF8pBeipPPiITBDDLApEgfJ73~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=TEuQq9Az5iiFEMnXehX8%2B014JNM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 9111,
+      "shareCount": 1076,
+      "playCount": 189200,
+      "collectCount": 508,
+      "commentCount": 483,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706412836850896150",
+      "text": "@Mobilfox_România ",
+      "textLanguage": "un",
+      "createTime": 1794289090,
+      "createTimeISO": "2026-11-10T05:38:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Страхил тик ток",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/98ccece83ec23e8bb384005bb87ce603/6b1dc1c0/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/30fa3948d6494b278e650b24ff07694c/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=amY7c2g6ZmttNzMzNzU8M0BpamY7c2g6ZmttNzMzNzU8M0A0NDFmcjRfcGJgLS1kMTZzYSM0NDFmcjRfcGJgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7322676962676850693~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fb608b70&x-expires=1797260400&x-signature=MVCiCtr8QRnu6yozAhB4LKFlsss%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7322676962676850693~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fb608b70&x-expires=1797260400&x-signature=MVCiCtr8QRnu6yozAhB4LKFlsss%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "6744708672997378822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMt8rqMLfABmBnDaEcky2cIg8FRFq8hNfkEEF0~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=hwh5mrZFvJeIXDjHnqITNjrMQ3Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMt8rqMLfABmBnDaEcky2cIg8FRFq8hNfkEEF0~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=hwh5mrZFvJeIXDjHnqITNjrMQ3Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 1981,
+      "shareCount": 64,
+      "playCount": 46800,
+      "collectCount": 110,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [
+        "@Mobilfox_România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6951762951619806213",
+          "name": "mobilfox__ro",
+          "nickName": "Mobilfox_România",
+          "profileUrl": "https://www.tiktok.com/@6951762951619806213"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706412008198966550",
+      "text": "…",
+      "textLanguage": "un",
+      "createTime": 1794288892,
+      "createTimeISO": "2026-11-10T05:34:52.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "เสียงต้นฉบับ - SCA",
+        "musicAuthor": "Loxky",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ba223f35b796c72d0028e1f60a6e8624/6b1dc189/video/tos/alisg/tos-alisg-v-27dcd7/owfW7KxbBMKAQetnxhSAgDqae9H3f59leZPNAW/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=OWk7NztoaTNmNjU5ZTg2aUBpanl5Om85cmV5ZTMzODU8NEAvXl4xYC01NS0xMTQxNi4tYSNrM3NhMmRramJhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e000b0000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/1387bc9bc367dc0262f3d1e1c81fcc24~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e78dec59&x-expires=1797260400&x-signature=Me60qO767sYpa34cNsfo8GmKz5U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/1387bc9bc367dc0262f3d1e1c81fcc24~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e78dec59&x-expires=1797260400&x-signature=Me60qO767sYpa34cNsfo8GmKz5U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7700587123128175378"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7706412008198966550",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooAzZCkDqBr7VbaFEQLqWAIcEFHyf8ygtRQPfS~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IpopqWd1boBgD6ot9nLkMn4jQ6s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooAzZCkDqBr7VbaFEQLqWAIcEFHyf8ygtRQPfS~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IpopqWd1boBgD6ot9nLkMn4jQ6s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 5571,
+      "shareCount": 300,
+      "playCount": 90000,
+      "collectCount": 361,
+      "commentCount": 81,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706096933986700566",
+      "text": "Traim in Matrix…",
+      "textLanguage": "en",
+      "createTime": 1794215523,
+      "createTimeISO": "2026-11-09T09:12:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "El Najjar Family",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/caace7ef16657079dfc8ceb19efac235/6b1dc1bb/video/tos/alisg/tos-alisg-v-27dcd7/o8DAHwfBJKgQfYAqmEeFGM9tAII1IALzAEAZeG/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=amZ3O3A5cjN5ZDMzODU8NEBpamZ3O3A5cjN5ZDMzODU8NEA0M2MuMmQ0bGBhLS1kMS1zYSM0M2MuMmQ0bGBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4f9bd5366ead50715ac275e4a1278759~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c72395b5&x-expires=1797260400&x-signature=uEG5XT4fOTcEH5M12rTf%2BK44Lx0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4f9bd5366ead50715ac275e4a1278759~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c72395b5&x-expires=1797260400&x-signature=uEG5XT4fOTcEH5M12rTf%2BK44Lx0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7681447713607142165"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7706096933986700566",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQxuEJj8g4fRAEmmqXIPtOF9EIFxkYfjBFBlDO~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=N%2Bq7%2FnhXFs7F4FdxNHgxGAzlFiE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQxuEJj8g4fRAEmmqXIPtOF9EIFxkYfjBFBlDO~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=N%2Bq7%2FnhXFs7F4FdxNHgxGAzlFiE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 24700,
+      "shareCount": 3775,
+      "playCount": 280400,
+      "collectCount": 1187,
+      "commentCount": 109,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706080687656324374",
+      "text": "@Mobilfox_România @Zbir ",
+      "textLanguage": "un",
+      "createTime": 1794211735,
+      "createTimeISO": "2026-11-09T08:08:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1ae215e1052eb1f628100a737fbcef19/6b1dc1b2/video/tos/no1a/tos-no1a-v-2370-no/o0zvrG4qQEIzZmAoqLfIfD8ALQPTAALPVFDsce/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=anNpOXQ5cjlxZTMzbzU8NUBpanNpOXQ5cjlxZTMzbzU8NUBnLmxnMmRjc2xhLS1kMTFzYSNnLmxnMmRjc2xhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7706080696334437142"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osffXsA14LYQADAbhffiMs6FIguyNiBgFHWe4E~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UUTkLNT%2BvdHK97q31tCkyOYG4A0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261109080855-7706080687656324374-eng-US.vtt?signature=1pURbaVe4EFHO3chuGRF",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/248fc3820ed189151f13dbf7ae97c9e6/6b201052/video/tos/useast5/tos-useast5-v-0068c799-tx/d469c4a4d1774e17a78da6372b00c759/?a=1988&bti=ODszNWYuMDE6&&bt=2601&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=ajM0d3U5cjRxZTMzbzczNUBpajM0d3U5cjRxZTMzbzczNUAxaG5fMmRrc2xhLS1kMTFzYSMxaG5fMmRrc2xhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261109080855-7706080687656324374-ron-RO.vtt?signature=dONYKLmA7FeOSJB384gt",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/89070f78f7b3582ca17850a93ae697d2/6b201052/video/tos/useast5/tos-useast5-v-0068c799-tx/1e7d2e7f892e4041836f099fc52d1d62/?a=1988&bti=ODszNWYuMDE6&&bt=2601&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=ajM0d3U5cjRxZTMzbzczNUBpajM0d3U5cjRxZTMzbzczNUAxaG5fMmRrc2xhLS1kMTFzYSMxaG5fMmRrc2xhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osffXsA14LYQADAbhffiMs6FIguyNiBgFHWe4E~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UUTkLNT%2BvdHK97q31tCkyOYG4A0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 2331,
+      "shareCount": 32,
+      "playCount": 41800,
+      "collectCount": 123,
+      "commentCount": 71,
+      "repostCount": 0,
+      "mentions": [
+        "@Mobilfox_România",
+        "@Zbir"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6951762951619806213",
+          "name": "mobilfox__ro",
+          "nickName": "Mobilfox_România",
+          "profileUrl": "https://www.tiktok.com/@6951762951619806213"
+        },
+        {
+          "id": "6558392974836989957",
+          "name": "zb1r",
+          "nickName": "Zbir",
+          "profileUrl": "https://www.tiktok.com/@6558392974836989957"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705323102619618563",
+      "text": "A dat notificare ca s-a marcat….😂",
+      "textLanguage": "ro",
+      "createTime": 1794035356,
+      "createTimeISO": "2026-11-07T07:09:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "PlanetaSportului",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/75e65595a22ef2b24819330532f87e1e/6b1dc1c7/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/c484b1cb35c3426d8b34cb13b7955240/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=video_mp4&rc=M3k8ZDM6ZmlqOjMzNzU8M0BpM3k8ZDM6ZmlqOjMzNzU8M0A0LzU1cjRfcWRgLS1kMTZzYSM0LzU1cjRfcWRgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/98c35513d52e65d9a84996c493b74800~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d74da618&x-expires=1797260400&x-signature=47wngkz7PL%2BtkVX7rC5FnHA7tlQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/98c35513d52e65d9a84996c493b74800~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d74da618&x-expires=1797260400&x-signature=47wngkz7PL%2BtkVX7rC5FnHA7tlQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7052934572035541765"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7705323102619618563",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ospQEeLwnvIBmhluLBGAIz3JjeVAzDvIcZIOeV~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=PoSGqG%2Bb9MP%2F%2B%2Bmifp8%2FWRKsApM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ospQEeLwnvIBmhluLBGAIz3JjeVAzDvIcZIOeV~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=PoSGqG%2Bb9MP%2F%2B%2Bmifp8%2FWRKsApM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 4383,
+      "shareCount": 1115,
+      "playCount": 42100,
+      "collectCount": 141,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704731183350828310",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1793897525,
+      "createTimeISO": "2026-11-05T16:52:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "DD_tarot_01",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6d1e03cb3be028aeefa5ebed1e53830c/6b1dc1aa/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/da48985766ce4f6ca20e255148baba63/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=M2k1eTM6ZmU7aTMzNzU8M0BpM2k1eTM6ZmU7aTMzNzU8M0BpMTAtcjRvc2VgLS1kMTZzYSNpMTAtcjRvc2VgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9e2470a56eeac03dd35384274a319d6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ab0b2e49&x-expires=1797260400&x-signature=lAoaR%2BazLvqBNxrt1jq5Dy7Z20I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9e2470a56eeac03dd35384274a319d6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ab0b2e49&x-expires=1797260400&x-signature=lAoaR%2BazLvqBNxrt1jq5Dy7Z20I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7197473116654308102"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7704731183350828310",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bae315305cee4002a9b654b6a4e4f339~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=91EUnILso6PyE2vCxYBjmCeWGkY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bae315305cee4002a9b654b6a4e4f339~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=91EUnILso6PyE2vCxYBjmCeWGkY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+      },
+      "diggCount": 7567,
+      "shareCount": 790,
+      "playCount": 73200,
+      "collectCount": 390,
+      "commentCount": 40,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bae315305cee4002a9b654b6a4e4f339~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=c37CbTlU9As4QmbvcbVBM%2FtB%2F7A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bae315305cee4002a9b654b6a4e4f339~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=c37CbTlU9As4QmbvcbVBM%2FtB%2F7A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/22eea4528b414caf84ea11b8d6e4f8cd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=%2FWup0MjUHiU8QHXrwKKLDGKYlpo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/22eea4528b414caf84ea11b8d6e4f8cd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=%2FWup0MjUHiU8QHXrwKKLDGKYlpo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/39c00ee390c24761bdb709c7c263470c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Ba0Uj7q2OUBa7ozJSRdv%2FsoYIZw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/39c00ee390c24761bdb709c7c263470c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Ba0Uj7q2OUBa7ozJSRdv%2FsoYIZw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a200bcf85dee4a68bdae8df5b9fc78e4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vB7jmqtF311Nyc31S2jlVKq3RjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a200bcf85dee4a68bdae8df5b9fc78e4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vB7jmqtF311Nyc31S2jlVKq3RjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704354408351403266",
+      "text": "Mi-a auzit Zbir rugăciunile? @Mobilfox_România ",
+      "textLanguage": "ro",
+      "createTime": 1793809803,
+      "createTimeISO": "2026-11-04T16:30:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vb Frumos",
+        "musicAuthor": "Aerozen",
+        "musicOriginal": false,
+        "musicAlbum": "888",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/owCdRFZNbagaDjIrZfABMUtpgQEeBTBY4q3rQc",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oI2WTibBwcAAi2PifA1sAABzEY2lzOEz2aWBTo~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oI2WTibBwcAAi2PifA1sAABzEY2lzOEz2aWBTo~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7667585222532646929"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7704354408351403266",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oArIBiwGIB1EZqCZIArZpyiaIdB2XCfa6gAC6J~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KXU1BuUw05vsTjsf9kAJ76m89iM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oArIBiwGIB1EZqCZIArZpyiaIdB2XCfa6gAC6J~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KXU1BuUw05vsTjsf9kAJ76m89iM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 4368,
+      "shareCount": 59,
+      "playCount": 62800,
+      "collectCount": 188,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [
+        "@Mobilfox_România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6951762951619806213",
+          "name": "mobilfox__ro",
+          "nickName": "Mobilfox_România",
+          "profileUrl": "https://www.tiktok.com/@6951762951619806213"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703937196679597334",
+      "text": "Happy B-Day My Only One G!",
+      "textLanguage": "en",
+      "createTime": 1793712669,
+      "createTimeISO": "2026-11-03T13:31:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "elwsssss",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fec3616a24e54f61515a006573d5846d/6b1dc190/video/tos/useast2a/tos-useast2a-v-2370-euttp/owMGPeG5LApdnMemATioEELo9nHQQeAegNjohI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=M3Q6cHM5cnVrdTMzZjU8M0BpM3Q6cHM5cnVrdTMzZjU8M0BhMmRzMmRrZzRgLS1kMWNzYSNhMmRzMmRrZzRgLS1kMWNzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7d8e497e627cceba5302ef5fe16d1852~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b6c2b9c6&x-expires=1797260400&x-signature=DT8fI4VvBa5NIEvr%2FNwaTrUhozc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7d8e497e627cceba5302ef5fe16d1852~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b6c2b9c6&x-expires=1797260400&x-signature=DT8fI4VvBa5NIEvr%2FNwaTrUhozc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7408168400369994529"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7703937196679597334",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocBB1AEzZuPiah6BhY47m6JqIP7EpAFgotDni~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JSXPi2pUym4%2Bw5I5Unp7i%2FHnRVs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocBB1AEzZuPiah6BhY47m6JqIP7EpAFgotDni~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JSXPi2pUym4%2Bw5I5Unp7i%2FHnRVs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 8981,
+      "shareCount": 269,
+      "playCount": 91600,
+      "collectCount": 449,
+      "commentCount": 137,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702153425986931990",
+      "text": "Follow pe ig:Cedy2003 ",
+      "textLanguage": "en",
+      "createTime": 1793297345,
+      "createTimeISO": "2026-10-29T18:09:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/18ace7e9ab63963ef33865b6d27119fc/6b1dc18c/video/tos/no1a/tos-no1a-v-2370-no/oIAYAfgSDFDqFAwUCjEi4KE84BkEWafgtJJivC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=MzM0bHA5cmpyZTMzbzU8NUBpMzM0bHA5cmpyZTMzbzU8NUBhc19pMmRra2VhLS1kMTFzYSNhc19pMmRra2VhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7702153430344665878"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7702153425986931990",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0nROuD3IFAtI1B4mCEk5iEYF34MfR2jqe8ngS~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=fdTgE4ZH3r2bxHBvVnfxTNFgsXE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0nROuD3IFAtI1B4mCEk5iEYF34MfR2jqe8ngS~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=fdTgE4ZH3r2bxHBvVnfxTNFgsXE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 95600,
+      "shareCount": 30000,
+      "playCount": 677200,
+      "collectCount": 6693,
+      "commentCount": 283,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701986076667186454",
+      "text": "Doar eu am patit?…🥲",
+      "textLanguage": "ro",
+      "createTime": 1793258387,
+      "createTimeISO": "2026-10-29T07:19:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "CEDY2003v3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/181f4511819228f40ea2851a99d3c6ab/6b1dc1e2/video/tos/no1a/tos-no1a-v-2370-no/ogAAAf0ADFHqFAAUXFE5vfIy4BkIQsogq8JROC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=M3Q0M285cjhpZTMzbzU8NUBpM3Q0M285cjhpZTMzbzU8NUBfNS0xMmRzNGVhLS1kMTFzYSNfNS0xMmRzNGVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121549569C589A6575A5B453690B&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3e49de308a8f71b926caed34b6d8e09b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=520bc23b&x-expires=1797260400&x-signature=khj2BHcWawUPNIPeOCexiXCps5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7701986123974740758"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7701986076667186454",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 94,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ow6kRAiIGQeeOcD48AAeLIAiEAqr4fGWFl5WLK~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o4LpzBI8iYwAF7kiAEDBGlBviaAlAuz5ILEkb.image?dr=9634&x-expires=1797260400&x-signature=LazbiI4%2FBpGVqu6IEqy78lzrsPM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261029071947-7701986076667186454-ron-RO.vtt?signature=NyEDseWVugCDIGHmtDD",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7426180eaf683739215255c6c1f6b4ed/6b201082/video/tos/useast5/tos-useast5-v-0068c799-tx/c9ad35113d8c4f5c89759a1471a10fa6/?a=1988&bti=ODszNWYuMDE6&&bt=2686&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2hpZWs5cjdpZTMzbzczNUBpM2hpZWs5cjdpZTMzbzczNUBqL15kMmRzMGVhLS1kMTFzYSNqL15kMmRzMGVhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261029071947-7701986076667186454-eng-US.vtt?signature=1zFtYyTL309kPtdDEUCFh",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/360b5d431010f3c6303679263527be89/6b201082/video/tos/useast5/tos-useast5-v-0068c799-tx/9fc83e3d0e2a47f9ae7c2964bd88c7ac/?a=1988&bti=ODszNWYuMDE6&&bt=2686&ft=4KLMeMzm8Zmo0S3KEC4jVXfkQpWrKsd.&mime_type=video_mp4&rc=M2hpZWs5cjdpZTMzbzczNUBpM2hpZWs5cjdpZTMzbzczNUBqL15kMmRzMGVhLS1kMTFzYSNqL15kMmRzMGVhLS1kMTFzcw%3D%3D&l=202612121549569C589A6575A5B453690B&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ow6kRAiIGQeeOcD48AAeLIAiEAqr4fGWFl5WLK~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o4LpzBI8iYwAF7kiAEDBGlBviaAlAuz5ILEkb.image?dr=9634&x-expires=1797260400&x-signature=LazbiI4%2FBpGVqu6IEqy78lzrsPM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 5208,
+      "shareCount": 266,
+      "playCount": 54800,
+      "collectCount": 336,
+      "commentCount": 46,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716915947906305302",
+      "text": "🥹",
+      "textLanguage": "un",
+      "createTime": 1796734515,
+      "createTimeISO": "2026-12-08T12:55:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Ursa!",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/o4HRgBDAAErAFAyqDkfBJpZTp2fnOzUUCEFJgE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=ank8ZHU5cjltZjMzbzU8NUBpank8ZHU5cjltZjMzbzU8NUAxZjJeMmRjaTBhLS1kMTFzYSMxZjJeMmRjaTBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212234956052DE0EA77B7376E447F&VExpiration=1797177019&VSignature=QheMQOnxORYikvUH683m_A&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/280dca19552fdb99d6d39463f3373bdc~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=24ca1e6e&x-expires=1797260400&x-signature=UPG7Oumr3h94laHDBpbF1I3C41k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/280dca19552fdb99d6d39463f3373bdc~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=24ca1e6e&x-expires=1797260400&x-signature=UPG7Oumr3h94laHDBpbF1I3C41k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7712197302483520279"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7716915947906305302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUvvGfIgsQQXR8WifGXFm4wEQUDHpaAceAfzjk~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=CO1uFVii4mEX9fKzChgeRe6%2BGTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUvvGfIgsQQXR8WifGXFm4wEQUDHpaAceAfzjk~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=CO1uFVii4mEX9fKzChgeRe6%2BGTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 8043,
+      "shareCount": 385,
+      "playCount": 96600,
+      "collectCount": 635,
+      "commentCount": 72,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713224963582414102",
+      "text": "#amintire ",
+      "textLanguage": "un",
+      "createTime": 1795875141,
+      "createTimeISO": "2026-11-28T14:12:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6860338568537277445",
+        "name": "cedy2003v",
+        "profileUrl": "https://www.tiktok.com/@cedy2003v",
+        "nickName": "CEDY2003v3",
+        "verified": false,
+        "signature": "Collab/Booking: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://t.me/CEDYGOLD",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1597268421,
+        "hasActiveStory": true,
+        "following": 2594,
+        "friends": 2132,
+        "fans": 572600,
+        "heart": 23400000,
+        "video": 3617,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "oryginalny dźwięk",
+        "musicAuthor": "osk4vv_A",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/b18b3035f8026f3381f121135ab7112e/6b1ebec9/video/tos/useast2a/tos-useast2a-v-2370-euttp/owAliBAAydiAFE6BCjgDuALxalEPz04LWuiZJ/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThULYcVXq8Zmo&mime_type=audio_mpeg&rc=M2txanQ5cmh1OzMzZjU8NUBpM2txanQ5cmh1OzMzZjU8NUBtNF8xMmQ0ZWZhLS1kMTNzYSNtNF8xMmQ0ZWZhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212234956052DE0EA77B7376E447F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/30747743e02e9ec33d1e620546662d83~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=ea0c60d6&x-expires=1797260400&x-signature=RD%2FdUBjY7y09NLIQaku9tWEAKXY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/30747743e02e9ec33d1e620546662d83~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=ea0c60d6&x-expires=1797260400&x-signature=RD%2FdUBjY7y09NLIQaku9tWEAKXY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7648722637912345377"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cedy2003v/video/7713224963582414102",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oAJI7hi0uXIXdKyUCUCh4uwIBfAFiCBdKAA1XI~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=Pz10Bi3fujm3CmhzuESyI%2Fu8Lvc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/pMkdm271LqoihbVPe/records/subtitle-cedy2003v-20261128141221-7713224963582414102-ron-RO.vtt?signature=80q0mUSAEtsETJ26ovt1",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/e672d0d3c1161f6aa4c78ba45e009842/6b201035/video/tos/no1a/tos-no1a-v-0037-no/58a6702500ee469889ab014dfa7e84e1/?a=1988&bti=ODszNWYuMDE6&&bt=858&ft=-Elcomb6PD12Nw7_kY-UxJw5PY6e3wv25-cAp&mime_type=video_mp4&rc=andyOHU5cmpoZjMzbzczNUBpandyOHU5cmpoZjMzbzczNUAxaDIxMmRzLzJhLS1kMTFzYSMxaDIxMmRzLzJhLS1kMTFzcw%3D%3D&l=20261212234956052DE0EA77B7376E447F&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oAJI7hi0uXIXdKyUCUCh4uwIBfAFiCBdKAA1XI~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=Pz10Bi3fujm3CmhzuESyI%2Fu8Lvc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 8234,
+      "shareCount": 1091,
+      "playCount": 218500,
+      "collectCount": 565,
+      "commentCount": 85,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "amintire",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2464567998",
+          "name": "Random challenge iphone16",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1018521178",
+          "name": "Blond hair filter",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cedy2003v",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

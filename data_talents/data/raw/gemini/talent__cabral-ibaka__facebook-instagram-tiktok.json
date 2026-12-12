@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:cabral-ibaka",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Cabral Ibaka\nInternal id: talent:cabral-ibaka\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: instagram, facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/cabralibacka/ [review; followers=?; name on profile=?; Pro TV host; correct spelling Ibacka]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- facebook: https://www.facebook.com/cabralibacka/ [review; followers=?; name on profile=?; page Cabral Ibacka]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- tiktok: https://www.tiktok.com/@cabral_ro [review; followers=61800; name on profile=cabralibacka; display name cabralibacka]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"instagram\",\"status\":\"found\",\"handle\":\"cabralibacka\",\"url\":\"https://www.instagram.com/cabralibacka/\",\"display_name\":\"Cabral Ibacka\",\"followers\":272857,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Official Instagram account of Cabral Ibacka, repeatedly embedded and credited by major Romanian media such as Elle.ro, Acasa TV, Adevarul, and CSID, linked alongside his official site cabral.ro in podcast appearances including M.C.N. Podcast, Horia Brenciu's podcast, and Eturia Journeys, and tracked on StarNgage as Cabral Ibacka (@cabralibacka) with 272,857 followers.\",\"sources\":[\"https://www.instagram.com/cabralibacka/\",\"https://www.cabral.ro/\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"cabralibacka\",\"url\":\"https://www.facebook.com/cabralibacka/\",\"display_name\":\"Cabral Ibacka\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Official Facebook page directly referenced by Cabral Ibacka himself on his official website cabral.ro as www.facebook.com/cabralibacka, linked alongside his Instagram in podcast descriptions such as Horia Brenciu's podcast and Eturia Journeys, and credited as his official page by Romanian outlets including Fanatik, Avantaje, and Qbebe.\",\"sources\":[\"https://www.facebook.com/cabralibacka/\",\"https://www.cabral.ro/\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"cabral_ro\",\"url\":\"https://www.tiktok.com/@cabral_ro\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"medium\",\"evidence\":\"The handle @cabral_ro matches Cabral Ibacka's official YouTube channel (@cabral_ro) and X/Twitter account (@cabral_ro) derived from his website cabral.ro, and is directly tagged on TikTok by @cespunmecanicii in 2026 promotional videos for Mecanicul Anului 2026, a national competition confirmed by PRO TV to be hosted by Cabral Ibacka.\",\"sources\":[\"https://www.tiktok.com/@cabral_ro\",\"https://www.youtube.com/@cabral_ro\",\"https://www.mecaniculanului.ro\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 36,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1410
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1846
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1410,
+  "total_output_tokens": 1846,
+  "total_thought_tokens": 4473,
+  "total_tokens": 7729,
+  "total_tool_use_tokens": 0
+ }
+}

@@ -1,0 +1,947 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "PIbjEf0GBD0VRmtED",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 9,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 90,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "GzuCd3bNzsgFxT2os"
+  ],
+  "posts_rescraped": 9,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7692483834067288854",
+      "text": "video-ul asta ar trebui sa fie reclama la tv",
+      "created": "2026-10-03T16:46:27.000Z",
+      "likes": 207,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7692533467620770582",
+      "text": "o mare idiotenie",
+      "created": "2026-10-03T19:59:16.000Z",
+      "likes": 2,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7691552927210767126",
+      "text": "Dimineața ptr trezire seara ptr igienă. Sânteti superbi 👍.",
+      "created": "2026-10-01T04:34:46.000Z",
+      "likes": 42,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7691355852972524310",
+      "text": "",
+      "created": "2026-09-30T15:49:23.000Z",
+      "likes": 33,
+      "replies": 7,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7691378321151001376",
+      "text": "parteaaaaa 2",
+      "created": "2026-09-30T17:16:31.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7691356198215631638",
+      "text": "",
+      "created": "2026-09-30T15:50:53.000Z",
+      "likes": 79,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7717804847337194262",
+      "text": "Vă salut cu drag sunteți minunați ❤️",
+      "created": "2026-12-10T22:25:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7691355582293279510",
+      "text": "Primu",
+      "created": "2026-09-30T15:48:21.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7693774568397292321",
+      "text": "deci nu a zis nu....te așteaptă 😂😂😂😂😂",
+      "created": "2026-10-07T04:15:58.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "comment_id": "7710685268784857878",
+      "text": "superrrr",
+      "created": "2026-11-21T17:57:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712235631875293974",
+      "text": "Frumos spus: da iubita mea geloasă",
+      "created": "2026-11-25T22:13:42.000Z",
+      "likes": 432,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712591683271754518",
+      "text": "Cuvântul frumos:da iubita mea geloasă [Înduioșător]😅",
+      "created": "2026-11-26T21:15:20.000Z",
+      "likes": 80,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712481787264713494",
+      "text": "Sergiu fă o piesă cu @Jador 🔥",
+      "created": "2026-11-26T14:09:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712215631954805526",
+      "text": "SUPERBILOR vă ador .",
+      "created": "2026-11-25T20:55:58.000Z",
+      "likes": 10,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712161037408944918",
+      "text": "Prima",
+      "created": "2026-11-25T17:24:10.000Z",
+      "likes": 62,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7713917701040145174",
+      "text": "ai înlocuit-o pe bre😁😂",
+      "created": "2026-11-30T11:01:37.000Z",
+      "likes": 15,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712428677604934402",
+      "text": "mai bine o nebuna sincera de cat una serioasa si prefacuta",
+      "created": "2026-11-26T10:44:07.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712753377646232342",
+      "text": "unde ie breee",
+      "created": "2026-11-27T07:43:01.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712458469052154646",
+      "text": "ce bine sună zaw",
+      "created": "2026-11-26T12:38:40.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "comment_id": "7712248694868280086",
+      "text": "sunteti frumoși amândoi 👏👏👏👏 felicitări 👏👏👏😂😂😂😂",
+      "created": "2026-11-25T23:04:57.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707534883628090134",
+      "text": "Cel mai tare duo de comedie. 😂😂😂",
+      "created": "2026-11-13T06:13:11.000Z",
+      "likes": 61,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7708729102908343062",
+      "text": "vă ador 🥰❤️",
+      "created": "2026-11-16T11:27:24.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707334853880791830",
+      "text": "[Lacrimi de bucurie][Lacrimi de bucurie][Lacrimi de bucurie][Lacrimi de bucurie]pai da daca repară tot..\n.de ce nu ar repara și camera Cicaplast....[Lacrimi de bucurie][Lacrimi de bucurie]",
+      "created": "2026-11-12T17:16:01.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707763766369403670",
+      "text": "Sunteți cei mai simpatici și haioși![Înduioșător][Înduioșător][Înduioșător]",
+      "created": "2026-11-13T21:00:36.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707333915288027926",
+      "text": "cea mai tare crema👏👏👏",
+      "created": "2026-11-12T17:12:18.000Z",
+      "likes": 11,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7716096667603059478",
+      "text": "ne cunoastem??😂",
+      "created": "2026-12-06T08:36:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707324143712142102",
+      "text": "sergiu cum faci muzica de fundal?",
+      "created": "2026-11-12T16:34:21.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7713848787216155414",
+      "text": "sunteți minunați!",
+      "created": "2026-11-30T06:34:11.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707342672289497878",
+      "text": "Vă iubesc. Doamne chiar dacă sunt puțin tristă când vă văd mă înveselesc istant",
+      "created": "2026-11-12T17:46:17.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "comment_id": "7707327916183716630",
+      "text": "Sunteți minunați vă iubesc 🥰🥰🥰",
+      "created": "2026-11-12T16:49:19.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7688390332933030678",
+      "text": "ador clipurile tale",
+      "created": "2026-09-22T16:01:36.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7688398688796197654",
+      "text": "cel mai tare rimator",
+      "created": "2026-09-22T16:34:02.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7688395503470854934",
+      "text": "Eu eram baiatu din avion la intoarcere🫠",
+      "created": "2026-09-22T16:21:50.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7688599719639434006",
+      "text": "Faină rimă !!😂😂😂",
+      "created": "2026-09-23T05:34:28.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7688405863786890006",
+      "text": "🤗🤗🤗♥️♥️🥰super",
+      "created": "2026-09-22T17:01:52.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7688390096739238678",
+      "text": "Ok",
+      "created": "2026-09-22T16:00:38.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7689563418382500630",
+      "text": "👏",
+      "created": "2026-09-25T19:53:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7696494810382844694",
+      "text": "",
+      "created": "2026-10-14T12:11:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7690654985268626198",
+      "text": "❤️",
+      "created": "2026-09-28T18:29:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "comment_id": "7691800891197178646",
+      "text": "😁",
+      "created": "2026-10-01T20:36:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698405847898686230",
+      "text": "😂😂😂😂superbe scheciuri mai faceți..",
+      "created": "2026-10-19T15:47:01.000Z",
+      "likes": 150,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698409409023066902",
+      "text": "ai de plm morrr sunteți tari rauuuu",
+      "created": "2026-10-19T16:01:04.000Z",
+      "likes": 44,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698428808748139286",
+      "text": "Casă de piatră și copiii de beton breee",
+      "created": "2026-10-19T17:16:13.000Z",
+      "likes": 22,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698469224932492035",
+      "text": "Sunt la nunta ta, aici ie nevastă-ta 😂😂😂",
+      "created": "2026-10-19T19:52:53.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7700306213787910944",
+      "text": "La asa ceva nu mã asteptam 😂😂😂🥰",
+      "created": "2026-10-24T18:41:15.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698663081941582624",
+      "text": "[Lacrime di gioia][Lacrime di gioia][Lacrime di gioia][Lacrime di gioia]ce tare",
+      "created": "2026-10-20T08:25:15.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698806949341381398",
+      "text": "Azi era ma bărbieresc și vin imd 😂😂",
+      "created": "2026-10-20T17:43:29.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698787662480442134",
+      "text": "am cumpărat și sunt super ok 🤩",
+      "created": "2026-10-20T16:28:41.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698756717447152406",
+      "text": "nu vrei sa ne cununăm noi? in episodul doi?🤣",
+      "created": "2026-10-20T14:28:45.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "comment_id": "7698415035660010262",
+      "text": "Sunteți extraordinar 🤷‍♀️🫣😘😘😘",
+      "created": "2026-10-19T16:22:41.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7714792567933567766",
+      "text": "Salată de boeuf fără mazăre? BLASFEMIE! 😡😡😡",
+      "created": "2026-12-02T19:35:46.000Z",
+      "likes": 70,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7715542269425713943",
+      "text": "ce face ma bre?",
+      "created": "2026-12-04T20:05:32.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7716095852243403542",
+      "text": "Ăm… Sergiu?",
+      "created": "2026-12-06T07:54:37.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7715000400218456854",
+      "text": "fara mazăreeeeeeeeee 🤣🤣🤣🤣🤣🤣🤣♥️♥️♥️♥️♥️",
+      "created": "2026-12-03T09:02:47.000Z",
+      "likes": 7,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7714752218063274774",
+      "text": "M-a speriat cadâna 😂😂😂",
+      "created": "2026-12-02T16:59:26.000Z",
+      "likes": 9,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7714975537562977046",
+      "text": "FELICITĂRI FOARTE FRUMOS",
+      "created": "2026-12-03T07:26:15.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7714768632898765590",
+      "text": "E 2 Decembrie dar în fine.",
+      "created": "2026-12-02T18:02:47.000Z",
+      "likes": 18,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7715157635948086038",
+      "text": "Nu are de cauta mazăre în salata😳",
+      "created": "2026-12-03T19:12:29.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7714813698204926742",
+      "text": "Dumnezeu sa va binecuvânteze",
+      "created": "2026-12-02T20:57:59.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "comment_id": "7714762659569648417",
+      "text": "Super tari! Felicitări!",
+      "created": "2026-12-02T17:39:46.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7696632357743100694",
+      "text": "Trebuie sa va plătească Ariel 😁Sunteți top ❤️",
+      "created": "2026-10-14T21:05:01.000Z",
+      "likes": 59,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7696714298785170198",
+      "text": "s au dus și florile precum cămașa 😂😂😂😂😂😂😁😁",
+      "created": "2026-10-15T02:25:19.000Z",
+      "likes": 13,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7696619511578936086",
+      "text": "Bre, unde-i cămașă mea? Care cămașă viața mea?🤣🤣🤣🤣",
+      "created": "2026-10-14T20:14:52.000Z",
+      "likes": 137,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7696619452712108822",
+      "text": "si eu folosesc ariel grandios si imi place mult👏",
+      "created": "2026-10-14T20:14:45.000Z",
+      "likes": 20,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7703924927213601558",
+      "text": "e nepotul tau ?",
+      "created": "2026-11-03T12:44:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7706623205159273238",
+      "text": "[Lacrimi de bucurie][Lacrimi de bucurie][Lacrimi de bucurie]a făcut economie de numai este centrala [Lacrimi de bucurie][Lacrimi de bucurie].. economie de tot",
+      "created": "2026-11-10T19:14:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7701869015388291862",
+      "text": "Videoclipurile voastre devin mai bune pe zi ce trece. 😹😹😹🫶",
+      "created": "2026-10-28T23:46:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7710941615867560726",
+      "text": "... atât de simpatici SUNTEȚI! 😄😄😄",
+      "created": "2026-11-22T11:14:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7709059454458184481",
+      "text": "Nu sunt bune deloc, mi s-au lipit de haine",
+      "created": "2026-11-17T08:49:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "comment_id": "7710232164986553111",
+      "text": "\" O cârpă fostă hăinuță \"🤣🤣🤣🤣🤣🤣🤣. Wow, simpatici la maxim, chiar dacă e reclamă !",
+      "created": "2026-11-20T12:39:32.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7710288422367298326",
+      "text": "Si asa trebuia sa mi iau mustata",
+      "created": "2026-11-20T16:17:33.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7707745138315395862",
+      "text": "Bravo !",
+      "created": "2026-11-13T19:47:58.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7705747934809916182",
+      "text": "super de bune❤️",
+      "created": "2026-11-08T10:37:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7702133201892197142",
+      "text": "prima ba",
+      "created": "2026-10-29T16:50:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7702132596993475350",
+      "text": "salut",
+      "created": "2026-10-29T16:48:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7702132585585328918",
+      "text": "Primul",
+      "created": "2026-10-29T16:48:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7702858709529903894",
+      "text": "🥰felicitări",
+      "created": "2026-10-31T15:46:28.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7707722225033577238",
+      "text": "",
+      "created": "2026-11-13T18:19:07.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7702553317561385750",
+      "text": "🥰🥰🥰",
+      "created": "2026-10-30T20:01:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "comment_id": "7702510928705700630",
+      "text": "🥰🥰❤️❤️❤️❤️",
+      "created": "2026-10-30T17:16:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7698034564593287958",
+      "text": "Super.",
+      "created": "2026-10-18T15:46:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7693994329851872022",
+      "text": "Toti sintem zgirciti 🥰🥰🥰🥰🥰",
+      "created": "2026-10-07T18:27:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7685500154962952982",
+      "text": "te rog poți să-mi dai o inima la comentariile",
+      "created": "2026-09-14T21:06:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7685470496506250006",
+      "text": "adevărat 😄😄😄😄",
+      "created": "2026-09-14T19:10:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7691913976708449046",
+      "text": "Îi",
+      "created": "2026-10-02T03:57:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7684352752449045251",
+      "text": "👍😂😂",
+      "created": "2026-09-11T18:53:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7685139123574162198",
+      "text": "😂♥️♥️♥️♥️",
+      "created": "2026-09-13T21:45:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7684328071449527062",
+      "text": "",
+      "created": "2026-09-11T17:17:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7684484175164719894",
+      "text": "",
+      "created": "2026-09-12T03:25:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "comment_id": "7684702746884866838",
+      "text": "😂",
+      "created": "2026-09-12T17:31:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

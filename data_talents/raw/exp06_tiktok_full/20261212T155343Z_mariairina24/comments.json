@@ -1,0 +1,59 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@mariairina24/video/7703315678173875478"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "QUKg9qbMdfzZJhpjr",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 1,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 2,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "vX6HXtFw6wSJgQig2"
+  ],
+  "posts_rescraped": 1,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@mariairina24/video/7703315678173875478",
+      "comment_id": "7703466761014772502",
+      "text": "💋",
+      "created": "2026-11-02T07:06:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@mariairina24/video/7703315678173875478",
+      "comment_id": "7706553543450510102",
+      "text": "😘😘😘",
+      "created": "2026-11-10T14:44:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

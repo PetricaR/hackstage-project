@@ -1,0 +1,89 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgE_VtegBqi/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "DhRee81aGYYNmFwv9",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "17973219176961021",
+      "text": "Și la mine în oraș este unu’ Piper, nu câine, om. Sau Piperuș, când eram mai mici. După ce a mai crescut a devenit Piper.",
+      "timestamp": "2026-11-25T05:55:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "17951410560357758",
+      "text": "👏👏👏❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-23T23:25:55.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "18112947341192996",
+      "text": "😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍👏👏👏👏👏👏👏👏👏👏👏👏",
+      "timestamp": "2026-11-23T15:49:23.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "18128223499687384",
+      "text": "😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍👏👏👏👏👏👏👏👏🏻👏👏👏👏👏👏👏👏",
+      "timestamp": "2026-11-23T15:49:16.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "18105139901645557",
+      "text": "Am grija de 7 pisici salvate plus inca 2 ai mei si suntem cam in urma cu deparazitarile. Daca s-ar gasi o asociatie sa ne ajute si pe noi cu niste deparazitari ar fi nemaipomenit. 😬",
+      "timestamp": "2026-11-23T14:23:59.000Z",
+      "likes": 5,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "18360508657222806",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-11-23T13:17:24.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "17940566649259040",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-11-23T12:30:35.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgE_VtegBqi/",
+      "comment_id": "17997660192048358",
+      "text": "👏👏👏👏👏👏👏",
+      "timestamp": "2026-11-23T10:33:43.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

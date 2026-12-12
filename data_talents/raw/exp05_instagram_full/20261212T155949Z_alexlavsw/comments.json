@@ -1,0 +1,71 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgKvRl3A9cD/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "geXiYRzECRk4lrtN9",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgKvRl3A9cD/",
+      "comment_id": "18103357778555465",
+      "text": "😍",
+      "timestamp": "2026-11-25T17:26:49.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKvRl3A9cD/",
+      "comment_id": "18052514507819584",
+      "text": "Hai bai @cosmina_mariaaa ..",
+      "timestamp": "2026-11-25T14:54:49.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKvRl3A9cD/",
+      "comment_id": "17959497966295312",
+      "text": "asa multe ti ai luat de 100 de lei?",
+      "timestamp": "2026-11-25T14:51:39.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKvRl3A9cD/",
+      "comment_id": "18103794557377192",
+      "text": "😂😂😂😂😂",
+      "timestamp": "2026-11-25T14:40:10.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKvRl3A9cD/",
+      "comment_id": "18138786160655814",
+      "text": "",
+      "timestamp": "2026-11-25T14:39:38.000Z",
+      "likes": 5,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKvRl3A9cD/",
+      "comment_id": "18026824673929046",
+      "text": "Best #ad",
+      "timestamp": "2026-11-25T14:36:39.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

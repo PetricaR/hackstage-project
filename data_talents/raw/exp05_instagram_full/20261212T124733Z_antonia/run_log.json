@@ -1,0 +1,35 @@
+{
+  "handle": "antonia",
+  "started_at": "2026-12-12T12:47:33.874215+00:00",
+  "since": "2025-12-12",
+  "budget": 0.55,
+  "monthly_usage_before": 0.702932411343646,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "sdWAae08vfopnMo5l",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0575
+    },
+    {
+      "step": "posts",
+      "run_id": "7OruLWVmlyjBk4CJm",
+      "status": "SUCCEEDED",
+      "items": 102,
+      "errors": 0,
+      "spent_so_far_usd": 0.3031
+    },
+    {
+      "step": "tagged",
+      "run_id": "2rBJSYdylbOqaKMnk",
+      "status": "SUCCEEDED",
+      "items": 21,
+      "errors": 0,
+      "spent_so_far_usd": 0.3356
+    }
+  ],
+  "monthly_usage_after": 1.0385628099741104,
+  "spent_usd": 0.3356
+}

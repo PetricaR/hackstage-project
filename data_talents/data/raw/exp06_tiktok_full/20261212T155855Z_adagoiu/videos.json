@@ -1,0 +1,3718 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "adagoiu"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "eBA6G4oqloiw2jT02",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7700570850012957974",
+      "text": "EPISODE 03 - CLAUDE MONET\nDespre Monet, lumina si ceea ce mie imi place sa numesc „aura momentului” ",
+      "textLanguage": "ro",
+      "createTime": 1792928876,
+      "createTimeISO": "2026-10-25T11:47:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Spring Waltz",
+        "musicAuthor": "The Piano Space",
+        "musicOriginal": false,
+        "musicAlbum": "Spring Waltz",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/osU3zBCI8vWWNqMapFCmwrAaiiGZEYQAdIOAD",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oc0BiAwgFWyAcCTAEAAcifqmoqQC0EBCuAhswi~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oc0BiAwgFWyAcCTAEAAcifqmoqQC0EBCuAhswi~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7530205017620301841"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7700570850012957974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 129,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIhBI1fuAiNjAQuQVWQmeHL1IrL7I9e2DgFmGN~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=c4rGuKdXB5pw0KVbsgDO6rh4g6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261025114756-7700570850012957974-eng-US.vtt?signature=sPF07DD2iNI4ffGKuExi",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/25d7659916a1ced390653f311d303efe/6b2012c6/video/tos/useast5/tos-useast5-v-0068c799-tx/1c05aca50ab64802b3346d8c50dfff5a/?a=1988&bti=ODszNWYuMDE6&&bt=3117&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=amp3cW05cm54ZTMzbzczNUBpamp3cW05cm54ZTMzbzczNUA2X25iMmQ0bGJhLS1kMTFzYSM2X25iMmQ0bGJhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261025114756-7700570850012957974-ron-RO.vtt?signature=1bQdb4eyBLq0bx5Q5FIXx",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3b8abb319fb1b002fbdf0c0116c69d0a/6b2012c6/video/tos/useast5/tos-useast5-v-0068c799-tx/a195f76607a54f8d963852caa49b8c37/?a=1988&bti=ODszNWYuMDE6&&bt=3117&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=amp3cW05cm54ZTMzbzczNUBpamp3cW05cm54ZTMzbzczNUA2X25iMmQ0bGJhLS1kMTFzYSM2X25iMmQ0bGJhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIhBI1fuAiNjAQuQVWQmeHL1IrL7I9e2DgFmGN~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=c4rGuKdXB5pw0KVbsgDO6rh4g6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5246,
+      "shareCount": 167,
+      "playCount": 32000,
+      "collectCount": 491,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7658316996773268758",
+      "text": "One piece, endless styling possibilities. Styling inspiration goes to @lisa.ekenbe@Lisa Ekenberg🍉 . ✨ She has amazing tutorials on tiktok and YouTube ",
+      "textLanguage": "en",
+      "createTime": 1783090883,
+      "createTimeISO": "2026-07-03T15:01:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "hate that i made you love me instrumental",
+        "musicAuthor": "Kylito 🧸",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e1bd935bfd5d3cbdcbe1ce9d7b953cc4/6b1dc468/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oIovhEWRHEAnAAVAyMAvQARiBi8Galr1iNkCh/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=M2dscmw5cnB0OzMzaTU8NEBpM2dscmw5cnB0OzMzaTU8NEA1NWMwMmRrcmRhLS1kMTJzYSM1NWMwMmRrcmRhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/e1946bb7a1bcb153654a938fd59ee489~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ba0582bf&x-expires=1797260400&x-signature=F0ElbdLANIfjG7tkqJsAP%2BZtb%2Fg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/e1946bb7a1bcb153654a938fd59ee489~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ba0582bf&x-expires=1797260400&x-signature=F0ElbdLANIfjG7tkqJsAP%2BZtb%2Fg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7647586352430713631"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7658316996773268758",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooFEzzAsQJjEkZRBgHWDfFUR6DAFEe8gbm6qQ8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9nJ%2B7nt9QiOTTm%2FRrqi3zhGRo0M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooFEzzAsQJjEkZRBgHWDfFUR6DAFEe8gbm6qQ8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9nJ%2B7nt9QiOTTm%2FRrqi3zhGRo0M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 9119,
+      "shareCount": 850,
+      "playCount": 103700,
+      "collectCount": 1318,
+      "commentCount": 37,
+      "repostCount": 0,
+      "mentions": [
+        "@Lisa Ekenberg🍉"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6680473868010914822",
+          "name": "lisa.ekenberg",
+          "nickName": "Lisa Ekenberg🍉",
+          "profileUrl": "https://www.tiktok.com/@6680473868010914822"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7516116941073894678",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1749982351,
+      "createTimeISO": "2025-06-15T10:12:31.000Z",
+      "isAd": false,
+      "isMuted": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "",
+        "musicOriginal": false,
+        "coverMediumUrl": "",
+        "originalCoverMediumUrl": "",
+        "musicId": "7110540851167775494"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7516116941073894678",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/74c394b558c84394af8c24c5ef783687~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=bWYrvYWM6VYqLP3O3gRypQsuEqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/74c394b558c84394af8c24c5ef783687~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=bWYrvYWM6VYqLP3O3gRypQsuEqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 13100,
+      "shareCount": 570,
+      "playCount": 124200,
+      "collectCount": 456,
+      "commentCount": 50,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/74c394b558c84394af8c24c5ef783687~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=bWYrvYWM6VYqLP3O3gRypQsuEqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/74c394b558c84394af8c24c5ef783687~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=bWYrvYWM6VYqLP3O3gRypQsuEqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/70c7b755b32044d79d6bddd590f3b158~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=bRwWBmC5CsQx72lYpQ9b7Un%2FUyM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/70c7b755b32044d79d6bddd590f3b158~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=bRwWBmC5CsQx72lYpQ9b7Un%2FUyM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1cf3e344f8294164a69b7d06ec6ab12d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=XyBCT34xD1r3M1%2FcNvARyVbqI6M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1cf3e344f8294164a69b7d06ec6ab12d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=XyBCT34xD1r3M1%2FcNvARyVbqI6M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/703b8869405d4a59953a365181bdb19c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Efom4qodF9BFuXF5mEzNxzVlxXE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/703b8869405d4a59953a365181bdb19c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Efom4qodF9BFuXF5mEzNxzVlxXE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/223ad3632d8d4d25aeefb10b07da28f1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=e92YfOmEPLr3v3zXsEDAqRMZOwc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/223ad3632d8d4d25aeefb10b07da28f1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=e92YfOmEPLr3v3zXsEDAqRMZOwc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9fc7067f639240a59f2e23a48b41b804~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pQADevs8hO04zJ9SCyufAYT1kww%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9fc7067f639240a59f2e23a48b41b804~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pQADevs8hO04zJ9SCyufAYT1kww%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ecc3baa219ce4ac88ba58a2900e9df89~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=UXubOvIvvjDU585NJhxoIL2YMRY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ecc3baa219ce4ac88ba58a2900e9df89~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=UXubOvIvvjDU585NJhxoIL2YMRY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/96c1be3b74004daea9dfb14cb2053fb7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SPYnCRhLOaiqt0NyV2UXs%2FzNWtg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/96c1be3b74004daea9dfb14cb2053fb7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SPYnCRhLOaiqt0NyV2UXs%2FzNWtg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4514ebb1ec9b43ccb3b00f0f18aa5e4b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=jhv%2Btz4FGh0mO5i9u0iG1EsfNcc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4514ebb1ec9b43ccb3b00f0f18aa5e4b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=jhv%2Btz4FGh0mO5i9u0iG1EsfNcc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ea926d04ece5473b928cb7c8cab0cf57~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=cm2WoSXQl8ybMZW2GhBmJib1Beg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ea926d04ece5473b928cb7c8cab0cf57~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=cm2WoSXQl8ybMZW2GhBmJib1Beg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e6a9298c7f18419f8b3ad8a538188d48~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=2HuB2E2CT1ZKu2gvrFgUsN5DSGU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e6a9298c7f18419f8b3ad8a538188d48~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=2HuB2E2CT1ZKu2gvrFgUsN5DSGU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4416fa2bcda441b5a4500b13be0b0954~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=E%2ByF0FHvJGGuPyDMrWJVVls308k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4416fa2bcda441b5a4500b13be0b0954~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=E%2ByF0FHvJGGuPyDMrWJVVls308k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9370064ee9f2456cb9de738742b6ed21~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=LiRZPpdl1bDVOCAZ%2Ffu6myfSUMU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9370064ee9f2456cb9de738742b6ed21~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=LiRZPpdl1bDVOCAZ%2Ffu6myfSUMU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0dc4982bbcc54b79bb3ffb8ba9f46706~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=nugemGQxkwUWf2LeKN9L3Z%2Bp8KM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0dc4982bbcc54b79bb3ffb8ba9f46706~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=nugemGQxkwUWf2LeKN9L3Z%2Bp8KM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/378ca82c9d634c9695cfb525463621bb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=VJDdoBHpqbaTw%2F0j7DYzz8I87U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/378ca82c9d634c9695cfb525463621bb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=VJDdoBHpqbaTw%2F0j7DYzz8I87U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/55b5db5d9a4e4cb79a238159fb7653c8~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=s4jeeCGSkLDISUKa1mt%2FMsHM3mg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/55b5db5d9a4e4cb79a238159fb7653c8~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=s4jeeCGSkLDISUKa1mt%2FMsHM3mg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8603df1bc7d440cd835bf7ec573429f1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=YnTbNY2raLl%2Bn6%2FHC6d%2FlpNGH9M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8603df1bc7d440cd835bf7ec573429f1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=YnTbNY2raLl%2Bn6%2FHC6d%2FlpNGH9M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d2d46b21c9ef4a1b85ebbba4fa07639f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=LTIU1f3WtSVPqURxr%2BXeqf5J728%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d2d46b21c9ef4a1b85ebbba4fa07639f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=LTIU1f3WtSVPqURxr%2BXeqf5J728%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/244d66e790a94543b95dc84914fd07ec~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=FAUh55CzIiVxktRxuc%2Fm8fSoUTo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/244d66e790a94543b95dc84914fd07ec~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=FAUh55CzIiVxktRxuc%2Fm8fSoUTo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f58720a764f54823a69e9b803e417cd7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=WFP%2FB5n1v3OXDCEKUSNDx4XyJG0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f58720a764f54823a69e9b803e417cd7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=WFP%2FB5n1v3OXDCEKUSNDx4XyJG0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/163820e23bcf4fe8bd885bb4023ac011~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=xdI0Z2HkTIyzu08Hc4Qb4%2Fw0%2B8w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/163820e23bcf4fe8bd885bb4023ac011~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=xdI0Z2HkTIyzu08Hc4Qb4%2Fw0%2B8w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2e6bad609acd4e468c6bac752ff77cb9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=OFEIxgs4hGOJRlQJ0QOF2qVQhcQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2e6bad609acd4e468c6bac752ff77cb9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=OFEIxgs4hGOJRlQJ0QOF2qVQhcQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718356475097140502",
+      "text": "If you want to make a fragrance feel a little more like you, try layering. I love pairing Power of You with Stronger With You Powerfully. Think passion fruit, cherry and warm vanilla. 🍒\n\n@Sephora Romania @Armani beauty #Armanibeauty #ArmaniFragrance #paidproject ",
+      "textLanguage": "en",
+      "createTime": 1797069914,
+      "createTimeISO": "2026-12-12T10:05:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/297e03c7168cb7d4a605214683dbc472/6b1dc3ce/video/tos/no1a/tos-no1a-v-2370-no/okAiAZEh0AlQcHYBAEx6XSAFPwyI0OjBqdaCi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=MzQ0bm45cnFrZjMzbzU8NUBpMzQ0bm45cnFrZjMzbzU8NUBpLmplMmQ0bGJhLS1kMTFzYSNpLmplMmQ0bGJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718356506147687190"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7718356475097140502",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooFdI1YYjYqiCHPnCAIP944fp4wwoiIBE3yADo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=z0QgzZ61GI6TyLU7NfqJAvqc5uw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261212100514-7718356475097140502-ron-RO.vtt?signature=wHKLZKM3V0MWcobw9amn",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1a87ac1536665565dae0755261a292b7/6b20126e/video/tos/useast5/tos-useast5-v-0068c799-tx/2bc6e1b742044e0fa257374fd8ed7b96/?a=1988&bti=ODszNWYuMDE6&&bt=11048&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=anc2ZHI5cm5rZjMzbzczNUBpanc2ZHI5cm5rZjMzbzczNUAuY2tgMmRzbGJhLS1kMTFzYSMuY2tgMmRzbGJhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooFdI1YYjYqiCHPnCAIP944fp4wwoiIBE3yADo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=z0QgzZ61GI6TyLU7NfqJAvqc5uw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 101,
+      "shareCount": 12,
+      "playCount": 1260,
+      "collectCount": 14,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Sephora Romania",
+        "@Armani beauty"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6997039714625766406",
+          "name": "sephora.romania",
+          "nickName": "Sephora Romania",
+          "profileUrl": "https://www.tiktok.com/@6997039714625766406"
+        },
+        {
+          "id": "6670398879563350022",
+          "name": "armanibeauty",
+          "nickName": "Armani beauty",
+          "profileUrl": "https://www.tiktok.com/@6670398879563350022"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "armanibeauty",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "armanifragrance",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paidproject",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718144915724635414",
+      "text": "@AXEL113 ",
+      "textLanguage": "un",
+      "createTime": 1797020654,
+      "createTimeISO": "2026-12-11T20:24:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Plain Jane",
+        "musicAuthor": "A$AP Ferg",
+        "musicOriginal": false,
+        "musicAlbum": "Plain Jane",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8VyzteeMQgqa6DD3CcLsByIYZGdP3FdFAeuIV",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ogmvBWfDQEgmZamtfbviAOQW5BjCYE4AFAA5Eg~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ogmvBWfDQEgmZamtfbviAOQW5BjCYE4AFAA5Eg~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7366029846048065553"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7718144915724635414",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okE7ZLREIFAfeQQ4Cr3gMaBEkBFrCtHDFbRd7u~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=CmXr6p2dHyyFEcfO%2B7xUODmBvzM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okE7ZLREIFAfeQQ4Cr3gMaBEkBFrCtHDFbRd7u~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=CmXr6p2dHyyFEcfO%2B7xUODmBvzM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 571,
+      "shareCount": 9,
+      "playCount": 3250,
+      "collectCount": 11,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [
+        "@AXEL113"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6900554640230024194",
+          "name": "axel113_",
+          "nickName": "AXEL113",
+          "profileUrl": "https://www.tiktok.com/@6900554640230024194"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718037360100855062",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796995614,
+      "createTimeISO": "2026-12-11T13:26:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Emmanuel Wekesa",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4e9ddc30618e084027bab7fe82d44909/6b1dc3ab/video/tos/no1a/tos-no1a-v-2370-no/osP0UCEDKWBfJy9iTYigdEAHCKAjEwAyJBAyJB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=MzQ3cmw5cnc5OjMzbzU8NUBpMzQ3cmw5cnc5OjMzbzU8NUAyMW0xMmQ0LW1hLS1kMTFzYSMyMW0xMmQ0LW1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/22fe163494c4568dd9f93cd830299fbd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8bcc9c46&x-expires=1797260400&x-signature=16SqPRiwuESZDO%2FPPXzf7FrE8RA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/22fe163494c4568dd9f93cd830299fbd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8bcc9c46&x-expires=1797260400&x-signature=16SqPRiwuESZDO%2FPPXzf7FrE8RA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7634270354944346902"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7718037360100855062",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUjgMLryA1WQqCDW8fIFEnkNIDwfPh73eAD9ID~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=AibcveN3JD%2BDcQ8ubNsrTwwyiEk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUjgMLryA1WQqCDW8fIFEnkNIDwfPh73eAD9ID~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=AibcveN3JD%2BDcQ8ubNsrTwwyiEk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 895,
+      "shareCount": 24,
+      "playCount": 5718,
+      "collectCount": 19,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717731485163228438",
+      "text": "Este de la @brushbymg 🤍🥹",
+      "textLanguage": "es",
+      "createTime": 1796924394,
+      "createTimeISO": "2026-12-10T17:39:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "golden",
+        "musicAuthor": "effendi",
+        "musicOriginal": false,
+        "musicAlbum": "golden",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o08ofgE6qGB9onaVBmFEgHDytyCZM4qYQqflQt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/osoAIDFLeIABGzAAFaalEPIaxIotGelCgfxVFV~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/osoAIDFLeIABGzAAFaalEPIaxIotGelCgfxVFV~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7695192872950597684"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7717731485163228438",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEZEa1ERkjfpOY6xgJuwQlGQAdrE2DUNneFFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=z2u388evGZzxjDT3aSfrrA4WYQ4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261210173954-7717731485163228438-ron-RO.vtt?signature=LGZSCVsMUsiEiu3TTIx9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8c7966adb3263e07e38c4dc120047d0c/6b20126d/video/tos/useast5/tos-useast5-v-0068c799-tx/ba0178b2531a4de3ab5cfcf5551e4c22/?a=1988&bti=ODszNWYuMDE6&&bt=11065&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=amY8ZnU5cjxoZjMzbzczNUBpamY8ZnU5cjxoZjMzbzczNUByNmA0MmRzNGFhLS1kMTFzYSNyNmA0MmRzNGFhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEZEa1ERkjfpOY6xgJuwQlGQAdrE2DUNneFFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=z2u388evGZzxjDT3aSfrrA4WYQ4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2107,
+      "shareCount": 219,
+      "playCount": 20900,
+      "collectCount": 348,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [
+        "@brushbymg"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7219570652097119259",
+          "name": "brushbymg",
+          "nickName": "brushbymg",
+          "profileUrl": "https://www.tiktok.com/@7219570652097119259"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717713479699877142",
+      "text": "I swear these are my memories. The way the light falls through the trees, the warm colors, those little houses in the distance. It feels like an afternoon from my childhood that I’d almost forgotten. And I think that’s Renoir’s gift. He can paint a place you’ve never been and make you feel like you used to spend your summers there. #renoir #impressionism #modernart ",
+      "textLanguage": "en",
+      "createTime": 1796920202,
+      "createTimeISO": "2026-12-10T16:30:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "suono originale - Hopeless slowed everything",
+        "musicAuthor": "Hopeless slowed everything",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c80404b0bbcf2183742c6f7e8440ef1b/6b1dc3c3/video/tos/no1a/tos-no1a-v-2370-no/oEZI2bQClTMEAXlwOciLoxi6FoHVn7Cr0vtBU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=ZzpnNGlpNjpnODY4ZDxoaUBpanZyZGs5cnE2bzMzZjU8M0BfNWItYS80XzQxLi8tMS5jYSNnNW0uMmRraDJgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/8e6866ccd159b33395fe8f6d46eaecef~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1e54cc96&x-expires=1797260400&x-signature=MhPGtJxUjElooicv27gHrN9nU6k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/8e6866ccd159b33395fe8f6d46eaecef~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1e54cc96&x-expires=1797260400&x-signature=MhPGtJxUjElooicv27gHrN9nU6k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7298710321391553313"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7717713479699877142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 23,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocypIyaIjIeefHs80ABapI5NEAgWrmG0kJ4LLD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=E92iwoPIcuzl%2BzVUMgX2XfLRwlI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocypIyaIjIeefHs80ABapI5NEAgWrmG0kJ4LLD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=E92iwoPIcuzl%2BzVUMgX2XfLRwlI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 111,
+      "shareCount": 3,
+      "playCount": 1221,
+      "collectCount": 5,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "renoir",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "impressionism",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "modernart",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717269506015448342",
+      "text": "coat of my dreams #operacoat #operacoatoutfit #fyp ",
+      "textLanguage": "en",
+      "createTime": 1796816833,
+      "createTimeISO": "2026-12-09T11:47:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "vinn",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/beca11012805e63eb635d2870bce8320/6b1dc3b7/video/tos/no1a/tos-no1a-v-2370-no/o4Pa4heCFABiAvgt2NBtkpEHfEAo01JgGixUDu/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=amdkdXA5cnhnOjMzbzU8NUBpamdkdXA5cnhnOjMzbzU8NUBsc2dqMmQ0NXBhLS1kMTFzYSNsc2dqMmQ0NXBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/36861aaa9942760ae30b188c6d0feaab~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8cf2484e&x-expires=1797260400&x-signature=Wgo18bN0E2LoYfH%2BOfOkv3BX4dc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/36861aaa9942760ae30b188c6d0feaab~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8cf2484e&x-expires=1797260400&x-signature=Wgo18bN0E2LoYfH%2BOfOkv3BX4dc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7636086748208007958"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7717269506015448342",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okZeAMDBsIWvFkmeQIfDjD4G8hMHPnIPAELLjE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6tbUumwj4X1csvuO7dj8TEM2BiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okZeAMDBsIWvFkmeQIfDjD4G8hMHPnIPAELLjE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6tbUumwj4X1csvuO7dj8TEM2BiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 640,
+      "shareCount": 15,
+      "playCount": 6499,
+      "collectCount": 32,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "operacoat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "operacoatoutfit",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716992424702266646",
+      "text": "Christmas math is simple this year: trei oameni pe listă, trei cadouri, o singură comandă pe @Zalando . Acum mai rămâne să le împachetez. 🎁\n\n#parteneriat #Zalando",
+      "textLanguage": "ro",
+      "createTime": 1796752323,
+      "createTimeISO": "2026-12-08T17:52:03.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7ec9572eacc16a947a096fa810b94b9a/6b1dc3dd/video/tos/no1a/tos-no1a-v-2370-no/ooMKTAijrEBlj0ABHWAwfWiF1YEdE6XCyA8CQA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=M2V3b245cms3ZjMzbzU8NUBpM2V3b245cms3ZjMzbzU8NUBfNGYvMmRzNGBhLS1kMTFzYSNfNGYvMmRzNGBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7716992462870301462"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7716992424702266646",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A9QEFLDIA8pY8PAEFAkSRBlCf9rAFEELgfEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Z7enDB%2BqQCJ5pyVKwq20R2PuRA0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261208175203-7716992424702266646-ron-RO.vtt?signature=Tb5MtYHCyWdissUjzZKZ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ea9eb1ac0d57e06ff5ba1b1e0732581e/6b20127d/video/tos/useast5/tos-useast5-v-0068c799-tx/bc490d68660c41d092bd582c00a4284a/?a=1988&bti=ODszNWYuMDE6&&bt=1013&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=ajY5M3U5cjc3ZjMzbzczNUBpajY5M3U5cjc3ZjMzbzczNUBmZGRkMmRrMmBhLS1kMTFzYSNmZGRkMmRrMmBhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A9QEFLDIA8pY8PAEFAkSRBlCf9rAFEELgfEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Z7enDB%2BqQCJ5pyVKwq20R2PuRA0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 73,
+      "shareCount": 0,
+      "playCount": 1685,
+      "collectCount": 3,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [
+        "@Zalando"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6725011622526862342",
+          "name": "zalando",
+          "nickName": "Zalando",
+          "profileUrl": "https://www.tiktok.com/@6725011622526862342"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "parteneriat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "zalando",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716231656692124950",
+      "text": "10 ani de BT Mic și de idei puse pe picioare. Mi-a plăcut că lansarea a avut propriul soundtrack, cu rap de la Vlad Dobrescu și Vlad Flueraru. A fost o seară despre oamenii care își fac loc cu ideile lor în antreprenoriatul românesc, găsesc o cale când lucrurile se complică și au curaj să o ia de la capăt.\n\n#FriendsOfBT @Banca Transilvania ",
+      "textLanguage": "ro",
+      "createTime": 1796575190,
+      "createTimeISO": "2026-12-06T16:39:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ea8df0bd2f024b25c815df14926c228f/6b1dc3ea/video/tos/no1a/tos-no1a-v-2370-no/og7AELEFBEAjATAALmoKlfExzrjZDfwDI9jWeV/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=ajhmeWs5cnByZjMzbzU8NUBpajhmeWs5cnByZjMzbzU8NUBpMGtmMmRjc15hLS1kMTFzYSNpMGtmMmRjc15hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7716231676115913494"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7716231656692124950",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 69,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIALA9fVXvWIfFqAtADxIEVEIKjjEfFAAzPIkj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=z0DQ0kodUyRW9aXu%2FB57bM3NycE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261206163950-7716231656692124950-ron-RO.vtt?signature=1zC3jvFXzOg9QvHqyHMtW",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/38f7494911fbd0544387179df348704c/6b20128a/video/tos/useast5/tos-useast5-v-0068c799-tx/e4f6757c3987476aa3b04ed045f8333a/?a=1988&bti=ODszNWYuMDE6&&bt=3552&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=ajhlNW05cnlyZjMzbzczNUBpajhlNW05cnlyZjMzbzczNUBkZGBkMmRrcV5hLS1kMTFzYSNkZGBkMmRrcV5hLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIALA9fVXvWIfFqAtADxIEVEIKjjEfFAAzPIkj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=z0DQ0kodUyRW9aXu%2FB57bM3NycE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 98,
+      "shareCount": 0,
+      "playCount": 2022,
+      "collectCount": 1,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Banca Transilvania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7027031552091079685",
+          "name": "banca_transilvania",
+          "nickName": "Banca Transilvania",
+          "profileUrl": "https://www.tiktok.com/@7027031552091079685"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "friendsofbt",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715357964688723222",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796371769,
+      "createTimeISO": "2026-12-04T08:09:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Moment Of Reflection",
+        "musicAuthor": "Jhonatan Rodrigues & Piano Sky & Dee Piano",
+        "musicOriginal": false,
+        "musicAlbum": "Motivation And Reflection",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/okoa2eOAkALzGxCYgfoIF5Cg4DQLQfZJRDJEr9",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oojapCLQQEG43gAFJYAAeeIfRgEvzEXDgATOcC~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oojapCLQQEG43gAFJYAAeeIfRgEvzEXDgATOcC~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7539149620821362689"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7715357964688723222",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 223,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMCiAZIM1CBO1dYBBExLHx4TPvkxJAkBrSaEi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=wyUuJMVosw9b7NlU31o3mZR9FOA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261204080929-7715357964688723222-ron-RO.vtt?signature=Pixl5efqeMx0qLwusN6O",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/53933475a5f4382053631446720fd947/6b201324/video/tos/useast5/tos-useast5-v-0068c799-tx/be092d2b6cbd405c9ac1801e3bfa3f7d/?a=1988&bti=ODszNWYuMDE6&&bt=2525&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=amZ2Zm85cjo6ZjMzbzczNUBpamZ2Zm85cjo6ZjMzbzczNUBpcGFmMmQ0XjZhLS1kMTFzYSNpcGFmMmQ0XjZhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMCiAZIM1CBO1dYBBExLHx4TPvkxJAkBrSaEi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=wyUuJMVosw9b7NlU31o3mZR9FOA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 6113,
+      "shareCount": 232,
+      "playCount": 61700,
+      "collectCount": 419,
+      "commentCount": 29,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715182210734771459",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796330848,
+      "createTimeISO": "2026-12-03T20:47:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Luke Preute",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/74358044fbf01938c5fd815b931199c6/6b1dc3e9/video/tos/useast5/tos-useast5-v-27dcd7-tx/oIgdnASBqBr1jmSiiAAFcCEWUDMwfePgSJEoDB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=MzZrN285cjNkZTMzZzU8NEBpMzZrN285cjNkZTMzZzU8NEBkMmVfMmRzcWxhLS1kMS9zYSNkMmVfMmRzcWxhLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/2f909ea4c4ce7b3417cff8dfadc04a72~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6b591c45&x-expires=1797260400&x-signature=eeNQdLLEra7McTbWTOFo0jdrhJk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/2f909ea4c4ce7b3417cff8dfadc04a72~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6b591c45&x-expires=1797260400&x-signature=eeNQdLLEra7McTbWTOFo0jdrhJk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7705850807351118606"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7715182210734771459",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMaEVhDEZUairBBHWDQ1yj1x4Y1BRv2iAAIxV~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KbAAqZnxzZ4TvA0uyBgh%2BOkOGIY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMaEVhDEZUairBBHWDQ1yj1x4Y1BRv2iAAIxV~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KbAAqZnxzZ4TvA0uyBgh%2BOkOGIY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1176,
+      "shareCount": 102,
+      "playCount": 8355,
+      "collectCount": 17,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715135204582591766",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796319900,
+      "createTimeISO": "2026-12-03T17:45:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Waltz No. 10 / Chopin , Piano(1085818)",
+        "musicAuthor": "Noi m knot",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oMc2AZQEID9usLCB4gjt3nDBdUE9QeqbgC7e9Z",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7008599386418579458"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7715135204582591766",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 53,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okqsGjtIg3TszgVA4AeQRw6eGOCfYWFSR4rgeQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=G1MfjrKMkLwpvT6TkdBm6PhQvVM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261203174500-7715135204582591766-ron-RO.vtt?signature=116LBb3UBg17AWXZL61s7",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/242daa6e35f35d4493d582f2dea1e647/6b20127a/video/tos/useast5/tos-useast5-v-0068c799-tx/37dab4204f02490097ae9883543e1618/?a=1988&bti=ODszNWYuMDE6&&bt=2415&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=M3lpdGs5cnV0ZjMzbzczNUBpM3lpdGs5cnV0ZjMzbzczNUBqcC4yMmRjZTVhLS1kMTFzYSNqcC4yMmRjZTVhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okqsGjtIg3TszgVA4AeQRw6eGOCfYWFSR4rgeQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=G1MfjrKMkLwpvT6TkdBm6PhQvVM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1859,
+      "shareCount": 114,
+      "playCount": 13600,
+      "collectCount": 66,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715123275424124182",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796317123,
+      "createTimeISO": "2026-12-03T16:58:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Open",
+        "musicAuthor": "Alexa Minoral",
+        "musicOriginal": false,
+        "musicAlbum": "Open",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oACOFFZEuRl4Diz1ZfkBYlt5gQEYBtrM2qhCIf",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oABkCi0RNFBAktYAEqED93fsEAxFgtEJBQF8fZ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oABkCi0RNFBAktYAEqED93fsEAxFgtEJBQF8fZ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7657677538592294928"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7715123275424124182",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMwjRZyRrQkhEHFoPBEFe47EQlDEppAD4gfX4V~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KW3bIrw21H8c9eKSUlIUPtJY%2FhE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261203165843-7715123275424124182-ron-RO.vtt?signature=m9fqPT6R0cQX58LEGa9f",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3be9f8bf862c5d0edf3e70546994e6b3/6b201289/video/tos/useast5/tos-useast5-v-0068c799-tx/f25ba35027e1470b8e60e1454d2c99ed/?a=1988&bti=ODszNWYuMDE6&&bt=1879&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=anJkZG45cnhzZjMzbzczNUBpanJkZG45cnhzZjMzbzczNUBgMGpeMmQ0cTVhLS1kMTFzYSNgMGpeMmQ0cTVhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMwjRZyRrQkhEHFoPBEFe47EQlDEppAD4gfX4V~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KW3bIrw21H8c9eKSUlIUPtJY%2FhE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1622,
+      "shareCount": 76,
+      "playCount": 13100,
+      "collectCount": 145,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714732341519944962",
+      "text": "EPISODE 04 — PIERRE-AUGUSTE RENOIR \n\nPoate că cel mai mult la Renoir îmi place cât de frumoasă era viața în ochii lui.\n\n#Renoir #Impressionism #ArtHistory #ModernArt",
+      "textLanguage": "ro",
+      "createTime": 1796226102,
+      "createTimeISO": "2026-12-02T15:41:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Spring Waltz",
+        "musicAuthor": "The Piano Space",
+        "musicOriginal": false,
+        "musicAlbum": "Spring Waltz",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/osU3zBCI8vWWNqMapFCmwrAaiiGZEYQAdIOAD",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oc0BiAwgFWyAcCTAEAAcifqmoqQC0EBCuAhswi~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oc0BiAwgFWyAcCTAEAAcifqmoqQC0EBCuAhswi~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7530205017620301841"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7714732341519944962",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 108,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0hAuAeLIIIBWPjUIdAmIeLInkTelWQDGjLHDu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=r2opvpeyYps%2FP9vWMZN3fByrWQE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261202154142-7714732341519944962-ron-RO.vtt?signature=11fCvT309KbysiAVqhqjZ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fe1be893bf7ac9d1c03eea922318e0e9/6b2012b1/video/tos/useast5/tos-useast5-v-0068c799-tx/17feb174792d41d59a7e666b066e6e6f/?a=1988&bti=ODszNWYuMDE6&&bt=1833&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=M3g5M3U5cmU2ZjMzbzczNUBpM3g5M3U5cmU2ZjMzbzczNUBfcmtkMmRrbDVhLS1kMTFzYSNfcmtkMmRrbDVhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0hAuAeLIIIBWPjUIdAmIeLInkTelWQDGjLHDu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=r2opvpeyYps%2FP9vWMZN3fByrWQE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 743,
+      "shareCount": 14,
+      "playCount": 7542,
+      "collectCount": 45,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "renoir",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "impressionism",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arthistory",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "modernart",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714655799259319574",
+      "text": "I guess it’s full of rockstars.",
+      "textLanguage": "en",
+      "createTime": 1796208291,
+      "createTimeISO": "2026-12-02T10:44:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Highway to Hell",
+        "musicAuthor": "AC/DC",
+        "musicOriginal": false,
+        "musicAlbum": "Highway to Hell",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ccf4ac86b47a4f24b23cf31a3534e691",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/66eb5284d3e24df1bba09f45633b93b4~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/66eb5284d3e24df1bba09f45633b93b4~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6715196125566994433"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7714655799259319574",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 22,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQdPipwIiBBAhybifKA9w1922j9CICDOIcqPPQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=73sgSZNUGLw8Kww%2FWoeHTKGmQCU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQdPipwIiBBAhybifKA9w1922j9CICDOIcqPPQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=73sgSZNUGLw8Kww%2FWoeHTKGmQCU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5253,
+      "shareCount": 144,
+      "playCount": 108700,
+      "collectCount": 133,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714362094660963606",
+      "text": "@Morphe Cosmetics ty ty ty ty ty 🤍",
+      "textLanguage": "pl",
+      "createTime": 1796139898,
+      "createTimeISO": "2026-12-01T15:44:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Classy saxophone jazz in the hotel lounge(1461808)",
+        "musicAuthor": "ricca",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oE6ghBbDRguKkRKQcYBhZyCeGnQ7eEtWnbNCUw",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/501e939ffa8542a0a7e921d2cff5c560~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/501e939ffa8542a0a7e921d2cff5c560~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7257595000770463745"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7714362094660963606",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 80,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogf476v4uraTIgEQ1CbFrEfDB21ODQRdnkkACF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WYY1J4cg1bEa%2BmA5apf8%2FvWxkLw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261201154458-7714362094660963606-ron-RO.vtt?signature=Ob6nw2hsqogVMkaF6Bwi",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0f739972445a23a5484b4b7e7e395308/6b201295/video/tos/useast5/tos-useast5-v-0068c799-tx/9f055f3fe5dc4a61ae12ec829328555f/?a=1988&bti=ODszNWYuMDE6&&bt=2119&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=anc3dWw5cnhoZjMzbzczNUBpanc3dWw5cnhoZjMzbzczNUAwbzVeMmQ0ZzRhLS1kMTFzYSMwbzVeMmQ0ZzRhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogf476v4uraTIgEQ1CbFrEfDB21ODQRdnkkACF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WYY1J4cg1bEa%2BmA5apf8%2FvWxkLw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 449,
+      "shareCount": 14,
+      "playCount": 5583,
+      "collectCount": 22,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Morphe Cosmetics"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6660304559292858373",
+          "name": "morpheofficial",
+          "nickName": "Morphe Cosmetics",
+          "profileUrl": "https://www.tiktok.com/@6660304559292858373"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714261259075587350",
+      "text": "Lma",
+      "textLanguage": "bs",
+      "createTime": 1796116430,
+      "createTimeISO": "2026-12-01T09:13:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/58f29d998fd6466e448f5b9208fbed14/6b1dc3b8/video/tos/no1a/tos-no1a-v-2370-no/o0f7eEfhIHEAxjTAoQASEQFEhBAGAWO9DaLRDX/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=ajk8cng5cm47ZjMzbzU8NUBpajk8cng5cm47ZjMzbzU8NUBsLV5xMmQ0czRhLS1kMTFzYSNsLV5xMmQ0czRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714261323160292118"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7714261259075587350",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okIR5krAoFJbI0rODFI1WDFQYdEBVgffEjEcM9~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=65f0CNMDVFyRUsaTyFtpsg2in14%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okIR5krAoFJbI0rODFI1WDFQYdEBVgffEjEcM9~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=65f0CNMDVFyRUsaTyFtpsg2in14%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4332,
+      "shareCount": 376,
+      "playCount": 31100,
+      "collectCount": 60,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713971642623479062",
+      "text": "A little sparkle goes a long way. ✨\nPentru mama, sora, cea mai bună prietenă sau chiar pentru tine. De la cercei și inele strălucitoare la charmuri care spun o poveste, cu @Pandora poți transforma un cadou într-o amintire frumoasă. #pandora",
+      "textLanguage": "ro",
+      "createTime": 1796048994,
+      "createTimeISO": "2026-11-30T14:29:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b926608098de2d4e4b79ba6665e37d8e/6b1dc3ca/video/tos/no1a/tos-no1a-v-2370-no/oIWAIe2IHDbQxELTzLGQuYfAAGoYAleA5DIGII/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=MzlyNXY5cnJyZjMzbzU8NUBpMzlyNXY5cnJyZjMzbzU8NUBtMHBtMmRzZDNhLS1kMTFzYSNtMHBtMmRzZDNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713971683971435286"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7713971642623479062",
+      "videoMeta": {
+        "height": 1126,
+        "width": 576,
+        "duration": 37,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAavBXO2ELYqYwAEIAPBNiGGAiIACiABAxpIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2Bk15lrcdS7BYzDZm9inga%2Fu2WRg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261130142954-7713971642623479062-ron-RO.vtt?signature=QG4oypccCCk4g0IvZMhL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e979ab2ad7c00b48f8a70fb961664865/6b20126a/video/tos/useast5/tos-useast5-v-0068c799-tx/122bd608034f45baaf285008596d67f5/?a=1988&bti=ODszNWYuMDE6&&bt=1103&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=ajZtZG45cm9yZjMzbzczNUBpajZtZG45cm9yZjMzbzczNUBqZGtmMmRrZDNhLS1kMTFzYSNqZGtmMmRrZDNhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAavBXO2ELYqYwAEIAPBNiGGAiIACiABAxpIK~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2Bk15lrcdS7BYzDZm9inga%2Fu2WRg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 122,
+      "shareCount": 1,
+      "playCount": 2773,
+      "collectCount": 1,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Pandora"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6920156825782551557",
+          "name": "theofficialpandora",
+          "nickName": "Pandora",
+          "profileUrl": "https://www.tiktok.com/@6920156825782551557"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pandora",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713939796493651222",
+      "text": "Idei cadouri pentru ea sub 200€. Pe site-ul meu am pus 90 de produse din care sa va inspirati🤍",
+      "textLanguage": "ro",
+      "createTime": 1796041578,
+      "createTimeISO": "2026-11-30T12:26:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Soft Shadows and Smooth Jazz",
+        "musicAuthor": "JUNDY",
+        "musicOriginal": false,
+        "musicAlbum": "Soft Shadows and Smooth Jazz",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0wDsi6azAA0Twe4BBAMmOqRiQYIoMPsHWxkPT",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oQzAoiPr7AFE6Bis5AbEaHdAARWmwifCvYTBi7~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oQzAoiPr7AFE6Bis5AbEaHdAARWmwifCvYTBi7~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7390209405738223633"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7713939796493651222",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 145,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEaAQBawpYAa2iyApirDAqPExENAPB1TiBlmI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Btjxs1sx8b%2Fk4yyYnkbhOGODRs8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261130122618-7713939796493651222-ron-RO.vtt?signature=14uvCMmhROqfOBgT9p8D8",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2272ae72d14150bbdf4b04e7819bdd17/6b2012d6/video/tos/useast5/tos-useast5-v-0068c799-tx/5541cd7256b84d56bf8583074e3870fd/?a=1988&bti=ODszNWYuMDE6&&bt=625&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=anBvZXM5cjpwZjMzbzczNUBpanBvZXM5cjpwZjMzbzczNUBjbTZwMmRzaDNhLS1kMTFzYSNjbTZwMmRzaDNhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEaAQBawpYAa2iyApirDAqPExENAPB1TiBlmI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Btjxs1sx8b%2Fk4yyYnkbhOGODRs8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 838,
+      "shareCount": 58,
+      "playCount": 12100,
+      "collectCount": 362,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713870298537528598",
+      "text": "today's mantra",
+      "textLanguage": "en",
+      "createTime": 1796025396,
+      "createTimeISO": "2026-11-30T07:56:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Money Scaled",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2262785d9c8b5f3fa7cecd744b8f79ea/6b1dc3c1/video/tos/useast5/tos-useast5-v-27dcd7-tx/ogyqKASBqBd3rLQiiAAbICElUDIzfeHgwJESDQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=M2U0dnE5cjtxZTMzZzU8NEBpM2U0dnE5cjtxZTMzZzU8NEBtLi5mMmRjXm1hLS1kMS9zYSNtLi5mMmRjXm1hLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/297630ed2f0aea5e88e5246a9d3c48ba~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e044adb8&x-expires=1797260400&x-signature=afmmn7n%2FLnTldyU%2Fdz%2BQs1z1L7c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/297630ed2f0aea5e88e5246a9d3c48ba~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e044adb8&x-expires=1797260400&x-signature=afmmn7n%2FLnTldyU%2Fdz%2BQs1z1L7c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706632143841118990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7713870298537528598",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okGReeKaKAeGGuSQG3SIANGQWWNLQgXJsXeNsg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MRZ6xj2c7enJmkPqarJVXDAa3Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261130075636-7713870298537528598-eng-US.vtt?signature=12CZooqyP930IZNMjVDw3",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1ef41ac5dc8b32e68437dc4b8379ca66/6b201250/video/tos/useast5/tos-useast5-v-0068c799-tx/5138ca21f9604460841933cde9309b5d/?a=1988&bti=ODszNWYuMDE6&&bt=4308&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=ajhxbm45cmtsZjMzbzczNUBpajhxbm45cmtsZjMzbzczNUBzMmdlMmRrazNhLS1kMTFzYSNzMmdlMmRrazNhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okGReeKaKAeGGuSQG3SIANGQWWNLQgXJsXeNsg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MRZ6xj2c7enJmkPqarJVXDAa3Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 432,
+      "shareCount": 7,
+      "playCount": 4567,
+      "collectCount": 20,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712869884677393686",
+      "text": "Ajutor!? De ce e atat de greu sa-mi gasesc pantofi de iarna care chiar sa imi placa? I found a few options though, help me🤍",
+      "textLanguage": "ro",
+      "createTime": 1795792468,
+      "createTimeISO": "2026-11-27T15:14:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original",
+        "musicAuthor": "𝑀𝑢𝑠𝑖𝑐𝑎_𝐶𝑙𝑎𝑠𝑖𝑐𝑎",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9424a76c36b4b490185420807ff3aecc/6b1dc4e1/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oUJo0J4fAoQA8cmCQPAVQotge0AeAgjkYmG3Fe/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=ajpkO3E5cjdnMzMzODU8NEBpajpkO3E5cjdnMzMzODU8NEBrbnM2MmRzbWhhLS1kMS1zYSNrbnM2MmRzbWhhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00060000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/52efc7a8db2b7f434168d62949b6fe83~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0d5d4e09&x-expires=1797260400&x-signature=zL%2F2G16USHrWVrSh8BHpVuyh%2B9U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/52efc7a8db2b7f434168d62949b6fe83~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0d5d4e09&x-expires=1797260400&x-signature=zL%2F2G16USHrWVrSh8BHpVuyh%2B9U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7505491300737764097"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7712869884677393686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 371,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owSfZFwlAKlRmD9IQgPFN3W7YeEECrvkgCBTIC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=x%2BvK5%2B3U92nA8910aPRtElKFfRo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261127151428-7712869884677393686-ron-RO.vtt?signature=1z1pyFX0JAVzYPWH0Zb3M",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/073f32689511e1dbff681176382a4cf1/6b2013b8/video/tos/useast5/tos-useast5-v-0068c799-tx/12bbeb63059140129fe849a7bfc41674/?a=1988&bti=ODszNWYuMDE6&&bt=590&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=Mzdxcng5cjZzZjMzbzczNUBpMzdxcng5cjZzZjMzbzczNUA1Ml9xMmRjbDFhLS1kMTFzYSM1Ml9xMmRjbDFhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00060000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owSfZFwlAKlRmD9IQgPFN3W7YeEECrvkgCBTIC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=x%2BvK5%2B3U92nA8910aPRtElKFfRo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 570,
+      "shareCount": 36,
+      "playCount": 13400,
+      "collectCount": 73,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712746718730669334",
+      "text": "What a babyyyy🥹",
+      "textLanguage": "en",
+      "createTime": 1795763794,
+      "createTimeISO": "2026-11-27T07:16:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "som original",
+        "musicAuthor": "metal legendado",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9a2d1b0d3d4994cf019468e0f9b7b700/6b1dc3c2/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/1770f092fe1f49479cffb32bec4d799f/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=M2c3cjY6ZnQ8bDMzNzU8M0BpM2c3cjY6ZnQ8bDMzNzU8M0AvNTU2cjQwaS5gLS1kMTZzYSMvNTU2cjQwaS5gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a797a91a3787c3b5d3688ec894934ff4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c5a3d862&x-expires=1797260400&x-signature=JdNO0l2%2Br37NqrXLBX7IaPce%2B%2FE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a797a91a3787c3b5d3688ec894934ff4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c5a3d862&x-expires=1797260400&x-signature=JdNO0l2%2Br37NqrXLBX7IaPce%2B%2FE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7242521439416060678"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7712746718730669334",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a793b6c2675443d3b7d7daa19952547d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QGsBgfgGXS0SwXzejT2fbomcIn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a793b6c2675443d3b7d7daa19952547d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QGsBgfgGXS0SwXzejT2fbomcIn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 5037,
+      "shareCount": 26,
+      "playCount": 65100,
+      "collectCount": 64,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a793b6c2675443d3b7d7daa19952547d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QGsBgfgGXS0SwXzejT2fbomcIn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a793b6c2675443d3b7d7daa19952547d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QGsBgfgGXS0SwXzejT2fbomcIn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d3a28b56f42e4b50abe8c0989fda3ee4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=3cNP%2Fuo0SXTGInr79ndhAu7XXUo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d3a28b56f42e4b50abe8c0989fda3ee4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=3cNP%2Fuo0SXTGInr79ndhAu7XXUo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712740723732385046",
+      "text": "Morphe sent me 26 lip liners. Let’s try them on. Tyy @Morphe Cosmetics 🤍",
+      "textLanguage": "en",
+      "createTime": 1795762400,
+      "createTimeISO": "2026-11-27T06:53:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Skincare Routine",
+        "musicAuthor": "JAZTHR",
+        "musicOriginal": false,
+        "musicAlbum": "Skincare Routine",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oEOEqsjOQYrtQuxBbM4DfBKZhvCFgalgE3epYE",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oEPGw0kHi9IyBiVDAAoEAwAWq3A4ABBzWEGfsr~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oEPGw0kHi9IyBiVDAAoEAwAWq3A4ABBzWEGfsr~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7621876456838416400"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7712740723732385046",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 77,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYB3REDKCkSfdIBKJoVfkAWEBN6FEErYFIgAOF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IkvHyRfDqYoIOsGDA1k5ARdKsBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYB3REDKCkSfdIBKJoVfkAWEBN6FEErYFIgAOF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IkvHyRfDqYoIOsGDA1k5ARdKsBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 840,
+      "shareCount": 54,
+      "playCount": 9849,
+      "collectCount": 60,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [
+        "@Morphe Cosmetics"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6660304559292858373",
+          "name": "morpheofficial",
+          "nickName": "Morphe Cosmetics",
+          "profileUrl": "https://www.tiktok.com/@6660304559292858373"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712528782401277206",
+      "text": "Am gasit noul meu sacou preferat! IL IUBESC",
+      "textLanguage": "ro",
+      "createTime": 1795713046,
+      "createTimeISO": "2026-11-26T17:10:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sakura-lined street",
+        "musicAuthor": "KCNX",
+        "musicOriginal": false,
+        "musicAlbum": "Sakura-lined street",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oMSGLCo1ma2nJfZCgAMnIeshgZwPNxFbwDpzAf",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oEF4AAftZIUCNQQf1BIAZ1DoAjoFEBqrBgSZbI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oEF4AAftZIUCNQQf1BIAZ1DoAjoFEBqrBgSZbI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7413262715211171856"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7712528782401277206",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0DBA8KfAIs1iCA7EQBwIapBwi0CSVAnp6hLIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=vP7bv3kwggAzYzkBmiROBAErYlw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261126171046-7712528782401277206-ron-RO.vtt?signature=3j5ZOwybCrc4o76X2TZG",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fe9f826497bdc8c6ae6da66a174d92f4/6b201288/video/tos/useast5/tos-useast5-v-0068c799-tx/4b23d3feb40149f59e53511e359c7b04/?a=1988&bti=ODszNWYuMDE6&&bt=2149&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=M2RxeXA5cm45ZjMzbzczNUBpM2RxeXA5cm45ZjMzbzczNUAvMjVpMmRjYzFhLS1kMTFzYSMvMjVpMmRjYzFhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0DBA8KfAIs1iCA7EQBwIapBwi0CSVAnp6hLIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=vP7bv3kwggAzYzkBmiROBAErYlw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 373,
+      "shareCount": 9,
+      "playCount": 5182,
+      "collectCount": 10,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711787161057545494",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795540375,
+      "createTimeISO": "2026-11-24T17:12:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Teacup After Rain",
+        "musicAuthor": "Bike Bell Whisper",
+        "musicOriginal": false,
+        "musicAlbum": "Nightsong Melodies",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0YGf4g0QE3wGNFBN3UakD6CpYevEtAfAFAF6z",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYFRGA5TeFCOBAlAEoADDzNCGV4fE9jAabfAED~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYFRGA5TeFCOBAlAEoADDzNCGV4fE9jAabfAED~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7661308675801942026"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7711787161057545494",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 147,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ow1rBEDEIFBEbgpDfEAgI02F7cFBTeQVa0YRkx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ymzOSviwK4s7dkr0cXHayPhEiWY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261124171255-7711787161057545494-ron-RO.vtt?signature=180Uac6MegvbkmdpF94SH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/953f6853c4a36efc370f3cd1feea3deb/6b2012d8/video/tos/useast5/tos-useast5-v-0068c799-tx/4ccc10fb5eb04075a8f3958b98885a8c/?a=1988&bti=ODszNWYuMDE6&&bt=3257&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=MztwOW45cmp2ZjMzbzczNUBpMztwOW45cmp2ZjMzbzczNUBjMWtqMmRjXi9hLS1kMTFzYSNjMWtqMmRjXi9hLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ow1rBEDEIFBEbgpDfEAgI02F7cFBTeQVa0YRkx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ymzOSviwK4s7dkr0cXHayPhEiWY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1305,
+      "shareCount": 44,
+      "playCount": 10300,
+      "collectCount": 28,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710987574948465922",
+      "text": "Cadouri de Craciun pentru el sub 250 lei. Gasiti tot gift guid-ul la mine in bio🤍 #giftguide #secretsantaideas #holidaygiftideas ",
+      "textLanguage": "ro",
+      "createTime": 1795354207,
+      "createTimeISO": "2026-11-22T13:30:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Blue Tile Terrace",
+        "musicAuthor": "Marcus Reed Jr",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8GEAoemQfeWrLD1mILEKfMVIAMCWIyAmNDZCA",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8ZAEIIz4iyHWAAQ9BaLv8ybDsWAriDE90wBA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8ZAEIIz4iyHWAAQ9BaLv8ybDsWAriDE90wBA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7692238989343852544"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7710987574948465922",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 151,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okACBlQC9O1IfAvd7oBXTESzyg7IiciwAG8CZx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=jtyVqtn0FAlcUhRP%2FwXtbCBwwPM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261122133007-7710987574948465922-ron-RO.vtt?signature=15w7JDrJl8pjB0JtunGfu",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e7ef9223a3227579137144b7f6527a65/6b2012dc/video/tos/useast5/tos-useast5-v-0068c799-tx/12d4eadebbcc4e9ab4a3276b492d7a76/?a=1988&bti=ODszNWYuMDE6&&bt=705&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=amprZnU5cjxoZjMzbzczNUBpamprZnU5cjxoZjMzbzczNUBgM2M0MmRjcC5hLS1kMTFzYSNgM2M0MmRjcC5hLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okACBlQC9O1IfAvd7oBXTESzyg7IiciwAG8CZx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=jtyVqtn0FAlcUhRP%2FwXtbCBwwPM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3974,
+      "shareCount": 235,
+      "playCount": 63800,
+      "collectCount": 1394,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "giftguide",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "secretsantaideas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "holidaygiftideas",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710545846277868823",
+      "text": "Îmi place să experimentez cu stilul meu, iar părul face mereu parte din poveste. Straight, curly, messy bun… you name it.\n\nȘi pentru că fiecare look vine cu puțin (sau mai mult) styling, îngrijirea părului e la fel de importantă. Gama GLISS Ultimate Repair și noul Micro Repair Bonding Spray ajută la repararea și protejarea firului de păr. ✨\n\n#SchwarzkopfGLISS #GLISSUltimateRepair #HairCareRoutine",
+      "textLanguage": "ro",
+      "createTime": 1795251362,
+      "createTimeISO": "2026-11-21T08:56:02.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/815bf51d0594ff470e440babb5715219/6b1dc3c8/video/tos/no1a/tos-no1a-v-2370-no/ooUgQmFeM8kkr7XCFRDCYyAnJdrguBIUbVE7fT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=audio_mpeg&rc=OmU6NWk0ZjVoNWhlNzo6ZkBpandxaW05cjxvZjMzbzU8NUBfLjAyLzEtX18xMWMtNjUzYSNtLWdrMmQ0bS1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/323e18cebddf4cc4db7c2b568e0568d4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=002f3bee&x-expires=1797260400&x-signature=ur4Hb%2FEuo6Ifu0q9dQcS7ueAxI8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7710545894885690135"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7710545846277868823",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogzWKelfAAADAjnGAILcAuIGDeKlpUrILIFACQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=V6ZUHuPB31%2FK3o4vp%2FbNqqvqyh8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261121085602-7710545846277868823-ron-RO.vtt?signature=VluvQH79psRlQd2Oz7Su",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6c262c857cbc73b015c35d7ca876d348/6b201268/video/tos/useast5/tos-useast5-v-0068c799-tx/f40dd9fc55b64baf9dcc707a0873c2ac/?a=1988&bti=ODszNWYuMDE6&&bt=2831&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=ams4cXA5cnJvZjMzbzczNUBpams4cXA5cnJvZjMzbzczNUBzanA0MmRrbC1hLS1kMTFzYSNzanA0MmRrbC1hLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogzWKelfAAADAjnGAILcAuIGDeKlpUrILIFACQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=V6ZUHuPB31%2FK3o4vp%2FbNqqvqyh8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 269,
+      "shareCount": 5,
+      "playCount": 4149,
+      "collectCount": 5,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "schwarzkopfgliss",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "glissultimaterepair",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "haircareroutine",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710156875915889942",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795160802,
+      "createTimeISO": "2026-11-20T07:46:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "61565527143284736",
+        "name": "adagoiu",
+        "profileUrl": "https://www.tiktok.com/@adagoiu",
+        "nickName": "Ada",
+        "verified": false,
+        "signature": "fashion, art, design & everything in between",
+        "bioLink": "https://www.adagoiu.com",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1455021080,
+        "hasActiveStory": false,
+        "following": 447,
+        "friends": 310,
+        "fans": 59300,
+        "heart": 6700000,
+        "video": 1638,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "New Home by Austin Farwell SLOWED",
+        "musicAuthor": "avdloss",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/cfde117d1c7659c32c9153803e8b1336/6b1dc3cd/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ccaffe8143b744c39a6bb1b5d3014d96/?a=1233&bti=ODszNWYuMDE6&&bt=109&ft=GSDrKInz7ThQaYcVXq8Zmo&mime_type=video_mp4&rc=M3FxPDQ6ZjwzOjMzODU8NEBpM3FxPDQ6ZjwzOjMzODU8NEBobGRzcjQwcl5gLS1kMS1zYSNobGRzcjQwcl5gLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155900480722F162679A74806C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b092748e4b45d593b42d19a55061d979~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0f1a7f14&x-expires=1797260400&x-signature=EYLxa6yLQXMSEmbzDUFvDX9UYUE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b092748e4b45d593b42d19a55061d979~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0f1a7f14&x-expires=1797260400&x-signature=EYLxa6yLQXMSEmbzDUFvDX9UYUE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7049275959472278274"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adagoiu/video/7710156875915889942",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 27,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4BYEuefKBvg4Zv7VvYeVQ75BfeagUsAMgCEgf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=yHayS%2BrWEfpuqBbxmFLkUFlGDUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261120074642-7710156875915889942-eng-US.vtt?signature=1gmWnGnLswmA99Lo4cRQw",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5c2763ad0b0b00da6536a8852649a55d/6b201260/video/tos/useast5/tos-useast5-v-0068c799-tx/bf0f5a58eec74d48996b0746a17520b8/?a=1988&bti=ODszNWYuMDE6&&bt=2630&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=M2k0NGs5cm15ZTMzbzczNUBpM2k0NGs5cm15ZTMzbzczNUBoMnNeMmRrZnNhLS1kMTFzYSNoMnNeMmRrZnNhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/T9NQ2CuR52bSZMuUZ/records/subtitle-adagoiu-20261120074642-7710156875915889942-ron-RO.vtt?signature=1wGz0YjgbYa5UheyAd2ZG",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/eedc9d7642d8c2807b2fac0de331bc06/6b201260/video/tos/useast5/tos-useast5-v-0068c799-tx/e047ab04091f4cab8f1928564df64ad7/?a=1988&bti=ODszNWYuMDE6&&bt=2630&ft=aEKq_qT0mIoPD12YqF4S3wUrKZAbMeF~O5&mime_type=video_mp4&rc=M2k0NGs5cm15ZTMzbzczNUBpM2k0NGs5cm15ZTMzbzczNUBoMnNeMmRrZnNhLS1kMTFzYSNoMnNeMmRrZnNhLS1kMTFzcw%3D%3D&l=20261212155900480722F162679A74806C&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4BYEuefKBvg4Zv7VvYeVQ75BfeagUsAMgCEgf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=yHayS%2BrWEfpuqBbxmFLkUFlGDUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 10600,
+      "shareCount": 753,
+      "playCount": 92500,
+      "collectCount": 809,
+      "commentCount": 43,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1703992659",
+          "name": "emily",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1783277988",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5076850118",
+          "name": "warm vintage",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adagoiu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

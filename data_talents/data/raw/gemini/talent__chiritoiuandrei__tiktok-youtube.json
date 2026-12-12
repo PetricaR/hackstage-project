@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:chiritoiuandrei",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: @chiritoiuandrei\nInternal id: talent:chiritoiuandrei\nThe name above is a social media handle; the person's real name may differ.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCLft5gzv4SOYl4HyZiSEvaQ [review; followers=2030; name on profile=ChiriAndrei; ChiriAndrei channel links IG chiritoiuandrei]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- tiktok: https://www.tiktok.com/@chiritoiuandrei [review; followers=215; name on profile=Chiritoiu Andrei; same handle but tiny account (212 followers)]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@andreixchiri\",\"url\":\"https://www.youtube.com/@andreixchiri\",\"display_name\":\"ChiriAndrei\",\"followers\":1970,\"verified_badge\":false,\"confidence\":\"medium\",\"evidence\":\"YouTube channel UCLft5gzv4SOYl4HyZiSEvaQ uses the handle @andreixchiri (matching his official TikTok) and display name ChiriAndrei, has 1.97K subscribers and 20 Shorts of Andrei Chiritoiu's architecture and real estate commentary, and links directly to instagram.com/chiritoiuandrei in its bio and links.\",\"sources\":[\"https://www.youtube.com/channel/UCLft5gzv4SOYl4HyZiSEvaQ\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"@andreixchiri\",\"url\":\"https://www.tiktok.com/@andreixchiri\",\"display_name\":\"Andrei Chiri\",\"followers\":177000,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Andrei Chiritoiu (@chiritoiuandrei on Instagram, known online as Andrei Chiri) is a Romanian architect and real estate content creator whose official TikTok is @andreixchiri rather than the small @chiritoiuandrei candidate; this is confirmed by a May 2026 PressOne interview embedding his @andreixchiri TikToks and citing over 170K followers, the HappyFishTV Gojira podcast description explicitly identifying @andreixchiri, his Global Talent agency profile, and LikeLoop analytics showing 177K followers as of August 2026.\",\"sources\":[\"https://www.tiktok.com/@andreixchiri\",\"https://likeloop.io/ro/creator/tudoristea-tiktok/\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 30,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1397
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1758
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1397,
+  "total_output_tokens": 1758,
+  "total_thought_tokens": 5751,
+  "total_tokens": 8906,
+  "total_tool_use_tokens": 0
+ }
+}

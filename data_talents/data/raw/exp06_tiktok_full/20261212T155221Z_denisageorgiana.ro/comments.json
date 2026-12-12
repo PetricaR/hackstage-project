@@ -1,0 +1,195 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7709907585817742594",
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7713961723014712598",
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7703625739307945238",
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7716613136207400214",
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7697326325928840470",
+      "https://www.tiktok.com/@denisageorgiana.ro/video/7698773956853107990"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "YE17dogNfjNh1yV2o",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 7,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 15,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "gncbiGcAxP2iKYs9f"
+  ],
+  "posts_rescraped": 7,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7697326325928840470",
+      "comment_id": "7697916833584284438",
+      "text": "",
+      "created": "2026-10-18T08:09:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7697326325928840470",
+      "comment_id": "7697337187738190614",
+      "text": "❤️❤️❤️",
+      "created": "2026-10-16T18:39:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7716613136207400214",
+      "comment_id": "7716614559701041942",
+      "text": "❤️❤️❤️",
+      "created": "2026-12-07T17:26:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7716613136207400214",
+      "comment_id": "7716909214798725910",
+      "text": "❤️🦠💚",
+      "created": "2026-12-08T12:29:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7713961723014712598",
+      "comment_id": "7714038375535657750",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-30T18:49:08.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7703625739307945238",
+      "comment_id": "7704424006578225942",
+      "text": "E a 3 a zi și eu tot nu vad \"ce mănânc intri zi până la Crăciun\"",
+      "created": "2026-11-04T21:00:25.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7698773956853107990",
+      "comment_id": "7699839804607988502",
+      "text": "Codul de reducere nu este acceptat de site , am încercat să plasez o comandă acum .",
+      "created": "2026-10-23T12:31:35.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "comment_id": "7706026083733209878",
+      "text": "Bună. Folosești vitaminele in alăptare?",
+      "created": "2026-11-09T04:38:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "comment_id": "7707754027447665430",
+      "text": "Super recomand! 😍",
+      "created": "2026-11-13T20:22:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "comment_id": "7700967847149978390",
+      "text": "Până când e valabilă oferta? 🥰",
+      "created": "2026-10-26T13:29:05.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "comment_id": "7699883934356144918",
+      "text": "First",
+      "created": "2026-10-23T15:22:45.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "comment_id": "7699883929243730710",
+      "text": "super! mulțumim pentru recomandare",
+      "created": "2026-10-23T15:22:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7709907585817742594",
+      "comment_id": "7711084242689032982",
+      "text": "Eu iau probiotice de mai mult de un an deja, dar, din pacate, nu am reusit sa scap de aceste infectii 🥺",
+      "created": "2026-11-22T19:45:33.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7709907585817742594",
+      "comment_id": "7713730147236545302",
+      "text": "Ani de zile cu infecții în gât și antibiotice . M-au distrus , le-am oprit dintr-o dată și am început să iau kijemea (acela top cu cele mai multe bacterii). Este cel mai bun probiotic, are mai multe dar este bun acela cu cele mai multe bacteri .",
+      "created": "2026-11-29T22:53:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisageorgiana.ro/video/7709907585817742594",
+      "comment_id": "7709914466548220694",
+      "text": "💚💚💚",
+      "created": "2026-11-19T16:06:13.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

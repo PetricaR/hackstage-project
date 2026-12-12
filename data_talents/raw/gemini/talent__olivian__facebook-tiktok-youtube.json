@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:olivian",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: @olivian____\nInternal id: talent:olivian\nThe name above is a social media handle; the person's real name may differ.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"olivianVigh\",\"url\":\"https://www.youtube.com/@olivianVigh\",\"display_name\":\"Olivian Vigheciu\",\"followers\":758,\"verified_badge\":false,\"confidence\":\"medium\",\"evidence\":\"Matches the creator's real full name Olivian Vigheciu (Romanian bespoke menswear designer and former @olivian____). The channel @olivianVigh has 758 subscribers and bio 'THE NEW ENTRANCE' with a Facebook link, though it currently has no public videos.\",\"sources\":[\"https://www.youtube.com/@olivianVigh\"]},{\"platform\":\"facebook\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"low\",\"evidence\":\"Although the YouTube channel @olivianVigh displays a Facebook link label, no public Facebook profile or page URL for Olivian Vigheciu (@olivian____ / @olivian.vigheciu) could be retrieved or verified via search.\",\"sources\":[]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"olivian.vigheciu\",\"url\":\"https://www.tiktok.com/@olivian.vigheciu\",\"display_name\":\"Olivian Vigheciu\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"The creator renamed their TikTok handle from @olivian____ to @olivian.vigheciu: the exact same video ('Am fentat și nammos', 1,435 likes, 22 comments) appears under both @olivian____ and @olivian.vigheciu. Recent posts from July to November 2026 under @olivian.vigheciu cover bespoke tailoring, Dormeuil fabrics, and Consiglieri soft tailoring, matching Olivian Vigheciu's fashion designer profile.\",\"sources\":[\"https://www.tiktok.com/@olivian.vigheciu\",\"https://www.tiktok.com/@olivian____\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 60,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1278
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 2467
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1278,
+  "total_output_tokens": 2467,
+  "total_thought_tokens": 7643,
+  "total_tokens": 11388,
+  "total_tool_use_tokens": 0
+ }
+}

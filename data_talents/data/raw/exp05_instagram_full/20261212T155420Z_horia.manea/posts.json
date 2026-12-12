@@ -1,0 +1,44 @@
+{
+  "actor": "apify~instagram-post-scraper",
+  "input": {
+    "username": [
+      "horia.manea"
+    ],
+    "resultsLimit": 30,
+    "onlyPostsNewerThan": "2025-12-12",
+    "dataDetailLevel": "detailedData"
+  },
+  "run_id": "2OzJ9Jhq7WDDPLJDp",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "post": 0,
+    "post-details": 0,
+    "music-data": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "inputUrl": "https://www.instagram.com/horia.manea",
+      "id": "6197323514",
+      "username": "horia.manea",
+      "url": "https://www.instagram.com/horia.manea",
+      "fullName": "Horia Manea",
+      "biography": "🍰Pastrychef/🧑‍🍳 Chef\n📺Tv Host @meniudevedeta luni-vineri 10:30 @antenastarsoficial\n🔪🔪🔪@chefilacutite - sez.12\nColaborări - Andrei@wbt.ro",
+      "externalUrls": [],
+      "followersCount": 103677,
+      "followsCount": 1622,
+      "isBusinessAccount": true,
+      "businessCategoryName": "Digital creator",
+      "private": false,
+      "verified": true,
+      "profilePicUrl": "https://scontent-bos5-1.cdninstagram.com/v/t51.75761-19/505488037_18329997280203515_5642979832427689409_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GKUiIR770p4QCR9BAMG1i4JC5E9ObvEnAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=66-NdYCIP9MQ7kNvwEdHMDg&_nc_oc=Adq40-Ciecso-52OucKsIhr9-9vv7Y81TyTiApOQtkHGsmBO6ipPiMsUJ0dprs8cbOUhMJahhG9rk0T5szqJkGkL&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=2bcdpO7GwDfxrf1vwNIQxQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQUnWATrYpYFC2ck89SX3Okj4wbNN-jTZGl803yozNfAxA&oe=6B23253D",
+      "profilePicUrlHD": "https://scontent-bos5-1.cdninstagram.com/v/t51.75761-19/505488037_18329997280203515_5642979832427689409_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GKUiIR770p4QCR9BAMG1i4JC5E9ObvEnAQAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=66-NdYCIP9MQ7kNvwEdHMDg&_nc_oc=Adq40-Ciecso-52OucKsIhr9-9vv7Y81TyTiApOQtkHGsmBO6ipPiMsUJ0dprs8cbOUhMJahhG9rk0T5szqJkGkL&_nc_zt=24&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=2bcdpO7GwDfxrf1vwNIQxQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQVtqgVkBa01vxOfOpIMZ7ii1OQhqfOVzf97bweZP4d1PQ&oe=6B23253D",
+      "latestIgtvVideos": [],
+      "latestPosts": [],
+      "error": "Restricted profile",
+      "isRestrictedProfile": true,
+      "restrictionReason": "You must be 18 years old or over to see this profile",
+      "fbid": "17841406105444665"
+    }
+  ]
+}

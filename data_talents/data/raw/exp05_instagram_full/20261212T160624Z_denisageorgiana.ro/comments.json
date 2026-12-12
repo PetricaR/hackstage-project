@@ -1,0 +1,65 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Df7ZfmcIIdQ/",
+      "https://www.instagram.com/p/DeuLKSHoequ/",
+      "https://www.instagram.com/p/Dgs6t8sCIsL/",
+      "https://www.instagram.com/p/Dgp9FDexh7l/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "N9gFByCugqDqSKoG9",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Dgp9FDexh7l/",
+      "comment_id": "18081540677775646",
+      "text": "Un Crăciun ușor pentru microbiomul nostru ❤️🦠",
+      "timestamp": "2026-12-08T11:00:19.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DeuLKSHoequ/",
+      "comment_id": "18135042637861215",
+      "text": "Ceva fresh?",
+      "timestamp": "2026-11-17T01:09:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DeuLKSHoequ/",
+      "comment_id": "18081018689427816",
+      "text": "😍",
+      "timestamp": "2026-11-17T01:08:14.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7ZfmcIIdQ/",
+      "comment_id": "17980233903137821",
+      "text": "Mulțumim că ți-ai împărtășit experiența 🙏🥹❤️",
+      "timestamp": "2026-11-19T15:37:45.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgs6t8sCIsL/",
+      "comment_id": "17920640697558378",
+      "text": "Foarte util. Nu știam de ce acest site.",
+      "timestamp": "2026-12-10T10:28:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

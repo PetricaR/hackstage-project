@@ -1,0 +1,344 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "https://www.tiktok.com/@smarandastirbu/video/7676192437525613846",
+      "https://www.tiktok.com/@smarandastirbu/video/7673179269270572290",
+      "https://www.tiktok.com/@smarandastirbu/video/7678610753733135638",
+      "https://www.tiktok.com/@smarandastirbu/video/7677982799764196630"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "5VAODGssbUoWd6htm",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 6,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 30,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "ARkxgX4cAlHyoku5M"
+  ],
+  "posts_rescraped": 6,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7655680663304536854",
+      "text": "De unde ai topul?",
+      "created": "2026-06-26T12:31:21.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7652821921394049814",
+      "text": "Prima❤️😍",
+      "created": "2026-06-18T19:37:43.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7652821559199433494",
+      "text": "Primaaaa",
+      "created": "2026-06-18T19:36:21.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7652822029070484246",
+      "text": "Primaa",
+      "created": "2026-06-18T19:38:12.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7652822918351356694",
+      "text": "Ok",
+      "created": "2026-06-18T19:41:42.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7652961240687854358",
+      "text": "👏👏👏👏👏👏👏👏👏👏👏👏",
+      "created": "2026-06-19T04:39:11.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7652874534371230486",
+      "text": "🤩🤩🤩",
+      "created": "2026-06-18T23:02:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7652821163365780758",
+      "comment_id": "7662542095705473814",
+      "text": "😳😳😳",
+      "created": "2026-07-15T00:17:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7673179269270572290",
+      "comment_id": "7675419386749272865",
+      "text": "💞💞💞",
+      "created": "2026-08-18T17:07:43.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7673179269270572290",
+      "comment_id": "7673834086889571075",
+      "text": "ultimele reclame inainte sa fii medic si sa nu mai poti face reclama la nimic....",
+      "created": "2026-08-14T10:36:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7676192437525613846",
+      "comment_id": "7685745050727219990",
+      "text": "baselin",
+      "created": "2026-09-15T12:56:46.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7676192437525613846",
+      "comment_id": "7676192856212144898",
+      "text": "primu",
+      "created": "2026-08-20T19:09:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7676192437525613846",
+      "comment_id": "7677959251298730755",
+      "text": "pe rozi lips",
+      "created": "2026-08-25T13:23:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7676192437525613846",
+      "comment_id": "7676193157013488406",
+      "text": "💗💗💗",
+      "created": "2026-08-20T19:10:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7676192437525613846",
+      "comment_id": "7695025967161393942",
+      "text": "eu lam incercat pe cel roz",
+      "created": "2026-10-10T13:11:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7678610753733135638",
+      "comment_id": "7679413256943846166",
+      "text": "Ce ochi ai",
+      "created": "2026-08-29T11:26:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7678610753733135638",
+      "comment_id": "7678611686890357526",
+      "text": "Primu",
+      "created": "2026-08-27T07:35:29.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7678610753733135638",
+      "comment_id": "7679874624167248662",
+      "text": "Îmi place mult părul tău care e precum mătasea 🥰😁❤️,Selly e mândru că te are pe tine!😁😁",
+      "created": "2026-08-30T17:16:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7702728037004378903",
+      "text": "De ce merge pe vârfuri?",
+      "created": "2026-10-31T07:19:45.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7675363083464852246",
+      "text": "nu mai bine îți comanzi direct micul dejun ?",
+      "created": "2026-08-18T13:29:19.000Z",
+      "likes": 18,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7676010642604376854",
+      "text": "Black mirror its real",
+      "created": "2026-08-20T07:22:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7675362141662741270",
+      "text": "Primul",
+      "created": "2026-08-18T13:25:35.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7676178390462612246",
+      "text": "Smara imi sai like la com pls",
+      "created": "2026-08-20T18:13:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7675431632316924694",
+      "text": "te dor",
+      "created": "2026-08-18T17:55:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7675362605116572438",
+      "text": "a douaa",
+      "created": "2026-08-18T13:27:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7697729110974169878",
+      "text": "Nu toți aveam bani tai",
+      "created": "2026-10-17T20:00:51.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7697729109348778754",
+      "text": "Nu avem nevoie",
+      "created": "2026-10-17T20:00:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7675361265467936022",
+      "comment_id": "7675418078633657120",
+      "text": "💋💋💋",
+      "created": "2026-08-18T17:02:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7677982799764196630",
+      "comment_id": "7677983586461319958",
+      "text": "prima 💁💁💁",
+      "created": "2026-08-25T14:58:11.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@smarandastirbu/video/7677982799764196630",
+      "comment_id": "7678232263533298454",
+      "text": "🥰",
+      "created": "2026-08-26T07:03:50.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

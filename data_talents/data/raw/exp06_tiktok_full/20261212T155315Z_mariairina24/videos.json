@@ -1,0 +1,2785 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "mariairina24"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "wBiI2ww3CCA3vrXmH",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7666132760544726275",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1784910630,
+      "createTimeISO": "2026-07-24T16:30:30.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "khakimovaakh",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/47cb53828bdffdd28a81b74598161964/6b1dc25c/video/tos/alisg/tos-alisg-v-27dcd7/osIJcQqC0lDmpNuuDBIHDVFCfAAB2gfsEjUALh/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=ajRma3A5cjZuPDMzODU8NEBpajRma3A5cjZuPDMzODU8NEBvNGM2MmRjYl9hLS1kMS1zYSNvNGM2MmRjYl9hLS1kMS1zcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2b504dec906826f5663f410edd8b22a1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a69b4a87&x-expires=1797260400&x-signature=RMnX99Ut2tU0AhToHLMA5XTHz5M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2b504dec906826f5663f410edd8b22a1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a69b4a87&x-expires=1797260400&x-signature=RMnX99Ut2tU0AhToHLMA5XTHz5M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7662671409214130951"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7666132760544726275",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM2KcCkDqBkqF7zFEAN5yAEfEFgjfYbg8RIyVq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=I8yE9K2RpcjPZ%2BZSNGrFxT8gkl0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM2KcCkDqBkqF7zFEAN5yAEfEFgjfYbg8RIyVq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=I8yE9K2RpcjPZ%2BZSNGrFxT8gkl0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 189200,
+      "shareCount": 4675,
+      "playCount": 1100000,
+      "collectCount": 7814,
+      "commentCount": 198,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7626706945642089750",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1775731094,
+      "createTimeISO": "2026-04-09T10:38:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Originalton",
+        "musicAuthor": "𝐁𝐥𝐤𝐧 𝐌𝐮𝐳𝐢𝐤𝐚",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1e77a727afe210bb73a945406ade7d6c/6b1dc288/video/tos/useast2a/tos-useast2a-v-2370-euttp/o42AARQfCmdyihB0EKSaExQBoi2KnEAm6X0qEA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M2p3PG45cjtmcDMzZjU8M0BpM2p3PG45cjtmcDMzZjU8M0BhL2ZxMmRjXmdgLS1kMWNzYSNhL2ZxMmRjXmdgLS1kMWNzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/4b04d3be601d513b3dbc08f31bd75617~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=193fde4a&x-expires=1797260400&x-signature=oX7TD6iuM7PYtEkJMBJXxdhoujM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/4b04d3be601d513b3dbc08f31bd75617~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=193fde4a&x-expires=1797260400&x-signature=oX7TD6iuM7PYtEkJMBJXxdhoujM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7324758581751483169"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7626706945642089750",
+      "videoMeta": {
+        "height": 576,
+        "width": 1024,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMfSXrVACCAix2wFwsBLy0IZ6IPBjgIA8i7CDw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=DLn5uYKL%2F3dpRRac40sICWhftDw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMfSXrVACCAix2wFwsBLy0IZ6IPBjgIA8i7CDw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=DLn5uYKL%2F3dpRRac40sICWhftDw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 54300,
+      "shareCount": 568,
+      "playCount": 692700,
+      "collectCount": 2608,
+      "commentCount": 54,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7620476068281077014",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1774280355,
+      "createTimeISO": "2026-03-23T15:39:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9dae084401afbb240674e3158b92ad26/6b1dc25f/video/tos/no1a/tos-no1a-v-2370-no/owIDpwAy2FlVUBm4fv6F3cACEGkUCYAIigfFJv/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=amZkN3M5cjxvOjMzbzU8NUBpamZkN3M5cjxvOjMzbzU8NUA2cDViMmRjcS1hLS1kMTFzYSM2cDViMmRjcS1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7620476085562772246"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7620476068281077014",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEJpKAdUXQTqegAnYBs4WGAe5eeIo5BlGUY6Rr~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=BxqMBAMGpxcq8gd64e7q67aXhC4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20260323153915-7620476068281077014-eng-US.vtt?signature=12HM5j6zCFb0XHoqXcUXd",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c2e054c1dc00dd6cfd3d79e7bbb7526e/6b2010ff/video/tos/useast5/tos-useast5-v-0068c799-tx/514ae5831a114be6b729615c8dc8fdfb/?a=1988&bti=ODszNWYuMDE6&&bt=5596&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=aml5OG05cjVvOjMzbzczNUBpaml5OG05cjVvOjMzbzczNUA0NDFpMmRrcS1hLS1kMTFzYSM0NDFpMmRrcS1hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20260323153915-7620476068281077014-ron-RO.vtt?signature=Ot38nwXyN6rmHGUd8c9Z",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d69ecf1cec6e65781092aac31432f942/6b2010ff/video/tos/useast5/tos-useast5-v-0068c799-tx/90c87d22fe2c40bb85ef453720644048/?a=1988&bti=ODszNWYuMDE6&&bt=5596&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=aml5OG05cjVvOjMzbzczNUBpaml5OG05cjVvOjMzbzczNUA0NDFpMmRrcS1hLS1kMTFzYSM0NDFpMmRrcS1hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEJpKAdUXQTqegAnYBs4WGAe5eeIo5BlGUY6Rr~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=BxqMBAMGpxcq8gd64e7q67aXhC4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 67200,
+      "shareCount": 1550,
+      "playCount": 642900,
+      "collectCount": 2414,
+      "commentCount": 716,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718390730883910934",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1797077891,
+      "createTimeISO": "2026-12-12T12:18:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "тг|nezirovd",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c99e62105b2268bbcb0c17445b2697bb/6b1dc25f/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ogEAymzUyBhAFgJ5mxECAFEBIED8fMAh3f3IgQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=ank2eW05cjU0cjMzODU8NEBpank2eW05cjU0cjMzODU8NEBvZzRhMmQ0MW1gLS1kMS1zYSNvZzRhMmQ0MW1gLS1kMS1zcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4174458652052db7e03c0b12c3c0049c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ee01f9c5&x-expires=1797260400&x-signature=yfepi9nReY4Qte1MLzNTa5nyvhk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4174458652052db7e03c0b12c3c0049c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ee01f9c5&x-expires=1797260400&x-signature=yfepi9nReY4Qte1MLzNTa5nyvhk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7363968163169585921"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7718390730883910934",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMOEbiDBgIZBztOifSrRFDA2I5dI4HIFTeYwIk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=BrRDdnmYxl5C1og4Bb36Rm0GRc4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMOEbiDBgIZBztOifSrRFDA2I5dI4HIFTeYwIk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=BrRDdnmYxl5C1og4Bb36Rm0GRc4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 81,
+      "shareCount": 4,
+      "playCount": 634,
+      "collectCount": 1,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718383335268945174",
+      "text": "NU ESTE COLABORARE PLATITA!! \nI swear by thiiissss 😩😩 Aveti cod Irina5 pe @Natural Hysteria 👩🏽‍🦱💞",
+      "textLanguage": "ro",
+      "createTime": 1797076167,
+      "createTimeISO": "2026-12-12T11:49:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4b6dbadee9519998786f790030fcb2be/6b1dc278/video/tos/no1a/tos-no1a-v-2370-no/og6I1LDTIGWAOSomaAAeEWZWIepRRGLIecIAmA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M243Onc5cmxtZjMzbzU8NUBpM243Onc5cmxtZjMzbzU8NUBmam1eMmQ0NmJhLS1kMTFzYSNmam1eMmQ0NmJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718383353258347286"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7718383335268945174",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIe5SVxBmWqhQAIf0NpLSI0GDf0sOgj0lRIAFL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WJ5v%2F9l6I%2FfAT7DpCJHlsjyDEWw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261212114927-7718383335268945174-ron-RO.vtt?signature=17Qr04snLcwNuhgdJGfZ0",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ce30c0fb1d5b57d13176ba38d0b52d7a/6b201118/video/tos/useast5/tos-useast5-v-0068c799-tx/b65a3353daa84738bfe1eea62a359fcf/?a=1988&bti=ODszNWYuMDE6&&bt=6870&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=am9nZG45cmltZjMzbzczNUBpam9nZG45cmltZjMzbzczNUBhaGheMmQ0NmJhLS1kMTFzYSNhaGheMmQ0NmJhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIe5SVxBmWqhQAIf0NpLSI0GDf0sOgj0lRIAFL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WJ5v%2F9l6I%2FfAT7DpCJHlsjyDEWw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 68,
+      "shareCount": 4,
+      "playCount": 504,
+      "collectCount": 5,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Natural Hysteria"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7148867303475807238",
+          "name": "naturalhysteria",
+          "nickName": "Natural Hysteria",
+          "profileUrl": "https://www.tiktok.com/@7148867303475807238"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718160507756137750",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1797024286,
+      "createTimeISO": "2026-12-11T21:24:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "🍃sic🍃",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/f135c735f34b610cadc72e8526cb0a65/6b1dc279/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/16f838bec72d40598e4c18ac296a0679/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mp4&rc=M293a2k6ZndkZjMzNzU8M0BpM293a2k6ZndkZjMzNzU8M0BqcS1pcjRnZ3BgLS1kMTZzYSNqcS1pcjRnZ3BgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/6fe3a0fbea2fab83627be5f3dff709a2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e0091b4c&x-expires=1797260400&x-signature=0RQAGlvIFSXk363W1efaoo%2BRoRo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/6fe3a0fbea2fab83627be5f3dff709a2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e0091b4c&x-expires=1797260400&x-signature=0RQAGlvIFSXk363W1efaoo%2BRoRo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7149651272206535430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7718160507756137750",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQY9B5BEZcY2BG9w8IvBhRGqPxNaEAFiEiaxj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=F0VQxSSegyGRwJdlM55vvgEhvpQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQY9B5BEZcY2BG9w8IvBhRGqPxNaEAFiEiaxj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=F0VQxSSegyGRwJdlM55vvgEhvpQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 277,
+      "shareCount": 9,
+      "playCount": 3711,
+      "collectCount": 14,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717397335428435222",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796846595,
+      "createTimeISO": "2026-12-09T20:03:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b0ab9160c9db2b283bb9cc828752d129/6b1dc274/video/tos/no1a/tos-no1a-v-2370-no/ogAGkIGIDpfQbBaxgEfAC3AAXFcmArFU68cJkz/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3JsN3g5cjR1ZjMzbzU8NUBpM3JsN3g5cjR1ZjMzbzU8NUBra240MmRrNWBhLS1kMTFzYSNra240MmRrNWBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7717397355338992406"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7717397335428435222",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 36,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogh3t1AAfABdAmBACA5ZoAIwziIFNjsAESiECn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=I2M25h5hF6EWgGsMhmWkZyj0DWI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261209200315-7717397335428435222-ron-RO.vtt?signature=S77It88KheOqzlVXP8sN",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6f976bd79db9383baec6720084b9674e/6b201114/video/tos/useast5/tos-useast5-v-0068c799-tx/7dbae39caaec47f3b56dcc2c50c70e36/?a=1988&bti=ODszNWYuMDE6&&bt=12727&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=M3gzOW45cmZ1ZjMzbzczNUBpM3gzOW45cmZ1ZjMzbzczNUA2LmZqMmQ0NGBhLS1kMTFzYSM2LmZqMmQ0NGBhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogh3t1AAfABdAmBACA5ZoAIwziIFNjsAESiECn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=I2M25h5hF6EWgGsMhmWkZyj0DWI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 404,
+      "shareCount": 5,
+      "playCount": 3325,
+      "collectCount": 12,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716651629197397270",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796672972,
+      "createTimeISO": "2026-12-07T19:49:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Pirates of the Caribbean Suite: Part 1",
+        "musicAuthor": "Hans Zimmer & Mariko Muranaka & Eliane Correa & Rusanda Panfili & Nairobi Chamber Choir & Odessa Orchestra & Friends & Gavin Greenaway",
+        "musicOriginal": false,
+        "musicAlbum": "The World of Hans Zimmer - Part II: A New Dimension",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/os0gfbDkQFCQY5BNuZEQnitgB9MHfZmpnqEJgN",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oUBErTjlEcetQSZBOnJDfBcZ5SCFAA0gANTnER~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oUBErTjlEcetQSZBOnJDfBcZ5SCFAA0gANTnER~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7436055248458745872"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7716651629197397270",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ood5sExiPMBZET7IHaC8BwBkDcAXiIZcc9YvB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JGj7oLWaKcsp7wJVYhof25sw69Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ood5sExiPMBZET7IHaC8BwBkDcAXiIZcc9YvB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JGj7oLWaKcsp7wJVYhof25sw69Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 247,
+      "shareCount": 7,
+      "playCount": 4779,
+      "collectCount": 9,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716096359400770839",
+      "text": "NU este parteneriat platit!!! Thank youuu @Umberto Giannini I loved opening this up 👩🏽‍🦱🎁🎅🏼🎄",
+      "textLanguage": "ro",
+      "createTime": 1796543701,
+      "createTimeISO": "2026-12-06T07:55:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d8a1a25fee083ed126ba578fc9b4bb8d/6b1dc304/video/tos/no1a/tos-no1a-v-2370-no/oY9NVBDJoyA0piE1AiifCAwF8FjApwEdEAB5Ku/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3Y3eXM5cnFrZjMzbzU8NUBpM3Y3eXM5cnFrZjMzbzU8NUBsNGFiMmRjNl5hLS1kMTFzYSNsNGFiMmRjNl5hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7716096460948769558"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7716096359400770839",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 180,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogzq1LAKeAQgfkwrJGjWabD6KILILIEoTiMQCe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=D8iNYt9NBZwLn0EKyElG2%2BPQQdY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261206075501-7716096359400770839-ron-RO.vtt?signature=18oiD3O5DyDwLgTbISrQj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/af8c6612230bca03239662a0efe3a76a/6b2011a4/video/tos/useast5/tos-useast5-v-0068c799-tx/de9cd707cc4343b2ac960544797f1513/?a=1988&bti=ODszNWYuMDE6&&bt=8599&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=ajg6dXk5cjlrZjMzbzczNUBpajg6dXk5cjlrZjMzbzczNUByNV8xMmRrNl5hLS1kMTFzYSNyNV8xMmRrNl5hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogzq1LAKeAQgfkwrJGjWabD6KILILIEoTiMQCe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=D8iNYt9NBZwLn0EKyElG2%2BPQQdY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 67,
+      "shareCount": 3,
+      "playCount": 1217,
+      "collectCount": 3,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Umberto Giannini"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6801160799130977285",
+          "name": "umbertogianninihair",
+          "nickName": "Umberto Giannini",
+          "profileUrl": "https://www.tiktok.com/@6801160799130977285"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714053633305873686",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796068081,
+      "createTimeISO": "2026-11-30T19:48:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1f6f2d3e6a4acb77e2d1eb6f57b2f543/6b1dc301/video/tos/no1a/tos-no1a-v-2370-no/oEAe6LXIEejTfG80QASLvLA0AzIoGWcIAAD3QE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3duZnk5cnd3ZjMzbzU8NUBpM3duZnk5cnd3ZjMzbzU8NUAtZTYuMmRzMjNhLS1kMTFzYSMtZTYuMmRzMjNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714053676859443971"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7714053633305873686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 177,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oorAINwEADEbLgxoA0YBfFvhLFkMIIfpRdDJJC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IpCUiwh67da217W51O8Vfaawv9I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261130194801-7714053633305873686-ron-RO.vtt?signature=Z2gk1MFA5InNopQUEV9A",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/321c656795224f5ea109ab6a46c02c3f/6b2011a1/video/tos/useast5/tos-useast5-v-0068c799-tx/d66991ccbcd54429b9730bfd2972b432/?a=1988&bti=ODszNWYuMDE6&&bt=2679&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=M2o3aWo5cmx3ZjMzbzczNUBpM2o3aWo5cmx3ZjMzbzczNUAta21uMmQ0MjNhLS1kMTFzYSMta21uMmQ0MjNhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oorAINwEADEbLgxoA0YBfFvhLFkMIIfpRdDJJC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IpCUiwh67da217W51O8Vfaawv9I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3494,
+      "shareCount": 34,
+      "playCount": 50600,
+      "collectCount": 170,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711639460911418647",
+      "text": "#curly #curlyhair ",
+      "textLanguage": "un",
+      "createTime": 1795505997,
+      "createTimeISO": "2026-11-24T07:39:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Paper Moon Static",
+        "musicAuthor": "Marnie Cusk",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4RF4CIyIbGNzNAExhjGLcHBehEb1VYaLjQ7ff",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4FIDIK1gCWfAbnuZFfc5qDBsAogUEtr2AC1AH~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4FIDIK1gCWfAbnuZFfc5qDBsAogUEtr2AC1AH~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7684150368565250075"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7711639460911418647",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okznFkfBkE5BRorEdPAlAB7TFB0AaieTiCCUIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=o6SFL1HcdCIzuCuXiTezFKK5g6w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okznFkfBkE5BRorEdPAlAB7TFB0AaieTiCCUIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=o6SFL1HcdCIzuCuXiTezFKK5g6w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 323,
+      "shareCount": 1,
+      "playCount": 5665,
+      "collectCount": 7,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "curly",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "curlyhair",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711319912832093462",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795431591,
+      "createTimeISO": "2026-11-23T10:59:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "culturedo",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/99c57c8f162a115f4fac3a822f925173/6b1dc26a/video/tos/no1a/tos-no1a-v-2370-no/osHsfeD0FAQtw7hmAMEkSMchosXIIgAfAfe16E/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=MztoOXA5cnVpeTMzbzU8NUBpMztoOXA5cnVpeTMzbzU8NUA2cGleMmRjY2xgLS1kMTFzYSM2cGleMmRjY2xgLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a1ef9a05acb759678f5f1a565c5a4bac~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e4278b89&x-expires=1797260400&x-signature=TADnYad6D1IXXYKxRqX6m%2FZ4dWU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a1ef9a05acb759678f5f1a565c5a4bac~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e4278b89&x-expires=1797260400&x-signature=TADnYad6D1IXXYKxRqX6m%2FZ4dWU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7489758720927353622"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7711319912832093462",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ookv9ImBcIYOJFZsz0ScjA9iBw8QaBHKiOwEE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IjBwxrERVDJdMdbEbD7dTboyxm4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261123105951-7711319912832093462-ron-RO.vtt?signature=JyJ2IRuOuh51kAiaYld5",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a3521afa26c954de1ea42ff7f3a9fc09/6b2010ff/video/tos/useast5/tos-useast5-v-0068c799-tx/109dde69340d480fb35f147517fe723a/?a=1988&bti=ODszNWYuMDE6&&bt=8048&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=amhtaW05cjk0ZjMzbzczNUBpamhtaW05cjk0ZjMzbzczNUBlLWNiMmRrbS9hLS1kMTFzYSNlLWNiMmRrbS9hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ookv9ImBcIYOJFZsz0ScjA9iBw8QaBHKiOwEE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IjBwxrERVDJdMdbEbD7dTboyxm4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 370,
+      "shareCount": 4,
+      "playCount": 6395,
+      "collectCount": 14,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711113823452744982",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795383604,
+      "createTimeISO": "2026-11-22T21:40:04.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5dbc6455badb3a8de3642edc3673671a/6b1dc26f/video/tos/no1a/tos-no1a-v-2370-no/osfWueJcAEA6ATIfAQXUBhIMt8rgqNsQLoDANQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=ajt2eHk5cmdwZjMzbzU8NUBpajt2eHk5cmdwZjMzbzU8NUAvaWpfMmRrLy5hLS1kMTFzYSMvaWpfMmRrLy5hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7711113851072219926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7711113823452744982",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 31,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogmGRrVvAguEEweoFAQ1L2Efjyyg5FQDEbkBM2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BTnP6PPxtI6EvY4AGxd6H0ETfck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261122214004-7711113823452744982-eng-US.vtt?signature=15hfWnts3CGg789XuDWVe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ae34a78df9552079abffea06656680a9/6b20110f/video/tos/useast5/tos-useast5-v-0068c799-tx/52754cee187b477bb3d1efabe9e7be32/?a=1988&bti=ODszNWYuMDE6&&bt=2825&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=Mzg3d3U5cjtwZjMzbzczNUBpMzg3d3U5cjtwZjMzbzczNUBnb29fMmRzLy5hLS1kMTFzYSNnb29fMmRzLy5hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261122214004-7711113823452744982-ron-RO.vtt?signature=EbJHaQuypqGVGtL2CtuJ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2f798232fd2548a5d4f38dec63e682c7/6b20110f/video/tos/useast5/tos-useast5-v-0068c799-tx/d6ce72a9a11d4e18a5f475df2aa48e0a/?a=1988&bti=ODszNWYuMDE6&&bt=2825&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=Mzg3d3U5cjtwZjMzbzczNUBpMzg3d3U5cjtwZjMzbzczNUBnb29fMmRzLy5hLS1kMTFzYSNnb29fMmRzLy5hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogmGRrVvAguEEweoFAQ1L2Efjyyg5FQDEbkBM2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BTnP6PPxtI6EvY4AGxd6H0ETfck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 329,
+      "shareCount": 5,
+      "playCount": 5812,
+      "collectCount": 6,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710374034709548310",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795211355,
+      "createTimeISO": "2026-11-20T21:49:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Amazing",
+        "musicAuthor": "INNA",
+        "musicOriginal": false,
+        "musicAlbum": "Hot",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oMDLQgIGFEeDcIxd0Q9vaxeYsrLe6zF7yHCQ8A",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/0551488fe3164a5e9de3e31cd8e8b4ff~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/0551488fe3164a5e9de3e31cd8e8b4ff~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6735247912239892482"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7710374034709548310",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okIzDnIAIuALyIYwc2jTeAefICGXLDMI1FFWGA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=DFfABEchJ%2FVhEymaWuu3esqJ0V8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okIzDnIAIuALyIYwc2jTeAefICGXLDMI1FFWGA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=DFfABEchJ%2FVhEymaWuu3esqJ0V8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 410,
+      "shareCount": 15,
+      "playCount": 5799,
+      "collectCount": 11,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710272614182309142",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795187742,
+      "createTimeISO": "2026-11-20T15:15:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3b584054cbd56e12df71f160afb081af/6b1dc26e/video/tos/no1a/tos-no1a-v-2370-no/oMLRAWMD66gEozFTZeEAC9EIiZAf2fpAAAAEBD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3g4bG45cjo5ZjMzbzU8NUBpM3g4bG45cjo5ZjMzbzU8NUBvbjNyMmRzNS1hLS1kMTFzYSNvbjNyMmRzNS1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7710272623015414550"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7710272614182309142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8p0kMeTMgQIIB4bAfWYIejnaD8DWTLgQAAGIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=s2STxnaBzwrdEBJ9IyOyLQDzwMY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261120151542-7710272614182309142-ron-RO.vtt?signature=1jPSkGSuJKwDqibq6oxn0",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/19a1249aa8f38ad36f9c90a9416b0671/6b20110e/video/tos/useast5/tos-useast5-v-0068c799-tx/40a69ce249a54be8bec720737e88e17b/?a=1988&bti=ODszNWYuMDE6&&bt=5461&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=M3B0OXE5cnY5ZjMzbzczNUBpM3B0OXE5cnY5ZjMzbzczNUBlYzMuMmRzMy1hLS1kMTFzYSNlYzMuMmRzMy1hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8p0kMeTMgQIIB4bAfWYIejnaD8DWTLgQAAGIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=s2STxnaBzwrdEBJ9IyOyLQDzwMY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 235,
+      "shareCount": 2,
+      "playCount": 5024,
+      "collectCount": 6,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708883014486560022",
+      "text": "Sincer chiar e un pamflet, am ajuns in anul 6, gata cursurile:))",
+      "textLanguage": "ro",
+      "createTime": 1794864199,
+      "createTimeISO": "2026-11-16T21:23:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/371d26f3b35f1866223fb2d0c1faa4b8/6b1dc25f/video/tos/no1a/tos-no1a-v-2370-no/oAMEAvBlAZ6E7APiNiAaiDCCS0TvYqMtdBExZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M2ZvZnQ5cmxxZTMzbzU8NUBpM2ZvZnQ5cmxxZTMzbzU8NUAzMzYuMmQ0NXFhLS1kMTFzYSMzMzYuMmQ0NXFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7708883013060315926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7708883014486560022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEI7IELJjd5eAnDVWFDgffFraLoI4EkAIH3ED4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=AXKau%2F%2BSHic3d2xINeYhkGHk2xE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEI7IELJjd5eAnDVWFDgffFraLoI4EkAIH3ED4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=AXKau%2F%2BSHic3d2xINeYhkGHk2xE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 429,
+      "shareCount": 8,
+      "playCount": 7421,
+      "collectCount": 10,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708861054495001858",
+      "text": "well I always knew how to pose💁🏽‍♀️",
+      "textLanguage": "en",
+      "createTime": 1794859087,
+      "createTimeISO": "2026-11-16T19:58:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original",
+        "musicAuthor": "Rodri Rock",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ad008033007be4d0ab2a863696808a36/6b1dc282/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oEEB0jA038uIKAMJ0peAI4ABiAorZJAEFwviEH/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzxta245cmhrNzMzODU8NEBpMzxta245cmhrNzMzODU8NEAzZGMxMmRrcWBhLS1kMS1zYSMzZGMxMmRrcWBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/9b0cf6e6ac4cbf3f0bd640ef3f403456~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=348c86f6&x-expires=1797260400&x-signature=yFxdWwwTL7td7WTwAVsGuG%2BUbOY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/9b0cf6e6ac4cbf3f0bd640ef3f403456~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=348c86f6&x-expires=1797260400&x-signature=yFxdWwwTL7td7WTwAVsGuG%2BUbOY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7573118028336843538"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7708861054495001858",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc0bc62890d3464c84d5ea7252f6891f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=MeXAIOTkG53dUj7OHDHaOofm10k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc0bc62890d3464c84d5ea7252f6891f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=MeXAIOTkG53dUj7OHDHaOofm10k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 433,
+      "shareCount": 23,
+      "playCount": 8295,
+      "collectCount": 9,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc0bc62890d3464c84d5ea7252f6891f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=MeXAIOTkG53dUj7OHDHaOofm10k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc0bc62890d3464c84d5ea7252f6891f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=MeXAIOTkG53dUj7OHDHaOofm10k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a3ddd6a4729d4330bf7f5ab227c97415~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SrfK6kPaQBkZIacPy75MTV64Vmc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a3ddd6a4729d4330bf7f5ab227c97415~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SrfK6kPaQBkZIacPy75MTV64Vmc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708100189822717206",
+      "text": "Ofc it was related to THE girl on fire Jennifer Lawrence🏹🐦‍🔥🤍",
+      "textLanguage": "en",
+      "createTime": 1794681934,
+      "createTimeISO": "2026-11-14T18:45:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𝐤𝐲𝐥𝐢𝐞 🦋",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/33b58720a3b543977375bcd97bdf3e3f/6b1dc25b/video/tos/useast8/tos-useast8-v-27dcd7-tx2/o4DEths0ENeUVq4BMjYDfEsJdGCFAA4AAgYqEC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M2Zwang5cmtyZTMzaTU8NEBpM2Zwang5cmtyZTMzaTU8NEBqbGkzMmRrYmVhLS1kMTJzYSNqbGkzMmRrYmVhLS1kMTJzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/e2531c57c3d1077d161680cc9e92bd75~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bc78deb6&x-expires=1797260400&x-signature=%2F2xGxa%2F7OzXmo3CBskb5ayBLEtQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/e2531c57c3d1077d161680cc9e92bd75~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bc78deb6&x-expires=1797260400&x-signature=%2F2xGxa%2F7OzXmo3CBskb5ayBLEtQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702148501064403743"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7708100189822717206",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8fqtHRvE8Bfk4miCriYiIPFFyBCIgB7FKBkgA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=GJndNwngurI8bwQhJXkQ9dPWVA0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261114184534-7708100189822717206-eng-US.vtt?signature=1zCfSVsiXvVLCRMDGF85U",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c308a35b6f7f33fefacb03cfd2d47369/6b2010fb/video/tos/useast5/tos-useast5-v-0068c799-tx/fac673176c4e4df9a1fd74fe8f73c670/?a=1988&bti=ODszNWYuMDE6&&bt=749&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=M2RqM3U5cmtkZTMzbzczNUBpM2RqM3U5cmtkZTMzbzczNUBtYmhkMmRjbHBhLS1kMTFzYSNtYmhkMmRjbHBhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8fqtHRvE8Bfk4miCriYiIPFFyBCIgB7FKBkgA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=GJndNwngurI8bwQhJXkQ9dPWVA0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 490,
+      "shareCount": 23,
+      "playCount": 5823,
+      "collectCount": 12,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708099313108405526",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794681731,
+      "createTimeISO": "2026-11-14T18:42:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "a_edits",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/77e95603eb38599f681762ab9d3fea0d/6b1dc262/video/tos/alisg/tos-alisg-v-27dcd7/o0c7uaAdfEE7TVCNADTTeWCB5EDgFoAhDeAE5u/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=anRseXE5cnV4OTMzODU8NEBpanRseXE5cnV4OTMzODU8NEAtL2ctMmRrXnFhLS1kMS1zYSMtL2ctMmRrXnFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b2287780b2efac971ee9cf25bf3f209f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=465e6d59&x-expires=1797260400&x-signature=X%2ByljHVfwfj6ogsqQGgQuT2FYJM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b2287780b2efac971ee9cf25bf3f209f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=465e6d59&x-expires=1797260400&x-signature=X%2ByljHVfwfj6ogsqQGgQuT2FYJM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7618935451648527111"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7708099313108405526",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQBPOrBhs4BIEYZCUnXThiz2lC4vqiEaAixWZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JY5HM4UhIac0EPgipRnTZunOccA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQBPOrBhs4BIEYZCUnXThiz2lC4vqiEaAixWZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JY5HM4UhIac0EPgipRnTZunOccA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 96,
+      "shareCount": 3,
+      "playCount": 1917,
+      "collectCount": 0,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708098545722608918",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794681552,
+      "createTimeISO": "2026-11-14T18:39:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - solo.mp3",
+        "musicAuthor": "solo.mp3",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7fa8afe694dfcd8bcccb3d2d988cfdad/6b1dc286/video/tos/no1a/tos-no1a-v-2370-no/ogoxwgJEEiQ4qnfpCqaYJWUFOfoSlJUkFDCBgw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=Zzw7OzozZ2llNjY2ZDQ0M0BpanY2bG45cnI3OTMzbzU8NUBjLjE1NWEzNmMxNV9fLi8uYSMtZGdeMmRrMWhhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f6600795cfee1e87878f27e87029b7ac~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=de3802eb&x-expires=1797260400&x-signature=WzfxPw2OR%2F5N7%2FLzVf0Sz4DVJr8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f6600795cfee1e87878f27e87029b7ac~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=de3802eb&x-expires=1797260400&x-signature=WzfxPw2OR%2F5N7%2FLzVf0Sz4DVJr8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7613408162594491158"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7708098545722608918",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okQ4QIWaGqt4AIGrvLfbeN8HAmjRfIuAQfqtGw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=dEI8zII33f%2FGdy0Nb8ejJ0GgVDQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okQ4QIWaGqt4AIGrvLfbeN8HAmjRfIuAQfqtGw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=dEI8zII33f%2FGdy0Nb8ejJ0GgVDQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 404,
+      "shareCount": 17,
+      "playCount": 7821,
+      "collectCount": 13,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708083478377614614",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794678043,
+      "createTimeISO": "2026-11-14T17:40:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fbb6b972ca728dc1296b8f51078042b8/6b1dc2a3/video/tos/no1a/tos-no1a-v-2370-no/osoywEfwI8EAWnTDoeAGEeFEA7AmAV4RDULTDN/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=MzlncHI5cjo8ZTMzbzU8NUBpMzlncHI5cjo8ZTMzbzU8NUBfcS1gMmRrbnBhLS1kMTFzYSNfcS1gMmRrbnBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7708083500393532182"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7708083478377614614",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 83,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owfVm5RjqAHxBjWmAILf8nIGHemg6TTILID34I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=W30Jj4yu2PxJQiiKXiNGMqkBJJE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261114174043-7708083478377614614-ron-RO.vtt?signature=sTgHcvq6jNFAuem0RADp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3f5ee3ea80882238d96ff15c660129d9/6b201143/video/tos/useast5/tos-useast5-v-0068c799-tx/aaac15654a85471ea359a1185d366349/?a=1988&bti=ODszNWYuMDE6&&bt=3906&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=amo6dnY5cjs8ZTMzbzczNUBpamo6dnY5cjs8ZTMzbzczNUBjbm5jMmRzaHBhLS1kMTFzYSNjbm5jMmRzaHBhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owfVm5RjqAHxBjWmAILf8nIGHemg6TTILID34I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=W30Jj4yu2PxJQiiKXiNGMqkBJJE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 417,
+      "shareCount": 2,
+      "playCount": 6621,
+      "collectCount": 31,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707993335541206274",
+      "text": "Curly hair 🫠🫠",
+      "textLanguage": "en",
+      "createTime": 1794657057,
+      "createTimeISO": "2026-11-14T11:50:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "𝔇𝔬𝔯𝔦𝔞𝔫J⁶⁹",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/127c89ec76371921a3db423fd6d0311a/6b1dc265/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o0Qv4al3aMBECUSPOAA3mi01RAtQGiEaAwVAL/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=amlvc285cnE0NzMzNzU8M0Bpamlvc285cnE0NzMzNzU8M0A1aGZvMmRraTNhLS1kMTZzYSM1aGZvMmRraTNhLS1kMTZzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/6600e0d24555535aeadb8e9920954af9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=041ed201&x-expires=1797260400&x-signature=nbpJ0PtX6OOxdPklHNkdMiBIftg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/6600e0d24555535aeadb8e9920954af9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=041ed201&x-expires=1797260400&x-signature=nbpJ0PtX6OOxdPklHNkdMiBIftg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7569454533311482680"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7707993335541206274",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a45b446814c947a6841e505d496485d2~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0WKCNCzzhd6dWzCWOXE6TYuc3fA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a45b446814c947a6841e505d496485d2~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0WKCNCzzhd6dWzCWOXE6TYuc3fA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 495,
+      "shareCount": 1,
+      "playCount": 6906,
+      "collectCount": 6,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a45b446814c947a6841e505d496485d2~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=RZbsVO83zJbqKdXLuJCew1izVLU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a45b446814c947a6841e505d496485d2~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=RZbsVO83zJbqKdXLuJCew1izVLU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7816e0162a9b4f0eb24cf7422d2ded77~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=yikaH4tEtkaTd6GB5IKb18S9QnI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7816e0162a9b4f0eb24cf7422d2ded77~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=yikaH4tEtkaTd6GB5IKb18S9QnI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707739252863290646",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794597897,
+      "createTimeISO": "2026-11-13T19:24:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "bklolz",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/18c914cb326402b86ff45f42ecb64556/6b1dc26f/video/tos/useast5/tos-useast5-v-27dcd7-tx/okO4oAiITkUejTH4eAAv6IA4IE7Rf7Guy9nHLC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3Z5Z3g5cnlxNjMzZzU8NEBpM3Z5Z3g5cnlxNjMzZzU8NEBiMDZzMmRraGxhLS1kMS9zYSNiMDZzMmRraGxhLS1kMS9zcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/6d2c3a11702cdbb9f38bb872aff359c9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7767d288&x-expires=1797260400&x-signature=5ywo%2BvbRRLA2LVy6YA0m%2FVMDEEs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/6d2c3a11702cdbb9f38bb872aff359c9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7767d288&x-expires=1797260400&x-signature=5ywo%2BvbRRLA2LVy6YA0m%2FVMDEEs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7561959827170183950"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7707739252863290646",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQB3zDyLCZvE8vTiddBmjXYZBEIaBi3jABCAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Ip9DvcVNaxOLjunkYU36OMv5Ip8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQB3zDyLCZvE8vTiddBmjXYZBEIaBi3jABCAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Ip9DvcVNaxOLjunkYU36OMv5Ip8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 396,
+      "shareCount": 15,
+      "playCount": 5802,
+      "collectCount": 11,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706927828234816790",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794408975,
+      "createTimeISO": "2026-11-11T14:56:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "anabananakarina",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e9014841e10367827c9f181c73a19b37/6b1dc264/video/tos/useast5/tos-useast5-v-27dcd7-tx/oQmRcAGUJEACvS1ffCEADEDoA0YFED9kBgmLQp/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3ZrM3k5cnk3NTMzZzU8NEBpM3ZrM3k5cnk3NTMzZzU8NEBgL2wtMmRjMmdhLS1kMS9zYSNgL2wtMmRjMmdhLS1kMS9zcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/d878a38532bfa815d383bf1f8e662acb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=59ab4028&x-expires=1797260400&x-signature=ijOkD7AzGBtyheqQEGwL4Ti%2BIM8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/d878a38532bfa815d383bf1f8e662acb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=59ab4028&x-expires=1797260400&x-signature=ijOkD7AzGBtyheqQEGwL4Ti%2BIM8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7540788203872062263"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7706927828234816790",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM5EE6CzIiXiLxSFkgqE0BhBeIU4kRlfgAWizR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=w%2Bodl5dvsP7R2S5jOzwXy2MOVKA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM5EE6CzIiXiLxSFkgqE0BhBeIU4kRlfgAWizR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=w%2Bodl5dvsP7R2S5jOzwXy2MOVKA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 271,
+      "shareCount": 0,
+      "playCount": 5361,
+      "collectCount": 2,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706927813303029014",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794408970,
+      "createTimeISO": "2026-11-11T14:56:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a89ed4fc4268ffd791761ad1cd662386/6b1dc288/video/tos/no1a/tos-no1a-v-2370-no/oEwYSEDlPAgBlE7TAanADCHZxA0CiivxEYBg6/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=ajc4bnU5cjY7ZTMzbzU8NUBpajc4bnU5cjY7ZTMzbzU8NUBmZHIwMmQ0MW5hLS1kMTFzYSNmZHIwMmQ0MW5hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706927833825757955"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7706927813303029014",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY3RBignIkqB4GEgIB015kiUxeHngFfk1pAtDv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=uqTrqFSHc4B2Nx1AC%2BE2baGjPPo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261111145610-7706927813303029014-eng-US.vtt?signature=1bKywEwUghvr4HzuLcs7l",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bdb94a0be1970faf5055706a790f3371/6b201128/video/tos/useast5/tos-useast5-v-0068c799-tx/c1b9016840e34721a0d0afb9735cd486/?a=1988&bti=ODszNWYuMDE6&&bt=1449&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=anN5Zm85cnE7ZTMzbzczNUBpanN5Zm85cnE7ZTMzbzczNUAwZWBmMmRzMG5hLS1kMTFzYSMwZWBmMmRzMG5hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261111145610-7706927813303029014-ron-RO.vtt?signature=1gRTKnPuEyVfF5j8hiAAY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6a00762bc196b02a570ecfa4595c6ce6/6b201128/video/tos/useast5/tos-useast5-v-0068c799-tx/f91eb4f8f5d84b32bb692de3eb48ce14/?a=1988&bti=ODszNWYuMDE6&&bt=1449&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=anN5Zm85cnE7ZTMzbzczNUBpanN5Zm85cnE7ZTMzbzczNUAwZWBmMmRzMG5hLS1kMTFzYSMwZWBmMmRzMG5hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY3RBignIkqB4GEgIB015kiUxeHngFfk1pAtDv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=uqTrqFSHc4B2Nx1AC%2BE2baGjPPo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 330,
+      "shareCount": 0,
+      "playCount": 6313,
+      "collectCount": 3,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706253682391731478",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794252012,
+      "createTimeISO": "2026-11-09T19:20:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5851a77d9e986e308026b4eeb1877e2e/6b1dc25a/video/tos/no1a/tos-no1a-v-2370-no/oIHvyYj5aLtgIrZOAAZABDVJC7KcivlEBA7iE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=amc5O3U5cnU0ZTMzbzU8NUBpamc5O3U5cnU0ZTMzbzU8NUAyazAyMmRrbW1hLS1kMTFzYSMyazAyMmRrbW1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706253696577440534"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7706253682391731478",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogfIHQTkeBFi5ztIDIqa2tA5D55gOq3IBERyi3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zbz6YYMA1hI573qir3XIhuhMpyA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261109192012-7706253682391731478-ron-RO.vtt?signature=GvcQlBO3lX0Nq2WJD5PQ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8181096b703f34ae596489b2b6514002/6b2010fa/video/tos/useast5/tos-useast5-v-0068c799-tx/336611fda4dc43a385f10aa338aecac8/?a=1988&bti=ODszNWYuMDE6&&bt=4988&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=ajY5bHA5cjw0ZTMzbzczNUBpajY5bHA5cjw0ZTMzbzczNUBqaDRwMmRzbW1hLS1kMTFzYSNqaDRwMmRzbW1hLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogfIHQTkeBFi5ztIDIqa2tA5D55gOq3IBERyi3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zbz6YYMA1hI573qir3XIhuhMpyA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3261,
+      "shareCount": 195,
+      "playCount": 43300,
+      "collectCount": 77,
+      "commentCount": 61,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705098171822673174",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1793982974,
+      "createTimeISO": "2026-11-06T16:36:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "originalljud",
+        "musicAuthor": "Fuck it",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/844258d8135c7207b630696f0ead11f2/6b1dc255/video/tos/useast2a/tos-useast2a-v-2370-euttp/owRyJt6jlEPAUADk2BcF3BgEEGDAfLCOiQfaCi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M2tycmw5cjtnbzMzZjU8M0BpM2tycmw5cjtnbzMzZjU8M0BxcGRjMmRrZG1gLS1kMWNzYSNxcGRjMmRrZG1gLS1kMWNzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0d88739c6cb777f7009f97a88768ea20~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=058c41f2&x-expires=1797260400&x-signature=nUXKA3D2i75DwWjZ%2BGenvNptV8M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0d88739c6cb777f7009f97a88768ea20~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=058c41f2&x-expires=1797260400&x-signature=nUXKA3D2i75DwWjZ%2BGenvNptV8M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7310142772906887968"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7705098171822673174",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAAvOfEWIIWVGISLAAVIuGgD3I1eIN7eAAqLzj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3%2BmvfgL1rXmhkgI9mDhSvtxq9uc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261106163614-7705098171822673174-eng-US.vtt?signature=t704J2lWdQ7JJo6Qd3X2",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d610fbc0f5aabd5d88c8f909a79d93ab/6b2010f5/video/tos/useast5/tos-useast5-v-0068c799-tx/6e6e317bda144ef0ae525397c80c97f5/?a=1988&bti=ODszNWYuMDE6&&bt=7949&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=M3BucXk5cm8zZTMzbzczNUBpM3BucXk5cm8zZTMzbzczNUBfbmZuMmRzMGthLS1kMTFzYSNfbmZuMmRzMGthLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAAvOfEWIIWVGISLAAVIuGgD3I1eIN7eAAqLzj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3%2BmvfgL1rXmhkgI9mDhSvtxq9uc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 638,
+      "shareCount": 16,
+      "playCount": 7795,
+      "collectCount": 21,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704766008225008918",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1793905634,
+      "createTimeISO": "2026-11-05T19:07:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Nightcrawler",
+        "musicAuthor": "🦊",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/85d5c976659c4de4faf5df6dbeb855a7/6b1dc261/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/okCboA5ETSCffTDKxgAc2EAeEEsLi2DbstOCFC/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M3U4M3U5cnV2cTMzNzU8M0BpM3U4M3U5cnV2cTMzNzU8M0Aycl5fMmRjNnBgLS1kMTZzYSMycl5fMmRjNnBgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/703bc2fcb731d01ae8dd598f493d9978~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ef1c7668&x-expires=1797260400&x-signature=SVkRvwlCh4KcZyb3TaJSqfUM6oE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/703bc2fcb731d01ae8dd598f493d9978~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ef1c7668&x-expires=1797260400&x-signature=SVkRvwlCh4KcZyb3TaJSqfUM6oE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7348120773402921733"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7704766008225008918",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogue2HQGrGppd9eLIHv05AQ0RWYZesYAVGQe3d~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=d3BydLyw0olvkGBXjagyvBZJCEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogue2HQGrGppd9eLIHv05AQ0RWYZesYAVGQe3d~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=d3BydLyw0olvkGBXjagyvBZJCEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 399,
+      "shareCount": 10,
+      "playCount": 6411,
+      "collectCount": 19,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703315678173875478",
+      "text": "Cum îmi salvez buclele după ce sunt supuse la căldură pe set? 🫠\nDeși în viața de zi cu zi nu folosesc căldură pe păr, ca model e inevitabil. Ca să nu-mi stric  buclele, pun mare accent pe îngrijirea părului.\nGăsiți toate produsele pe @Natural Hysteria , unde puteți folosi codul IRINA5 pentru reducere 👩🏽‍🦱🤍",
+      "textLanguage": "ro",
+      "createTime": 1793567953,
+      "createTimeISO": "2026-11-01T21:19:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Maria Irina Stergarel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c99f3121e09a35d31ca39c5bcf2c430f/6b1dc298/video/tos/no1a/tos-no1a-v-2370-no/o8cBJAi9NWBAE0wIZ0AciMnCf5yAD1EKrnEpqB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=ajt3ZHM5cm50ZTMzbzU8NUBpajt3ZHM5cm50ZTMzbzU8NUAxbGhuMmRzbWdhLS1kMTFzYSMxbGhuMmRzbWdhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cf9ca6e0279287b914d153ab7c6b9dc0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90fe8a4c&x-expires=1797260400&x-signature=ObjmOFK7dnTsT%2B4P9bGkyuIBYG4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7703315672801987350"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7703315678173875478",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 72,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYv4nNrACCAijiwm6lBky1INcIms9rIGei5CTb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SPw4t9sCLeYtt5g6pBLB9pYa%2FDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261101211913-7703315678173875478-eng-US.vtt?signature=egrCJdGyUMm3xnB3NhOe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/46100f67888e08fec75f2ac61e509fb0/6b201138/video/tos/useast5/tos-useast5-v-0068c799-tx/1c6fc1c57b6242d6a9f2a4bc64d54354/?a=1988&bti=ODszNWYuMDE6&&bt=5633&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=ajc1OXQ5cmV0ZTMzbzczNUBpajc1OXQ5cmV0ZTMzbzczNUBwMnNnMmRrbWdhLS1kMTFzYSNwMnNnMmRrbWdhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/HM9BNbILTKMI0wCBk/records/subtitle-mariairina-20261101211913-7703315678173875478-ron-RO.vtt?signature=1fRRyzidzgKqKpkvLOEr3",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/aa3158106709219ef1aa97b372e20a43/6b201138/video/tos/useast5/tos-useast5-v-0068c799-tx/018c5d9ee1054559a0c4eeff6f414001/?a=1988&bti=ODszNWYuMDE6&&bt=5633&ft=4KLMeMzm8Zmo06AKEC4jVOcWdpWrKsd.&mime_type=video_mp4&rc=ajc1OXQ5cmV0ZTMzbzczNUBpajc1OXQ5cmV0ZTMzbzczNUBwMnNnMmRrbWdhLS1kMTFzYSNwMnNnMmRrbWdhLS1kMTFzcw%3D%3D&l=202612121553209AEBFD8B9E1C1375933D&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYv4nNrACCAijiwm6lBky1INcIms9rIGei5CTb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SPw4t9sCLeYtt5g6pBLB9pYa%2FDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 417,
+      "shareCount": 3,
+      "playCount": 5206,
+      "collectCount": 28,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Natural Hysteria"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7148867303475807238",
+          "name": "naturalhysteria",
+          "nickName": "Natural Hysteria",
+          "profileUrl": "https://www.tiktok.com/@7148867303475807238"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702843334154259714",
+      "text": "@patricija lithuanian talent",
+      "textLanguage": "en",
+      "createTime": 1793457977,
+      "createTimeISO": "2026-10-31T14:46:17.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6923541559267836933",
+        "name": "mariairina24",
+        "profileUrl": "https://www.tiktok.com/@mariairina24",
+        "nickName": "Maria Irina Stergarel",
+        "verified": false,
+        "signature": "pt. colaborari: \n🩵 ingrid@wbt.ro\n🩵 mariairina.collab@gmail.com",
+        "bioLink": "https://www.instagram.com/maria_irina24?igsh=NHowenZ1ZDFyazY4&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1612012844,
+        "hasActiveStory": false,
+        "following": 117,
+        "friends": 88,
+        "fans": 128400,
+        "heart": 7700000,
+        "video": 1593,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "💐𝓐𝓵𝓲 𝓬𝓻𝓪𝔀𝓯ø𝓻𝓭✨",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/f6f4b988af9255e53524a549489e3dbf/6b1dc257/video/tos/no1a/tos-no1a-v-2370-no/oU5b2BDE0yAVriE0BOifCAwt0kFAjAEQEAB7Ka/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThauYcVXq8Zmo&mime_type=audio_mpeg&rc=M25maHU5cmc8NDMzbzU8NUBpM25maHU5cmc8NDMzbzU8NUAtNGE1MmRjMG9hLS1kMTFzYSMtNGE1MmRjMG9hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121553209AEBFD8B9E1C1375933D&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e9dc2b93b3fef70d6b6aeb72e0fed868~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=96cbd897&x-expires=1797260400&x-signature=lg0ce1OOYpJxgCvZAjeMvmxtn50%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e9dc2b93b3fef70d6b6aeb72e0fed868~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=96cbd897&x-expires=1797260400&x-signature=lg0ce1OOYpJxgCvZAjeMvmxtn50%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7527363994760907542"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariairina24/video/7702843334154259714",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUGWJ4rqcfG6QdnRWfAcfBAMvASQlCPGJX8kfb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=pfmhP2qM%2BrqNIeonNTXKYnQlxwE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUGWJ4rqcfG6QdnRWfAcfBAMvASQlCPGJX8kfb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=pfmhP2qM%2BrqNIeonNTXKYnQlxwE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 575,
+      "shareCount": 10,
+      "playCount": 8930,
+      "collectCount": 13,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@patricija"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7167818412650710021",
+          "name": "patricijalaugale",
+          "nickName": "patricija",
+          "profileUrl": "https://www.tiktok.com/@7167818412650710021"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "324109742",
+          "name": "REFLEJOS",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariairina24",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

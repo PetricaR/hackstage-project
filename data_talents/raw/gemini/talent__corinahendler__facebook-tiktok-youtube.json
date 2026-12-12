@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:corinahendler",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: @corinahendler\nInternal id: talent:corinahendler\nThe name above is a social media handle; the person's real name may differ.\nNote: IG handle of talent:corina-hendler\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@CorinaHendler\", \"url\": \"https://www.youtube.com/@CorinaHendler\", \"display_name\": \"Corina Hendler\", \"followers\": 562, \"verified_badge\": false, \"confidence\": \"high\", \"evidence\": \"Official personal YouTube channel @CorinaHendler ('Corina Hendler', 562 subscribers) shares the exact same bio ('Inspiring you to slow down & see life as art ✨') as her Instagram @corinahendler, cross-links 'Follow me on IG: corinahendler' across its Shorts, and is promoted from her TikTok and Collabstr profiles.\", \"sources\": [\"https://www.youtube.com/@CorinaHendler\"]}, {\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"No official public Facebook page or creator profile for Corina Hendler was found; her Global Talent United agency profile, Collabstr bio, and Vibe Nomad YouTube descriptions list only Instagram, TikTok, and/or YouTube for her (while facebook.com/VibeNomad is listed under Iulian Leca).\", \"sources\": []}, {\"platform\": \"tiktok\", \"status\": \"found\", \"handle\": \"@corinahendler\", \"url\": \"https://www.tiktok.com/@corinahendler\", \"display_name\": \"Corina Hendler ✨\", \"followers\": 78500, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Official TikTok account @corinahendler ('Corina Hendler ✨') is directly cross-linked alongside instagram.com/corinahendler on her joint Vibe Nomad YouTube channel and video descriptions, posts matching fashion/lifestyle/travel content, and is corroborated by her Global Talent United agency page and Collabstr profile (78.5K followers).\", \"sources\": [\"https://www.tiktok.com/@corinahendler\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 22,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1292
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1751
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1292,
+  "total_output_tokens": 1751,
+  "total_thought_tokens": 3723,
+  "total_tokens": 6766,
+  "total_tool_use_tokens": 0
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DfexsPxCBfG/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "2OA74CgSsPVBq6e5q",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "17963930817209121",
+      "text": "ðl",
+      "timestamp": "2026-11-10T06:21:25.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "17984364360121401",
+      "text": "Woooow ❤️",
+      "timestamp": "2026-11-08T13:01:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "18108328595202729",
+      "text": "Uhhhh🔥😍",
+      "timestamp": "2026-11-08T13:00:10.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "18121738672949929",
+      "text": "",
+      "timestamp": "2026-11-08T12:52:42.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "18098743163675788",
+      "text": "Chiar a fost mega fun 😋🫶🏻💖",
+      "timestamp": "2026-11-08T12:49:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "17908123185599530",
+      "text": "Glow up 😍",
+      "timestamp": "2026-11-08T12:41:44.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "17916207792547322",
+      "text": "🪩🤍🕺🏼",
+      "timestamp": "2026-11-08T12:40:18.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfexsPxCBfG/",
+      "comment_id": "18036247286857897",
+      "text": "😍",
+      "timestamp": "2026-11-08T12:39:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

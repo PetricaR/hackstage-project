@@ -1,0 +1,89 @@
+{
+  "room_before": {
+    "APIFY_TOKEN": 0.6,
+    "APIFY_TOKEN_ARTIST_FULL": 5.02,
+    "APIFY_PETRICA_1": 0.34,
+    "APIFY_PETRICA_2": 0.56,
+    "APIFY_PETRICA_3": 0.47,
+    "APIFY_CLAUDIU_MAIN": 4.99,
+    "APIFY_CRISTI_1": 4.95,
+    "APIFY_CRISTI_2": 4.8
+  },
+  "room_after": {
+    "APIFY_TOKEN": 0.6,
+    "APIFY_TOKEN_ARTIST_FULL": 4.94,
+    "APIFY_PETRICA_1": 0.34,
+    "APIFY_PETRICA_2": 0.56,
+    "APIFY_PETRICA_3": 0.47,
+    "APIFY_CLAUDIU_MAIN": 4.88,
+    "APIFY_CRISTI_1": 4.95,
+    "APIFY_CRISTI_2": 4.8
+  },
+  "spent_usd": 0.19,
+  "results": [
+    {
+      "entity_id": "talent:nicole-cherry",
+      "platform": "instagram",
+      "account": "nicolecherry",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_TOKEN_ARTIST_FULL",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T152949Z_nicolecherry"
+        },
+        {
+          "step": "comments",
+          "posts": 2,
+          "token": "APIFY_TOKEN_ARTIST_FULL",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T153044Z_nicolecherry"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:nicole-cherry",
+      "platform": "tiktok",
+      "account": "nicolecherry",
+      "steps": [
+        {
+          "step": "videos",
+          "token": "APIFY_CLAUDIU_MAIN",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T152955Z_nicolecherry"
+        },
+        {
+          "step": "comments",
+          "posts": 1,
+          "token": "APIFY_CRISTI_1",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T153037Z_nicolecherry"
+        }
+      ],
+      "status": "done"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle nicolecherry --steps videos --max-videos 30 --no-date-filter --budget 0.13 --token-env APIFY_CLAUDIU_MAIN",
+      "rc": 0,
+      "tail": "0 (2026-09-07 .. 2026-12-06)\n  isAd: 1, isSponsored: 1, brand-like: 7\n  top mentions: [('@bradacasa.ro', 1), ('@lupater_', 1), ('@stil diamonds', 1), ('@adonis enache', 1), ('@ana cucuta', 1), ('@belher.ro', 1), ('@route31diner', 1), ('@grasuix', 1), ('@fain & simplu', 1), ('@daniel jinga', 1), ('@fratiicazanoi', 1), ('@iabilet', 1)]\n  top hashtags: [('maybelline', 2), ('paidprojectmaybelline', 1), ('maybellinexmass', 1), ('paidprojectbymaybelline', 1), ('worththehype', 1)]\n  spent: $0.112\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T152955Z_nicolecherry\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle nicolecherry --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_TOKEN_ARTIST_FULL",
+      "rc": 0,
+      "tail": "rie.confiserie', 1), ('yokidoki.ro', 1), ('lupater.official', 1), ('stildiamonds', 1), ('cherrynasti', 1), ('cocacolaeurope', 1), ('blanadeurs', 1)]\n  top coauthorProducers: [('mmarquise', 1), ('vocal_harmony_hub_by_irinat', 1), ('cherrynasti', 1), ('cuibdejoaca', 1), ('yokidoki.ro', 1), ('chez.marie.confiserie', 1), ('lupater.official', 1), ('talentact', 1), ('hahaha_production', 1), ('creativedistrictmgmt', 1)]\n  paidPartnership=true: 0 of 30 feed items\n  tagged by: []\n  spent: $0.032\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T152949Z_nicolecherry\n"
+    },
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle nicolecherry --steps comments --videos-from /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T152955Z_nicolecherry/videos.json --collab-only --comment-posts 1 --comments-per-post 10 --budget 0.50 --token-env APIFY_CRISTI_1",
+      "rc": 0,
+      "tail": "0 (2026-09-07 .. 2026-12-06)\n  isAd: 1, isSponsored: 1, brand-like: 7\n  top mentions: [('@bradacasa.ro', 1), ('@lupater_', 1), ('@stil diamonds', 1), ('@adonis enache', 1), ('@ana cucuta', 1), ('@belher.ro', 1), ('@route31diner', 1), ('@grasuix', 1), ('@fain & simplu', 1), ('@daniel jinga', 1), ('@fratiicazanoi', 1), ('@iabilet', 1)]\n  top hashtags: [('maybelline', 2), ('paidprojectmaybelline', 1), ('maybellinexmass', 1), ('paidprojectbymaybelline', 1), ('worththehype', 1)]\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T153037Z_nicolecherry\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle nicolecherry --steps comments --comment-urls DfrqliCiAAY,De4jQiLiNVp --comment-posts 2 --comments-per-post 10 --budget 0.07 --token-env APIFY_TOKEN_ARTIST_FULL",
+      "rc": 0,
+      "tail": "ify~instagram-comment-scraper    max $0.05\n  total                                        max $0.05  (budget $0.07)\nApify account: $5.01 used of $10.00 this month, $4.94 usable\n\n[comments] $0.07 left of budget\n  run obBPda4WZ6UKhDPND SUCCEEDED\n  SUCCEEDED: 20 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  comments     20 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T153044Z_nicolecherry\n"
+    }
+  ]
+}

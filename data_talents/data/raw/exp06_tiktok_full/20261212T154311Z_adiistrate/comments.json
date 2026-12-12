@@ -1,0 +1,69 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@adiistrate/video/7662400328821640470"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "FwZvKL94j2ZmvPGZc",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 1,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 3,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "HgzNptc4iSC7bCoDP"
+  ],
+  "posts_rescraped": 1,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@adiistrate/video/7662400328821640470",
+      "comment_id": "7662435784800797462",
+      "text": "ne faci poftaa",
+      "created": "2026-07-14T17:24:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@adiistrate/video/7662400328821640470",
+      "comment_id": "7662400992130859798",
+      "text": "foarte bunnnn❤️❤️❤️",
+      "created": "2026-07-14T15:09:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@adiistrate/video/7662400328821640470",
+      "comment_id": "7662406108548580118",
+      "text": "😍😍😍",
+      "created": "2026-07-14T15:29:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

@@ -1,0 +1,3601 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "sorina.elena8"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "HJpXoHFmeV3NMKMrn",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7497261766775229718",
+      "text": "@@rooftopgalata voi posta pe insta poze si reels❤️❤️ #istanbul #fyp #nihan #tiktokromania🇷🇴 #turkey #rooftopgalata #shooting ",
+      "textLanguage": "ro",
+      "createTime": 1745592287,
+      "createTimeISO": "2025-04-25T14:44:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/316c8fb1bff5b4077701b2a25587b9d2/6b1dc31a/video/tos/no1a/tos-no1a-v-2370-no/owfQlZTAokDFnXcEJPFfyIAfLyAsIAD3zdAIrE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=amhod3U5cnZzMzMzbzU8NUBpamhod3U5cnZzMzMzbzU8NUBwbWZuMmRrczJhLS1kMTFzYSNwbWZuMmRrczJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7497261844080429846"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7497261766775229718",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 115,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogyeEQereDA9n7A7AnFkWGgAAR8ACKzLIcf9LE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xRr47jPYPvcRZx30f7CJR4l24Uo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20250425144447-7497261766775229718-eng-US.vtt?signature=14TrYMTTJNsCp7GYtupwP",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/67c3609d24149dbd6ce36c075c8f2665/6b2011bb/video/tos/useast5/tos-useast5-p-0068c799-tx/80414193aab142278d604245f9e7014a/?a=1988&bti=ODszNWYuMDE6&&bt=4397&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=am5tcm05cjlzMzMzbzczNUBpam5tcm05cjlzMzMzbzczNUBrbS81MmRzczJhLS1kMTFzYSNrbS81MmRzczJhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20250425144447-7497261766775229718-ron-RO.vtt?signature=JDCiVziEGD7Kh8Y73kAz",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2fd9eb376bd4ce228a71f36672391d18/6b2011bb/video/tos/useast5/tos-useast5-v-0068c799-tx/d9312068383b469db6a89407a0b4ccb0/?a=1988&bti=ODszNWYuMDE6&&bt=4397&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=am5tcm05cjlzMzMzbzczNUBpam5tcm05cjlzMzMzbzczNUBrbS81MmRzczJhLS1kMTFzYSNrbS81MmRzczJhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogyeEQereDA9n7A7AnFkWGgAAR8ACKzLIcf9LE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xRr47jPYPvcRZx30f7CJR4l24Uo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 61300,
+      "shareCount": 2772,
+      "playCount": 752600,
+      "collectCount": 6348,
+      "commentCount": 288,
+      "repostCount": 0,
+      "mentions": [
+        "@@rooftopgalata"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7124653430086353921",
+          "name": "rooftopgalata",
+          "nickName": "@rooftopgalata",
+          "profileUrl": "https://www.tiktok.com/@7124653430086353921"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "istanbul",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nihan",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania🇷🇴",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "turkey",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rooftopgalata",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "shooting",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7374705316891561248",
+      "text": "Part 2?🤓 #drept #student #mituri #fyp #fypromania🇷🇴🇷🇴 ",
+      "textLanguage": "en",
+      "createTime": 1717057396,
+      "createTimeISO": "2024-05-30T08:23:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/750505a6917998b2186576ccb8627f96/6b1dc367/video/tos/useast2a/tos-useast2a-v-2370-euttp/o4PYW3Z5vmw7C0TA9gBq9TNliiAAlB5iEEKA4/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M3M0aXU5cjk2czMzZjU8M0BpM3M0aXU5cjk2czMzZjU8M0AyYWNpMmQ0Y2BgLS1kMWNzYSMyYWNpMmQ0Y2BgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7374705510051810081"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7374705316891561248",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 192,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/472b8f187d3446618b556deef3cdc675_1717057431~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HAKAcxpuaQ%2FC1MBoXg%2ByhgadCbc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20240530082316-7374705316891561248-eng-US.vtt?signature=CyBFy7Aqj0lwL8OR8btp",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/50db61a77eca09234d13f01ac98ec8b0/6b201208/video/tos/useast5/tos-useast5-v-0068c799-tx/e7132fdda7b04c2b82d483e0f0028066/?a=1988&bti=ODszNWYuMDE6&&bt=5471&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=anltOnc5cnI2czMzZjczM0BpanltOnc5cnI2czMzZjczM0BiLXJhMmRjYGBgLS1kMWNzYSNiLXJhMmRjYGBgLS1kMWNzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00058000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20240530082316-7374705316891561248-ron-RO.vtt?signature=1y74dmRGo649VWovxRbwH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e820027b5fcf0ccac0f2eb0f38c36ee2/6b201208/video/tos/useast5/tos-useast5-v-0068c799-tx/4ab74700af6e4b2aa02f6cdd81fcd23f/?a=1988&bti=ODszNWYuMDE6&&bt=5471&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=anltOnc5cnI2czMzZjczM0BpanltOnc5cnI2czMzZjczM0BiLXJhMmRjYGBgLS1kMWNzYSNiLXJhMmRjYGBgLS1kMWNzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/472b8f187d3446618b556deef3cdc675_1717057431~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HAKAcxpuaQ%2FC1MBoXg%2ByhgadCbc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 43100,
+      "shareCount": 3522,
+      "playCount": 769500,
+      "collectCount": 6283,
+      "commentCount": 314,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "drept",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "student",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mituri",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania🇷🇴🇷🇴",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7395484646659673376",
+      "text": "Viața de model part 1✨💁🏼‍♀️mai fac? #model #fyp #tiktokromania🇷🇴 #foryou ",
+      "textLanguage": "ro",
+      "createTime": 1721895460,
+      "createTimeISO": "2024-07-25T08:17:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4d20cc2f4e4efd45786eb7bdc9dd543d/6b1dc322/video/tos/useast2a/tos-useast2a-v-2370-euttp/ocAcBCKUjiCANKQAEziB7if0EAdhoU5ahniTCE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2Q3cHU5cjwzdDMzZjU8M0BpM2Q3cHU5cjwzdDMzZjU8M0BuMWszMmRzaGVgLS1kMWNzYSNuMWszMmRzaGVgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7395484669661154080"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7395484646659673376",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 123,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ooZEX4iEiTIiA1Bwn6iC64iIKICYQWsN0PUBq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Q4Y4miQaZ%2BdvOWbQrBjSwIT2dK8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20240725081740-7395484646659673376-eng-US.vtt?signature=1SM8hJSTTaoFbc0nltn7P",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9e1df620aaf4bff993cf08f798992fb7/6b2011c3/video/tos/useast2a/tos-useast2a-v-0037-euttp/e559ae80c7f2486f84fd39d3adca005c/?a=1988&bti=ODszNWYuMDE6&&bt=4725&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=M3R4NnI5cm8zdDMzZjczM0BpM3R4NnI5cm8zdDMzZjczM0A1MmBqMmQ0ZWVgLS1kMWNzYSM1MmBqMmQ0ZWVgLS1kMWNzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20240725081740-7395484646659673376-ron-RO.vtt?signature=wbpgZnWomZFtTCeVfVUc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d94077ebf19ecc316301898af9fa931d/6b2011c3/video/tos/useast2a/tos-useast2a-v-0037-euttp/5c7274bf8fcd41ea94a35202368544d2/?a=1988&bti=ODszNWYuMDE6&&bt=4725&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=M3R4NnI5cm8zdDMzZjczM0BpM3R4NnI5cm8zdDMzZjczM0A1MmBqMmQ0ZWVgLS1kMWNzYSM1MmBqMmQ0ZWVgLS1kMWNzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ooZEX4iEiTIiA1Bwn6iC64iIKICYQWsN0PUBq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Q4Y4miQaZ%2BdvOWbQrBjSwIT2dK8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 22500,
+      "shareCount": 485,
+      "playCount": 467300,
+      "collectCount": 1816,
+      "commentCount": 220,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "model",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania🇷🇴",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717632826232868118",
+      "text": "mai trebuie sa si improvizezi.. #fyp #avocat #tiktokromania ",
+      "textLanguage": "ro",
+      "createTime": 1796901427,
+      "createTimeISO": "2026-12-10T11:17:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "PHONK AURA SUK",
+        "musicAuthor": "DBLN",
+        "musicOriginal": false,
+        "musicAlbum": "PHONK AURA SUK",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8XKsSgQ1IoBWUA7SAJiNVQiMVBQKgB4owfUFA",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8vAwWkimIBWEw4BNaAAAhCcSFAKiEUpoQYPr~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o8vAwWkimIBWEw4BNaAAAhCcSFAKiEUpoQYPr~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7659013302168717328"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717632826232868118",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQgEKFpGQwhEkRGB91fDfF2Rk8AFFPogrpUrQQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xdwkvahBBDaSC7%2FydOkZ08BhVGE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQgEKFpGQwhEkRGB91fDfF2Rk8AFFPogrpUrQQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xdwkvahBBDaSC7%2FydOkZ08BhVGE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 314,
+      "shareCount": 28,
+      "playCount": 5528,
+      "collectCount": 28,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "avocat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717326646226783510",
+      "text": "cine stie cunoaste😂😂eu cred ca era stricat😂😂 #fyp #tiktokromania ",
+      "textLanguage": "ro",
+      "createTime": 1796830137,
+      "createTimeISO": "2026-12-09T15:28:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "amora",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/58691ed473ae373feb19cdfb20c942d2/6b1dc2be/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o8XADfjCUEeJI46xxAoQFBHGIDJ3CApWABSAxk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=anI2O2s5cmpxMzMzNzU8M0BpanI2O2s5cmpxMzMzNzU8M0BpNnNwMmRrXy5hLS1kMTZzYSNpNnNwMmRrXy5hLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/5802cec1daa156681cbc5de3b92565d0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=333002b6&x-expires=1797260400&x-signature=gVV1mFFbvGPHtdXSo8CqECPTygA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/5802cec1daa156681cbc5de3b92565d0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=333002b6&x-expires=1797260400&x-signature=gVV1mFFbvGPHtdXSo8CqECPTygA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7494963621789780791"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717326646226783510",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0Il5RCrfGy5OF58x6AD2gAEkzFfA3kA2QAUEX~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MSDMpQW8gKdnZcGZP48auLD8bmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0Il5RCrfGy5OF58x6AD2gAEkzFfA3kA2QAUEX~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MSDMpQW8gKdnZcGZP48auLD8bmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 272,
+      "shareCount": 5,
+      "playCount": 5547,
+      "collectCount": 17,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717313224256802070",
+      "text": "#fyp #bentley ",
+      "textLanguage": "un",
+      "createTime": 1796827011,
+      "createTimeISO": "2026-12-09T14:36:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/64effb33f6d2c926324be1adb4f913fd/6b1dc2b0/video/tos/no1a/tos-no1a-v-2370-no/os1ZhZEzhiABn4Y5BmAZrlSxEzilSlXAAaAPC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=am10b205cjRwZjMzbzU8NUBpam10b205cjRwZjMzbzU8NUBwX3BuMmQ0Y2BhLS1kMTFzYSNwX3BuMmQ0Y2BhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7717313241844206358"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717313224256802070",
+      "videoMeta": {
+        "height": 768,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owIAPiCWC9Afo2j941U6A3yZxqICIwx9BLZ4iw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=oPBWfY3dP8ujXGtQrQOffqyQkYY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owIAPiCWC9Afo2j941U6A3yZxqICIwx9BLZ4iw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=oPBWfY3dP8ujXGtQrQOffqyQkYY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 144,
+      "shareCount": 4,
+      "playCount": 1745,
+      "collectCount": 3,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bentley",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717312698123422998",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796826892,
+      "createTimeISO": "2026-12-09T14:34:52.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "🦢",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e0ebee9895325a670103cbb8c52a3ed9/6b1dc2c0/video/tos/no1a/tos-no1a-v-2370-no/oIsBAkrfB1hqFFCgIXe6JiyDgErUkuA7c7OHIA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=anNxOmo5cnRmOzMzbzU8NUBpanNxOmo5cnRmOzMzbzU8NUBiMWM0MmRzX3FhLS1kMTFzYSNiMWM0MmRzX3FhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/973ee3a79b0948b42a69830e294d82e5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=425744c2&x-expires=1797260400&x-signature=KLoXWpnY2YWQsC6DQBAH7o0vqLs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/973ee3a79b0948b42a69830e294d82e5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=425744c2&x-expires=1797260400&x-signature=KLoXWpnY2YWQsC6DQBAH7o0vqLs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7654648100623026966"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717312698123422998",
+      "videoMeta": {
+        "height": 768,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8wI0ivNagCYSXkIlI3ZBPEBQBz8xZBDZnAiB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KgP5AHVBM%2BXNCG%2FnSjIj2erFNtY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261209143452-7717312698123422998-eng-US.vtt?signature=63mhKek1ePCblm9y2kHR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/79ae73206c740cd14b43dcef4993efaa/6b201150/video/tos/useast5/tos-useast5-v-0068c799-tx/839480ada061462abb47057dcc409072/?a=1988&bti=ODszNWYuMDE6&&bt=5913&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=MzRkd3Y5cjVwZjMzbzczNUBpMzRkd3Y5cjVwZjMzbzczNUAxNW4uMmRrYmBhLS1kMTFzYSMxNW4uMmRrYmBhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8wI0ivNagCYSXkIlI3ZBPEBQBz8xZBDZnAiB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KgP5AHVBM%2BXNCG%2FnSjIj2erFNtY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 136,
+      "shareCount": 1,
+      "playCount": 1443,
+      "collectCount": 7,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717312436444876054",
+      "text": "#fyp ",
+      "textLanguage": "un",
+      "createTime": 1796826830,
+      "createTimeISO": "2026-12-09T14:33:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "vic ⁷ ⋆𐙚 ˚",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1f1a93418717dcf87aa8adb903d22865/6b1dc2b2/video/tos/useast2a/tos-useast2a-v-27dcd7/62cf54fb9fe746cda9a36d7793e2474b/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=video_mp4&rc=anE3cjY6Zm45ZDMzNzU8M0BpanE3cjY6Zm45ZDMzNzU8M0A1bWgxcjQwLl9gLS1kMTZzYSM1bWgxcjQwLl9gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/825af0977ed7488104e01e30ee7e81c8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=153cca4f&x-expires=1797260400&x-signature=BPqpJumA96BybCPsIBW2dVMXL38%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/825af0977ed7488104e01e30ee7e81c8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=153cca4f&x-expires=1797260400&x-signature=BPqpJumA96BybCPsIBW2dVMXL38%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7103971888623405829"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717312436444876054",
+      "videoMeta": {
+        "height": 768,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owTbQkscLDAtZcJCeWFrFRrEUE0gvB1GQafyZE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ihOfcuqWCEaVS50b36X070E7kAE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261209143350-7717312436444876054-eng-US.vtt?signature=1RBDXGY3SLfEOZdDjQUzj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2a0fc0446e8d60724477fa5d5c41532c/6b20114d/video/tos/useast5/tos-useast5-v-0068c799-tx/7c57dd75549e4458943b49f2e763c380/?a=1988&bti=ODszNWYuMDE6&&bt=5762&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=M3FvNm85cmxwZjMzbzczNUBpM3FvNm85cmxwZjMzbzczNUBvaGVrMmRzYWBhLS1kMTFzYSNvaGVrMmRzYWBhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owTbQkscLDAtZcJCeWFrFRrEUE0gvB1GQafyZE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ihOfcuqWCEaVS50b36X070E7kAE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 100,
+      "shareCount": 0,
+      "playCount": 1121,
+      "collectCount": 4,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717312298209037590",
+      "text": "#fyp ",
+      "textLanguage": "un",
+      "createTime": 1796826794,
+      "createTimeISO": "2026-12-09T14:33:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Originalton",
+        "musicAuthor": "LyricsLove",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/f8b6972648394e047ec81659b730beea/6b1dc2cc/video/tos/useast2a/tos-useast2a-v-2370-euttp/osfHIGPJAUOcKEDQDAQFCkI6IfmNlBEBbAx4jC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=ajR0bXY5cmp2cDMzZjU8M0BpajR0bXY5cmp2cDMzZjU8M0AuZGAvMmRjbDVgLS1kMWNzYSMuZGAvMmRjbDVgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/97ca8c991a3f972a250f74496c7e4588~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d37b3ccc&x-expires=1797260400&x-signature=%2BfjIVqBDGdcMi7bmtvV2Olo%2BrNw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/97ca8c991a3f972a250f74496c7e4588~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d37b3ccc&x-expires=1797260400&x-signature=%2BfjIVqBDGdcMi7bmtvV2Olo%2BrNw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7318855439538047776"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717312298209037590",
+      "videoMeta": {
+        "height": 768,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okZYDGE2iYvxB58MPJ4miBbLZZqlAIJIBaB45~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=slbVKrmcXPhph6JXo3ArbviwPWg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261209143314-7717312298209037590-eng-US.vtt?signature=1eKR1o6lMQihaerLqo22Z",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9a96162c7160cd32cb4cacbeb2b3ffc0/6b201156/video/tos/useast5/tos-useast5-v-0068c799-tx/764eb3357a284385b2d66243376124f2/?a=1988&bti=ODszNWYuMDE6&&bt=6106&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=anYza3M5cjxwZjMzbzczNUBpanYza3M5cjxwZjMzbzczNUBwZ2dhMmQ0YGBhLS1kMTFzYSNwZ2dhMmQ0YGBhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okZYDGE2iYvxB58MPJ4miBbLZZqlAIJIBaB45~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=slbVKrmcXPhph6JXo3ArbviwPWg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 112,
+      "shareCount": 3,
+      "playCount": 1065,
+      "collectCount": 7,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717263994993544470",
+      "text": "@Sorin #fyp #brother #bro ",
+      "textLanguage": "un",
+      "createTime": 1796815551,
+      "createTimeISO": "2026-12-09T11:25:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "nyhlless 水",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/970239979b82f43db5e68d7583465bf6/6b1dc2b6/video/tos/alisg/tos-alisg-v-27dcd7/oQIe6LCTgGTFS2oJeAAdEcS5Ield17DIv3IAPA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=anNwb3g5cmU6OTMzODU8NEBpanNwb3g5cmU6OTMzODU8NEBjcG9qMmRrZmZhLS1kMS1zYSNjcG9qMmRrZmZhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/724514c09dfed13ee4b81db775fec6b1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7d466ee9&x-expires=1797260400&x-signature=UB%2BcUpv93%2F4Dw2unvxJS0t5y660%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/724514c09dfed13ee4b81db775fec6b1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7d466ee9&x-expires=1797260400&x-signature=UB%2BcUpv93%2F4Dw2unvxJS0t5y660%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7612342508769151765"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717263994993544470",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c9773e1f6a0940f4a1f53cb5e2afea08~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=85dBZlYD4Aaw7uHo1xsHLTuvNvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c9773e1f6a0940f4a1f53cb5e2afea08~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=85dBZlYD4Aaw7uHo1xsHLTuvNvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+      },
+      "diggCount": 333,
+      "shareCount": 53,
+      "playCount": 6327,
+      "collectCount": 35,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [
+        "@Sorin"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6657193734239584261",
+          "name": "mareanxeboy",
+          "nickName": "Sorin",
+          "profileUrl": "https://www.tiktok.com/@6657193734239584261"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "brother",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c9773e1f6a0940f4a1f53cb5e2afea08~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=85dBZlYD4Aaw7uHo1xsHLTuvNvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c9773e1f6a0940f4a1f53cb5e2afea08~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=85dBZlYD4Aaw7uHo1xsHLTuvNvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0f3728b0e8a14f3abd0c86c055718415~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=i2nTCgZK0X3RfavUWNFzaX694Sg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0f3728b0e8a14f3abd0c86c055718415~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=i2nTCgZK0X3RfavUWNFzaX694Sg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8ee02fb499754c8ba4391e6221c1dd81~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=83EFhb0ULt3uWhXP4bmvNaQ0DsA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8ee02fb499754c8ba4391e6221c1dd81~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=83EFhb0ULt3uWhXP4bmvNaQ0DsA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/446f7820dc7d4e408ed70566feb45a80~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BFMzbtKhO9SyTXmXRECBuYGjbsY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/446f7820dc7d4e408ed70566feb45a80~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BFMzbtKhO9SyTXmXRECBuYGjbsY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8837415c9e054b2ebb9c347946093420~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Bmn2vUCgccRHwOVd6LXBWojSG8Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8837415c9e054b2ebb9c347946093420~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Bmn2vUCgccRHwOVd6LXBWojSG8Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6e0847c81bab4e78a5d16e7b96b973b5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=D%2FRiG5Bh8y%2B35igKZP8ABEwqOyg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6e0847c81bab4e78a5d16e7b96b973b5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=D%2FRiG5Bh8y%2B35igKZP8ABEwqOyg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/64c17bb5b65c433681b761ffad66ed53~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=R3rai178ALdCp7PuPWfrqrrKYCA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/64c17bb5b65c433681b761ffad66ed53~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=R3rai178ALdCp7PuPWfrqrrKYCA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7058a245143a44d8aba5b270b582d516~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=LssYqqH%2BS0hjv%2FmG72F58ElslFU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7058a245143a44d8aba5b270b582d516~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=LssYqqH%2BS0hjv%2FmG72F58ElslFU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4726a3205b2848169aad9d72b6720b67~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SWrQQWMk3WN%2FH81sMALt8eRngKY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4726a3205b2848169aad9d72b6720b67~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SWrQQWMk3WN%2FH81sMALt8eRngKY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f8b2a23fbb674363a9d58ca2a15f3362~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QN6mn5yWJMFBd6Gsc%2BytZ4x3K94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f8b2a23fbb674363a9d58ca2a15f3362~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QN6mn5yWJMFBd6Gsc%2BytZ4x3K94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/08fcfbc36de246b09084054e4ad8dd6b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=yeabiW5nZ6XcvQTpIOA8X%2BvvqLg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/08fcfbc36de246b09084054e4ad8dd6b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=yeabiW5nZ6XcvQTpIOA8X%2BvvqLg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717065560261004566",
+      "text": "🙈 #fyp #capcut ",
+      "textLanguage": "un",
+      "createTime": 1796769353,
+      "createTimeISO": "2026-12-08T22:35:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7fa62c12daf160298ad5ce54795e4fe5/6b1dc2af/video/tos/no1a/tos-no1a-v-2370-no/o8kE9BjCEByljdAK0Chih1MAuEAEwAiG1YASZf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=and1bm45cmw7ZjMzbzU8NUBpand1bm45cmw7ZjMzbzU8NUBgXmRlMmRzYGBhLS1kMTFzYSNgXmRlMmRzYGBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7717065595728136982"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7717065560261004566",
+      "videoMeta": {
+        "height": 576,
+        "width": 768,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osFXIQA1Cw9IuEIA9i8kfBIAYi1Bji0LEyqhAC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ihIA9K7KCZz5yM9brAnllV9EcGw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osFXIQA1Cw9IuEIA9i8kfBIAYi1Bji0LEyqhAC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ihIA9K7KCZz5yM9brAnllV9EcGw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 87,
+      "shareCount": 6,
+      "playCount": 1657,
+      "collectCount": 6,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "capcut",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716203526921243926",
+      "text": "#fyp #santa ❄️🩷",
+      "textLanguage": "un",
+      "createTime": 1796568643,
+      "createTimeISO": "2026-12-06T14:50:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "♡♡♡",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7aa7e4b0c113d9baffd3e5be4e8ef6d2/6b1dc2ad/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/e6262c60caac441dad893a628df8827c/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2c2aWc6Zjw7aDMzNzU8M0BpM2c2aWc6Zjw7aDMzNzU8M0BlYmgucjRfXmVgLS1kMTZzYSNlYmgucjRfXmVgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2c5afb7dbf7c49d18e33134907f9da8c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5eb3e0a3&x-expires=1797260400&x-signature=Su8F8WtSrkk6DRhZpGMj%2FE%2Fg3q8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2c5afb7dbf7c49d18e33134907f9da8c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5eb3e0a3&x-expires=1797260400&x-signature=Su8F8WtSrkk6DRhZpGMj%2FE%2Fg3q8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7179447129276943109"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7716203526921243926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oI3yVZ3YYkBIBiC0YxuFEwviZdYIBAaEDViIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3ZlQxg2guF%2BwOSv2rG1c5%2BNMVrA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oI3yVZ3YYkBIBiC0YxuFEwviZdYIBAaEDViIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3ZlQxg2guF%2BwOSv2rG1c5%2BNMVrA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 274,
+      "shareCount": 23,
+      "playCount": 4996,
+      "collectCount": 27,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "santa",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715820566091025686",
+      "text": "#s #fyp ",
+      "textLanguage": "un",
+      "createTime": 1796479479,
+      "createTimeISO": "2026-12-05T14:04:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "🇮🇹",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d30de85fe6e41fd635fde277b476e5a8/6b1dc2b3/video/tos/useast8/tos-useast8-v-27dcd7-tx2/o4JtjVAFfECEAEDCo4fNfFIAFFTUYTpA3qEIIA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=MzdlO3A5cmpmZDMzaTU8NEBpMzdlO3A5cmpmZDMzaTU8NEBka2RlMmRrY2dhLS1kMTJzYSNka2RlMmRrY2dhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4a2c9729abb9c86df9045924ce8d3a97~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4ae63de1&x-expires=1797260400&x-signature=6oPd6IbT5Xyj2ZdEqZi5Y9BMeL8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4a2c9729abb9c86df9045924ce8d3a97~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4ae63de1&x-expires=1797260400&x-signature=6oPd6IbT5Xyj2ZdEqZi5Y9BMeL8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7685049417191279390"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7715820566091025686",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7e584c7f9644409f95391f4027e10f67~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6ZxIOurBS6yyZCMt6iuK7t2qmJk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7e584c7f9644409f95391f4027e10f67~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6ZxIOurBS6yyZCMt6iuK7t2qmJk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+      },
+      "diggCount": 1482,
+      "shareCount": 177,
+      "playCount": 35800,
+      "collectCount": 71,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "s",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7e584c7f9644409f95391f4027e10f67~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6ZxIOurBS6yyZCMt6iuK7t2qmJk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7e584c7f9644409f95391f4027e10f67~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6ZxIOurBS6yyZCMt6iuK7t2qmJk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6b402e17a60546adb8dc11fc07fb563d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=38gC8WT850bJbvJBtIM5Cypj9JY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6b402e17a60546adb8dc11fc07fb563d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=38gC8WT850bJbvJBtIM5Cypj9JY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ef59a7d5c1694ab9901a6629c67dd140~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=uC5PGHJ4QnN1tij%2FSpMLEwRLRYw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ef59a7d5c1694ab9901a6629c67dd140~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=uC5PGHJ4QnN1tij%2FSpMLEwRLRYw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b5664c9cf2cf420894cb789394fd50e6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=RT6JUatXkGUaf%2BlUMBgANu85BqA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b5664c9cf2cf420894cb789394fd50e6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=RT6JUatXkGUaf%2BlUMBgANu85BqA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/20b0dd5b53734bc79c631229e9c44251~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=YqtIUmYBNVAoQEYHGGY%2FBzIJVSA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/20b0dd5b53734bc79c631229e9c44251~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=YqtIUmYBNVAoQEYHGGY%2FBzIJVSA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/94ba6fb1fff84dc9b0cd48f28a16050a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=VP67PS9kKPMKD0fzR%2BRA7QjQ8ZQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/94ba6fb1fff84dc9b0cd48f28a16050a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=VP67PS9kKPMKD0fzR%2BRA7QjQ8ZQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c98ae48da5e140e09dc152315cec1057~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=DSA9p5NuF6BGcpmiJeecuxbZ%2Fjo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c98ae48da5e140e09dc152315cec1057~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=DSA9p5NuF6BGcpmiJeecuxbZ%2Fjo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715811294942678294",
+      "text": "💎💎🩵 #fyp #s ",
+      "textLanguage": "un",
+      "createTime": 1796477319,
+      "createTimeISO": "2026-12-05T13:28:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "uniqe,artem shilovets,nkeeei💗",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/246a3c8d5f00794dc393b6be7ce964bd/6b1dc2bd/video/tos/useast5/tos-useast5-v-27dcd7-tx/oQ3zOABREBAiABxOfKBwEsAiV1299NpsnYYEpt/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=ajxvZ2s5cnhlczMzZzU8NEBpajxvZ2s5cnhlczMzZzU8NEAzMG5gMmRzYG9gLS1kMS9zYSMzMG5gMmRzYG9gLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/12e75e7290a68c7c923012b256321397~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c55d1446&x-expires=1797260400&x-signature=wn6jT15wsZJg7lBWyZPrf1uzCM8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/12e75e7290a68c7c923012b256321397~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c55d1446&x-expires=1797260400&x-signature=wn6jT15wsZJg7lBWyZPrf1uzCM8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7383289233320004395"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7715811294942678294",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAbYUALygSAXniI1AiifCBwsIE5AjbErIAB2CC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=PWuha5buMCLW%2BKhML9aFoNXGUZo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAbYUALygSAXniI1AiifCBwsIE5AjbErIAB2CC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=PWuha5buMCLW%2BKhML9aFoNXGUZo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 494,
+      "shareCount": 22,
+      "playCount": 8734,
+      "collectCount": 33,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "s",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713912517910744342",
+      "text": "#fyp #tiktokromania @Sorin ",
+      "textLanguage": "un",
+      "createTime": 1796035230,
+      "createTimeISO": "2026-11-30T10:40:30.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "SANDRA❤️INOVICI😉",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9d9bc1c42efa88a74af45c798f363335/6b1dc2b3/video/tos/no1a/tos-no1a-v-2370-no/oMaWYhg6fCID2oHeADJqvDBINEFkFUAJBxAI9z/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2puZ3M5cjlrZTMzbzU8NUBpM2puZ3M5cjlrZTMzbzU8NUBmNnFkMmQ0aGlhLS1kMTFzYSNmNnFkMmQ0aGlhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2b3214489e9b71ab44d771f117d0f1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5d2e7e8e&x-expires=1797260400&x-signature=oTR9r6KGhA8ejrDaPHPpq%2BhQsis%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2b3214489e9b71ab44d771f117d0f1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5d2e7e8e&x-expires=1797260400&x-signature=oTR9r6KGhA8ejrDaPHPpq%2BhQsis%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7704280246190754582"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7713912517910744342",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oABPJSBmmNBIEYZIjcQnViA93DqwUiIaA19B2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JAmtIiZ5Dk7pgyqaxgDulj3peSU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oABPJSBmmNBIEYZIjcQnViA93DqwUiIaA19B2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JAmtIiZ5Dk7pgyqaxgDulj3peSU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 3064,
+      "shareCount": 149,
+      "playCount": 46200,
+      "collectCount": 93,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [
+        "@Sorin"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6657193734239584261",
+          "name": "mareanxeboy",
+          "nickName": "Sorin",
+          "profileUrl": "https://www.tiktok.com/@6657193734239584261"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713911972152036630",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796035103,
+      "createTimeISO": "2026-11-30T10:38:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "No Reason",
+        "musicAuthor": "Prod 8TEE.AM",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7ef6850c2319c92b4d11b5fc732f2450/6b1dc2ae/video/tos/useast5/tos-useast5-v-27dcd7-tx/oEjUifpywgWJDGAEAfzEC1BSkD8FEFXulrIMAD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2V5OHM5cmc8cTMzZzU8NEBpM2V5OHM5cmc8cTMzZzU8NEBlLm9nMmRjMW1gLS1kMS9zYSNlLm9nMmRjMW1gLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/b3df5ed22d9bc1bf04155b1ded31e3a4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b518b989&x-expires=1797260400&x-signature=KQLQBheLHs0VHmF6dk9mIlICTcU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/b3df5ed22d9bc1bf04155b1ded31e3a4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b518b989&x-expires=1797260400&x-signature=KQLQBheLHs0VHmF6dk9mIlICTcU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7346094683019414315"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7713911972152036630",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oII7N1jCEAqdZwIP9LIAsiiCkUBhHhDJ9fRBiy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Qkxxn1%2FEQAjNJfjxcninsDfp%2FzU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261130103823-7713911972152036630-eng-US.vtt?signature=1uqbQ6WkIaLO9jsJidbFR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/cd691c8e720c19349453d860d1e603f0/6b20114f/video/tos/useast5/tos-useast5-v-0068c799-tx/9a919780281247e89e97b73ef4823bf9/?a=1988&bti=ODszNWYuMDE6&&bt=4990&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=ajpobXc5cjNvZjMzbzczNUBpajpobXc5cjNvZjMzbzczNUA1M21yMmRzMTNhLS1kMTFzYSM1M21yMmRzMTNhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oII7N1jCEAqdZwIP9LIAsiiCkUBhHhDJ9fRBiy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Qkxxn1%2FEQAjNJfjxcninsDfp%2FzU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 319,
+      "shareCount": 4,
+      "playCount": 6827,
+      "collectCount": 20,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711456220686781698",
+      "text": "paste cu broccoli🥦🥦🥦 #fyp #broccoli #food ",
+      "textLanguage": "ro",
+      "createTime": 1795463321,
+      "createTimeISO": "2026-11-23T19:48:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/136cbd124310bba55c2a3d10fe49f329/6b1dc30d/video/tos/no1a/tos-no1a-v-2370-no/oQAEwi4AExlE1BmfEA0gAkJ5YPJBKAiNyZtCTg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2lwcHI5cjk8ZjMzbzU8NUBpM2lwcHI5cjk8ZjMzbzU8NUBuLTFgMmRzZS9hLS1kMTFzYSNuLTFgMmRzZS9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7711456222381902614"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7711456220686781698",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 102,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owitJrS1gA5oCOaCi4tkkImAypEfIkbICZnwIB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=CcNyy6V236xZEOfztZCZrGkjyYI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261123194841-7711456220686781698-ron-RO.vtt?signature=Bmkurydg3Vxt53jNW3jZ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4be45bf128d648f19aabc71660efaa04/6b2011ae/video/tos/useast5/tos-useast5-v-0068c799-tx/4454a379994443cab19f85406969268a/?a=1988&bti=ODszNWYuMDE6&&bt=1390&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=amhodXI5cmc8ZjMzbzczNUBpamhodXI5cmc8ZjMzbzczNUBnZF9gMmRjYS9hLS1kMTFzYSNnZF9gMmRjYS9hLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owitJrS1gA5oCOaCi4tkkImAypEfIkbICZnwIB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=CcNyy6V236xZEOfztZCZrGkjyYI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 426,
+      "shareCount": 12,
+      "playCount": 10700,
+      "collectCount": 24,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "broccoli",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "food",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710783280815066390",
+      "text": "turneul campionilor 🎾🎾🎾 @Sorin #tenis #fyp #zverev #nittoatpfinal ",
+      "textLanguage": "ro",
+      "createTime": 1795306647,
+      "createTimeISO": "2026-11-22T00:17:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/add55faf5322bde8f4a2f80148009945/6b1dc335/video/tos/no1a/tos-no1a-v-2370-no/oIAxEio4TwYrlNBB0ZraCGCAAGBIAmKjAEivJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=MzZnZGs5cjk2ZjMzbzU8NUBpMzZnZGs5cjk2ZjMzbzU8NUAyNDIwMmRrNi5hLS1kMTFzYSMyNDIwMmRrNi5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7710783299098774294"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7710783280815066390",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 142,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4fMXDLoGITiWAcRhOBLQ843IpBeWAAgbLtjAe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xLgUFvEMaLso8PgvobG0PjGIk50%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261122001727-7710783280815066390-ron-RO.vtt?signature=1ELH5i2iHRFZzvxkZnIem",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/360e0176080bfc9a361177f16e36eea8/6b2011d6/video/tos/useast5/tos-useast5-v-0068c799-tx/aafb9cae40c84964bc74862c29e403a0/?a=1988&bti=ODszNWYuMDE6&&bt=3360&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=amQ4a3Q5cjk2ZjMzbzczNUBpamQ4a3Q5cjk2ZjMzbzczNUBvby1iMmRzNC5hLS1kMTFzYSNvby1iMmRzNC5hLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4fMXDLoGITiWAcRhOBLQ843IpBeWAAgbLtjAe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xLgUFvEMaLso8PgvobG0PjGIk50%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 820,
+      "shareCount": 116,
+      "playCount": 16600,
+      "collectCount": 57,
+      "commentCount": 28,
+      "repostCount": 0,
+      "mentions": [
+        "@Sorin"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6657193734239584261",
+          "name": "mareanxeboy",
+          "nickName": "Sorin",
+          "profileUrl": "https://www.tiktok.com/@6657193734239584261"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "tenis",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "zverev",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nittoatpfinal",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710754121422261526",
+      "text": "😘✨✨✨✨",
+      "textLanguage": "un",
+      "createTime": 1795299851,
+      "createTimeISO": "2026-11-21T22:24:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Мой мармеладный (Я не права)",
+        "musicAuthor": "Katya Lel",
+        "musicOriginal": false,
+        "musicAlbum": "Джага-джага",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oIKYqIHrP1iAOn0VAa3mOWBU0OKLiisSM6B0a",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okpq5HsAACAfAZrigEFIyiQDufXCUyoEBtBDKE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okpq5HsAACAfAZrigEFIyiQDufXCUyoEBtBDKE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "6909562183357564929"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7710754121422261526",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUIDrACez2ChEBzYm6oFQt6AE0kgClZIvgfFRG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WLVDC3ye0Ag3m4zM%2Bh3mOHPdEyI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUIDrACez2ChEBzYm6oFQt6AE0kgClZIvgfFRG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WLVDC3ye0Ag3m4zM%2Bh3mOHPdEyI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 146,
+      "shareCount": 4,
+      "playCount": 4382,
+      "collectCount": 17,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710752959390354710",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795299583,
+      "createTimeISO": "2026-11-21T22:19:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "⋆⋆𝘴𝘴𝘩𝘩𝘰𝘰𝘳𝘳𝘵𝘵𝘺𝘺⋆⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/16048102671e7c944068a2fd886e03dc/6b1dc2be/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o0cClASGOCSmlVnLIAApdEIfoCUfevzgzTIFC5/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2w8eHM5cnFudzMzNzU8M0BpM2w8eHM5cnFudzMzNzU8M0BrNGFrMmQ0ZGNgLS1kMTZzYSNrNGFrMmQ0ZGNgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/77ef17d48385ee9f3e2cd51184635677~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9ee3ff68&x-expires=1797260400&x-signature=%2BbPsdARf%2FoYgyLi%2F8eRDFBD5I%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/77ef17d48385ee9f3e2cd51184635677~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9ee3ff68&x-expires=1797260400&x-signature=%2BbPsdARf%2FoYgyLi%2F8eRDFBD5I%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7448751835836156678"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7710752959390354710",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQQWBEGXQLDIe8MZeIAAQK4L8DCP22fFQlajIG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ivIMzVwrhIZa74Gfo%2FSOqBWBooM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQQWBEGXQLDIe8MZeIAAQK4L8DCP22fFQlajIG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ivIMzVwrhIZa74Gfo%2FSOqBWBooM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 118,
+      "shareCount": 2,
+      "playCount": 3177,
+      "collectCount": 14,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710752634772262166",
+      "text": "nu va imaginati ce am trait in avionul acela…",
+      "textLanguage": "ro",
+      "createTime": 1795299506,
+      "createTimeISO": "2026-11-21T22:18:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "MIA BOYKA",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8db48e592101d927ebdf91d8c69fb240/6b1dc2c0/video/tos/alisg/tos-alisg-v-27dcd7/owGREoitAxQ1sFK1BABCEQe4JiqgSBDUAqiGfX/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=MzhzZnI5cnRuZTMzODU8NEBpMzhzZnI5cnRuZTMzODU8NEBoLzVlMmRzZG5hLS1kMS1zYSNoLzVlMmRzZG5hLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/47a0cf4678d00855d504c305ab791967~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0e9053f4&x-expires=1797260400&x-signature=%2F%2FkvyUuu3tSG4eHIjVj1SNr3oVM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/47a0cf4678d00855d504c305ab791967~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0e9053f4&x-expires=1797260400&x-signature=%2F%2FkvyUuu3tSG4eHIjVj1SNr3oVM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7707145958831688500"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7710752634772262166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIZBYsaCAjsELb2XBqiBgwyYI8DoGIIIEPiTp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ugoCgkpu7ywhjFq8HNyWjydJQbk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIZBYsaCAjsELb2XBqiBgwyYI8DoGIIIEPiTp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ugoCgkpu7ywhjFq8HNyWjydJQbk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 459,
+      "shareCount": 7,
+      "playCount": 11900,
+      "collectCount": 22,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710749245191556354",
+      "text": "😘😘 #fyp ",
+      "textLanguage": "un",
+      "createTime": 1795298715,
+      "createTimeISO": "2026-11-21T22:05:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Мой мармеладный (Я не права)",
+        "musicAuthor": "Katya Lel",
+        "musicOriginal": false,
+        "musicAlbum": "Джага-джага",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oIKYqIHrP1iAOn0VAa3mOWBU0OKLiisSM6B0a",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okpq5HsAACAfAZrigEFIyiQDufXCUyoEBtBDKE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okpq5HsAACAfAZrigEFIyiQDufXCUyoEBtBDKE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "6909562183357564929"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7710749245191556354",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEAQfKkzIeqIIeBFHEKM8LkjszAWAACAAsXWQM~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=H9guo5LGxvqpoM2U9hIaNMuD770%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEAQfKkzIeqIIeBFHEKM8LkjszAWAACAAsXWQM~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=H9guo5LGxvqpoM2U9hIaNMuD770%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 161,
+      "shareCount": 1,
+      "playCount": 2857,
+      "collectCount": 10,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709911055710915862",
+      "text": "Legea a fost adoptată definitiv ieri de Parlament ieri💙🚔 #fyp #avocat #permisdeconducere #tiktokromania ",
+      "textLanguage": "ro",
+      "createTime": 1795103558,
+      "createTimeISO": "2026-11-19T15:52:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/92405912fb935f8e7ec4284a775c894b/6b1dc2ca/video/tos/no1a/tos-no1a-v-2370-no/oMiKWJeGQI1nmlrQaGseHf0jfG0J3IaALAARIA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=anc8O3c5cmxrZTMzbzU8NUBpanc8O3c5cmxrZTMzbzU8NUA0ZmhfMmQ0anNhLS1kMTFzYSM0ZmhfMmQ0anNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7709911070882269974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7709911055710915862",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4jeEKABA3xBeBJcN8ZjfvNW4fVYaEbeEfpLxg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Y%2Bt6r3lc1GHMoy4%2B6UrMsGjt4vE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261119155238-7709911055710915862-ron-RO.vtt?signature=1FyKtm0Wk20rnc7QBd8Hy",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/81ca70a3f88f455dd673fe5a0b3cd6e6/6b20116b/video/tos/useast5/tos-useast5-v-0068c799-tx/9fd002f1aff44ced8e5b8b57700489b7/?a=1988&bti=ODszNWYuMDE6&&bt=1949&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=MzNzZHM5cmdrZTMzbzczNUBpMzNzZHM5cmdrZTMzbzczNUBfXmxsMmRraXNhLS1kMTFzYSNfXmxsMmRraXNhLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4jeEKABA3xBeBJcN8ZjfvNW4fVYaEbeEfpLxg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Y%2Bt6r3lc1GHMoy4%2B6UrMsGjt4vE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 1706,
+      "shareCount": 369,
+      "playCount": 27800,
+      "collectCount": 136,
+      "commentCount": 23,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "avocat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "permisdeconducere",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707658166347107607",
+      "text": "despre viata de avocat⚖️❤️❤️ #fyp #avocat #barou #drept ",
+      "textLanguage": "ro",
+      "createTime": 1794579019,
+      "createTimeISO": "2026-11-13T14:10:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sorina Elena",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6a84990b26fd3f9beb7d4add7b0e6f23/6b1dc383/video/tos/no1a/tos-no1a-v-2370-no/ogeoNGfQ3GWLfTsIAICA3AJfU5kAJraVGQmuIH/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M2R4OHc5cm1rZTMzbzU8NUBpM2R4OHc5cm1rZTMzbzU8NUBfL19zMmRzaG9hLS1kMTFzYSNfL19zMmRzaG9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/07035517383f53206b861905d49075e9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=68d82c66&x-expires=1797260400&x-signature=e2dEmbInLUXLdt8sIh0r%2BTt8dw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7707658200782916374"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7707658166347107607",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 220,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AAuFZJp9VJDN2ARfGCxJEogkEfFHAQ3qNTIq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Mk883YYR9o6Pm6YbppCpZADrU1E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261113141019-7707658166347107607-ron-RO.vtt?signature=960lWmQjEuTodELoe3bz",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/876c0b1bba9c0605ff202eb3d34af595/6b201224/video/tos/useast5/tos-useast5-v-0068c799-tx/0465ddd48c0840efa698306654a66f62/?a=1988&bti=ODszNWYuMDE6&&bt=1911&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=M2Q1O3Q5cjlrZTMzbzczNUBpM2Q1O3Q5cjlrZTMzbzczNUBsZm9oMmQ0Y29hLS1kMTFzYSNsZm9oMmQ0Y29hLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AAuFZJp9VJDN2ARfGCxJEogkEfFHAQ3qNTIq~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Mk883YYR9o6Pm6YbppCpZADrU1E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 6971,
+      "shareCount": 421,
+      "playCount": 90000,
+      "collectCount": 800,
+      "commentCount": 91,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "avocat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "barou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "drept",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706290577662414102",
+      "text": "🤫🩷 #fyp ",
+      "textLanguage": "un",
+      "createTime": 1794260603,
+      "createTimeISO": "2026-11-09T21:43:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "hhfernanda",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9f2bc33d49dd5539d438c8d7d6098205/6b1dc2b1/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ooAEOnUtEyhRCkg7ABzdkpftAMrToBFEF8tAEK/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzc5bTg6Zm11bDMzNzU8M0BpMzc5bTg6Zm11bDMzNzU8M0BeNWQvcjRvNmJgLS1kMTZzYSNeNWQvcjRvNmJgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e50ad147fb54887ce179868c24251224~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=291adf05&x-expires=1797260400&x-signature=CftUjgXrll7tZZ4mKdLcjqqhAGo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e50ad147fb54887ce179868c24251224~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=291adf05&x-expires=1797260400&x-signature=CftUjgXrll7tZZ4mKdLcjqqhAGo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7250149747309234950"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7706290577662414102",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0SjnCgU1EU0J0iqA0EpQPQyf5EfXBFkqDrR8F~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=12fqfhPWXkwHiPtdU4KiHWRHlAY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0SjnCgU1EU0J0iqA0EpQPQyf5EfXBFkqDrR8F~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=12fqfhPWXkwHiPtdU4KiHWRHlAY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 268,
+      "shareCount": 17,
+      "playCount": 6198,
+      "collectCount": 23,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706290347235642646",
+      "text": "#fyp 🫶🏼",
+      "textLanguage": "un",
+      "createTime": 1794260548,
+      "createTimeISO": "2026-11-09T21:42:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "nevereverfnot",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9da2465cddf3e65df08b3c81114190fc/6b1dc2b3/video/tos/useast2a/tos-useast2a-v-2370-euttp/owAAoEApKfqCpwljaiEQBFyUJDWDAQ1mWEfDir/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=amV0OXk5cnQ7ZTMzZjU8NUBpamV0OXk5cnQ7ZTMzZjU8NUBoMmYtMmRjbjJhLS1kMTNzYSNoMmYtMmRjbjJhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bb588bf95b1a5f6a53185258d236df84~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ba2e495b&x-expires=1797260400&x-signature=LpiwfD2wFdH9FRHvhMNuNrIIuE8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bb588bf95b1a5f6a53185258d236df84~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ba2e495b&x-expires=1797260400&x-signature=LpiwfD2wFdH9FRHvhMNuNrIIuE8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7695118377891367713"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7706290347235642646",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oc7VfsxGcA5OIjx9AgLo5fIGLe7snIHILIDvIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=93wPSCuSkYtyAoFPlvrIbBB2Ss8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oc7VfsxGcA5OIjx9AgLo5fIGLe7snIHILIDvIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=93wPSCuSkYtyAoFPlvrIbBB2Ss8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 340,
+      "shareCount": 19,
+      "playCount": 6699,
+      "collectCount": 20,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706288792969284866",
+      "text": "🩷🩷🩷 #fyp ",
+      "textLanguage": "un",
+      "createTime": 1794260189,
+      "createTimeISO": "2026-11-09T21:36:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "I got love slowed zuraevd_edit",
+        "musicAuthor": "Zuraev Dima",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/31728b6920a9d147d48da1cf30748f2a/6b1dc2b7/video/tos/useast5/tos-useast5-v-27dcd7-tx/ogcQDfe4UEkSEz5XdAmgFBrCEDJuCA4SBDiAlJ/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M3FxdHg5cmhoczMzZzU8NEBpM3FxdHg5cmhoczMzZzU8NEA2ZHBiMmQ0Yi5gLS1kMS9zYSM2ZHBiMmQ0Yi5gLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1bcac3195aeee5954b1539ce8b49393b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=82a3a5b6&x-expires=1797260400&x-signature=Q9UhfINpbm%2BjNJF%2FlNCQVfScMw8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1bcac3195aeee5954b1539ce8b49393b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=82a3a5b6&x-expires=1797260400&x-signature=Q9UhfINpbm%2BjNJF%2FlNCQVfScMw8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7368706142648306475"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7706288792969284866",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oENRdBeaIAktHKAE7FPiF85AtEDRgAijqyCTMf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=aJLLw3FbxJq72YxPmht%2FTLCljj0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oENRdBeaIAktHKAE7FPiF85AtEDRgAijqyCTMf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=aJLLw3FbxJq72YxPmht%2FTLCljj0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 346,
+      "shareCount": 9,
+      "playCount": 6081,
+      "collectCount": 16,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706286259391466774",
+      "text": "🩷🩷🩷 #fyp ",
+      "textLanguage": "un",
+      "createTime": 1794259599,
+      "createTimeISO": "2026-11-09T21:26:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "noel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fc6e0de7ff3543a122b2fd812f344fdb/6b1dc2be/video/tos/alisg/tos-alisg-v-27dcd7/ogoATdpBCYtBQu5PAAAESRfqK7AibFi1wEHELO/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=anVuZHM5cjtrZDMzODU8NEBpanVuZHM5cjtrZDMzODU8NEAwa2FrMmRzXmFhLS1kMS1zYSMwa2FrMmRzXmFhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/09387cfaba0a0b395e7d71e8089cb89c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4859680f&x-expires=1797260400&x-signature=gmdDMFThQ9rfpOosB8NP5SkEL%2Fs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/09387cfaba0a0b395e7d71e8089cb89c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4859680f&x-expires=1797260400&x-signature=gmdDMFThQ9rfpOosB8NP5SkEL%2Fs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7681756828481047303"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7706286259391466774",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0BipzmjAlBEvBwliAOvIayBD6IYNoEPAAI7I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ELHBCZHOZHhY5cmn86HrUJ%2B6%2BjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0BipzmjAlBEvBwliAOvIayBD6IYNoEPAAI7I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ELHBCZHOZHhY5cmn86HrUJ%2B6%2BjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 177,
+      "shareCount": 10,
+      "playCount": 4195,
+      "collectCount": 12,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706285792305401110",
+      "text": "🩷 #fyp ",
+      "textLanguage": "un",
+      "createTime": 1794259487,
+      "createTimeISO": "2026-11-09T21:24:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "PR1NSE",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b52597eb15b4bb5a486e1824324233f0/6b1dc2b6/video/tos/alisg/tos-alisg-v-27dcd7/oUGBkODMF0ggm6oaiJLtCB9U2fkIMQDfgqTcoE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=ZGhoOTdpOzg5ZThoNWlkNUBpajNtOnk5cjttZDMzODU8NEBiMi4xMDYxNmAxYjU0Mi00YSNqbzFvMmQ0ZmBhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e000b8000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a948ad01f3e84b03d232e9446cf9b02b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=128cef0d&x-expires=1797260400&x-signature=uSHFon9rjTqIeMTM5OkrPHcnq9Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a948ad01f3e84b03d232e9446cf9b02b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=128cef0d&x-expires=1797260400&x-signature=uSHFon9rjTqIeMTM5OkrPHcnq9Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7681233468348451592"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7706285792305401110",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owI3IChiPv6wRyBD3pAEEZB6BOA2YAkHAAiva~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mjoPa6RhN7lzkPaa1t8U3gdib7M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "fra-FR",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/kYdEoFbpxL2dcYvO3/records/subtitle-sorinaelen-20261109212447-7706285792305401110-fra-FR.vtt?signature=3G5BBfQ7OuTDef5XtNOp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9e3e9e5d41839251f300e226976dac3d/6b201151/video/tos/useast5/tos-useast5-v-0068c799-tx/8323c0e5e6c94a23873ce23cc9d1b0e2/?a=1988&bti=ODszNWYuMDE6&&bt=2757&ft=aEKq_qT0mIoPD12GVF4S3wUdgJAbMeF~O5&mime_type=video_mp4&rc=anh1d3U5cnE2ZTMzbzczNUBpanh1d3U5cnE2ZTMzbzczNUBrZG5fMmRrZ21hLS1kMTFzYSNrZG5fMmRrZ21hLS1kMTFzcw%3D%3D&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owI3IChiPv6wRyBD3pAEEZB6BOA2YAkHAAiva~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mjoPa6RhN7lzkPaa1t8U3gdib7M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 171,
+      "shareCount": 9,
+      "playCount": 4004,
+      "collectCount": 9,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705416578636041494",
+      "text": "🩵🦋",
+      "textLanguage": "un",
+      "createTime": 1794057110,
+      "createTimeISO": "2026-11-07T13:11:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6693576786229969925",
+        "name": "sorina.elena8",
+        "profileUrl": "https://www.tiktok.com/@sorina.elena8",
+        "nickName": "Sorina Elena",
+        "verified": false,
+        "signature": "Model or Lawyer, whatever you prefer👠👩‍⚖️\ninstagram: sorinaelena8 \n💌adela@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1558470000,
+        "hasActiveStory": false,
+        "following": 326,
+        "friends": 85,
+        "fans": 101300,
+        "heart": 2800000,
+        "video": 766,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "I got love slowed zuraevd_edit",
+        "musicAuthor": "Zuraev Dima",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/31728b6920a9d147d48da1cf30748f2a/6b1dc2b7/video/tos/useast5/tos-useast5-v-27dcd7-tx/ogcQDfe4UEkSEz5XdAmgFBrCEDJuCA4SBDiAlJ/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThSBYcVXq8Zmo&mime_type=audio_mpeg&rc=M3FxdHg5cmhoczMzZzU8NEBpM3FxdHg5cmhoczMzZzU8NEA2ZHBiMmQ0Yi5gLS1kMS9zYSM2ZHBiMmQ0Yi5gLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155447C7CF9C32E13CDB54F6AB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1bcac3195aeee5954b1539ce8b49393b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=82a3a5b6&x-expires=1797260400&x-signature=Q9UhfINpbm%2BjNJF%2FlNCQVfScMw8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/1bcac3195aeee5954b1539ce8b49393b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=82a3a5b6&x-expires=1797260400&x-signature=Q9UhfINpbm%2BjNJF%2FlNCQVfScMw8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7368706142648306475"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sorina.elena8/video/7705416578636041494",
+      "videoMeta": {
+        "height": 768,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oI8MefDALZDQGLAW1XMsIVAy3BYcYRjskWJIeo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Q9V2z3dFie0U8vGuJzyaYj3yNz8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oI8MefDALZDQGLAW1XMsIVAy3BYcYRjskWJIeo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Q9V2z3dFie0U8vGuJzyaYj3yNz8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 291,
+      "shareCount": 7,
+      "playCount": 6226,
+      "collectCount": 14,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "22208788247",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182025",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3766182005",
+          "name": "Hollywood⭐️",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sorina.elena8",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:sarah-mates",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Sarah Mates\nInternal id: talent:sarah-mates\nAgency (Global Talent United) profile: Lifestyle. Always positive and full of life, Sarah Mates is one of the most known mommies in online. Her content is attractive and joyful, full of family adventures and funny moments. She is the perfect representation of a modern woman, who manages to stay beautiful and cool, especially because she is a professional hairstylist, while being a caring and loving mother and wife. When talking about family and parenting educational tricks , Sarah is the perfect one to be asked.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/sarah.mates/\n- youtube: https://www.youtube.com/@FamiliaMates (Familia Mateș), followers 820000\n\nFind this person's OWN official account on each of these platforms: facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- facebook: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"No official Facebook page or public creator profile for Sarah Mates was found in search results; neither her Global Talent United agency profile (which lists only Instagram and YouTube) nor the official Familia Mates YouTube channel descriptions (which list only Instagram and TikTok accounts) link to any Facebook account.\", \"sources\": [\"https://www.youtube.com/@FamiliaMates\"]}, {\"platform\": \"tiktok\", \"status\": \"found\", \"handle\": \"sarahmatess\", \"url\": \"https://www.tiktok.com/@sarahmatess\", \"display_name\": \"Sarah Mates\", \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Directly cross-linked as Sarah's official TikTok (https://www.tiktok.com/@sarahmatess) in the video descriptions of the confirmed Familia Mates YouTube channel, and confirmed by active TikTok videos under Sarah Mates (@sarahmatess) featuring her family and promoting Familia Mates vlogs.\", \"sources\": [\"https://www.youtube.com/@FamiliaMates\", \"https://www.tiktok.com/@sarahmatess\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 40,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1389
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1458
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1389,
+  "total_output_tokens": 1458,
+  "total_thought_tokens": 2938,
+  "total_tokens": 5785,
+  "total_tool_use_tokens": 0
+ }
+}

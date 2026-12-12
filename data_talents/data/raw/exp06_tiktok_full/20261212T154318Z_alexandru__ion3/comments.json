@@ -1,0 +1,408 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "https://www.tiktok.com/@alexandru__ion3/video/7551059448706419990",
+      "https://www.tiktok.com/@alexandru__ion3/video/7512109739178757398",
+      "https://www.tiktok.com/@alexandru__ion3/video/7691745758663462166",
+      "https://www.tiktok.com/@alexandru__ion3/video/7617146385959259414",
+      "https://www.tiktok.com/@alexandru__ion3/video/7524986507841522966",
+      "https://www.tiktok.com/@alexandru__ion3/video/7657088863957208323",
+      "https://www.tiktok.com/@alexandru__ion3/video/7647103100322614551",
+      "https://www.tiktok.com/@alexandru__ion3/video/7646746478395854102"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "dwnJ5aiaTXbHIG7D8",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 10,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 36,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "aBKbpE5LEaGGSXHzr"
+  ],
+  "posts_rescraped": 10,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7657088863957208323",
+      "comment_id": "7657188746535076630",
+      "text": "🥰🥰🥰",
+      "created": "2026-06-30T14:03:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7657088863957208323",
+      "comment_id": "7657840112689480450",
+      "text": "👍",
+      "created": "2026-07-02T08:11:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7511712492299141910",
+      "text": "prima",
+      "created": "2025-06-03T13:21:09.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7511747235672867606",
+      "text": "🤩",
+      "created": "2025-06-03T15:35:58.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7512098969838830358",
+      "text": "ooo mr alexandru dar când mai postați pe tiktok???",
+      "created": "2025-06-04T14:20:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7527394409343025943",
+      "text": "😅",
+      "created": "2025-07-15T19:34:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7551370484945748758",
+      "text": "❤",
+      "created": "2025-09-18T10:14:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7557389198669890326",
+      "text": "❤️❤️❤",
+      "created": "2025-10-04T15:30:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7511711036462976278",
+      "comment_id": "7585420971181114134",
+      "text": "🥰",
+      "created": "2025-12-19T04:28:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7555919180210570006",
+      "text": "❤️❤️❤",
+      "created": "2025-09-30T16:25:34.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7566193396764967702",
+      "text": "❤",
+      "created": "2025-10-28T08:55:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7572179252825998102",
+      "text": "Felicitări! Tu și Stefan ați fost foarte puternici chiar dacă nu ați câștigat premiul cel mare🥰",
+      "created": "2025-11-13T12:03:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7575194094029439766",
+      "text": "Apreciat de creator?\nFac un clip cu ce vedete îmi răspund sau îmi apreciază comentariul😝✨",
+      "created": "2025-11-21T15:02:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7583367023029355266",
+      "text": "ajungi un pic cunoscut si se inunda tot contentul cu reclame, la sampon, la cico, la aspirator....urmeaza niste tampoane si gata",
+      "created": "2025-12-13T15:37:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7584885808873456406",
+      "text": "nu ești ăla ba din Lia sota soțului meu?",
+      "created": "2025-12-17T17:50:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7596601115035796246",
+      "text": "Simpatic esti 🤭",
+      "created": "2026-01-18T07:32:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7555912762031934742",
+      "comment_id": "7607491726137361174",
+      "text": "lia♥️🥰😁",
+      "created": "2026-02-16T15:53:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7551059448706419990",
+      "comment_id": "7718330919925269287",
+      "text": "🥰🥰",
+      "created": "2026-12-12T08:26:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7551059448706419990",
+      "comment_id": "7552199191160128278",
+      "text": "👍👍👍🙏🙏",
+      "created": "2025-09-20T15:50:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7551059448706419990",
+      "comment_id": "7551059608170988310",
+      "text": "😂😂😂",
+      "created": "2025-09-17T14:08:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7691745758663462166",
+      "comment_id": "7694770368913736470",
+      "text": "Vrem iar în Lia pe Netflix mai faceți",
+      "created": "2026-10-09T20:39:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7691745758663462166",
+      "comment_id": "7694690815528190742",
+      "text": "👍",
+      "created": "2026-10-09T15:30:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7512109739178757398",
+      "comment_id": "7512115108202890006",
+      "text": "dacă s-ar putea să te uiți pe contul meu ar fi super🫡🫡🫡",
+      "created": "2025-06-04T15:23:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7512109739178757398",
+      "comment_id": "7512138944224166679",
+      "text": "nu s-a auzit de direct debit?",
+      "created": "2025-06-04T16:55:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7512109739178757398",
+      "comment_id": "7512452146224431894",
+      "text": "❤️👍",
+      "created": "2025-06-05T13:11:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7512109739178757398",
+      "comment_id": "7520573817958630166",
+      "text": "am crezut ca vei incepe asa...stiti bancul cu timpul?...🤣🤣",
+      "created": "2025-06-27T10:27:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7646746478395854102",
+      "comment_id": "7646747945576252182",
+      "text": "Felicitarii!!🫶🫶",
+      "created": "2026-06-02T10:47:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7646746478395854102",
+      "comment_id": "7646747213952140054",
+      "text": "primaaaa",
+      "created": "2026-06-02T10:44:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7647103100322614551",
+      "comment_id": "7647145749902705430",
+      "text": "Super tare!🫂",
+      "created": "2026-06-03T12:31:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7647103100322614551",
+      "comment_id": "7647122396050850582",
+      "text": "♥️♥️♥️",
+      "created": "2026-06-03T11:00:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7617146385959259414",
+      "comment_id": "7617147202675409686",
+      "text": "primaaa",
+      "created": "2026-03-14T16:21:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7617146385959259414",
+      "comment_id": "7617178337933755158",
+      "text": "❤️🤍",
+      "created": "2026-03-14T18:22:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7617146385959259414",
+      "comment_id": "7617162159546516246",
+      "text": "🥰",
+      "created": "2026-03-14T17:19:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7524986507841522966",
+      "comment_id": "7524989741952746262",
+      "text": "Ooo domnule Alexandru, dar ce prezență",
+      "created": "2025-07-09T08:03:44.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7524986507841522966",
+      "comment_id": "7583360786421728022",
+      "text": "h",
+      "created": "2025-12-13T15:13:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alexandru__ion3/video/7524986507841522966",
+      "comment_id": "7557389084664202006",
+      "text": "❤❤❤",
+      "created": "2025-10-04T15:29:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

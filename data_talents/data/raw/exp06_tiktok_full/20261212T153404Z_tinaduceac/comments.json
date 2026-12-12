@@ -1,0 +1,937 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "https://www.tiktok.com/@tinaduceac/video/7712164648501447958"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "iQv1UcRPJL3dYtZ7P",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 9,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 89,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "IDkaL7I0VGNW49bva"
+  ],
+  "posts_rescraped": 9,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7700648612150625046",
+      "text": "cea mai mișto reclamă 😂❤️❤️❤️❤️",
+      "created": "2026-10-25T16:50:13.000Z",
+      "likes": 16,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7696564036705780482",
+      "text": "Primaaa jurrr",
+      "created": "2026-10-14T16:39:58.000Z",
+      "likes": 14,
+      "replies": 5,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7696762073163973398",
+      "text": "🤣🤣🤣🤣moor cu vooi",
+      "created": "2026-10-15T05:29:11.000Z",
+      "likes": 9,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7696574767696003862",
+      "text": "a douaaaa",
+      "created": "2026-10-14T17:21:15.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7702800813069353750",
+      "text": "Ești cemai frumoasă te adorrrrrrr 💕💕💕💕💕💕💕💕",
+      "created": "2026-10-31T12:02:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7698076226413396758",
+      "text": "",
+      "created": "2026-10-18T18:27:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7713569194545726230",
+      "text": "🤩❤️🥰",
+      "created": "2026-11-29T12:28:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7697551195275395862",
+      "text": "❤️🥰",
+      "created": "2026-10-17T08:30:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7697090749978149655",
+      "text": "🥰🥰🥰",
+      "created": "2026-10-16T02:47:07.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7696562832359329046",
+      "comment_id": "7696786306220016406",
+      "text": "🔥🔥🔥🩵",
+      "created": "2026-10-15T07:03:04.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704406994123506454",
+      "text": "Ești foarte drăguță te iubesc 🩷🩷🩷🩷🩷",
+      "created": "2026-11-04T19:54:22.000Z",
+      "likes": 0,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704364322583118614",
+      "text": "Te stiu de filmul Lia 😁😁😁",
+      "created": "2026-11-04T17:08:46.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7706125595432911638",
+      "text": "Love it",
+      "created": "2026-11-09T11:03:52.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704756026548945686",
+      "text": "Nu ador sa fac curaat😁",
+      "created": "2026-11-05T18:28:43.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7707979095559144215",
+      "text": "Ești cea mai tare tina te ador❤️",
+      "created": "2026-11-14T10:56:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704377109837382422",
+      "text": "Ce tare!🥰",
+      "created": "2026-11-04T17:58:22.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704364447049958166",
+      "text": "al doilea",
+      "created": "2026-11-04T17:09:11.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7705463832806425366",
+      "text": "",
+      "created": "2026-11-07T16:15:27.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704666188634768150",
+      "text": "[Inocent][Inocent][Inocent]",
+      "created": "2026-11-05T12:40:19.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704363360262868246",
+      "comment_id": "7704735135367480086",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-05T17:07:46.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7699492964674962198",
+      "text": "Creste si parul ?",
+      "created": "2026-10-22T14:05:54.000Z",
+      "likes": 10,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7698800517958353667",
+      "text": "Primul",
+      "created": "2026-10-20T17:18:21.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7698802333125378839",
+      "text": "Îl am de mai demult e super bunnn❤️",
+      "created": "2026-10-20T17:25:37.000Z",
+      "likes": 8,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7699479013471601430",
+      "text": "poți face sezonul 4 din lia???🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺",
+      "created": "2026-10-22T13:11:32.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7698992226074804995",
+      "text": "Este perfect!🥰",
+      "created": "2026-10-21T05:43:37.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7698866256271573793",
+      "text": "ce superbă dmn 😭❤️",
+      "created": "2026-10-20T21:33:31.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7700655118450574102",
+      "text": "eu îl amm🥰🥰",
+      "created": "2026-10-25T17:15:16.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7702152667225932566",
+      "text": "E adevărat tot eu îl folosesc și îl adooooorrr🥰",
+      "created": "2026-10-29T18:06:40.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7698998949792711446",
+      "text": "Iubitaaa",
+      "created": "2026-10-21T06:09:01.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7698800057331633430",
+      "comment_id": "7700557943398007575",
+      "text": "5",
+      "created": "2026-10-25T10:58:12.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704014809184420630",
+      "text": "Ești foarte frumoasă te adorrrrrrr 🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍🤍",
+      "created": "2026-11-03T18:32:31.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704206366478484246",
+      "text": "mulțumesc, aștept,te iubim ♥️",
+      "created": "2026-11-04T06:56:13.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704027121962648342",
+      "text": "Nu stiu ce promoții urmeaza, m-am blocat la frumusețea ta🫶🏻",
+      "created": "2026-11-03T19:20:20.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704038009922388758",
+      "text": "Sunt super curioasaaaa👀",
+      "created": "2026-11-03T20:02:33.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704054600744338198",
+      "text": "frumuseteeeeeee",
+      "created": "2026-11-03T21:07:03.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7710155549291758358",
+      "text": "mă topești de frumusețea ta pupii ❤️😘🥰",
+      "created": "2026-11-20T07:42:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704922106093634326",
+      "text": "Abia aștept și eu 🤗",
+      "created": "2026-11-06T05:13:59.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704033662089773846",
+      "text": "mă topești de frumusețeaaa ta 🩷🩷🥹",
+      "created": "2026-11-03T19:45:34.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704048345095013142",
+      "text": "Abia astept!❤️",
+      "created": "2026-11-03T20:42:44.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704010078235430166",
+      "comment_id": "7704248896549225238",
+      "text": "👏👏👏👏frumusețeee🥰🥰🥰",
+      "created": "2026-11-04T09:41:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702187048694022934",
+      "text": "Am scapat ieftin...trebuia sa vin cu ceva mai mic😭😭😭",
+      "created": "2026-10-29T20:19:50.000Z",
+      "likes": 75,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702191291958674179",
+      "text": "Leșin😂😂😂",
+      "created": "2026-10-29T20:36:19.000Z",
+      "likes": 11,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702148328012202774",
+      "text": "Dupa mine incapeau si creionul de ochi si spray ul🤭🤭🤭",
+      "created": "2026-10-29T17:49:43.000Z",
+      "likes": 4,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702145178530317079",
+      "text": "Ai luat calumea răău!!!!😍",
+      "created": "2026-10-29T17:37:25.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702150548573881110",
+      "text": "Lejeeeeer🤣🤣🤣🤣",
+      "created": "2026-10-29T17:58:26.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702143680928416534",
+      "text": "primaa",
+      "created": "2026-10-29T17:31:33.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702745044332397334",
+      "text": "ești foarte frumoasă",
+      "created": "2026-10-31T08:25:55.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702143594937959190",
+      "text": "Te adorrr❤️❤️❤️",
+      "created": "2026-10-29T17:31:28.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7710712800818627351",
+      "text": "Ești foarte frumoasă",
+      "created": "2026-11-21T19:44:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7702143090638753046",
+      "comment_id": "7702453418250322710",
+      "text": "dai FOLOW back te rog",
+      "created": "2026-10-30T13:33:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7712426027146740503",
+      "text": "Ești din zona Valciei de zici mamaie?",
+      "created": "2026-11-26T10:32:46.000Z",
+      "likes": 5,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7716655697484071702",
+      "text": "dămuinimiară",
+      "created": "2026-12-07T20:05:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7711429165767459586",
+      "text": "Phahaha, o dulce este mamaie!! 🥹❤️iar oferta e supeeer",
+      "created": "2026-11-23T18:04:08.000Z",
+      "likes": 86,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7713966611710968578",
+      "text": "Și la Bacău se mai spune mamaie🥰",
+      "created": "2026-11-30T14:10:32.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7713527793922163478",
+      "text": "Emaaaaaaaaa🥰🥰🥰",
+      "created": "2026-11-29T09:47:57.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7712040144481256194",
+      "text": "primu",
+      "created": "2026-11-25T09:35:29.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7713564432656417558",
+      "text": "GTR",
+      "created": "2026-11-29T12:10:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7711446669954548502",
+      "text": "Daaa daaa",
+      "created": "2026-11-23T19:12:00.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7711337523905413910",
+      "text": "Minunataaaaaaa💖",
+      "created": "2026-11-23T12:08:54.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7711335364123774230",
+      "comment_id": "7713505451509596950",
+      "text": "Esti frumoasa foc.... sa fii sanatoasa🥰",
+      "created": "2026-11-29T08:21:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7707325924342072086",
+      "text": "foarte tare",
+      "created": "2026-11-12T16:41:21.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7707648672285213472",
+      "text": "Și dacă ai 22 ani este bun pentru folosire",
+      "created": "2026-11-13T13:34:06.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7711871495630455574",
+      "text": "Seringă*",
+      "created": "2026-11-24T22:40:36.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7706843958072689430",
+      "text": "O să-l încerc și eu!! 🫣",
+      "created": "2026-11-11T09:31:58.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7706853281548567318",
+      "text": "Interesant🥰🥰🥰🥰🥰",
+      "created": "2026-11-11T10:07:32.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7706852884479345430",
+      "text": "Da da🥰",
+      "created": "2026-11-11T10:06:15.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7706851608784847638",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-11T10:01:08.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7706953580100535062",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-11T16:36:27.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7709908429641483040",
+      "text": "😍😍😍😍",
+      "created": "2026-11-19T15:42:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7706839156751748374",
+      "comment_id": "7713568609465090838",
+      "text": "🤩❤️🥰",
+      "created": "2026-11-29T12:26:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7704693652257669910",
+      "text": "Mingea Adidas a cui e?🤩🤩🤩",
+      "created": "2026-11-05T14:27:00.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7704743259541078806",
+      "text": "Tina ești minunata 🩷",
+      "created": "2026-11-05T17:39:17.000Z",
+      "likes": 2,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7705927377147036438",
+      "text": "În sfârșit, câștigă și Tina un joc 😂🤗🤗",
+      "created": "2026-11-08T22:14:44.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7704755639663084310",
+      "text": "Moooor🤣🤣🤣🤣🤣🤣",
+      "created": "2026-11-05T18:27:27.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7705899960391533334",
+      "text": "Mooor cu voi😂😂😂",
+      "created": "2026-11-08T20:28:00.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7704947007220040470",
+      "text": "Da da",
+      "created": "2026-11-06T06:51:17.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7704774438459704066",
+      "text": "Doamne te adorrrr tina mie mie usor sa zic ema nu ami vine sa cred ca tot asa frumiiii ai ramas) deci te adorrrr dacă ami poți da fllw masi bucura mult te iubesccc mult ești preferata mea dela filmul,Lia!! ❤️",
+      "created": "2026-11-05T19:40:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7705001617213506326",
+      "text": "😂♥️♥️",
+      "created": "2026-11-06T10:22:25.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7704690978224917763",
+      "comment_id": "7713568813144703766",
+      "text": "🤩❤️🥰",
+      "created": "2026-11-29T12:26:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712165531474445074",
+      "text": "Dragostea începe când ești copil!️",
+      "created": "2026-11-25T17:41:15.000Z",
+      "likes": 76,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712473688616026902",
+      "text": "Sunteti Adorabili dragilor💕💕💕🏝🏝🇨🇾🇨🇾🫶🫶💞",
+      "created": "2026-11-26T13:37:26.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712409135498068758",
+      "text": "Multi ani impreuna, dragilor🥰🥰🥰🥰🥰🥰",
+      "created": "2026-11-26T09:27:28.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7715855960699814678",
+      "text": "Vă iubesc multttt🤍🫶🫶",
+      "created": "2026-12-05T16:22:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712188013891158806",
+      "text": "Cei mai frumoși 💙💙🩷🩷",
+      "created": "2026-11-25T19:08:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712171572480918293",
+      "text": "Tina te poti uita la ultima postare?🥹",
+      "created": "2026-11-25T18:04:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712166461687169814",
+      "text": "a 3 aaa",
+      "created": "2026-11-25T17:45:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712741273320932118",
+      "text": "Să vă țină!🩷🫶",
+      "created": "2026-11-27T06:56:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712423468452676374",
+      "text": "🥰❤️",
+      "created": "2026-11-26T10:23:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@tinaduceac/video/7712164648501447958",
+      "comment_id": "7712233577446507286",
+      "text": "❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+      "created": "2026-11-25T22:05:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

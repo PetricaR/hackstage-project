@@ -1,0 +1,3775 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "alepictoritza"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "5WChK3kGolFkXLbRe",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7477960868253191446",
+      "text": "Va prindeti ce marca e masina? \nComenzi pe insta: alegiurcan 🫶🏼\n\n#fyp #artist #cadou #alegiurcan #handmade ",
+      "textLanguage": "ro",
+      "createTime": 1741098447,
+      "createTimeISO": "2025-03-04T14:27:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi Concerto For Two Violins In C Minor RV.509 - III. Allegro",
+        "musicAuthor": "Various Artists",
+        "musicOriginal": false,
+        "musicAlbum": "Masterpieces of Classical Music for Peace of Mind（母亲和宝宝传递情感的音乐）",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o44UgFDczaDSrMmfm5EIEBCFwQsAEsCe8MfhHB",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o0aAGAgDMCw6fW7FEAAcYFEgaDC5feHAtzEABB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o0aAGAgDMCw6fW7FEAAcYFEgaDC5feHAtzEABB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7384144198335711233"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7477960868253191446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 54,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMBaRzDDxTwf0LPIHvYik8tEDxeFEEnsFIgAci~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=azizQnXTULRC4ZkKoXE2RwrH4fI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20250304142727-7477960868253191446-eng-US.vtt?signature=1LZGImYXh67qbAmZIbUA9",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0f6d56ba93ca2005afdfdaece4a4f0d7/6b2011a3/video/tos/useast5/tos-useast5-v-0068c799-tx/c8cd2dadfff640a5b325dd2cc3ced6a6/?a=1988&bti=ODszNWYuMDE6&&bt=5783&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajU1cng5cmVqeTMzbzczNUBpajU1cng5cmVqeTMzbzczNUBsbWVrMmRjbjBgLS1kMTFzYSNsbWVrMmRjbjBgLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20250304142727-7477960868253191446-ron-RO.vtt?signature=JRTjTOHhkph1st1uOCtc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d37ad1df5c7d7fc0f687760d1f33d934/6b2011a3/video/tos/useast5/tos-useast5-p-0068c799-tx/18bbc19e2b2641ed8e754ed55f323bd7/?a=1988&bti=ODszNWYuMDE6&&bt=5783&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajU1cng5cmVqeTMzbzczNUBpajU1cng5cmVqeTMzbzczNUBsbWVrMmRjbjBgLS1kMTFzYSNsbWVrMmRjbjBgLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMBaRzDDxTwf0LPIHvYik8tEDxeFEEnsFIgAci~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=azizQnXTULRC4ZkKoXE2RwrH4fI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 84900,
+      "shareCount": 1419,
+      "playCount": 2200000,
+      "collectCount": 5568,
+      "commentCount": 1062,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cadou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alegiurcan",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "handmade",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7516549205687569686",
+      "text": "Pe cine am pictat cel mai bine? \nComenzi pe insta: alegiurcan\n\n#familie #cadou #cadoumama #mama #pictura #alegiurcan ",
+      "textLanguage": "ro",
+      "createTime": 1750082994,
+      "createTimeISO": "2025-06-16T14:09:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/e3e42b1120137d2a6e6f717ca35c6c59/6b1dc313/video/tos/no1a/tos-no1a-v-2370-no/oIBWEkEDABfFE8VAJoCQUusEbAFVeJCUI1BU4g/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=M2gzaXg5cmc1NDMzbzU8NUBpM2gzaXg5cmc1NDMzbzU8NUBqNmUtMmRjXzVhLS1kMTFzYSNqNmUtMmRjXzVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7516549195065117462"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7516549205687569686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 70,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooRBtFxKAnAIHAboLCkFEWBUEC3fJAGQSgDJEe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zvzbKcB2N48McorhpxOCnFNTFHQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20250616140954-7516549205687569686-eng-US.vtt?signature=1C0A57fu234Si34A9kZ09",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/968066d1fa77497badc0483d6eaebf3d/6b2011b3/video/tos/useast5/tos-useast5-v-0068c799-tx/3fb949b14ac64b66a8b5b210288bc064/?a=1988&bti=ODszNWYuMDE6&&bt=4703&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajpmb285cjk1NDMzbzczNUBpajpmb285cjk1NDMzbzczNUBuc3NoMmRrXjVhLS1kMTFzYSNuc3NoMmRrXjVhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20250616140954-7516549205687569686-ron-RO.vtt?signature=fyMw2FIzrss1hcwcHmxa",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a191e74ad303bc44978f2e926eb9b7b9/6b2011b3/video/tos/useast5/tos-useast5-v-0068c799-tx/30ab82860f774f09b37a04394af52381/?a=1988&bti=ODszNWYuMDE6&&bt=4703&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajpmb285cjk1NDMzbzczNUBpajpmb285cjk1NDMzbzczNUBuc3NoMmRrXjVhLS1kMTFzYSNuc3NoMmRrXjVhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooRBtFxKAnAIHAboLCkFEWBUEC3fJAGQSgDJEe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zvzbKcB2N48McorhpxOCnFNTFHQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 131700,
+      "shareCount": 1464,
+      "playCount": 2300000,
+      "collectCount": 8957,
+      "commentCount": 3599,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "familie",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cadou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cadoumama",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mama",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alegiurcan",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7361488909756337440",
+      "text": "Comment cu “Da”+Follow=tablou cu Beach Please \n\n#buzzhouse #avanpremiera #beachplease #selly ",
+      "textLanguage": "ro",
+      "createTime": 1713980207,
+      "createTimeISO": "2024-04-24T17:36:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vorba Francezului - From \"Buzz House\" The Movie",
+        "musicAuthor": "Tzanca Uraganu & Sheik",
+        "musicOriginal": false,
+        "musicAlbum": "Vorba Francezului - From \"Buzz House\" The Movie",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8IqYgCezGDQiBazPnMMOdLj8fUG7oADF5flZC",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4vVIKQfftMAMuASfYArWBfM8hAACwgrfqghWA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4vVIKQfftMAMuASfYArWBfM8hAACwgrfqghWA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7356616752543107088"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7361488909756337440",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 61,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/b8217495c7484291a6e0d1f84dc65113_1713980210~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/oI5pkhoIiWBAFH1iKqB5AzQGzAKhICAAEgy4fx.image?dr=9634&x-expires=1797260400&x-signature=gNFnUCzsymWLM6DGfxtldsBQfNQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20240424173647-7361488909756337440-eng-US.vtt?signature=10hA0Gpk4ctZT1fW8gZmy",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/682cb804635882d8d8d0716094a1cd07/6b2011aa/video/tos/useast5/tos-useast5-v-0068c799-tx/411973081aed4c92bf18e91491242338/?a=1988&bti=ODszNWYuMDE6&&bt=3330&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ank8eHY5cmZucjMzZjczM0Bpank8eHY5cmZucjMzZjczM0BtMjFyMmQ0MWhgLS1kMWNzYSNtMjFyMmQ0MWhgLS1kMWNzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20240424173647-7361488909756337440-ron-RO.vtt?signature=8cvHYItkR3VnbP3FqVob",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:llm",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d24ac908133741876112074b4a543df8/6b2011aa/video/tos/useast5/tos-useast5-v-0068c799-tx/1b39cb89c7114f8bb4eacc7f012f272e/?a=1988&bti=ODszNWYuMDE6&&bt=3330&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ank8eHY5cmZucjMzZjczM0Bpank8eHY5cmZucjMzZjczM0BtMjFyMmQ0MWhgLS1kMWNzYSNtMjFyMmQ0MWhgLS1kMWNzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/b8217495c7484291a6e0d1f84dc65113_1713980210~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/oI5pkhoIiWBAFH1iKqB5AzQGzAKhICAAEgy4fx.image?dr=9634&x-expires=1797260400&x-signature=gNFnUCzsymWLM6DGfxtldsBQfNQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 66500,
+      "shareCount": 262,
+      "playCount": 834700,
+      "collectCount": 6194,
+      "commentCount": 179,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "buzzhouse",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "avanpremiera",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "beachplease",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "selly",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718095440981298454",
+      "text": "Ați observat spiridușul care trage cu ochiul?👀\nPână pe 21.12.2026, Moș Crăciun vă poate aduce un cadou! Cumpărați orice balsam Asevi Sensations, înscrieți bonul fiscal pe asevisensations.ro și aveți șansa de a câștiga unul dintre cele 15 carduri de 1.000 lei sau unul dintre cele 50 de kituri Asevi pentru îngrijirea rufelor.\nMult succes! \n@Asevi România \n#aseviromania #asevisensations #sarbatoridesenzatie ",
+      "textLanguage": "ro",
+      "createTime": 1797009136,
+      "createTimeISO": "2026-12-11T17:12:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/e2eaac9f70901d45f73468cf73b6e9d4/6b1dc321/video/tos/no1a/tos-no1a-v-2370-no/o8JXfF0bGxRjM0x3EJLAIwTrWDefWFLgIGAXoO/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=aDw7MzM8Nzw0Zzw3ZzM8ZkBpam9xZ3Y5cnc1ZjMzbzU8NUBhXy0tLWAyXmMxX2JgXzQzYSNlMWJfMmRjcWJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718095502940277526"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 84,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okYXdAAIrAFeOHs4CtFEg7DuEHARx1AQI6fJkC~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oUAVAfi9BCA1iAqC2ciLhPEujBSIdOVw52IadA.image?dr=9634&x-expires=1797260400&x-signature=7rU5uVgPGpBONtR8QyxAMdc2LCs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261211171216-7718095440981298454-ron-RO.vtt?signature=Y5m3JMfGOHBMLpf2s6RL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5321c8bcf8813152dd30f15d387e534a/6b2011c1/video/tos/useast5/tos-useast5-v-0068c799-tx/1844064dc47941d8b2fb74b0175ad712/?a=1988&bti=ODszNWYuMDE6&&bt=7390&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anFwd3Y5cms1ZjMzbzczNUBpanFwd3Y5cms1ZjMzbzczNUBpYXEuMmRjb2JhLS1kMTFzYSNpYXEuMmRjb2JhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okYXdAAIrAFeOHs4CtFEg7DuEHARx1AQI6fJkC~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oUAVAfi9BCA1iAqC2ciLhPEujBSIdOVw52IadA.image?dr=9634&x-expires=1797260400&x-signature=7rU5uVgPGpBONtR8QyxAMdc2LCs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 950,
+      "shareCount": 34,
+      "playCount": 33400,
+      "collectCount": 93,
+      "commentCount": 84,
+      "repostCount": 0,
+      "mentions": [
+        "@Asevi România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7270116153027380257",
+          "name": "asevi.ro",
+          "nickName": "Asevi România",
+          "profileUrl": "https://www.tiktok.com/@7270116153027380257"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "aseviromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "asevisensations",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sarbatoridesenzatie",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716628408280665366",
+      "text": "Cele mai simple decorațiuni handmade 🥰\n\n#decoratiuni #craciun #handmade ",
+      "textLanguage": "ro",
+      "createTime": 1796667566,
+      "createTimeISO": "2026-12-07T18:19:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "originalljud",
+        "musicAuthor": "<3⛄️⚡️",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/f982b0466ac709b98f3ca70f4b1cf6ee/6b1dc2ed/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/8e8ebaa67906431caecbf7698b8c8a6a/?a=1233&bti=ODszNWYuMDE6&&bt=113&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=video_mp4&rc=M3FuOTY6ZnlvZDMzNzU8M0BpM3FuOTY6ZnlvZDMzNzU8M0Bsci1jcjRfbnJgLS1kMTZzYSNsci1jcjRfbnJgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/dd911d8f1d759710a8bd85f6fe0517e5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b413da0d&x-expires=1797260400&x-signature=B97L0mHtg7%2BuPWub2Pmq1C26%2BkU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/dd911d8f1d759710a8bd85f6fe0517e5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b413da0d&x-expires=1797260400&x-signature=B97L0mHtg7%2BuPWub2Pmq1C26%2BkU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7114945726345513733"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7716628408280665366",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 32,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQF2EAeeQWQHSeGoRJAdQ7LIgPcqdstLGhWfG0~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYDtAkAtQCjFDIEeVfR8EtiFgiosvg6KAnAAFr.image?dr=9634&x-expires=1797260400&x-signature=vVt0pnXFRvjkbUN9f43VgZ1HuSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261207181926-7716628408280665366-ron-RO.vtt?signature=1cCM1UOZcF1hextmlwqyb",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a3fa0b03209bc5839f8f9b94018df09f/6b20118d/video/tos/useast5/tos-useast5-v-0068c799-tx/05e01c4b6f7d4f8db8a8f045daaaffc3/?a=1988&bti=ODszNWYuMDE6&&bt=1602&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=am91dWs5cjxpZjMzbzczNUBpam91dWs5cjxpZjMzbzczNUAxb20zMmQ0ZV9hLS1kMTFzYSMxb20zMmQ0ZV9hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQF2EAeeQWQHSeGoRJAdQ7LIgPcqdstLGhWfG0~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYDtAkAtQCjFDIEeVfR8EtiFgiosvg6KAnAAFr.image?dr=9634&x-expires=1797260400&x-signature=vVt0pnXFRvjkbUN9f43VgZ1HuSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 8219,
+      "shareCount": 1155,
+      "playCount": 442000,
+      "collectCount": 2902,
+      "commentCount": 57,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "decoratiuni",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "craciun",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "handmade",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716243970908622102",
+      "text": "E de 10?🥰\n\n#gta6 #desen #joc #fyp ",
+      "textLanguage": "en",
+      "createTime": 1796578059,
+      "createTimeISO": "2026-12-06T17:27:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Flower In A Hurricane",
+        "musicAuthor": "F4ST",
+        "musicOriginal": false,
+        "musicAlbum": "Flower In A Hurricane",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oE3fAQxYGZNtmFNeAIebK9aiELVRgrG1HdGmyf",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ooHIaAWmEFFq2fAAIz8Dg9K3zlNAW9VfZDDfCb~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ooHIaAWmEFFq2fAAIz8Dg9K3zlNAW9VfZDDfCb~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7709939977543911425"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7716243970908622102",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogivaWAwAEWIpbix9BEiipAoV9JACA93BBYmr~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocGVIsuu1ESACAC9mBiihA2iIRBAokABEwfWwo.image?dr=9634&x-expires=1797260400&x-signature=fK%2BGZNUVGiqDpR126%2BnA6qHiS7U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261206172739-7716243970908622102-ron-RO.vtt?signature=1b4ztqWFO2RvXyPIFPp0f",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/47cee98d99aa411357dde2fc3ebf8ee5/6b201187/video/tos/useast5/tos-useast5-v-0068c799-tx/e6701f9a5a7845e6bcbd19f27d26655c/?a=1988&bti=ODszNWYuMDE6&&bt=2224&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3g1NnM5cnlzZjMzbzczNUBpM3g1NnM5cnlzZjMzbzczNUBiZnFoMmRzaV5hLS1kMTFzYSNiZnFoMmRzaV5hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogivaWAwAEWIpbix9BEiipAoV9JACA93BBYmr~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocGVIsuu1ESACAC9mBiihA2iIRBAokABEwfWwo.image?dr=9634&x-expires=1797260400&x-signature=fK%2BGZNUVGiqDpR126%2BnA6qHiS7U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 131,
+      "shareCount": 0,
+      "playCount": 5927,
+      "collectCount": 14,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gta6",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "joc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715818269856337174",
+      "text": "Lucia & Jason GTA6 \n\n#drawing #gta6 #lucia ",
+      "textLanguage": "en",
+      "createTime": 1796478942,
+      "createTimeISO": "2026-12-05T13:55:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Sevda Diary",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/d2fd369105f13b9704355dec89318d20/6b1dc2df/video/tos/alisg/tos-alisg-v-27dcd7/o4AEpDd0IIpogZDCSOfDfDkTenEFAAgAAGMWIV/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=MzxsNW45cjxqZjMzODU8NEBpMzxsNW45cjxqZjMzODU8NEA2cWpmMmRzYzBhLS1kMS1zYSM2cWpmMmRzYzBhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/75ef483db51831b81e9736cdcd13385f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce8d729d&x-expires=1797260400&x-signature=fZi%2FJpp8RJ72j7Lrh%2FHKc0VXPDE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/75ef483db51831b81e9736cdcd13385f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ce8d729d&x-expires=1797260400&x-signature=fZi%2FJpp8RJ72j7Lrh%2FHKc0VXPDE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712141294354025237"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7715818269856337174",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 18,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocIFKzNAACfDsBuoAAAj9dffIvLFUFEWAE4Iq3~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYDE97LeWGFUeQNUn9LAAeIIGACyAc5eRAKsAF.image?dr=9634&x-expires=1797260400&x-signature=3VzKxGIDiYgECLqK0aH3D5Za%2FJA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261205135542-7715818269856337174-eng-US.vtt?signature=1sjciGevn7c39NoTWutO4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/540d05f2e7be9cf5293793283b41b895/6b20117f/video/tos/useast5/tos-useast5-v-0068c799-tx/71f8754ec9364c9a8bc9a979655761af/?a=1988&bti=ODszNWYuMDE6&&bt=2739&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3k1Z3M5cnM0ZjMzbzczNUBpM3k1Z3M5cnM0ZjMzbzczNUAtbm1kMmRrNV5hLS1kMTFzYSMtbm1kMmRrNV5hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocIFKzNAACfDsBuoAAAj9dffIvLFUFEWAE4Iq3~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYDE97LeWGFUeQNUn9LAAeIIGACyAc5eRAKsAF.image?dr=9634&x-expires=1797260400&x-signature=3VzKxGIDiYgECLqK0aH3D5Za%2FJA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 159,
+      "shareCount": 4,
+      "playCount": 5161,
+      "collectCount": 11,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "drawing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gta6",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lucia",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715490680667131158",
+      "text": "Tutorial peisaj de iarnă simplu și rapid 🎄\nMaterialele folosite:\nBloc de desen Canson A4 \nSet de culori acrilice Pebeo \nSet de pensule \nBandă adezivă \n#pictura #peisaj #tutorial #culoriacrilice ",
+      "textLanguage": "ro",
+      "createTime": 1796402667,
+      "createTimeISO": "2026-12-04T16:44:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/e1854828e0960fdbe89556c1c3596df3/6b1dc307/video/tos/no1a/tos-no1a-v-2370-no/oI8TIovPiEbZAAyleZD1Inf2AAWeLWEdJrMIAQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=anl5eWo5cnVoZjMzbzU8NUBpanl5eWo5cnVoZjMzbzU8NUA1aWZkMmRjbzZhLS1kMTFzYSM1aWZkMmRjbzZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715490684237286166"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7715490680667131158",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 58,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocAL2uorDQAeElk3AAFAkiRquCfarAFIEqgbEE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/okIAlWBIEFdAmAjVfiQAALILv2GnmJAkDeCTeI.image?dr=9634&x-expires=1797260400&x-signature=fPXj4TBW4FYRMeDlcrwnbY4hYlE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261204164427-7715490680667131158-ron-RO.vtt?signature=Y2SbXactVLxYTEEQLqRw",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/93a31c4c8ca1a490391ccc5b91d1172a/6b2011a7/video/tos/useast5/tos-useast5-v-0068c799-tx/084690cc72724f06a4de62ac057c682a/?a=1988&bti=ODszNWYuMDE6&&bt=2200&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anNoaW05cnhoZjMzbzczNUBpanNoaW05cnhoZjMzbzczNUBnX2VrMmRrbDZhLS1kMTFzYSNnX2VrMmRrbDZhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocAL2uorDQAeElk3AAFAkiRquCfarAFIEqgbEE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/okIAlWBIEFdAmAjVfiQAALILv2GnmJAkDeCTeI.image?dr=9634&x-expires=1797260400&x-signature=fPXj4TBW4FYRMeDlcrwnbY4hYlE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1447,
+      "shareCount": 220,
+      "playCount": 58100,
+      "collectCount": 1188,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "peisaj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tutorial",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "culoriacrilice",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712836481915686166",
+      "text": "Cea mai dulce reacție 🥰🥹\n\n#desen #arta #drawing #reactie ",
+      "textLanguage": "ro",
+      "createTime": 1795784693,
+      "createTimeISO": "2026-11-27T13:04:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/3278800e0fbf7f20586f8cb2f2bd2d07/6b1dc302/video/tos/no1a/tos-no1a-v-2370-no/oUklfY9TIvOfSLGw70gg8AsfxvKSM0GDhwfeN3/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=ODc2NTlmMzM1Ozg4OGczZUBpanc3aWo5cndxZjMzbzU8NUAvLl4tXzBfNjAxYDJhLjYtYSNycW9uMmRzczFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712836541987359510"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7712836481915686166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 53,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYLffAkYSAF6s6pAI2hfANfUgSlegNlAiiQAQG~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocgfQgEYnMAffaAMAfWMsNYAAifA7UpSgs8vlQ.image?dr=9634&x-expires=1797260400&x-signature=szo5Ht764icsa%2BLNdjnvrma9S8g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261127130453-7712836481915686166-eng-US.vtt?signature=1udA27lb2lZtrIOvseeDe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/12a6b535165606705e22d8d3486d24e9/6b2011a2/video/tos/useast5/tos-useast5-v-0068c799-tx/93585b7f42164cc4a0b0fc5f11d600d9/?a=1988&bti=ODszNWYuMDE6&&bt=2652&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3J0Z3A5cmZxZjMzbzczNUBpM3J0Z3A5cmZxZjMzbzczNUBqZl5pMmQ0czFhLS1kMTFzYSNqZl5pMmQ0czFhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261127130453-7712836481915686166-ron-RO.vtt?signature=16AD3lAIdNnUJl9rfnlrT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0338f4c3177ac1b3d3f5c7b8c716f7b2/6b2011a2/video/tos/useast5/tos-useast5-v-0068c799-tx/3d6600f4fc7141f48e00555980a6ee3f/?a=1988&bti=ODszNWYuMDE6&&bt=2652&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3J0Z3A5cmZxZjMzbzczNUBpM3J0Z3A5cmZxZjMzbzczNUBqZl5pMmQ0czFhLS1kMTFzYSNqZl5pMmQ0czFhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYLffAkYSAF6s6pAI2hfANfUgSlegNlAiiQAQG~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocgfQgEYnMAffaAMAfWMsNYAAifA7UpSgs8vlQ.image?dr=9634&x-expires=1797260400&x-signature=szo5Ht764icsa%2BLNdjnvrma9S8g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 467,
+      "shareCount": 4,
+      "playCount": 12000,
+      "collectCount": 41,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "drawing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "reactie",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711795085679152406",
+      "text": "Dacă Van Gogh ar trăi azi, ar avea o husă ca aceasta 😅\nCum vi se pare ca mi-a ieșit? \n\n#pictura #husapictata #vangogh #starrynight ",
+      "textLanguage": "ro",
+      "createTime": 1795542221,
+      "createTimeISO": "2026-11-24T17:43:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/441b585d338120d903d4b00c3d5b5bce/6b1dc308/video/tos/no1a/tos-no1a-v-2370-no/ogUrAREgkxCFfEczAFJ9kBfSAzDVFBAE7ANrtF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=anhxZGw5cm52ZjMzbzU8NUBpanhxZGw5cm52ZjMzbzU8NUBzb15fMmRjbS9hLS1kMTFzYSNzb15fMmRjbS9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7711795111112362774"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7711795085679152406",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIACIEZIGeZm5FzLAIeMAzAAsLfnAWLIlxsjtF~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/owA3mcYpDQAZUL2zAxFAkfRLECfDrAFIERgQEB.image?dr=9634&x-expires=1797260400&x-signature=FwuLL74t5biDJmKfppD%2F82knbKI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261124174341-7711795085679152406-ron-RO.vtt?signature=1ergPqbZZSczuz01aOLbQ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/311602b619142e36c28fe22ac86b82e3/6b2011a8/video/tos/useast5/tos-useast5-v-0068c799-tx/254061465b2c4e2f939917cc69e3034c/?a=1988&bti=ODszNWYuMDE6&&bt=1591&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3k5bHE5cm52ZjMzbzczNUBpM3k5bHE5cm52ZjMzbzczNUBfXzNoMmRzay9hLS1kMTFzYSNfXzNoMmRzay9hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIACIEZIGeZm5FzLAIeMAzAAsLfnAWLIlxsjtF~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/owA3mcYpDQAZUL2zAxFAkfRLECfDrAFIERgQEB.image?dr=9634&x-expires=1797260400&x-signature=FwuLL74t5biDJmKfppD%2F82knbKI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 743,
+      "shareCount": 16,
+      "playCount": 18300,
+      "collectCount": 71,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "husapictata",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vangogh",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "starrynight",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709166174633823511",
+      "text": "Credeți că i-a plăcut? 🥰\n\n#desen #cuplu #reactie #portret ",
+      "textLanguage": "ro",
+      "createTime": 1794930129,
+      "createTimeISO": "2026-11-17T15:42:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/22fb198b7cc77b6ebe87a1ba52b19d43/6b1dc2fb/video/tos/no1a/tos-no1a-v-2370-no/ocyiDUBuEBJkDrApkfzg8Ej2qdAdJBNNfAigCF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=amx0NW05cm46ZTMzbzU8NUBpamx0NW05cm46ZTMzbzU8NUAucWJkMmRzX3JhLS1kMTFzYSMucWJkMmRzX3JhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7709166195374623510"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7709166174633823511",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfqmhRDEqBfP8ai8dirnEAcFsAyIgC8jRAkuA~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oE5dIacIvxuviASiEBBz1BYz2ApA8DdSEjABE.image?dr=9634&x-expires=1797260400&x-signature=c%2FBrDQLTFwkRSSAc5lkIFJW7U%2Fo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261117154209-7709166174633823511-ron-RO.vtt?signature=1wZimICSVqAv0J6X2vMNw",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/38eaff965bd304b222ad43ecb2e2ff23/6b20119b/video/tos/useast5/tos-useast5-v-0068c799-tx/8e787a8bb60f4a2ca106a336a7ce7d4b/?a=1988&bti=ODszNWYuMDE6&&bt=1271&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3g6d285cjc6ZTMzbzczNUBpM3g6d285cjc6ZTMzbzczNUBnLWNhMmRzXnJhLS1kMTFzYSNnLWNhMmRzXnJhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfqmhRDEqBfP8ai8dirnEAcFsAyIgC8jRAkuA~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oE5dIacIvxuviASiEBBz1BYz2ApA8DdSEjABE.image?dr=9634&x-expires=1797260400&x-signature=c%2FBrDQLTFwkRSSAc5lkIFJW7U%2Fo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1458,
+      "shareCount": 14,
+      "playCount": 31000,
+      "collectCount": 120,
+      "commentCount": 28,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cuplu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "reactie",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "portret",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708104802718190870",
+      "text": "Ce notă îi dați? 🥰\n\n#pictura #picturaperete #arta #culoriacrilice ",
+      "textLanguage": "ro",
+      "createTime": 1794683008,
+      "createTimeISO": "2026-11-14T19:03:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/27dc364a120dd6d25159dc64e67451cf/6b1dc30b/video/tos/no1a/tos-no1a-v-2370-no/oAIUhfF48gOJBtAEAx2iCBBksFfiEOzhq8hhAD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=anY6cnA5cjNlZTMzbzU8NUBpanY6cnA5cjNlZTMzbzU8NUBkbWJkMmRzLnBhLS1kMTFzYSNkbWJkMmRzLnBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7708104813657099030"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7708104802718190870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIkBFluNibFCIIigqBKAhsFf3g2RBdEf4EFlxQ~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oASeQsQGAR9s7HGXWAALe4P0IeY5rfIK5AHOxA.image?dr=9634&x-expires=1797260400&x-signature=8GcnYXb0gv0PmwmLviUeTnKX7%2FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261114190328-7708104802718190870-eng-US.vtt?signature=1iZeQ883uqEBYyVtCrB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/316e1ff3f7b926ade4ebf53e1d535210/6b2011ab/video/tos/useast5/tos-useast5-v-0068c799-tx/95aab9afdf484d8491c87af1d453ab2b/?a=1988&bti=ODszNWYuMDE6&&bt=3734&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=amQ4dnA5cmhlZTMzbzczNUBpamQ4dnA5cmhlZTMzbzczNUAvLWBvMmRzLXBhLS1kMTFzYSMvLWBvMmRzLXBhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261114190328-7708104802718190870-ron-RO.vtt?signature=T6LxZRWFz5JMJG6whYS",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/408a694f6a63f853a1876382d2ba373c/6b2011ab/video/tos/useast5/tos-useast5-v-0068c799-tx/cda465a438e844b98d8416edadab6c59/?a=1988&bti=ODszNWYuMDE6&&bt=3734&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=amQ4dnA5cmhlZTMzbzczNUBpamQ4dnA5cmhlZTMzbzczNUAvLWBvMmRzLXBhLS1kMTFzYSMvLWBvMmRzLXBhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIkBFluNibFCIIigqBKAhsFf3g2RBdEf4EFlxQ~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oASeQsQGAR9s7HGXWAALe4P0IeY5rfIK5AHOxA.image?dr=9634&x-expires=1797260400&x-signature=8GcnYXb0gv0PmwmLviUeTnKX7%2FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 344,
+      "shareCount": 6,
+      "playCount": 16200,
+      "collectCount": 30,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "picturaperete",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "culoriacrilice",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707288729697651990",
+      "text": "Cu melodia aceasta, plânge toată România 💔\n\n#erika #mgl #tablou ",
+      "textLanguage": "ro",
+      "createTime": 1794493000,
+      "createTimeISO": "2026-11-12T14:16:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Erika Isac",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/9e504a1baf7e66e1bd3060bc7c8bc592/6b1dc31f/video/tos/no1a/tos-no1a-v-2370-no/oAJG3Fx9CzAIMA3qW2kFEtW3IB6f5AFfMgDaUa/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=ajl0cXM5cnZwZTMzbzU8NUBpajl0cXM5cnZwZTMzbzU8NUAyal9qMmRjamNhLS1kMTFzYSMyal9qMmRjamNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c043379f6beb0d1d05b9d031055fba88~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c2a14a48&x-expires=1797260400&x-signature=krJiX6zWUIIXmrDWXV2tJ%2BsNWKQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c043379f6beb0d1d05b9d031055fba88~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c2a14a48&x-expires=1797260400&x-signature=krJiX6zWUIIXmrDWXV2tJ%2BsNWKQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7700992009402272534"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7707288729697651990",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owqHpzAgIEhpeAAFclqErDIC9Qhnk5AfgAVFHR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MENPfCPqmNMdd9LtAjHeNyxCuPI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owqHpzAgIEhpeAAFclqErDIC9Qhnk5AfgAVFHR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MENPfCPqmNMdd9LtAjHeNyxCuPI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 14300,
+      "shareCount": 167,
+      "playCount": 294200,
+      "collectCount": 448,
+      "commentCount": 121,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "erika",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mgl",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706588606520921366",
+      "text": "Mi-a ieșit de 10? 🥰\n\n#mgl #erika #pictura #tablou #cuplu ",
+      "textLanguage": "ro",
+      "createTime": 1794329992,
+      "createTimeISO": "2026-11-10T16:59:52.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi \"Four Seasons\" \"Spring\"",
+        "musicAuthor": "harryfaoki",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/02b1b40e83d9447cb1f19b185c479f40",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817454367730305025"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7706588606520921366",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 118,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEmwAAwqHF9GUWmCiFEg2DGE8ARfxAQIKfQk0~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oIRhEAzERkmfl2DFTgA0VIA8EADqweDVFFYFFC.image?dr=9634&x-expires=1797260400&x-signature=sRRQ4GjiT4OsS1srbvGKScFDM5M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261110165952-7706588606520921366-ron-RO.vtt?signature=1gKIS7xUhwfeCcM9bJsCo",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/eb9aa0407c1fc2a25071e09229f63c4a/6b2011e3/video/tos/useast5/tos-useast5-v-0068c799-tx/04c7813c141f4a3f9bdd76adaed4784c/?a=1988&bti=ODszNWYuMDE6&&bt=3007&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=MzdsO2w5cnhuZTMzbzczNUBpMzdsO2w5cnhuZTMzbzczNUBiMTMxMmRjbW1hLS1kMTFzYSNiMTMxMmRjbW1hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEmwAAwqHF9GUWmCiFEg2DGE8ARfxAQIKfQk0~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oIRhEAzERkmfl2DFTgA0VIA8EADqweDVFFYFFC.image?dr=9634&x-expires=1797260400&x-signature=sRRQ4GjiT4OsS1srbvGKScFDM5M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 25700,
+      "shareCount": 266,
+      "playCount": 725000,
+      "collectCount": 1323,
+      "commentCount": 502,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "mgl",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "erika",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cuplu",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705456153215536386",
+      "text": "Acum 4-5 ani obișnuiam să îmi fac unghiile acasă, iar de curând am găsit prin sertare câteva produse de la @Cupio și am zis să reîncep să mi le fac singură 😊 \n\n#unghii #unghiiacasa #unghiilungi",
+      "textLanguage": "ro",
+      "createTime": 1794066324,
+      "createTimeISO": "2026-11-07T15:45:24.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi \"Four Seasons\" \"Spring\"",
+        "musicAuthor": "harryfaoki",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/02b1b40e83d9447cb1f19b185c479f40",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817454367730305025"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7705456153215536386",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 53,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIqrZs5uAAAeAGfEAQssvjQYP4f0CyRgWRKOeg~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oM3AyFEo53DAjSAhepAfFLvLf2IADVIIRXESRc.image?dr=9634&x-expires=1797260400&x-signature=XyBWR5qCKrJJdJwqB95UX1zw98U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261107154524-7705456153215536386-eng-US.vtt?signature=z6211Zflcr4fOdDSWBej",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/dab244e4e984f036aa8d51c249624e55/6b2011a2/video/tos/useast5/tos-useast5-v-0068c799-tx/bdfdce48a7c84cb1b75a0a57fa28fabc/?a=1988&bti=ODszNWYuMDE6&&bt=1969&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=Mzw5ZHM5cmduZTMzbzczNUBpMzw5ZHM5cmduZTMzbzczNUBja2huMmQ0YWthLS1kMTFzYSNja2huMmQ0YWthLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261107154524-7705456153215536386-ron-RO.vtt?signature=12E4Jl5iXjXriv2CfTYDg",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/cd3e607d79fbd9a1e4608345e82a556a/6b2011a2/video/tos/useast5/tos-useast5-v-0068c799-tx/2903c09046164d68a43ea62173dadd8c/?a=1988&bti=ODszNWYuMDE6&&bt=1969&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=Mzw5ZHM5cmduZTMzbzczNUBpMzw5ZHM5cmduZTMzbzczNUBja2huMmQ0YWthLS1kMTFzYSNja2huMmQ0YWthLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIqrZs5uAAAeAGfEAQssvjQYP4f0CyRgWRKOeg~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oM3AyFEo53DAjSAhepAfFLvLf2IADVIIRXESRc.image?dr=9634&x-expires=1797260400&x-signature=XyBWR5qCKrJJdJwqB95UX1zw98U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 433,
+      "shareCount": 7,
+      "playCount": 17400,
+      "collectCount": 17,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [
+        "@Cupio"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6805089921385956358",
+          "name": "cupio.ro",
+          "nickName": "Cupio",
+          "profileUrl": "https://www.tiktok.com/@6805089921385956358"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "unghii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "unghiiacasa",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "unghiilungi",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704689428391824662",
+      "text": "Am terminat pictura pe perete 🥳 \nSper că vă place cum a ieșit!\n\n#pictura #perete #peretepictat #copii #alepictorita ",
+      "textLanguage": "ro",
+      "createTime": 1793887804,
+      "createTimeISO": "2026-11-05T14:10:04.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/2108bd634e680d62095cd0a60faf2f1d/6b1dc309/video/tos/no1a/tos-no1a-v-2370-no/oUfeAkHHRVahIAE0HSdFVoPDDfA82ITZxuIEAL/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=M2w3ZXE5cmk7ZTMzbzU8NUBpM2w3ZXE5cmk7ZTMzbzU8NUBjcTYyMmRrcGphLS1kMTFzYSNjcTYyMmRrcGphLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7704689432506551062"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7704689428391824662",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMDiDjzjE23CSwdBYsmBfCJIccAiAAkwAS61Ik~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oA5ac3A8EiVDVIACkj1CsBjBdIXkSzAfwA2iDI.image?dr=9634&x-expires=1797260400&x-signature=BLTNJfX14ZXj5kcHcGQxx7wQNGA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261105141004-7704689428391824662-eng-US.vtt?signature=rSuBTTZnKLY31TxxhlGa",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/28af2e53e5d0a851e19317e54442ad6b/6b2011a9/video/tos/useast5/tos-useast5-v-0068c799-tx/3609af99268848da838e75a35ed9382a/?a=1988&bti=ODszNWYuMDE6&&bt=3868&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M21udms5cmQ7ZTMzbzczNUBpM21udms5cmQ7ZTMzbzczNUByajRoMmRzbmphLS1kMTFzYSNyajRoMmRzbmphLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261105141004-7704689428391824662-ron-RO.vtt?signature=Y4NJ5WRJz0EGCBuApRC5",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7736f30c91d30974e5ab3a25332eb5cd/6b2011a9/video/tos/useast5/tos-useast5-v-0068c799-tx/97620a56bd064883bfee77b0737a781c/?a=1988&bti=ODszNWYuMDE6&&bt=3868&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M21udms5cmQ7ZTMzbzczNUBpM21udms5cmQ7ZTMzbzczNUByajRoMmRzbmphLS1kMTFzYSNyajRoMmRzbmphLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMDiDjzjE23CSwdBYsmBfCJIccAiAAkwAS61Ik~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oA5ac3A8EiVDVIACkj1CsBjBdIXkSzAfwA2iDI.image?dr=9634&x-expires=1797260400&x-signature=BLTNJfX14ZXj5kcHcGQxx7wQNGA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1782,
+      "shareCount": 12,
+      "playCount": 68100,
+      "collectCount": 75,
+      "commentCount": 51,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "perete",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "peretepictat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "copii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alepictorita",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704352090944015638",
+      "text": "Seamănă cu originalul? 😳\n\n#hatz #dorian #dorianpopa #macandcheese #pictura ",
+      "textLanguage": "ro",
+      "createTime": 1793809263,
+      "createTimeISO": "2026-11-04T16:21:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - papanasi123",
+        "musicAuthor": "papanasi123",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/55de4c080350608353a249d6659b9102/6b1dc2f5/video/tos/no1a/tos-no1a-v-2370-no/og1PRBUIiBieCkzvKw65ty1YPGEgWBuSiMlAKw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=MzszPDhmZTc6OzVoODQ7Z0BpM29wdXQ5cm1zZDMzbzU8NUAzXi0zLTBiXi4xXl5hNjQyYSNlLmA0MmRrNm9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e876f88fa119de88c816ce06d75d769c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3f1c3253&x-expires=1797260400&x-signature=Y3MPcKo4G0%2BPlLrbMFCwFS3%2BGBM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e876f88fa119de88c816ce06d75d769c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3f1c3253&x-expires=1797260400&x-signature=Y3MPcKo4G0%2BPlLrbMFCwFS3%2BGBM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7689778481026321155"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7704352090944015638",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEHIDtotIafIIS1FuWsGeLCjbbALAArAA3eVQF~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oA0vCAriISyf02DuWwAa3IAdEA81OwB9x22CiB.image?dr=9634&x-expires=1797260400&x-signature=0AT0QjYmqjQxeD9PId%2B%2BLstrpL8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261104162103-7704352090944015638-eng-US.vtt?signature=1CkPOy4qZNFP0ec7qzDi9",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d86d2352bd45e9672b6b38cf3d940109/6b20117b/video/tos/useast5/tos-useast5-v-0068c799-tx/6cca54437df5419d8911f93a4b98fe9f/?a=1988&bti=ODszNWYuMDE6&&bt=3205&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3NvZHI5cjhvZTMzbzczNUBpM3NvZHI5cjhvZTMzbzczNUAxYWVgMmRjamlhLS1kMTFzYSMxYWVgMmRjamlhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261104162103-7704352090944015638-ron-RO.vtt?signature=acJsOGADOlKx474z4ebv",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/60eb60539012244c62e0d7a4f458a555/6b20117b/video/tos/useast5/tos-useast5-v-0068c799-tx/bb967e8e67b74c8195734613512f2cca/?a=1988&bti=ODszNWYuMDE6&&bt=3205&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3NvZHI5cjhvZTMzbzczNUBpM3NvZHI5cjhvZTMzbzczNUAxYWVgMmRjamlhLS1kMTFzYSMxYWVgMmRjamlhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEHIDtotIafIIS1FuWsGeLCjbbALAArAA3eVQF~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oA0vCAriISyf02DuWwAa3IAdEA81OwB9x22CiB.image?dr=9634&x-expires=1797260400&x-signature=0AT0QjYmqjQxeD9PId%2B%2BLstrpL8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 346,
+      "shareCount": 0,
+      "playCount": 15300,
+      "collectCount": 19,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "hatz",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dorian",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dorianpopa",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "macandcheese",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703997002236841238",
+      "text": "Ce notă îi dați de la 1 la 10?🥰\n\n#hatz #macandcheese #dorianpopa #pictura #alepictorita ",
+      "textLanguage": "ro",
+      "createTime": 1793726586,
+      "createTimeISO": "2026-11-03T17:23:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi Four Seasons Winter - 60s",
+        "musicAuthor": "pinegroove",
+        "musicOriginal": false,
+        "musicAlbum": "A. Vivaldi - Four Seasons Winter (Allegro non molto)",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/oURwCFDiZtA9jEAPNhEEe2BCHAWgYzAbYnfcAB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=28cf2d5b&x-expires=1797109200&x-signature=R89SeFn3lOa9eR1VYuJe1ViEnS0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/oURwCFDiZtA9jEAPNhEEe2BCHAWgYzAbYnfcAB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=28cf2d5b&x-expires=1797109200&x-signature=R89SeFn3lOa9eR1VYuJe1ViEnS0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7449251442304878630"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7703997002236841238",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 55,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAACAHkqnC1IfBvA3DBQWE80SdGIiwiwA9UCYY~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o0Uqhqj0EhUhAFgDOAkEAgFGj4A6CfD1EIHfR6.image?dr=9634&x-expires=1797260400&x-signature=JBTN%2FB4jnD06JYF8%2B%2BQ3i2as%2FQA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261103172306-7703997002236841238-eng-US.vtt?signature=rC3axisMWTDBRjpTKCZL",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/31d27d37c91c20afed4908c943486931/6b2011a4/video/tos/useast5/tos-useast5-v-0068c799-tx/df901ccb884a45c9960ed52438fcb1ab/?a=1988&bti=ODszNWYuMDE6&&bt=3496&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M25xZms5cjU0ZTMzbzczNUBpM25xZms5cjU0ZTMzbzczNUBta2VeMmRjY2lhLS1kMTFzYSNta2VeMmRjY2lhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261103172306-7703997002236841238-ron-RO.vtt?signature=WxxuFMH7OgPhUzpqLun2",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/02ad6f46e38e7d6969c5aa85792261db/6b2011a4/video/tos/useast5/tos-useast5-v-0068c799-tx/3bab2ccaa73241f0bbccc425867659db/?a=1988&bti=ODszNWYuMDE6&&bt=3496&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M25xZms5cjU0ZTMzbzczNUBpM25xZms5cjU0ZTMzbzczNUBta2VeMmRjY2lhLS1kMTFzYSNta2VeMmRjY2lhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAACAHkqnC1IfBvA3DBQWE80SdGIiwiwA9UCYY~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o0Uqhqj0EhUhAFgDOAkEAgFGj4A6CfD1EIHfR6.image?dr=9634&x-expires=1797260400&x-signature=JBTN%2FB4jnD06JYF8%2B%2BQ3i2as%2FQA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4754,
+      "shareCount": 82,
+      "playCount": 146900,
+      "collectCount": 326,
+      "commentCount": 190,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "hatz",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "macandcheese",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dorianpopa",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alepictorita",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702888741848796419",
+      "text": "Ce notă îi dați până acum de la 1 la 10? 🥰\n\n#pictura #perete #arta #acrilice #alepictorita ",
+      "textLanguage": "ro",
+      "createTime": 1793468547,
+      "createTimeISO": "2026-10-31T17:42:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/7369bd86079390d87b759db61a414480/6b1dc307/video/tos/no1a/tos-no1a-v-2370-no/o00REy0TCBBIKVAVAxixCE1ADKSwvACcEVfomi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=M2lvb2s5cjQ1ZTMzbzU8NUBpM2lvb2s5cjQ1ZTMzbzU8NUBuMl42MmRjZWdhLS1kMTFzYSNuMl42MmRjZWdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702888747997596438"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7702888741848796419",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 58,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oskDkABAEHPAQQFgqTYAzUif7iyRCCE5MIFf6r~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/osHFiQDKFA8B5UMfARc0AClEL86IQkAfgqi4dE.image?dr=9634&x-expires=1797260400&x-signature=CocJsj4imxoKuF5Bzl7rp3Bi%2BE8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261031174227-7702888741848796419-eng-US.vtt?signature=hUgRWlMkPunOqlr9N5wr",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0c73d9ea5eb3b7405e95c65ebb69572b/6b2011a7/video/tos/useast5/tos-useast5-v-0068c799-tx/b2e6db40381049a396ff33c79d701ab1/?a=1988&bti=ODszNWYuMDE6&&bt=3456&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anY6ZG45cjg1ZTMzbzczNUBpanY6ZG45cjg1ZTMzbzczNUAwaGVeMmQ0ZGdhLS1kMTFzYSMwaGVeMmQ0ZGdhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261031174227-7702888741848796419-ron-RO.vtt?signature=hJlpx6ysix3g315ct44r",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1433aeef4a86ff4b273fdbb6d8854480/6b2011a7/video/tos/useast5/tos-useast5-v-0068c799-tx/2796c52628a44bd0833b4b9949be94d3/?a=1988&bti=ODszNWYuMDE6&&bt=3456&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anY6ZG45cjg1ZTMzbzczNUBpanY6ZG45cjg1ZTMzbzczNUAwaGVeMmQ0ZGdhLS1kMTFzYSMwaGVeMmQ0ZGdhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oskDkABAEHPAQQFgqTYAzUif7iyRCCE5MIFf6r~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/osHFiQDKFA8B5UMfARc0AClEL86IQkAfgqi4dE.image?dr=9634&x-expires=1797260400&x-signature=CocJsj4imxoKuF5Bzl7rp3Bi%2BE8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1093,
+      "shareCount": 15,
+      "playCount": 48800,
+      "collectCount": 97,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "perete",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "acrilice",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alepictorita",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702140765899705622",
+      "text": "Așa întâmplare 😅 \n#fyp #funny #amuzant #interviu ",
+      "textLanguage": "ro",
+      "createTime": 1793294397,
+      "createTimeISO": "2026-10-29T17:19:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/81747147129a8c38bb95c1e4790484d1/6b1dc2f8/video/tos/no1a/tos-no1a-v-2370-no/ogVAIOHcfDMIwEFTuL6I7H8AAxo8AWfHeBADEU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=MzlzOnE5cmlyZTMzbzU8NUBpMzlzOnE5cmlyZTMzbzU8NUAybmM0MmRzLWVhLS1kMTFzYSMybmM0MmRzLWVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702140774678399766"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7702140765899705622",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 43,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4iwPgRuOAAEBDYAAmAcaNWCpDMIHEBBjPi6b~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocA4Df17EEFkIDgZzAqgFCbjErR4AAMeDFvAiS.image?dr=9634&x-expires=1797260400&x-signature=e3N9Dl6slp50RFHJvRCPQemGGOM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261029171957-7702140765899705622-eng-US.vtt?signature=SLuwOWy4eWobRjDCSlLm",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/21b4c57d772bf1581e2f4d73001c55ad/6b201198/video/tos/useast5/tos-useast5-v-0068c799-tx/1651b454181c42229336691e34b1213f/?a=1988&bti=ODszNWYuMDE6&&bt=4439&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anNndnA5cmpxZTMzbzczNUBpanNndnA5cmpxZTMzbzczNUBqYGNvMmRrc2VhLS1kMTFzYSNqYGNvMmRrc2VhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261029171957-7702140765899705622-ron-RO.vtt?signature=1eCj60BQHWiJzgCxOv8mw",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/38763ca9a6a32b6488042c39685aceb4/6b201198/video/tos/useast5/tos-useast5-v-0068c799-tx/db9a56d3a5dd4b87a940a49ec95f4d37/?a=1988&bti=ODszNWYuMDE6&&bt=4439&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anNndnA5cmpxZTMzbzczNUBpanNndnA5cmpxZTMzbzczNUBqYGNvMmRrc2VhLS1kMTFzYSNqYGNvMmRrc2VhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4iwPgRuOAAEBDYAAmAcaNWCpDMIHEBBjPi6b~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocA4Df17EEFkIDgZzAqgFCbjErR4AAMeDFvAiS.image?dr=9634&x-expires=1797260400&x-signature=e3N9Dl6slp50RFHJvRCPQemGGOM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 548,
+      "shareCount": 11,
+      "playCount": 22000,
+      "collectCount": 45,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "funny",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "amuzant",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "interviu",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701371422605675798",
+      "text": "Povestea lui Vlad merită să ajungă la cat cat mai mulți oameni! 🙏🏼\nAstăzi va arăt încă o zi din procesul de pictare a peretelui. Așa ca lasă un follow să vezi și următoarele clipuri 🤗\n\n#picturapeperete #copii #pictura #acrilice ",
+      "textLanguage": "ro",
+      "createTime": 1793115275,
+      "createTimeISO": "2026-10-27T15:34:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Swan Lake 01 (Full Oke Normal Edition)(982830)",
+        "musicAuthor": "Icy Light",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/osLGeQnjIDCDChAbbaFAUBiefE4bchOkSTjzgS",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6940662992498919425"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7701371422605675798",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 72,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0kRq4EDaAkAogkIEDSKxGgEDfAbFFAfECAqMI~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQxG1CIzJABaw5AEEmDCBhogxSiIIciiGAcsfA.image?dr=9634&x-expires=1797260400&x-signature=oztZ5pd1%2BuRhnlGojZ1Gb%2FlLW6k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261027153435-7701371422605675798-eng-US.vtt?signature=pAvMTfmmexqsKOQvbyVq",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/645e65f0b8df579d2a54743671631a1e/6b2011b5/video/tos/useast5/tos-useast5-v-0068c799-tx/8b90214372c146e98bf6998336e4917b/?a=1988&bti=ODszNWYuMDE6&&bt=4555&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3U7ZHM5cjdmZTMzbzczNUBpM3U7ZHM5cjdmZTMzbzczNUBjYGluMmRjNGRhLS1kMTFzYSNjYGluMmRjNGRhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261027153435-7701371422605675798-ron-RO.vtt?signature=rkiKt9tnaxCGs687y3ho",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e850eae37f1b5a0163c03a24a4aa1b4a/6b2011b5/video/tos/useast5/tos-useast5-v-0068c799-tx/a5a4c02da0324630a8932ca2e4700013/?a=1988&bti=ODszNWYuMDE6&&bt=4555&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3U7ZHM5cjdmZTMzbzczNUBpM3U7ZHM5cjdmZTMzbzczNUBjYGluMmRjNGRhLS1kMTFzYSNjYGluMmRjNGRhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0kRq4EDaAkAogkIEDSKxGgEDfAbFFAfECAqMI~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQxG1CIzJABaw5AEEmDCBhogxSiIIciiGAcsfA.image?dr=9634&x-expires=1797260400&x-signature=oztZ5pd1%2BuRhnlGojZ1Gb%2FlLW6k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 513,
+      "shareCount": 7,
+      "playCount": 19200,
+      "collectCount": 23,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "picturapeperete",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "copii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "acrilice",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698771434608332054",
+      "text": "Am pictat pe perete visul unui tată, a cărui poveste m-a emoționat. În clipurile viitoare o să vă arăt cum au contribuit și copiii 🥹\n\nMaterialele folosite: \nCulori acrilice Pebeo High Viscosity \nPensule Pebeo \nSlow Dri Medium Liquitex \n\n#picturaperete #pictura #profiart #culoriacrilice #copii ",
+      "textLanguage": "ro",
+      "createTime": 1792509917,
+      "createTimeISO": "2026-10-20T15:25:17.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/00d91be0db223cd37f7a1faf06fd7e94/6b1dc313/video/tos/no1a/tos-no1a-v-2370-no/osfrDfiioELIIeDzKAVAFDFvIbTwEAAAGLIAdE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=M3N0ams5cnJyZTMzbzU8NUBpM3N0ams5cnJyZTMzbzU8NUBkLWkvMmRrY19hLS1kMTFzYSNkLWkvMmRrY19hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7698771461088365334"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7698771434608332054",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 70,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owfcAO9DwVf8EAExhm1F6ItDF3AsrIjXfmIAAL~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oA8BANtfDXP1iCAwEP9IIhNBwiOCSsAll2aEIA.image?dr=9634&x-expires=1797260400&x-signature=b8yS3Qa65Fg9KOy1PEe6mSALmX8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261020152517-7698771434608332054-eng-US.vtt?signature=OzG7kDnAtcI0GNA9SMgU",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/02aeb0aaa952ee4d462e4ce493ddb8b2/6b2011b3/video/tos/useast5/tos-useast5-v-0068c799-tx/ab8a197ec9c54be5951ef1059aa49b46/?a=1988&bti=ODszNWYuMDE6&&bt=3851&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M2pzZHc5cm5yZTMzbzczNUBpM2pzZHc5cm5yZTMzbzczNUAxbS1oMmRrY19hLS1kMTFzYSMxbS1oMmRrY19hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261020152517-7698771434608332054-ron-RO.vtt?signature=1Ng0qqNtn8bu5JBigPW19",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9ee1375bd582650d8f5387f40c429c9c/6b2011b3/video/tos/useast5/tos-useast5-v-0068c799-tx/67f5603758c6462ea04b67aa8a1b203e/?a=1988&bti=ODszNWYuMDE6&&bt=3851&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M2pzZHc5cm5yZTMzbzczNUBpM2pzZHc5cm5yZTMzbzczNUAxbS1oMmRrY19hLS1kMTFzYSMxbS1oMmRrY19hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owfcAO9DwVf8EAExhm1F6ItDF3AsrIjXfmIAAL~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oA8BANtfDXP1iCAwEP9IIhNBwiOCSsAll2aEIA.image?dr=9634&x-expires=1797260400&x-signature=b8yS3Qa65Fg9KOy1PEe6mSALmX8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 395,
+      "shareCount": 5,
+      "playCount": 23300,
+      "collectCount": 47,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "picturaperete",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "profiart",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "culoriacrilice",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "copii",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7694656851354373398",
+      "text": "Ce notă îi dați? 🥰\nMaterialele folosite: \n\nculori de ulei Norma 35 ml: titanium white, cadmium yellow lemon, cadmium yellow light, cadmium red light, cadmium red deep, ultramarine blue deep, burnt sienna, burnt umber\nPensule pebeo\nSicativ combinatul fondului plastic\nPanza 360 g densitate",
+      "textLanguage": "ro",
+      "createTime": 1791551916,
+      "createTimeISO": "2026-10-09T13:18:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi \"Four Seasons\" \"Spring\"",
+        "musicAuthor": "harryfaoki",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/02b1b40e83d9447cb1f19b185c479f40",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817454367730305025"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7694656851354373398",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 169,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEqyDfl6IAOZC7PEErAI7FABARFatkfZqgKDmE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o8iZFjqAYjEBDBBYDApLYIi8paiaIGsAE6rAv.image?dr=9634&x-expires=1797260400&x-signature=NZL5Hn90py0dxyel2GWVC690ClQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261009131836-7694656851354373398-eng-US.vtt?signature=crHOO8P95vocKTJbgudG",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6802ed0220a17ee119fd0f0937b081c6/6b201216/video/tos/useast5/tos-useast5-v-0068c799-tx/7a33eb6daa374c26824fa1880c39be95/?a=1988&bti=ODszNWYuMDE6&&bt=3580&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=amtoNHY5cjpoZTMzbzczNUBpamtoNHY5cjpoZTMzbzczNUBiMGRlMmQ0ZjFhLS1kMTFzYSNiMGRlMmQ0ZjFhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261009131836-7694656851354373398-ron-RO.vtt?signature=t6z7euWwdBmUttDbF7Do",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4951bbbeada4ebfe2c86eb8b74dda337/6b201216/video/tos/useast5/tos-useast5-v-0068c799-tx/2fae4de5096144e4b6ea00d996c0eb75/?a=1988&bti=ODszNWYuMDE6&&bt=3580&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=amtoNHY5cjpoZTMzbzczNUBpamtoNHY5cjpoZTMzbzczNUBiMGRlMmQ0ZjFhLS1kMTFzYSNiMGRlMmQ0ZjFhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEqyDfl6IAOZC7PEErAI7FABARFatkfZqgKDmE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o8iZFjqAYjEBDBBYDApLYIi8paiaIGsAE6rAv.image?dr=9634&x-expires=1797260400&x-signature=NZL5Hn90py0dxyel2GWVC690ClQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 10300,
+      "shareCount": 108,
+      "playCount": 220600,
+      "collectCount": 558,
+      "commentCount": 402,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7694323609245961494",
+      "text": "Adolescența a avut farmecul ei 🥹❤️\nPrieteni, poze și zile petrecute afară până târziu! \nSunt fericită că @Frutti Fresh a vrut să pictez toate amintirile acestea într-un singur tablou! 🎨\n#foreveryoung #fruttifresh #amintiri #pictura ",
+      "textLanguage": "ro",
+      "createTime": 1791474328,
+      "createTimeISO": "2026-10-08T15:45:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/71b007e8cb912587c4a47cc6340224c8/6b1dc304/video/tos/no1a/tos-no1a-v-2370-no/oAUpHBjveyAxWiE1DYiPCAwHTupA6nEIEAB7Kn/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=am10OHU5cjp1ZTMzbzU8NUBpam10OHU5cjp1ZTMzbzU8NUBnMy8xMmQ0aTBhLS1kMTFzYSNnMy8xMmQ0aTBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7694323647184079638"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7694323609245961494",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 55,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUqAkdHJWCbE7AFReFxIjpaAAxE3gdfD2quDE7~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYBVAi7A1IuYKi5CnSXfDv5pJQAbBIwuH1E9AC.image?dr=9634&x-expires=1797260400&x-signature=6RB8VPDVpe1LJ3eL1OGLyoN44U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261008154528-7694323609245961494-eng-US.vtt?signature=1IGJ177fCxyN7t4C8qXm7",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/52caafca4f388d9152c599af8588cd0a/6b2011a4/video/tos/useast5/tos-useast5-v-0068c799-tx/30d843aaca574511a56a7e2f4c835a68/?a=1988&bti=ODszNWYuMDE6&&bt=5300&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=Mzs1c2o5cjZ1ZTMzbzczNUBpMzs1c2o5cjZ1ZTMzbzczNUBhNTVmMmRzZzBhLS1kMTFzYSNhNTVmMmRzZzBhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261008154528-7694323609245961494-ron-RO.vtt?signature=J8gRX9JkZegfTE7gk2Gs",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f32962fe00ea1ae6d23d8dc050eca223/6b2011a4/video/tos/useast5/tos-useast5-v-0068c799-tx/13c28206212348978db8f778b28373e3/?a=1988&bti=ODszNWYuMDE6&&bt=5300&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=Mzs1c2o5cjZ1ZTMzbzczNUBpMzs1c2o5cjZ1ZTMzbzczNUBhNTVmMmRzZzBhLS1kMTFzYSNhNTVmMmRzZzBhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUqAkdHJWCbE7AFReFxIjpaAAxE3gdfD2quDE7~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYBVAi7A1IuYKi5CnSXfDv5pJQAbBIwuH1E9AC.image?dr=9634&x-expires=1797260400&x-signature=6RB8VPDVpe1LJ3eL1OGLyoN44U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 433,
+      "shareCount": 13,
+      "playCount": 10600,
+      "collectCount": 27,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [
+        "@Frutti Fresh"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7270822154177791008",
+          "name": "frutti_fresh_romania",
+          "nickName": "Frutti Fresh",
+          "profileUrl": "https://www.tiktok.com/@7270822154177791008"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "foreveryoung",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fruttifresh",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "amintiri",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693550641091841302",
+      "text": "Oare patronul o să observe tabloul? 👀\n\n#pictura #restaurant #floreasca #picturalive ",
+      "textLanguage": "ro",
+      "createTime": 1791294357,
+      "createTimeISO": "2026-10-06T13:45:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Italian Parmigiano",
+        "musicAuthor": "Kley Kley",
+        "musicOriginal": false,
+        "musicAlbum": "Chef’s Italian Menu",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8EEQQ0QTDCiQ6EfqSFwBZpgQthgJBrAYVfWCE",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okAnAfwmDBArFAHtaAEjIqEpABQEBfJg2rZp6C~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okAnAfwmDBArFAHtaAEjIqEpABQEBfJg2rZp6C~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7566364967961020417"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7693550641091841302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 65,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY5RKefJeAMGGqAQAzYIAnKQeWELIrQPrvcCAG~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ognpADuIqAFPFSSfEgoJUkq5eGRtxAF0EQLCAJ.image?dr=9634&x-expires=1797260400&x-signature=enUD%2B0hfo83VDyO7cvng1czkeGg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261006134557-7693550641091841302-eng-US.vtt?signature=1aOIDhNaUPio8TiO4fOi6",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a747cd50c57f387c54489f4b9c892946/6b2011ad/video/tos/useast5/tos-useast5-v-0068c799-tx/dd298cd7bc1e4de6860b28d0b65145c2/?a=1988&bti=ODszNWYuMDE6&&bt=5522&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=amQ1cHk5cmZpZTMzbzczNUBpamQ1cHk5cmZpZTMzbzczNUBqMGI0MmRraS9hLS1kMTFzYSNqMGI0MmRraS9hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261006134557-7693550641091841302-ron-RO.vtt?signature=1joV21foAD612p2MTBgfk",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b882bf6d540e0d08c52fb1c6885ed2a4/6b2011ad/video/tos/useast5/tos-useast5-v-0068c799-tx/78636c8bc73f43979cf158146a288e10/?a=1988&bti=ODszNWYuMDE6&&bt=5522&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=amQ1cHk5cmZpZTMzbzczNUBpamQ1cHk5cmZpZTMzbzczNUBqMGI0MmRraS9hLS1kMTFzYSNqMGI0MmRraS9hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY5RKefJeAMGGqAQAzYIAnKQeWELIrQPrvcCAG~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ognpADuIqAFPFSSfEgoJUkq5eGRtxAF0EQLCAJ.image?dr=9634&x-expires=1797260400&x-signature=enUD%2B0hfo83VDyO7cvng1czkeGg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 512,
+      "shareCount": 7,
+      "playCount": 17300,
+      "collectCount": 27,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restaurant",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "floreasca",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "picturalive",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693205896272334102",
+      "text": "De abia aștept să pictez doza de @Frutti Fresh care va fi punctul de interes al tabloului. Aștept să îmi spuneți cum vi se pare până acum! \n\n#fruttifresh #tablou #pictura ",
+      "textLanguage": "ro",
+      "createTime": 1791214090,
+      "createTimeISO": "2026-10-05T15:28:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi \"Four Seasons\" \"Spring\"",
+        "musicAuthor": "harryfaoki",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/02b1b40e83d9447cb1f19b185c479f40",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817454367730305025"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7693205896272334102",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 49,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMWE9GFwFID6I5AAIEAgfNEEqHQHReCFkAB8hC~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQA8DDwsQAkHRYAEkFhEyjIAeIGRgAFQqHCAAf.image?dr=9634&x-expires=1797260400&x-signature=1bBRLrg6M%2Btrr3wc5MLMMTj%2FD7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261005152810-7693205896272334102-eng-US.vtt?signature=lGpi5AInRqqhR3gsyPpI",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0d78afb5f4a31bbadf43b86a263f91c8/6b20119e/video/tos/useast5/tos-useast5-v-0068c799-tx/99aac079526344a78e529ab047c24e0c/?a=1988&bti=ODszNWYuMDE6&&bt=4994&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anJyPHQ5cnh2ZTMzbzczNUBpanJyPHQ5cnh2ZTMzbzczNUBscjNyMmRzLy5hLS1kMTFzYSNscjNyMmRzLy5hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261005152810-7693205896272334102-ron-RO.vtt?signature=noLbi03261QuYJqwIQZN",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ca91b393d65f3eeaed2676cd24ffcfef/6b20119e/video/tos/useast5/tos-useast5-v-0068c799-tx/de194581c25a42d5a5b6152c04e2215b/?a=1988&bti=ODszNWYuMDE6&&bt=4994&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anJyPHQ5cnh2ZTMzbzczNUBpanJyPHQ5cnh2ZTMzbzczNUBscjNyMmRzLy5hLS1kMTFzYSNscjNyMmRzLy5hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMWE9GFwFID6I5AAIEAgfNEEqHQHReCFkAB8hC~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQA8DDwsQAkHRYAEkFhEyjIAeIGRgAFQqHCAAf.image?dr=9634&x-expires=1797260400&x-signature=1bBRLrg6M%2Btrr3wc5MLMMTj%2FD7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 167,
+      "shareCount": 0,
+      "playCount": 7470,
+      "collectCount": 9,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [
+        "@Frutti Fresh"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7270822154177791008",
+          "name": "frutti_fresh_romania",
+          "nickName": "Frutti Fresh",
+          "profileUrl": "https://www.tiktok.com/@7270822154177791008"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fruttifresh",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7692100448613960982",
+      "text": "@Frutti Fresh mi-a lansat o provocare. Momentan am pictat doar 30% din el, așa că sunt curioasă cum ți se pare! E de 10? 🥰\n\n#fruttifresh #tablou #pictura ",
+      "textLanguage": "ro",
+      "createTime": 1790956707,
+      "createTimeISO": "2026-10-02T15:58:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/57cdd72b3befd673b43170268fac20e8/6b1dc301/video/tos/no1a/tos-no1a-v-2370-no/og6tQLGZmQW1fQANRfIQglGJqAYAUWAUfqeIlL/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=MzxucG85cjx3ZDMzbzU8NUBpMzxucG85cjx3ZDMzbzU8NUA2YC1pMmRrNnNhLS1kMTFzYSM2YC1pMmRrNnNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7692100471830006550"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7692100448613960982",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUDGAEsASQ1vhFDEykFfFvAKInAaCRgBfqI9AF~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oAACfADvQ1FFKFRIqtLhSAkEgIpfCjFQAAv9EP.image?dr=9634&x-expires=1797260400&x-signature=Kt0%2B1Qw%2Fab3bpgnbP3dVXcOcQgY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261002155827-7692100448613960982-eng-US.vtt?signature=1qJCGZLPDTvFu6RCWjwl3",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9c29a7aab79e613a7f9669be2726f4ea/6b2011a1/video/tos/useast5/tos-useast5-v-0068c799-tx/8515a6cc463b4b8c8cc452fb27871aa3/?a=1988&bti=ODszNWYuMDE6&&bt=4572&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajk6OnE5cmt3ZDMzbzczNUBpajk6OnE5cmt3ZDMzbzczNUBiMWI0MmRjNHNhLS1kMTFzYSNiMWI0MmRjNHNhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261002155827-7692100448613960982-ron-RO.vtt?signature=11IgqyTOGDRuYXe5zl6QL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b1c1f782a8cd50fb18168352b7e2dbd7/6b2011a1/video/tos/useast5/tos-useast5-v-0068c799-tx/d350ac8b8c474c44a88b76ce2fff9245/?a=1988&bti=ODszNWYuMDE6&&bt=4572&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajk6OnE5cmt3ZDMzbzczNUBpajk6OnE5cmt3ZDMzbzczNUBiMWI0MmRjNHNhLS1kMTFzYSNiMWI0MmRjNHNhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUDGAEsASQ1vhFDEykFfFvAKInAaCRgBfqI9AF~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oAACfADvQ1FFKFRIqtLhSAkEgIpfCjFQAAv9EP.image?dr=9634&x-expires=1797260400&x-signature=Kt0%2B1Qw%2Fab3bpgnbP3dVXcOcQgY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 362,
+      "shareCount": 6,
+      "playCount": 11700,
+      "collectCount": 18,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@Frutti Fresh"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7270822154177791008",
+          "name": "frutti_fresh_romania",
+          "nickName": "Frutti Fresh",
+          "profileUrl": "https://www.tiktok.com/@7270822154177791008"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fruttifresh",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691711501228461334",
+      "text": "O mamica foarte frumoasa pe care am pictat-o cu drag! Felicitari fiului care s-a gandit sa ii faca un cadou special! 🥳\n\n#pictura #tablou #cadou #mama ",
+      "textLanguage": "ro",
+      "createTime": 1790866148,
+      "createTimeISO": "2026-10-01T14:49:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Vivaldi \"Four Seasons\" \"Spring\"",
+        "musicAuthor": "harryfaoki",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/02b1b40e83d9447cb1f19b185c479f40",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817454367730305025"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7691711501228461334",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 50,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/occeLq1YEIUnAFxFwAkIAgFc5iAvCKDpEQufRp~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocFFLcDRFAiiv58IAReWAC0Ebg7IQkAfgqnGNE.image?dr=9634&x-expires=1797260400&x-signature=mbJEZTUQWjtrRA%2BTRdYtB9UDXZw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261001144908-7691711501228461334-eng-US.vtt?signature=1wzBd46crVPAOc07dJZYF",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/71a369574cbe8ff83c17e834de352025/6b20119e/video/tos/useast5/tos-useast5-v-0068c799-tx/58e24892d7054239a7d1b78064ca734f/?a=1988&bti=ODszNWYuMDE6&&bt=5661&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anc3PG05cjs6ZDMzbzczNUBpanc3PG05cjs6ZDMzbzczNUBkNS4wMmRzMXNhLS1kMTFzYSNkNS4wMmRzMXNhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20261001144908-7691711501228461334-ron-RO.vtt?signature=yY5ZI1ZsMfV9tfvnbgfA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/41d246f1253b220a0c6c27ee6b0972e8/6b20119e/video/tos/useast5/tos-useast5-v-0068c799-tx/10919d7a53fb4cd7ba4124378ea77506/?a=1988&bti=ODszNWYuMDE6&&bt=5661&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=anc3PG05cjs6ZDMzbzczNUBpanc3PG05cjs6ZDMzbzczNUBkNS4wMmRzMXNhLS1kMTFzYSNkNS4wMmRzMXNhLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/occeLq1YEIUnAFxFwAkIAgFc5iAvCKDpEQufRp~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocFFLcDRFAiiv58IAReWAC0Ebg7IQkAfgqnGNE.image?dr=9634&x-expires=1797260400&x-signature=mbJEZTUQWjtrRA%2BTRdYtB9UDXZw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1046,
+      "shareCount": 18,
+      "playCount": 37900,
+      "collectCount": 56,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cadou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mama",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7689510930283105558",
+      "text": "Comenzi pe insta: alepictoritza \nTabloul are dimensiunea de 30*20 cm (A4) si este pictat in ulei \n\n#pictura #tablou #tabloupersonalizat #alepictorita #fyp ",
+      "textLanguage": "ro",
+      "createTime": 1790353785,
+      "createTimeISO": "2026-09-25T16:29:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/f4dd653c66dd02ea4159c52f3415c44b/6b1dc2f7/video/tos/no1a/tos-no1a-v-2370-no/oUiAEkmfqX3EoUUJeotquAiFPA6BqCgFCyy12B/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=anE2ZGw5cnlkZDMzbzU8NUBpanE2ZGw5cnlkZDMzbzU8NUA0MmlrMmRjL29hLS1kMTFzYSM0MmlrMmRjL29hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7689510947001568002"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7689510930283105558",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogIICS1A14VUhes2BCET2WiCPAABjwP0ioCAqX~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o0AHAfANBCC1iA9C72io1LEXWBSI1KEw8dIwCA.image?dr=9634&x-expires=1797260400&x-signature=X9F02y1fbA60DUwd5%2F%2BwphMywPU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20260925162945-7689510930283105558-eng-US.vtt?signature=1qf7xjbASwPB5ALn1Ynl7",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3260d5452a595a654935f5011d1ff161/6b201197/video/tos/useast5/tos-useast5-v-0068c799-tx/cb24213dd9dc4d17a039919aefe16556/?a=1988&bti=ODszNWYuMDE6&&bt=4321&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajp0b2s5cnNkZDMzbzczNUBpajp0b2s5cnNkZDMzbzczNUBwZWE2MmRzLm9hLS1kMTFzYSNwZWE2MmRzLm9hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20260925162945-7689510930283105558-ron-RO.vtt?signature=11taPtPtA1HbSwKMAFdfT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/253e196084b828b3963e33828331d736/6b201197/video/tos/useast5/tos-useast5-v-0068c799-tx/2b6e93fbd9a740d091096389ba36ec35/?a=1988&bti=ODszNWYuMDE6&&bt=4321&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=ajp0b2s5cnNkZDMzbzczNUBpajp0b2s5cnNkZDMzbzczNUBwZWE2MmRzLm9hLS1kMTFzYSNwZWE2MmRzLm9hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogIICS1A14VUhes2BCET2WiCPAABjwP0ioCAqX~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o0AHAfANBCC1iA9C72io1LEXWBSI1KEw8dIwCA.image?dr=9634&x-expires=1797260400&x-signature=X9F02y1fbA60DUwd5%2F%2BwphMywPU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1686,
+      "shareCount": 85,
+      "playCount": 52900,
+      "collectCount": 134,
+      "commentCount": 98,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tabloupersonalizat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alepictorita",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7689118416552152342",
+      "text": "Unghia rupta mi-a dat cele mai mari emotii 😬\n\n#unghiiacasa #unghiicugel #unghii ",
+      "textLanguage": "ro",
+      "createTime": 1790262398,
+      "createTimeISO": "2026-09-24T15:06:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7318315545644024865",
+        "name": "alepictoritza",
+        "profileUrl": "https://www.tiktok.com/@alepictoritza",
+        "nickName": "alepictoritza",
+        "verified": false,
+        "signature": "🎨 Tablouri în ulei | livrări Ro + 🌍\n💡 Vrei ceva pictat? Scrie-mi!\n💌 alexandra.giurcan@yahoo.com\ncollab: ilinca.teodorescu@wbt.ro",
+        "bioLink": "https://alepictoritza.com/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1703928179,
+        "hasActiveStory": false,
+        "following": 194,
+        "friends": 52,
+        "fans": 82800,
+        "heart": 1600000,
+        "video": 316,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "alepictoritza",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/ffc701f4917d646458d58c462f8d0d32/6b1dc31f/video/tos/no1a/tos-no1a-v-2370-no/oYEA1qeU5BTAJgJivuECCFEFyPDVgtAFtfsBIk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th0BYcVXq8Zmo&mime_type=audio_mpeg&rc=MzN3ZnE5cjNtZDMzbzU8NUBpMzN3ZnE5cjNtZDMzbzU8NUBqcV5vMmRjbW5hLS1kMTFzYSNqcV5vMmRjbW5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5dbd21d3417c896ef8cf3c8c5de6ce4e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2e3cd7aa&x-expires=1797260400&x-signature=SKALAn%2F4YQMIWeWwAGaT3UR%2FtIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7689118447912913686"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alepictoritza/video/7689118416552152342",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 82,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQG1fBwWPAEzX4CTABI1HHBSPiCSiCAgUpAIgx~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o4VAgWAsehAaWGAAzeR1kHAPHI4vY4eKQeLqlp.image?dr=9634&x-expires=1797260400&x-signature=uUJVrc0u2P03JTR%2BWGCrs2pCjOI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20260924150638-7689118416552152342-ron-RO.vtt?signature=Tuu2XI4PiDBxDASNExqC",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/63c2935446d5ee94688477aa2d7af261/6b2011bf/video/tos/useast5/tos-useast5-v-0068c799-tx/473e31c234e24a07bf9227e3ee043fd8/?a=1988&bti=ODszNWYuMDE6&&bt=3295&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3Y5eXA5cndtZDMzbzczNUBpM3Y5eXA5cndtZDMzbzczNUBrMDVpMmQ0a25hLS1kMTFzYSNrMDVpMmQ0a25hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hx6aYD1SRIHPtb0iP/records/subtitle-alepictori-20260924150638-7689118416552152342-eng-US.vtt?signature=1QxbX062rmB6BsW2P4qxL",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/00bcd5dbd929b0c2c5e925c927e20416/6b2011bf/video/tos/useast5/tos-useast5-v-0068c799-tx/8d158dd7076b455cab8f12b27e3cc23b/?a=1988&bti=ODszNWYuMDE6&&bt=3295&ft=aEKq_qT0mIoPD12uVF4S3wUdljAbMeF~O5&mime_type=video_mp4&rc=M3Y5eXA5cndtZDMzbzczNUBpM3Y5eXA5cndtZDMzbzczNUBrMDVpMmQ0a25hLS1kMTFzYSNrMDVpMmQ0a25hLS1kMTFzcw%3D%3D&l=20261212155525A4B561BFBDF2B3715CE1&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQG1fBwWPAEzX4CTABI1HHBSPiCSiCAgUpAIgx~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o4VAgWAsehAaWGAAzeR1kHAPHI4vY4eKQeLqlp.image?dr=9634&x-expires=1797260400&x-signature=uUJVrc0u2P03JTR%2BWGCrs2pCjOI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 689,
+      "shareCount": 3,
+      "playCount": 17500,
+      "collectCount": 37,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "unghiiacasa",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "unghiicugel",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "unghii",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3662832941",
+          "name": "LEXI",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alepictoritza",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@alepictoritza/video/7718095440981298454"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "vGnjS8vZemIRs9zpb",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 0,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "J68to4Lyhx5jCma3i"
+  ],
+  "posts_rescraped": 1,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718349494803317526",
+      "text": "10/10. foatre. frrumos",
+      "created": "2026-12-12T09:39:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718122701751845654",
+      "text": "Fata , ai mâini de aur … 🫠❤️",
+      "created": "2026-12-11T18:58:22.000Z",
+      "likes": 12,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718299084390433558",
+      "text": "trebuia să pui și logoul Arctic la mașină",
+      "created": "2026-12-12T06:24:29.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718162719518442262",
+      "text": "eu nici o inima nu stiu sa pictez dar tu.......",
+      "created": "2026-12-11T21:34:09.000Z",
+      "likes": 4,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718427682903458582",
+      "text": "100000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "created": "2026-12-12T14:41:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718423521603158807",
+      "text": "felicitări!",
+      "created": "2026-12-12T14:26:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718126630703645462",
+      "text": "Ba da Tik Tok dc nu îți da bifa",
+      "created": "2026-12-11T19:13:48.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718383991468442390",
+      "text": "10",
+      "created": "2026-12-12T11:52:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718100391318274855",
+      "text": "Primu",
+      "created": "2026-12-11T17:31:55.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alepictoritza/video/7718095440981298454",
+      "comment_id": "7718361246466065172",
+      "text": "Poți te rog să încerci să pictezi fără schiță 🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏",
+      "created": "2026-12-12T10:23:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

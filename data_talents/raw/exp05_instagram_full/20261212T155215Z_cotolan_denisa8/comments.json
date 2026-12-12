@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgcthE1trNA/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "SHkSp8P9EoRgyr6FF",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "17998408734059278",
+      "text": "❤️❤️",
+      "timestamp": "2026-12-08T11:04:09.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "17943455277405507",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-12-07T14:19:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "17962345431336605",
+      "text": "Vă ador dragii mei! DAVID E SUPERB! Și voi la fel!🥰",
+      "timestamp": "2026-12-06T20:07:32.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "18652061260060404",
+      "text": "Frumosi.",
+      "timestamp": "2026-12-03T19:48:14.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "17996554995116599",
+      "text": "❤️❤️",
+      "timestamp": "2026-12-02T21:58:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "18100633511234928",
+      "text": "❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-12-02T20:55:32.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "18103556759693586",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-12-02T19:20:18.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "18078879173760585",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-12-02T19:16:46.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "17926166751459447",
+      "text": "Bună seară preț rozalu argint",
+      "timestamp": "2026-12-02T17:55:27.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgcthE1trNA/",
+      "comment_id": "18136145219495729",
+      "text": "😍❤️😍",
+      "timestamp": "2026-12-02T15:11:22.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Df2VY-oRGOK/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "3QIseW0mYdQ3JXilB",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "17877279816597019",
+      "text": "So cute 🤍",
+      "timestamp": "2026-11-17T20:53:41.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18024055157948714",
+      "text": "Maaaai😍 ce draguti",
+      "timestamp": "2026-11-17T19:29:23.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18129404056895114",
+      "text": "Ce dulci sunt! 🫶🏼",
+      "timestamp": "2026-11-17T19:05:17.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "17911316817333064",
+      "text": "Ce adorabiiilll 🥹🥹",
+      "timestamp": "2026-11-17T19:02:38.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18138727450710974",
+      "text": "Adorabili🥹🥹🥰🥰",
+      "timestamp": "2026-11-17T18:58:06.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18000003015028973",
+      "text": "Ce mai imi placea si mie Paula cand eram copil, tare adorabili❤️",
+      "timestamp": "2026-11-17T18:53:23.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18105354671371143",
+      "text": "Mai vreem campanii cu baietii🤎🤎🤎Sunteti adorabili",
+      "timestamp": "2026-11-17T18:12:08.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18119336432108501",
+      "text": "ADOR🥹🥹🥰🥰🥰🥰🥰they love the camera",
+      "timestamp": "2026-11-17T18:03:24.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18133861660879457",
+      "text": "Ce duulci😩🥹💗",
+      "timestamp": "2026-11-17T17:16:25.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2VY-oRGOK/",
+      "comment_id": "18121239859961456",
+      "text": "GENIAL ❤️🔥",
+      "timestamp": "2026-11-17T16:54:53.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

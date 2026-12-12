@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgdHfizqNGT/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "k2DTVXGLKIApIASKa",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18123443612107278",
+      "text": "Ce binecuvantat esti cu asa o bunica! 😍",
+      "timestamp": "2026-12-10T20:19:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18122793380005151",
+      "text": "Ca bine zici 😍😍😍",
+      "timestamp": "2026-12-10T08:33:12.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18081305990460239",
+      "text": "Superb totul!",
+      "timestamp": "2026-12-07T15:22:41.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "17883832947635460",
+      "text": "Superba Bunica!❤️Bucurați-vă!👏",
+      "timestamp": "2026-12-04T08:15:49.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18039210389893795",
+      "text": "Ma indoiesc ca bunica ta care are restaurant Irisa de ani de zile face salata de boeuf cu maioneza la borcan si nu o face de la zero...",
+      "timestamp": "2026-12-04T00:15:40.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18090994862311519",
+      "text": "🧿🧿🧿❤️❤️❤️",
+      "timestamp": "2026-12-03T15:48:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "17961448776285703",
+      "text": "@dan_has_the_munchies , te rog să-i spui bunicii tale „Sărut mâna și multă sănătate!” din partea mea. ❤️",
+      "timestamp": "2026-12-03T15:46:26.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "17904462702612726",
+      "text": "Omggg Grandmaaaaa😍😍😍",
+      "timestamp": "2026-12-03T15:40:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18441126181182280",
+      "text": "Ce frumoasa este Bunica și ce voce blanda are. Mi-a făcut dor și de bunica mea, care, din păcate nu mai este printre noi. Așa spun toate bunicile Te Iubesc: Ai mâncat ceva astăzi? ❤️",
+      "timestamp": "2026-12-03T13:55:53.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgdHfizqNGT/",
+      "comment_id": "18081757469752740",
+      "text": "Ce frumossss🔥❤️",
+      "timestamp": "2026-12-03T13:38:28.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

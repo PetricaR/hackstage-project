@@ -1,0 +1,402 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Df13DijM2gG/",
+      "https://www.instagram.com/p/DgpJiVrx-80/",
+      "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "https://www.instagram.com/p/DgFKqMCsM-u/",
+      "https://www.instagram.com/p/Dfjv08csOc3/",
+      "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "https://www.instagram.com/p/DfR_JTXsDjH/",
+      "https://www.instagram.com/p/DfU32FIsfU3/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "LyXddek1jzVwjYkfv",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 42
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "17962357929017294",
+      "text": "Ai vreun cod de reducere? ❤️",
+      "timestamp": "2026-12-05T19:05:42.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "18119815592135378",
+      "text": "Deci efectiv mă uitam tot videoclipul la faptul ca tu ai chirlit. Mi-a luat prea mult timp să-mi dau seama ca nu ești cheală",
+      "timestamp": "2026-11-19T20:33:36.000Z",
+      "likes": 4,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "17939659572403007",
+      "text": "Recomand si eu, e super bun",
+      "timestamp": "2026-11-18T20:38:21.000Z",
+      "likes": 64,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "17956896702319851",
+      "text": "Am si eu un cap de duș cu filtru de la Philips si se vede diferenta.",
+      "timestamp": "2026-11-18T11:24:18.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "17924249559451060",
+      "text": "E super bun imi place extrem de mult 🙌",
+      "timestamp": "2026-11-17T17:48:49.000Z",
+      "likes": 13,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "18117099386120265",
+      "text": "Deci am crezut ca ai chelie în creștet",
+      "timestamp": "2026-11-17T14:44:41.000Z",
+      "likes": 365,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "18110068367254147",
+      "text": "Si un upgrade ar fi filtrele SilkFlow de la @ibrows.ro care sunt mult peste",
+      "timestamp": "2026-11-17T14:25:57.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "18100449974393578",
+      "text": "De unde îl pot achiziționa?",
+      "timestamp": "2026-11-17T13:14:15.000Z",
+      "likes": 6,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "18059018006584583",
+      "text": "La cat timp trebuie sa schimbi filtrul si capsulele? 😁",
+      "timestamp": "2026-11-17T13:08:43.000Z",
+      "likes": 8,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df13DijM2gG/",
+      "comment_id": "18116041706581049",
+      "text": "Off topic, de unde ai hanoracul?? 😍",
+      "timestamp": "2026-11-17T13:00:00.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "comment_id": "17898804558420836",
+      "text": "Body sparkling ✨",
+      "timestamp": "2026-11-09T21:35:02.000Z",
+      "likes": 6,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "comment_id": "17888757582624953",
+      "text": "Ce ma enervez cand gliceste",
+      "timestamp": "2026-11-09T16:33:08.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "comment_id": "18497746294100047",
+      "text": "Balsam sclipici cu sclipici😂",
+      "timestamp": "2026-11-06T14:43:13.000Z",
+      "likes": 16,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "comment_id": "18119246923812136",
+      "text": "",
+      "timestamp": "2026-11-06T14:21:09.000Z",
+      "likes": 6,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "comment_id": "18139973014654457",
+      "text": "Tint😂",
+      "timestamp": "2026-11-06T14:06:42.000Z",
+      "likes": 10,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZv6nsOrlP/",
+      "comment_id": "18138218899654668",
+      "text": "Lip… COMBO 👏🏻👏🏻🤣",
+      "timestamp": "2026-11-06T13:59:18.000Z",
+      "likes": 73,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKqMCsM-u/",
+      "comment_id": "18161239846533505",
+      "text": "Lucia din GTA 6 când se duce la sală 🙌",
+      "timestamp": "2026-12-06T23:29:08.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKqMCsM-u/",
+      "comment_id": "18138437230742314",
+      "text": "Bună! Poți să îmi spui, te rog, ce bandă de mers folosești? Caut de mult una care sa fie mai mică dar ușor de utilizat 😅",
+      "timestamp": "2026-11-23T19:34:43.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKqMCsM-u/",
+      "comment_id": "17916103887580666",
+      "text": "Queen 💅🏼😮‍💨",
+      "timestamp": "2026-11-23T11:36:15.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKqMCsM-u/",
+      "comment_id": "18041713955893652",
+      "text": "",
+      "timestamp": "2026-11-23T11:07:24.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjv08csOc3/",
+      "comment_id": "18646094641022197",
+      "text": "My favs, am incercat sa ma despart de sky high, dar nu a fost o idee buna si m-am intors la el 😂❤️",
+      "timestamp": "2026-11-11T11:48:30.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjv08csOc3/",
+      "comment_id": "18039442340850792",
+      "text": "Rimelul e top îl ador 😍 iar SuperStay matte lipstick-ul îl folosesc de ani de zile, pentru mine e cel mai rezistent 🤩",
+      "timestamp": "2026-11-10T21:34:52.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjv08csOc3/",
+      "comment_id": "18103636739534980",
+      "text": "Mai multe recomandări de fond de ten pentru ten uscat? 🫶",
+      "timestamp": "2026-11-10T19:41:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjv08csOc3/",
+      "comment_id": "17913412992481694",
+      "text": "Ador BB ul❤️",
+      "timestamp": "2026-11-10T11:04:09.000Z",
+      "likes": 4,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "17955425631355777",
+      "text": "Ce lip combo ai folosit? 🥺 e supeeeeerb",
+      "timestamp": "2026-12-04T08:40:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "18104015867391153",
+      "text": "Nu mă mai tenta 😫😫",
+      "timestamp": "2026-11-27T20:26:30.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "17883778335543595",
+      "text": "Pacat ca nu sunt si pe site 😔",
+      "timestamp": "2026-11-27T15:59:35.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "18169485562526204",
+      "text": "Si eu le ador!!! Merg azi sa imi fac stocul pentru cadourile de Craciun😍 o sa precizez si codul",
+      "timestamp": "2026-11-27T12:26:43.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "17991023837878279",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-11-27T12:22:27.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "18230984716327999",
+      "text": "Le ador😍",
+      "timestamp": "2026-11-27T12:20:15.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgPWaf_IKlk/",
+      "comment_id": "17958219645036899",
+      "text": "😍🙌",
+      "timestamp": "2026-11-27T09:40:43.000Z",
+      "likes": 9,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfR_JTXsDjH/",
+      "comment_id": "18645971590056192",
+      "text": "Clipuri cu chiflele dupa sala cand mai vedem?",
+      "timestamp": "2026-11-04T10:16:11.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfR_JTXsDjH/",
+      "comment_id": "17954919921298167",
+      "text": "What's on your lips? 🥹💓",
+      "timestamp": "2026-11-03T14:38:14.000Z",
+      "likes": 5,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfR_JTXsDjH/",
+      "comment_id": "18137392459707481",
+      "text": "",
+      "timestamp": "2026-11-03T14:11:35.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfU32FIsfU3/",
+      "comment_id": "17952501180056611",
+      "text": "",
+      "timestamp": "2026-11-04T17:10:51.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "18090339443318466",
+      "text": "Bravo, felicitari!\nLa cat mai departe iti doresc!❤️🔥",
+      "timestamp": "2026-12-07T23:01:07.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "18118526876600185",
+      "text": "I’m proud of you ! Te urmăresc încă de când erai la început, ai evoluat foarte frumos 🥹🩷🙏🏼",
+      "timestamp": "2026-12-07T20:13:15.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "18143913847555248",
+      "text": "GO KYLIE GO ✨",
+      "timestamp": "2026-12-07T14:40:48.000Z",
+      "likes": 8,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "18374275798245654",
+      "text": "",
+      "timestamp": "2026-12-07T14:40:40.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "18106671089352193",
+      "text": "13 yo me care se uita obsesiv la makeup guru’s visa sa faca asa ceva. I’m so proud and happy for you girl ❤️🥹",
+      "timestamp": "2026-12-07T13:02:09.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "17923923945530911",
+      "text": "You’re doing great sweetie ❤️🔥😍",
+      "timestamp": "2026-12-07T12:01:04.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpJiVrx-80/",
+      "comment_id": "18122505979770767",
+      "text": "Te iubesc !!!❤️",
+      "timestamp": "2026-12-07T10:05:55.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

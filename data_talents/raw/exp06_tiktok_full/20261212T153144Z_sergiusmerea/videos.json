@@ -1,0 +1,3079 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "sergiusmerea"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "cGPy5e2xBPuawyPVz",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7423462065387343137",
+      "text": "Primul meu tatuaj! 🥲 @Emilia Mya \n.\nFor real tattoos go check @SOUNDWAVES TATTOO STUDIO ⚡️ ",
+      "textLanguage": "ro",
+      "createTime": 1728409456,
+      "createTimeISO": "2024-10-08T17:44:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2a6c10aa2648e3d4cf7bda8086b1bbb7/6b1dbd8a/video/tos/useast2a/tos-useast2a-v-2370-euttp/oskJBiQnIKnQRlU3MBFD3PiB2BU0bDfWwTC5e7/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=NTRnNzo6OjdnaDM5ZzhmaUBpM3F3Z2o5cndwdjMzZjU8M0A2Ml8wMjUwXjAxXy8yXjQ2YSNeMGgyMmRzci9gLS1kMWNzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7423462131952995104"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7423462065387343137",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 69,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/3625bb6edafd459990f86b44b9960167_1728409492~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=1hkCjy8ZEaj0N5OTqu%2BPVWoUXdk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20241008174416-7423462065387343137-eng-US.vtt?signature=WLW07uJfwNdTtVfVgVxe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d8b73a8dd0283ca13af939c5578c8cf8/6b200c2a/video/tos/useast5/tos-useast5-v-0068c799-tx/a86123dfbe1a403cb78afe178fd966c8/?a=1988&bti=ODszNWYuMDE6&&bt=2727&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajtwanM5cnhwdjMzZjczM0BpajtwanM5cnhwdjMzZjczM0BoYWliMmRjcS9gLS1kMWNzYSNoYWliMmRjcS9gLS1kMWNzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20241008174416-7423462065387343137-ron-RO.vtt?signature=RQVmBMPWY6zfijr1Xnmx",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/34a5cd689988b76b0921cb18c85010cc/6b200c2a/video/tos/useast5/tos-useast5-v-0068c799-tx/2685615624214becad06a6e1c88dd293/?a=1988&bti=ODszNWYuMDE6&&bt=2727&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajtwanM5cnhwdjMzZjczM0BpajtwanM5cnhwdjMzZjczM0BoYWliMmRjcS9gLS1kMWNzYSNoYWliMmRjcS9gLS1kMWNzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/3625bb6edafd459990f86b44b9960167_1728409492~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=1hkCjy8ZEaj0N5OTqu%2BPVWoUXdk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 543800,
+      "shareCount": 58300,
+      "playCount": 11100000,
+      "collectCount": 66848,
+      "commentCount": 5506,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya",
+        "@SOUNDWAVES TATTOO STUDIO ⚡️"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        },
+        {
+          "id": "6763681529299665926",
+          "name": "soundwavestattoo",
+          "nickName": "SOUNDWAVES TATTOO STUDIO ⚡️",
+          "profileUrl": "https://www.tiktok.com/@6763681529299665926"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7426427824224881953",
+      "text": "Am fost la dentist! 🦷🥲\n@Emilia Mya \n.\n.\n. \nPentru o lucrare adevarată, mergeti la PHI Dent! ⚡️",
+      "textLanguage": "ro",
+      "createTime": 1729099978,
+      "createTimeISO": "2024-10-16T17:32:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/78256610e2884c614ff0cd07fb22e179/6b1dbd81/video/tos/useast2a/tos-useast2a-v-2370-euttp/ooeZHEhTnQkooeBGEOfgqjDrFSfdEELUaYIEA9/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=NDk7PGQ8ZzhpOWU7O2Q2NUBpM21qM285cm55djMzZjU8M0A1Li42YmBjNTAxXmIyYC01YSNlbTNtMmRrZTRgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7426427909571644193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7426427824224881953",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/130c1150e31b457d86cd08932ecd6f8c_1729100006~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VebKPXHR4n9QYT6hB7O44Rj671k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20241016173258-7426427824224881953-eng-US.vtt?signature=1to9XRi2SfET6Yc9lJsBu",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ec5c212222f727898c8a4eba05073179/6b200c20/video/tos/useast5/tos-useast5-v-0068c799-tx/69f3c52e44e64cbfa13544ef31b300c5/?a=1988&bti=ODszNWYuMDE6&&bt=2970&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=Mzc6eWs5cmp5djMzZjczM0BpMzc6eWs5cmp5djMzZjczM0ByLWtqMmRjZDRgLS1kMWNzYSNyLWtqMmRjZDRgLS1kMWNzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20241016173258-7426427824224881953-ron-RO.vtt?signature=hJiTsNTm3Xkq9newU0sY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ed09c39967d64f8b93902157d3c4a907/6b200c20/video/tos/useast5/tos-useast5-v-0068c799-tx/e381adfcdcc745ecb0f572d10d9b81a6/?a=1988&bti=ODszNWYuMDE6&&bt=2970&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=Mzc6eWs5cmp5djMzZjczM0BpMzc6eWs5cmp5djMzZjczM0ByLWtqMmRjZDRgLS1kMWNzYSNyLWtqMmRjZDRgLS1kMWNzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/130c1150e31b457d86cd08932ecd6f8c_1729100006~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VebKPXHR4n9QYT6hB7O44Rj671k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 675200,
+      "shareCount": 66600,
+      "playCount": 13400000,
+      "collectCount": 84465,
+      "commentCount": 7543,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7421246745465621792",
+      "text": "Am fost la piață! 🍅",
+      "textLanguage": "ro",
+      "createTime": 1727893665,
+      "createTimeISO": "2024-10-02T18:27:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5f7368885a28b15dddc2a774ff82881a/6b1dbd74/video/tos/no1a/tos-no1a-v-2370-no/o8IlM8EeypeIggQmVvebfLLF8rSGzOANJmc7FE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=NjszOmk3NzxkOzZmZGk2M0BpM3g0eHE5cmRzdTMzZjU8M0AwX2IvYzE1NjUxNDQvMjIxYSNyM2I0MmRrLnJgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7421246819567782688"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7421246745465621792",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 47,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/16aeb7d76f844365a5c36110b07bd818_1727893669~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=j2vRYwwCHMtHCSAFRv0V842%2Fd%2FY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20241002182745-7421246745465621792-eng-US.vtt?signature=UuPKQpCk60s84saLE7fs",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/80eb3babdaf54eb90a8f6895a1f7d518/6b200c14/video/tos/useast5/tos-useast5-v-0068c799-tx/db4cf62563df482f8d1c57a74619119f/?a=1988&bti=ODszNWYuMDE6&&bt=3551&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anN3dnE5cmlzdTMzZjczM0BpanN3dnE5cmlzdTMzZjczM0AuYWQvMmRjLXJgLS1kMWNzYSMuYWQvMmRjLXJgLS1kMWNzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20241002182745-7421246745465621792-ron-RO.vtt?signature=8Ww8lMbXJYRdoFesHY88",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e091e19766db54750c88728f289f842d/6b200c14/video/tos/useast5/tos-useast5-v-0068c799-tx/e285fb74afdb4c39ae5e2c7ff4500c74/?a=1988&bti=ODszNWYuMDE6&&bt=3551&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anN3dnE5cmlzdTMzZjczM0BpanN3dnE5cmlzdTMzZjczM0AuYWQvMmRjLXJgLS1kMWNzYSMuYWQvMmRjLXJgLS1kMWNzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/16aeb7d76f844365a5c36110b07bd818_1727893669~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=j2vRYwwCHMtHCSAFRv0V842%2Fd%2FY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 524200,
+      "shareCount": 58900,
+      "playCount": 10400000,
+      "collectCount": 58514,
+      "commentCount": 5076,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718091807556439318",
+      "text": "Bonusul de Crăciun 🤑\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1797008290,
+      "createTimeISO": "2026-12-11T16:58:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a508202b6baa7581d50236592dd875bd/6b1dbd6a/video/tos/no1a/tos-no1a-v-2370-no/oY6wsViUJYJCWkhfpYQSUGDrJnGFEFkCBgeugH/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=aDQzOjM2NjU8PGk0PDhpZUBpanBnZG45cjw1ZjMzbzU8NUAuMjYxMDJeXjIxNTEyXi1gYSMuZGRmMmQ0a2JhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718091847653968662"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7718091807556439318",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 37,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQI4QAFARV5HACDr6FA9fqqRgupEgEAgkTC0Ce~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Q%2BnHNqz9tsYHINRrZMUltqIXLZs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261211165810-7718091807556439318-ron-RO.vtt?signature=ozpZasTHrV9kuP1bxKb4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ce50b9c0d42073d8e6d538ae3ba11543/6b200c0a/video/tos/useast5/tos-useast5-v-0068c799-tx/961e2ec6ed794ae5b0cfe5d5e33a70f7/?a=1988&bti=ODszNWYuMDE6&&bt=25386&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=amQ1ZHI5cnQ1ZjMzbzczNUBpamQ1ZHI5cnQ1ZjMzbzczNUBtbGpgMmQ0amJhLS1kMTFzYSNtbGpgMmQ0amJhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQI4QAFARV5HACDr6FA9fqqRgupEgEAgkTC0Ce~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Q%2BnHNqz9tsYHINRrZMUltqIXLZs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 10500,
+      "shareCount": 1502,
+      "playCount": 113500,
+      "collectCount": 488,
+      "commentCount": 125,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716601298644323587",
+      "text": "Voi ce vă luați de obicei? 🫪\n@Emilia Mya @Fornetti Romania ",
+      "textLanguage": "ro",
+      "createTime": 1796661256,
+      "createTimeISO": "2026-12-07T16:34:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/054a6818c70863c9548d83cc718491f3/6b1dbd79/video/tos/no1a/tos-no1a-v-2370-no/ogvqPYRaEl462KABAjCgEWCOZgbAjxBiAEAAi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=MzM3NHA5cjVoZjMzbzU8NUBpMzM3NHA5cjVoZjMzbzU8NUA0cy8yMmRrLV9hLS1kMTFzYSM0cy8yMmRrLV9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7716601329443621654"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7716601298644323587",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocwI3ISGA9AF0ABLeAWjLAARIftDALQfcNyAbI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=iaMlc83ZanvhYr132g%2FWG%2B4fk30%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261207163416-7716601298644323587-ron-RO.vtt?signature=1938Wz3XOms29BwiMoGhf",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/103d0f792834f53afc616f4d30779c43/6b200c19/video/tos/useast5/tos-useast5-v-0068c799-tx/e55d6acee766414ba1b43cc2b52a06ef/?a=1988&bti=ODszNWYuMDE6&&bt=2276&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M2lqdnE5cnZnZjMzbzczNUBpM2lqdnE5cnZnZjMzbzczNUBuNG1sMmRjc19hLS1kMTFzYSNuNG1sMmRjc19hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocwI3ISGA9AF0ABLeAWjLAARIftDALQfcNyAbI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=iaMlc83ZanvhYr132g%2FWG%2B4fk30%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 23400,
+      "shareCount": 822,
+      "playCount": 228400,
+      "collectCount": 2263,
+      "commentCount": 261,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya",
+        "@Fornetti Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        },
+        {
+          "id": "6901980027647591426",
+          "name": "fornetti_romania",
+          "nickName": "Fornetti Romania",
+          "profileUrl": "https://www.tiktok.com/@6901980027647591426"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715139533930646806",
+      "text": "Am fost crescut de două femei, mama și sormea. Știrea de zilele trecute mi s-a părut de noaptea minții. ",
+      "textLanguage": "ro",
+      "createTime": 1796320910,
+      "createTimeISO": "2026-12-03T18:01:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/55bc1c1294a30cba52c2e58cb80cff67/6b1dbd70/video/tos/no1a/tos-no1a-v-2370-no/oMY9voQZaCjivYW1AklAi24McKBiPxTSKuBGI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=ZWUzZDxlOjM7ZDo5NjllNUBpajM1O3c5cjd0ZjMzbzU8NUA2YWFjYjJiXjQxMTYzYV9hYSM2M2dfMmQ0cTVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715139584027413270"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7715139533930646806",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 43,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMELBSIgkYAF4Ear4FRI7Efcm5D8FBgIeEprLR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=FMEJwBw2EzWwerAsfu3TSeYhxmk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261203180150-7715139533930646806-ron-RO.vtt?signature=ZF7oTQJKYjdxei54cTEr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/49bc6943e1bceb27f1ef0a11f0d58260/6b200c10/video/tos/useast5/tos-useast5-v-0068c799-tx/3723cbf8eca248cbb263450363aa18a2/?a=1988&bti=ODszNWYuMDE6&&bt=2327&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MztxdXc5cm50ZjMzbzczNUBpMztxdXc5cm50ZjMzbzczNUBwcGRmMmRrcDVhLS1kMTFzYSNwcGRmMmRrcDVhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMELBSIgkYAF4Ear4FRI7Efcm5D8FBgIeEprLR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=FMEJwBw2EzWwerAsfu3TSeYhxmk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 28300,
+      "shareCount": 1467,
+      "playCount": 215600,
+      "collectCount": 1557,
+      "commentCount": 227,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714751514295799062",
+      "text": "Voi puneți mazăre? 🥲\n@Coca-Cola #CocaColaChristmas #ad\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1796230565,
+      "createTimeISO": "2026-12-02T16:56:05.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3c3b971461eda8e7245d34032079bba9/6b1dbd84/video/tos/no1a/tos-no1a-v-2370-no/oMAAAf8IDFArFA4UpQETECEaEBkENBfgmkJW2C/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=anZrPG05cmQ3ZjMzbzU8NUBpanZrPG05cmQ3ZjMzbzU8NUAtczAwMmRjbzVhLS1kMTFzYSMtczAwMmRjbzVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714751524484352790"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7714751514295799062",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 63,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUYaABs8QxaQPNPa6AIpEAiTBPBEEAp0KiARB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SuVXmKxVbDG1OW%2FzR2yr8HuzN4U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261202165605-7714751514295799062-ron-RO.vtt?signature=1Af1xzTbWDhPLKPWsMfns",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7fa8fcc207f8d776ea11b14b720de34c/6b200c24/video/tos/useast5/tos-useast5-v-0068c799-tx/543d844ea6f244a9a92d40274f3e232c/?a=1988&bti=ODszNWYuMDE6&&bt=2059&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anVlZnQ5cjg3ZjMzbzczNUBpanVlZnQ5cjg3ZjMzbzczNUAuZmRmMmRzbzVhLS1kMTFzYSMuZmRmMmRzbzVhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUYaABs8QxaQPNPa6AIpEAiTBPBEEAp0KiARB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SuVXmKxVbDG1OW%2FzR2yr8HuzN4U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 21100,
+      "shareCount": 1393,
+      "playCount": 277100,
+      "collectCount": 1182,
+      "commentCount": 331,
+      "repostCount": 0,
+      "mentions": [
+        "@Coca-Cola",
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6808618235111736326",
+          "name": "cocacola",
+          "nickName": "Coca-Cola",
+          "profileUrl": "https://www.tiktok.com/@6808618235111736326"
+        },
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "cocacolachristmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712160674717240598",
+      "text": "Eu nu-mi înșel dispozitivul de ras 😂 @Gillette ",
+      "textLanguage": "ro",
+      "createTime": 1795627340,
+      "createTimeISO": "2026-11-25T17:22:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a6558e6a63011a106245a20bdaa566b0/6b1dbd73/video/tos/no1a/tos-no1a-v-2370-no/oszHOtlEACJ7AE6EBBFrCGADghkNAFbUfxBUlf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=am1oank5cm1rZjMzbzU8NUBpam1oank5cm1rZjMzbzU8NUBkX2tqMmRrZjBhLS1kMTFzYSNkX2tqMmRrZjBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712160698561891094"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7712160674717240598",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQZvadAUAEcIpZiwgBEi9iApHHuASA5TBBYGl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SAGN%2B0VXk%2FX1tr%2B1wOqmqz1LMoU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261125172220-7712160674717240598-ron-RO.vtt?signature=1ILBHWq2kOv38cHbZJh3p",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e236b9770246afe2f2b63d6c15fd8fac/6b200c13/video/tos/useast5/tos-useast5-v-0068c799-tx/21a99e150f4c41debac74d821265673e/?a=1988&bti=ODszNWYuMDE6&&bt=1764&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=am9kaGs5cnNrZjMzbzczNUBpam9kaGs5cnNrZjMzbzczNUBobmdiMmRjYzBhLS1kMTFzYSNobmdiMmRjYzBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQZvadAUAEcIpZiwgBEi9iApHHuASA5TBBYGl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SAGN%2B0VXk%2FX1tr%2B1wOqmqz1LMoU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 58700,
+      "shareCount": 5373,
+      "playCount": 1100000,
+      "collectCount": 4436,
+      "commentCount": 274,
+      "repostCount": 0,
+      "mentions": [
+        "@Gillette"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6907656063014896645",
+          "name": "gillette",
+          "nickName": "Gillette",
+          "profileUrl": "https://www.tiktok.com/@6907656063014896645"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708818225861102870",
+      "text": "Vrea să crească mare 😖\n@aditadelatara ",
+      "textLanguage": "ro",
+      "createTime": 1794849115,
+      "createTimeISO": "2026-11-16T17:11:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/04c83e5408d033b28e0e3c5634c4751a/6b1dbd86/video/tos/no1a/tos-no1a-v-2370-no/okwfLL8MIggfTEVoqAsU392n5D4EyQLXWfylwA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=aGYzOzc5OzZkNDdmNjczaUBpamdlb245cnZtZTMzbzU8NUA2LTFeNF80NjMxNmE0NWAvYSNmL3IvMmRrZnFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7708818345532951318"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7708818225861102870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 65,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4NnXUAZIQeOG0VVAsXggOg78FIfDDLIeMaj9X~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=k6CgbtEQcHeqJ%2FmgOk8DR1aOhTs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261116171155-7708818225861102870-eng-US.vtt?signature=1ydAx2N0aSsMIkh8fxI0C",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/937cb9a85a8300bd6f59dbaa5fbf76b7/6b200c26/video/tos/useast5/tos-useast5-v-0068c799-tx/fce5e3f59f1649e8971960fc5fc0983d/?a=1988&bti=ODszNWYuMDE6&&bt=2730&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajo3ZnU5cjxtZTMzbzczNUBpajo3ZnU5cjxtZTMzbzczNUBpMmk1MmRrZXFhLS1kMTFzYSNpMmk1MmRrZXFhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261116171155-7708818225861102870-ron-RO.vtt?signature=zS4Ul5di22jd17wPpEzd",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6e41d118935fae0b076a272fcb51eafc/6b200c26/video/tos/useast5/tos-useast5-v-0068c799-tx/a569c5e6867146fc83c06d8d9b93f47f/?a=1988&bti=ODszNWYuMDE6&&bt=2730&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajo3ZnU5cjxtZTMzbzczNUBpajo3ZnU5cjxtZTMzbzczNUBpMmk1MmRrZXFhLS1kMTFzYSNpMmk1MmRrZXFhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4NnXUAZIQeOG0VVAsXggOg78FIfDDLIeMaj9X~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=k6CgbtEQcHeqJ%2FmgOk8DR1aOhTs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 180700,
+      "shareCount": 29500,
+      "playCount": 2200000,
+      "collectCount": 12680,
+      "commentCount": 1012,
+      "repostCount": 0,
+      "mentions": [
+        "@aditadelatara"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7192983955750568965",
+          "name": "aditadelatara",
+          "nickName": "aditadelatara",
+          "profileUrl": "https://www.tiktok.com/@7192983955750568965"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707315993881726230",
+      "text": "Zice ca repara “orice” 😂 \n\n#PaidProjectByLaRochePosay @La Roche-Posay \n\nCicaplast Baume B5+ este un balsam multifuncțional reparator pentru zonele uscate și iritate. Nu este o crema hidratanta pentru ten si nu este potrivit pentru utilizare zilnica in cazul tenului cu tendinta acneica. Nu esti sigur daca iti este potrivit? Intreaba-ti medicul dermatolog 💙",
+      "textLanguage": "ro",
+      "createTime": 1794499350,
+      "createTimeISO": "2026-11-12T16:02:30.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8fb01c8ec8434aad75ff1b0627c0235b/6b1dbd6f/video/tos/no1a/tos-no1a-v-2370-no/oQHYIIIGA5eLNcKAxV8roheIjALE0TE65zDfOA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=anJzOnE5cjl4ZTMzbzU8NUBpanJzOnE5cjl4ZTMzbzU8NUBjMzY0MmRjM25hLS1kMTFzYSNjMzY0MmRjM25hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7707316022969797398"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7707315993881726230",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooFIL6rIegA8zASoeejYX8AaYAQ3vFMPVQGjAW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=YiAonz6hlXK%2BlXFx4wc5lui305k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261112160230-7707315993881726230-ron-RO.vtt?signature=1mXQ9OavPiVQXrBWxZf4W",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ede7661ab07bcc5183bdf919b2c96673/6b200c0f/video/tos/useast5/tos-useast5-v-0068c799-tx/22dfb3b49c614ca2ab4ca429af51ad08/?a=1988&bti=ODszNWYuMDE6&&bt=1977&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=amp0aHc5cm94ZTMzbzczNUBpamp0aHc5cm94ZTMzbzczNUBkaV8tMmRzMm5hLS1kMTFzYSNkaV8tMmRzMm5hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooFIL6rIegA8zASoeejYX8AaYAQ3vFMPVQGjAW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=YiAonz6hlXK%2BlXFx4wc5lui305k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 20500,
+      "shareCount": 673,
+      "playCount": 287000,
+      "collectCount": 1090,
+      "commentCount": 290,
+      "repostCount": 0,
+      "mentions": [
+        "@La Roche-Posay"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6826977490638111749",
+          "name": "larocheposay",
+          "nickName": "La Roche-Posay",
+          "profileUrl": "https://www.tiktok.com/@6826977490638111749"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectbylarocheposay",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706204465228975382",
+      "text": "112 Poliția e cu voi 👮🏻\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1794240552,
+      "createTimeISO": "2026-11-09T16:09:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5be20c8b9bcba15ee38206429bbb11a5/6b1dbd82/video/tos/no1a/tos-no1a-v-2370-no/oEsz9ZAMErDE4I5Ff2DfnVuAhCpLToP5IN1Lfu/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=Zjc0ZzplZmk3NTc7M2c6aUBpamU5aWo5cmR5ZTMzbzU8NUBeMzZjLl4wNmExNDRhXzViYSNycG9uMmRzLWxhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706204498972527382"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7706204465228975382",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 61,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEklfGDnIFAAQBF4YAEIA4IALxf7fjHjVUEHAi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sof86c4Y9UPxwYANwcTK3%2Benti8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261109160912-7706204465228975382-eng-US.vtt?signature=13V0IPRkm0mphGC059tHn",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e604d032521867c46cc31bf804557d53/6b200c22/video/tos/useast5/tos-useast5-v-0068c799-tx/533cdff0f2d94bf88bb69db2023f110b/?a=1988&bti=ODszNWYuMDE6&&bt=3056&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajdmcXk5cnN4ZTMzbzczNUBpajdmcXk5cnN4ZTMzbzczNUA1NmpuMmRrc2xhLS1kMTFzYSM1NmpuMmRrc2xhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261109160912-7706204465228975382-ron-RO.vtt?signature=1KmUr2T02V6xX1xAZSXsz",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/50bbda456b8f806ebfc99752ccc69a24/6b200c22/video/tos/useast5/tos-useast5-v-0068c799-tx/53c3006755ae4d48a700cb53f89b74f1/?a=1988&bti=ODszNWYuMDE6&&bt=3056&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajdmcXk5cnN4ZTMzbzczNUBpajdmcXk5cnN4ZTMzbzczNUA1NmpuMmRrc2xhLS1kMTFzYSM1NmpuMmRrc2xhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEklfGDnIFAAQBF4YAEIA4IALxf7fjHjVUEHAi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sof86c4Y9UPxwYANwcTK3%2Benti8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 128600,
+      "shareCount": 27200,
+      "playCount": 2000000,
+      "collectCount": 10642,
+      "commentCount": 1759,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703604520047201558",
+      "text": "M-a făcut de bani…\n@Emilia Mya @aditadelatara ",
+      "textLanguage": "ro",
+      "createTime": 1793635207,
+      "createTimeISO": "2026-11-02T16:00:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2a94fe3eae54193d5f39ad30231902e8/6b1dbd74/video/tos/no1a/tos-no1a-v-2370-no/ooBqoyrEMAEdSIir9fEDKS6CrnRYFwokL8Bji1/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=N2c8ZmVkNDw7NztkaWVmNkBpMzs7PHQ5cjVlZTMzbzU8NUA2NGAzYTQtNjExXjQtLS82YSNgNi9yMmRjNGhhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7703604563350424342"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7703604520047201558",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 47,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oA5Rf6EDEAPlUok4EZOFsBgEDfANFFA8pCAqLI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=tq6O6k71CtuMiF5Cv01WttgHkfE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261102160007-7703604520047201558-eng-US.vtt?signature=4jAXfcfIJGXRUvvorLqt",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/203a1c7b38c1ad13cb4c814762f1246c/6b200c14/video/tos/useast5/tos-useast5-v-0068c799-tx/3acdec025f3040c59d476c2508d0382b/?a=1988&bti=ODszNWYuMDE6&&bt=3321&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anRkaW05cmxlZTMzbzczNUBpanRkaW05cmxlZTMzbzczNUBfLWFiMmRzM2hhLS1kMTFzYSNfLWFiMmRzM2hhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261102160007-7703604520047201558-ron-RO.vtt?signature=12ftGAUUbKhvvYOlhPFLc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c03064246942d8a9bf0e1ce503d70342/6b200c14/video/tos/useast5/tos-useast5-v-0068c799-tx/5ce27f52a806482ab78673dd83d60a4b/?a=1988&bti=ODszNWYuMDE6&&bt=3321&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anRkaW05cmxlZTMzbzczNUBpanRkaW05cmxlZTMzbzczNUBfLWFiMmRzM2hhLS1kMTFzYSNfLWFiMmRzM2hhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oA5Rf6EDEAPlUok4EZOFsBgEDfANFFA8pCAqLI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=tq6O6k71CtuMiF5Cv01WttgHkfE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 159700,
+      "shareCount": 8348,
+      "playCount": 2200000,
+      "collectCount": 12434,
+      "commentCount": 1246,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya",
+        "@aditadelatara"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        },
+        {
+          "id": "7192983955750568965",
+          "name": "aditadelatara",
+          "nickName": "aditadelatara",
+          "profileUrl": "https://www.tiktok.com/@7192983955750568965"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702131748909354262",
+      "text": "Prima oară nu se uită 😂\n@Gillette ",
+      "textLanguage": "ro",
+      "createTime": 1793292297,
+      "createTimeISO": "2026-10-29T16:44:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d3df3bbc043f81ba4e64150630535a52/6b1dbd6b/video/tos/no1a/tos-no1a-v-2370-no/oEAAZuEIIFgqLy4fVeFkGHH4AAgB4UCLDB3JAp/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=M2Y2dG45cjVxZTMzbzU8NUBpM2Y2dG45cjVxZTMzbzU8NUBkbGhmMmRzZGVhLS1kMTFzYSNkbGhmMmRzZGVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702131758799522582"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7702131748909354262",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oE4IfI0GA5AFOAdLeAVjLAAYQCNNBxgkvPeOvI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KVX72kMHCuIJozFraXGiJIMPldQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261029164457-7702131748909354262-eng-US.vtt?signature=1Ik8X5BGs9KCpRkX9Zm4d",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3101e24e7676733d55fd26dd2fd30a75/6b200c0b/video/tos/useast5/tos-useast5-v-0068c799-tx/e7e9fe073da44740b388e5bc48502236/?a=1988&bti=ODszNWYuMDE6&&bt=1291&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anY5bHQ5cnVxZTMzbzczNUBpanY5bHQ5cnVxZTMzbzczNUAuYC0tMmRzYmVhLS1kMTFzYSMuYC0tMmRzYmVhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261029164457-7702131748909354262-ron-RO.vtt?signature=17L9nY8gm4caKPzBbJi4v",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fe3e8851fb75787981e549cc34371df8/6b200c0b/video/tos/useast5/tos-useast5-v-0068c799-tx/3ac56b5b9e2f404eb9b38d753291b3b1/?a=1988&bti=ODszNWYuMDE6&&bt=1291&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anY5bHQ5cnVxZTMzbzczNUBpanY5bHQ5cnVxZTMzbzczNUAuYC0tMmRzYmVhLS1kMTFzYSMuYC0tMmRzYmVhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oE4IfI0GA5AFOAdLeAVjLAAYQCNNBxgkvPeOvI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KVX72kMHCuIJozFraXGiJIMPldQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3532,
+      "shareCount": 61,
+      "playCount": 91700,
+      "collectCount": 208,
+      "commentCount": 51,
+      "repostCount": 0,
+      "mentions": [
+        "@Gillette"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6907656063014896645",
+          "name": "gillette",
+          "nickName": "Gillette",
+          "profileUrl": "https://www.tiktok.com/@6907656063014896645"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701371833869716758",
+      "text": "A spart cărămida 🫪\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1793115369,
+      "createTimeISO": "2026-10-27T15:36:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7c5e683d2235800dea1ab6f6c18532db/6b1dbd77/video/tos/no1a/tos-no1a-v-2370-no/o4BZzDBCHOEDo6AEVAii5AgaRxEzvNuAmlYBx/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=M206am05cnRmZTMzbzU8NUBpM206am05cnRmZTMzbzU8NUBnMGMzMmRrNmRhLS1kMTFzYSNnMGMzMmRrNmRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7701371847018924822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7701371833869716758",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 50,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQNBnpg4fAI9aTHcADRqDcCGiEFkFEAWHMAQe3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=gjnwNBHvr8lrzzh1Katn%2B7Ex8EM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261027153609-7701371833869716758-eng-US.vtt?signature=quV3sSs5cIbvEamiTr6I",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8d7183e61fc1194b6a9d037714985066/6b200c17/video/tos/useast5/tos-useast5-v-0068c799-tx/42f0d1dd115d47b08dc25e02ee1687a0/?a=1988&bti=ODszNWYuMDE6&&bt=2046&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=amxsZG45cnJmZTMzbzczNUBpamxsZG45cnJmZTMzbzczNUByZmdeMmQ0NmRhLS1kMTFzYSNyZmdeMmQ0NmRhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261027153609-7701371833869716758-ron-RO.vtt?signature=HqocciOdK6VKeDxjs1XD",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fc94414d6ad3341aa56a79d9e8203c4a/6b200c17/video/tos/useast5/tos-useast5-v-0068c799-tx/910e06f3528a4ca4a9bbb588471c2d2c/?a=1988&bti=ODszNWYuMDE6&&bt=2046&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=amxsZG45cnJmZTMzbzczNUBpamxsZG45cnJmZTMzbzczNUByZmdeMmQ0NmRhLS1kMTFzYSNyZmdeMmQ0NmRhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQNBnpg4fAI9aTHcADRqDcCGiEFkFEAWHMAQe3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=gjnwNBHvr8lrzzh1Katn%2B7Ex8EM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 27500,
+      "shareCount": 1623,
+      "playCount": 346000,
+      "collectCount": 1687,
+      "commentCount": 381,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701002035197512982",
+      "text": "M a pălit.. \n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1793029267,
+      "createTimeISO": "2026-10-26T15:41:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/92741f34cbb5c9289da636f8e7f6583e/6b1dbd8e/video/tos/no1a/tos-no1a-v-2370-no/ooBWCdI3bFGA9U3AIqED1Jf2IAbugSENFkfWvJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=ajc8PHQ5cjhxZTMzbzU8NUBpajc8PHQ5cjhxZTMzbzU8NUBhY2hzMmRrNmNhLS1kMTFzYSNhY2hzMmRrNmNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7701002052340304662"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7701002035197512982",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 73,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osZSeAZ8uIAVcIgVNvLeLFAfd67AkoQnjAGrIl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=845YMP8Wk%2BFM5rc3xoJecFYb4JE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261026154107-7701002035197512982-eng-US.vtt?signature=1EXrNNBucPC8shdbbXpsg",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/62248e42dcf940f1477c6ce3be6bb23a/6b200c2e/video/tos/useast5/tos-useast5-v-0068c799-tx/8261a485579d4766936850404aeaa573/?a=1988&bti=ODszNWYuMDE6&&bt=1183&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anNwdHk5cjRxZTMzbzczNUBpanNwdHk5cjRxZTMzbzczNUBecGtkMmRzNmNhLS1kMTFzYSNecGtkMmRzNmNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261026154107-7701002035197512982-ron-RO.vtt?signature=1c5fEfq6718yzuoNP4mnI",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/79bf3c93a2e28832c8497c54b45729ad/6b200c2e/video/tos/useast5/tos-useast5-v-0068c799-tx/d679f61bd0e24bd5849eadbbb86fe097/?a=1988&bti=ODszNWYuMDE6&&bt=1183&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anNwdHk5cjRxZTMzbzczNUBpanNwdHk5cjRxZTMzbzczNUBecGtkMmRzNmNhLS1kMTFzYSNecGtkMmRzNmNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osZSeAZ8uIAVcIgVNvLeLFAfd67AkoQnjAGrIl~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=845YMP8Wk%2BFM5rc3xoJecFYb4JE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 63600,
+      "shareCount": 2979,
+      "playCount": 746800,
+      "collectCount": 3388,
+      "commentCount": 648,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7699148572096285974",
+      "text": "Lecția de karate 🥋\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1792597722,
+      "createTimeISO": "2026-10-21T15:48:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a53da719eea90a804b3be610337175af/6b1dbd6d/video/tos/no1a/tos-no1a-v-2370-no/oQTDPLe4E3AE9AtVYbIFE21sEDGfBA6YxAD3of/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=M3c2a3U5cnFnZTMzbzU8NUBpM3c2a3U5cnFnZTMzbzU8NUBgX2tzMmRrcWBhLS1kMTFzYSNgX2tzMmRrcWBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7699148572470315798"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7699148572096285974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYi9tA71bAsEC6sAi2xGDI3BSlYfIjnAC3zwEB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2F1Hx36uKaU0qGjtHOANncTZ2r7c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261021154842-7699148572096285974-eng-US.vtt?signature=5yxv5NdbC4g1xhh7GtQX",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/935618ac9a4222fe276decf4b26dce6b/6b200c0d/video/tos/useast5/tos-useast5-v-0068c799-tx/a33b6429e8a045a98571c23b85862cfb/?a=1988&bti=ODszNWYuMDE6&&bt=1751&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M2ltdXQ5cmlnZTMzbzczNUBpM2ltdXQ5cmlnZTMzbzczNUBmMl9wMmRzcWBhLS1kMTFzYSNmMl9wMmRzcWBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261021154842-7699148572096285974-ron-RO.vtt?signature=svAouvzY0tz6wyVzzZmX",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bf29ae9106fad71d5ecb5077cf3c0375/6b200c0d/video/tos/useast5/tos-useast5-v-0068c799-tx/64585cefc45045b9ac55986bc254f138/?a=1988&bti=ODszNWYuMDE6&&bt=1751&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M2ltdXQ5cmlnZTMzbzczNUBpM2ltdXQ5cmlnZTMzbzczNUBmMl9wMmRzcWBhLS1kMTFzYSNmMl9wMmRzcWBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYi9tA71bAsEC6sAi2xGDI3BSlYfIjnAC3zwEB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2F1Hx36uKaU0qGjtHOANncTZ2r7c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 33800,
+      "shareCount": 3565,
+      "playCount": 466000,
+      "collectCount": 2397,
+      "commentCount": 430,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698404437026491670",
+      "text": "Toți știm un întârziat… 🫪\n@Emilia Mya @Gillette ",
+      "textLanguage": "ro",
+      "createTime": 1792424467,
+      "createTimeISO": "2026-10-19T15:41:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e43cd8a819b2c5e932dcf2bb82c939fa/6b1dbd68/video/tos/no1a/tos-no1a-v-2370-no/ooAWDAxKiZPCGtBiYVhCTxYOBAEaBiX6pljAE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=M2t2b2s5cjk2ZTMzbzU8NUBpM2t2b2s5cjk2ZTMzbzU8NUAuaV42MmQ0aF9hLS1kMTFzYSMuaV42MmQ0aF9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7698404482769586966"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7698404437026491670",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8DBtBAAIDiAjI0TEKBOEAbpaWEvxY6hYOipB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=T%2BTYiT5MAvJlhG1w%2B4b88ZBJWaA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261019154107-7698404437026491670-eng-US.vtt?signature=1rxftwJPqJ6yTkjjdpW3q",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/eee17120d8dcd7316be57a742ab11306/6b200c08/video/tos/useast5/tos-useast5-v-0068c799-tx/02af308e3cd74a21b279dc195487bbd0/?a=1988&bti=ODszNWYuMDE6&&bt=1898&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzU4dms5cjU2ZTMzbzczNUBpMzU4dms5cjU2ZTMzbzczNUBrci5oMmQ0aF9hLS1kMTFzYSNrci5oMmQ0aF9hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261019154107-7698404437026491670-ron-RO.vtt?signature=XjD9lQjskSWSNa3JhxGk",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/25068cba9bdc733bba0ff9aef59d75af/6b200c08/video/tos/useast5/tos-useast5-v-0068c799-tx/d7b16af612d44669ae45cab6ac4c1da5/?a=1988&bti=ODszNWYuMDE6&&bt=1898&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzU4dms5cjU2ZTMzbzczNUBpMzU4dms5cjU2ZTMzbzczNUBrci5oMmQ0aF9hLS1kMTFzYSNrci5oMmQ0aF9hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8DBtBAAIDiAjI0TEKBOEAbpaWEvxY6hYOipB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=T%2BTYiT5MAvJlhG1w%2B4b88ZBJWaA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 25700,
+      "shareCount": 768,
+      "playCount": 386500,
+      "collectCount": 1266,
+      "commentCount": 210,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya",
+        "@Gillette"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        },
+        {
+          "id": "6907656063014896645",
+          "name": "gillette",
+          "nickName": "Gillette",
+          "profileUrl": "https://www.tiktok.com/@6907656063014896645"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7696549508942990614",
+      "text": "A economisit de m a lăsat gol...\n\nAi economisit la detergent /la balsam, dar și la rezultate?\nCu Ariel și Lenor, alegi inteligent și speli impecabil.\nȘi poți și câștiga 10.000 lei. #ad \n\nAlt text:\n\nTanti șterge praful în timp ce Sergiu își caută cămașa. La un moment dat, Sergiu observă că tanti șterge praful chiar cu cămașa lui, iar cei doi încep să se fugărească prin casă.\n\nTanti îi explică faptul că a vrut să facă economie și a cumpărat un detergent ieftin, care i-a decolorat cămașa.\n\nSergiu îi arată Ariel Grandios, detergentul pe care îl folosește el și care oferă rezultate impecabile.\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1791992582,
+      "createTimeISO": "2026-10-14T15:43:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d35584d20287fcbb140b49e53b2f8b5f/6b1dbd81/video/tos/no1a/tos-no1a-v-2370-no/ocjOCWPByExxEM1KroUzDZmePAwBVijAiAACEw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=ajlybWs5cjV0ZTMzbzU8NUBpajlybWs5cjV0ZTMzbzU8NUBtbWZpMmQ0MzRhLS1kMTFzYSNtbWZpMmQ0MzRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7696549529626086166"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7696549508942990614",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAqoeQuBIDwFP7jAMiASSIBSBP41ACEiSwVCZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=az65hCapmkCisONbwc1dlCIXSRw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261014154302-7696549508942990614-ron-RO.vtt?signature=1yQGCnOOHMFa5tlUWa6JZ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/22c71642306674bc3aab3d5880ac2d95/6b200c21/video/tos/useast5/tos-useast5-v-0068c799-tx/8fe9247d10a84c8b8e5260a2e40a3492/?a=1988&bti=ODszNWYuMDE6&&bt=2950&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M25tcm85cjN0ZTMzbzczNUBpM25tcm85cjN0ZTMzbzczNUBxbTFiMmRjMjRhLS1kMTFzYSNxbTFiMmRjMjRhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261014154302-7696549508942990614-eng-US.vtt?signature=Gl7sKuZOQfIhC1NOkvKi",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/dd14d4cbc6aaf74ea4331682be299d5e/6b200c21/video/tos/useast5/tos-useast5-v-0068c799-tx/71f0623ac3914d17833f51c2223ccf01/?a=1988&bti=ODszNWYuMDE6&&bt=2950&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M25tcm85cjN0ZTMzbzczNUBpM25tcm85cjN0ZTMzbzczNUBxbTFiMmRjMjRhLS1kMTFzYSNxbTFiMmRjMjRhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAqoeQuBIDwFP7jAMiASSIBSBP41ACEiSwVCZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=az65hCapmkCisONbwc1dlCIXSRw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 33700,
+      "shareCount": 1081,
+      "playCount": 520600,
+      "collectCount": 1877,
+      "commentCount": 461,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7696176705458670870",
+      "text": "Hai ca am mâncat…\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1791905780,
+      "createTimeISO": "2026-10-13T15:36:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c31c2e6c7355da5ec63041fd3e10027c/6b1dbd8c/video/tos/no1a/tos-no1a-v-2370-no/ogEAOqaUaBlAKgJPieECDFEFAUDgCzALofUCAk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=MzVzNGs5cjM4ZTMzbzU8NUBpMzVzNGs5cjM4ZTMzbzU8NUBeaHNeMmRrLTRhLS1kMTFzYSNeaHNeMmRrLTRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7696176769627425538"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7696176705458670870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 71,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4b9QIMNFGAfnfNaFJL8LjVGOIxA5D1nQheOcI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=L2VSV%2FCw177P%2Bzu2xqXAg0SDDyM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261013153620-7696176705458670870-eng-US.vtt?signature=4vI1oSOI1svX3PclGx5z",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fec5124b91396a52205f45e777e9e694/6b200c2c/video/tos/useast5/tos-useast5-v-0068c799-tx/5b517facabbc48aaab543227e67262b3/?a=1988&bti=ODszNWYuMDE6&&bt=2319&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M3Y2cXk5cjs3ZTMzbzczNUBpM3Y2cXk5cjs3ZTMzbzczNUBnZXIuMmRrczRhLS1kMTFzYSNnZXIuMmRrczRhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261013153620-7696176705458670870-ron-RO.vtt?signature=9zIlvG9Tkz6hzKX9ZPPz",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2357c80bc623d25e4a5a89961afaaf8a/6b200c2c/video/tos/useast5/tos-useast5-v-0068c799-tx/48128d3ca9db457ea3a86737d8177c90/?a=1988&bti=ODszNWYuMDE6&&bt=2319&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M3Y2cXk5cjs3ZTMzbzczNUBpM3Y2cXk5cjs3ZTMzbzczNUBnZXIuMmRrczRhLS1kMTFzYSNnZXIuMmRrczRhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4b9QIMNFGAfnfNaFJL8LjVGOIxA5D1nQheOcI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=L2VSV%2FCw177P%2Bzu2xqXAg0SDDyM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 215800,
+      "shareCount": 18200,
+      "playCount": 3200000,
+      "collectCount": 13549,
+      "commentCount": 1242,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7695797042462854422",
+      "text": "Îți place mămăliga? \n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1791817386,
+      "createTimeISO": "2026-10-12T15:03:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7560c580d2844e095f6cfdc00e55be95/6b1dbd88/video/tos/no1a/tos-no1a-v-2370-no/oUzLAiBoZMYZBA0ADEPlrAu2Wsv9EAXiCiazD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=Mztnb245cmhpZTMzbzU8NUBpMztnb245cmhpZTMzbzU8NUAtY2oyMmQ0YTNhLS1kMTFzYSMtY2oyMmQ0YTNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7695797102332611351"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7695797042462854422",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AvRUKfI1ihDSCEBwBMqtinAqFZwA2EGm9AIC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=DJHscCnBdjbwmSZi2BJjf4lQoIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261012150306-7695797042462854422-eng-US.vtt?signature=BVmdTXFgaiHZWsGyAykw",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c3b60a022c4e1e48f78c6131f250f647/6b200c28/video/tos/useast5/tos-useast5-v-0068c799-tx/e6f7926809bc49fd8b5a83588daa2138/?a=1988&bti=ODszNWYuMDE6&&bt=2878&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M2puZ3A5cjtpZTMzbzczNUBpM2puZ3A5cjtpZTMzbzczNUA1MDZjMmRzYTNhLS1kMTFzYSM1MDZjMmRzYTNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261012150306-7695797042462854422-ron-RO.vtt?signature=1qFrPv9Tkd29b17RYKrZW",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e6eaebd99f17d7ba24f08fc170071fc9/6b200c28/video/tos/useast5/tos-useast5-v-0068c799-tx/5e50b355586d423d9544d562f1624c9a/?a=1988&bti=ODszNWYuMDE6&&bt=2878&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M2puZ3A5cjtpZTMzbzczNUBpM2puZ3A5cjtpZTMzbzczNUA1MDZjMmRzYTNhLS1kMTFzYSM1MDZjMmRzYTNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AvRUKfI1ihDSCEBwBMqtinAqFZwA2EGm9AIC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=DJHscCnBdjbwmSZi2BJjf4lQoIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 224000,
+      "shareCount": 25200,
+      "playCount": 3600000,
+      "collectCount": 14495,
+      "commentCount": 1952,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7694338994091461911",
+      "text": "Scrisoarea -|||-\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1791477908,
+      "createTimeISO": "2026-10-08T16:45:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4b9e84112bb9d6a14fb7f6e3e9e58c1b/6b1dbd83/video/tos/no1a/tos-no1a-v-2370-no/oUAzhvUeTVIvGILoDBGP3EL5ASFjAEqIeekAIo/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=M3M2bnQ5cjh2ZTMzbzU8NUBpM3M2bnQ5cjh2ZTMzbzU8NUBpazFrMmRzZTBhLS1kMTFzYSNpazFrMmRzZTBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7694339018313452310"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7694338994091461911",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oADRDEgQEXqAJXEJICHAUkFA6xeHyFf8tMAIiS~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=oluF6lUaw6D0Xq5kApCQCaHUcG8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261008164508-7694338994091461911-eng-US.vtt?signature=me1vvhLFAwF971ktcUch",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1a56a767cc5d3f1c271f3c19253eec8a/6b200c23/video/tos/useast5/tos-useast5-v-0068c799-tx/c11332511c444b9698d6b2a07898bd0a/?a=1988&bti=ODszNWYuMDE6&&bt=2401&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajs7bXc5cm12ZTMzbzczNUBpajs7bXc5cm12ZTMzbzczNUBvM3FjMmRrXjBhLS1kMTFzYSNvM3FjMmRrXjBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261008164508-7694338994091461911-ron-RO.vtt?signature=Ns2rCqTorxspxjA8OlFH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/14a4985b9a2d277db496b6b05a9d3231/6b200c23/video/tos/useast5/tos-useast5-v-0068c799-tx/7a96d1c5f3f74a048fe301baddd45932/?a=1988&bti=ODszNWYuMDE6&&bt=2401&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajs7bXc5cm12ZTMzbzczNUBpajs7bXc5cm12ZTMzbzczNUBvM3FjMmRrXjBhLS1kMTFzYSNvM3FjMmRrXjBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oADRDEgQEXqAJXEJICHAUkFA6xeHyFf8tMAIiS~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=oluF6lUaw6D0Xq5kApCQCaHUcG8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 81300,
+      "shareCount": 7401,
+      "playCount": 1100000,
+      "collectCount": 5744,
+      "commentCount": 1308,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693201546133179671",
+      "text": "Ne depunem candidatura! 🙋🏼‍♀️\n@Emilia Mya ",
+      "textLanguage": "ro",
+      "createTime": 1791213079,
+      "createTimeISO": "2026-10-05T15:11:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d59fb73684ccbd0cd4ae4f27b0d87de7/6b1dbd80/video/tos/no1a/tos-no1a-v-2370-no/ok9OzlwQAETNAQJQ7DWVEfMMAcIeAL3D83hofd/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=ank5ZG05cjl1ZTMzbzU8NUBpank5ZG05cjl1ZTMzbzU8NUBfczFqMmRjcC5hLS1kMTFzYSNfczFqMmRjcC5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7693201583709899542"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7693201546133179671",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4u8KASB1BvxPiHiiAAdYAEUCCyDfYVwHIIhDK~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=5nrCAUgAdPAvrRLHY7v0M03PLCg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261005151119-7693201546133179671-eng-US.vtt?signature=1OXiCd5dpSFLxI8T93NPp",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5b872ec3eb5eda98c1adcabb5ec0b1c5/6b200c20/video/tos/useast5/tos-useast5-v-0068c799-tx/9afce14cac4b48babc0d63441065c728/?a=1988&bti=ODszNWYuMDE6&&bt=1462&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzZwdnA5cnd1ZTMzbzczNUBpMzZwdnA5cnd1ZTMzbzczNUAybzZvMmQ0by5hLS1kMTFzYSMybzZvMmQ0by5hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261005151119-7693201546133179671-ron-RO.vtt?signature=PCSMQKYwVQSS1P4ihEke",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c72a0c68167867b4e3f19d6d55ab36f1/6b200c20/video/tos/useast5/tos-useast5-v-0068c799-tx/0a80e2b06b0e44eb8b9e38d36f813a1d/?a=1988&bti=ODszNWYuMDE6&&bt=1462&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzZwdnA5cnd1ZTMzbzczNUBpMzZwdnA5cnd1ZTMzbzczNUAybzZvMmQ0by5hLS1kMTFzYSMybzZvMmQ0by5hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4u8KASB1BvxPiHiiAAdYAEUCCyDfYVwHIIhDK~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=5nrCAUgAdPAvrRLHY7v0M03PLCg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 41300,
+      "shareCount": 2828,
+      "playCount": 450800,
+      "collectCount": 2210,
+      "commentCount": 728,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691737584057257238",
+      "text": "A zis Șefu ca ne lasă! 😅\n@Emilia Mya @Bromania ",
+      "textLanguage": "ro",
+      "createTime": 1790872219,
+      "createTimeISO": "2026-10-01T16:30:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/047fdf3d9ff699c2512f2b77d3f04006/6b1dbd75/video/tos/no1a/tos-no1a-v-2370-no/o43peJJyRQA82EIqFfFfWGA0vimAUKIMmAD1Qf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=anFmOXQ5cjo7ZDMzbzU8NUBpanFmOXQ5cjo7ZDMzbzU8NUBmNnNnMmRzaXNhLS1kMTFzYSNmNnNnMmRzaXNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7691737606432410390"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7691737584057257238",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 48,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMRCqFFlA6ZfF2vRpqsAAMkevAIEQARtDoi2Eg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=bf6x1jvj8UqJnwOo211JGPVXPR4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261001163019-7691737584057257238-eng-US.vtt?signature=EsLNMJ3HAxv1BO9n9bUz",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e04b3464bdc5c470b8a25e32643f93f9/6b200c15/video/tos/useast5/tos-useast5-v-0068c799-tx/b8615ff508264ab99aee98061f9f9de7/?a=1988&bti=ODszNWYuMDE6&&bt=2270&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anNzcW05cjw7ZDMzbzczNUBpanNzcW05cjw7ZDMzbzczNUAzcXFiMmRjaHNhLS1kMTFzYSMzcXFiMmRjaHNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20261001163019-7691737584057257238-ron-RO.vtt?signature=1LeboQtf6DtMQ8TWQFAIa",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bdf7e0b1150a355cd63ce7ca59135b7d/6b200c15/video/tos/useast5/tos-useast5-v-0068c799-tx/1a1a50a3621746559c2b554c25a29550/?a=1988&bti=ODszNWYuMDE6&&bt=2270&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=anNzcW05cjw7ZDMzbzczNUBpanNzcW05cjw7ZDMzbzczNUAzcXFiMmRjaHNhLS1kMTFzYSMzcXFiMmRjaHNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMRCqFFlA6ZfF2vRpqsAAMkevAIEQARtDoi2Eg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=bf6x1jvj8UqJnwOo211JGPVXPR4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 26500,
+      "shareCount": 665,
+      "playCount": 304400,
+      "collectCount": 1348,
+      "commentCount": 304,
+      "repostCount": 0,
+      "mentions": [
+        "@Emilia Mya",
+        "@Bromania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6778008239672198150",
+          "name": "emiliamya3",
+          "nickName": "Emilia Mya",
+          "profileUrl": "https://www.tiktok.com/@6778008239672198150"
+        },
+        {
+          "id": "6684284168232322053",
+          "name": "bromania",
+          "nickName": "Bromania",
+          "profileUrl": "https://www.tiktok.com/@6684284168232322053"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691355227961773334",
+      "text": "A zis ca îmi dă o șansă, dacă o să mă spăl pe față! \n\n#PaidProjectByLaRochePosay #Effaclar @La Roche-Posay ",
+      "textLanguage": "ro",
+      "createTime": 1790783197,
+      "createTimeISO": "2026-09-30T15:46:37.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9466891606c4cbf4d8f47b6a73adadd2/6b1dbd7e/video/tos/no1a/tos-no1a-v-2370-no/oIQo9efmPILgQXEWIqLAytG8LfeAJGbAFIq6AV/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=ajYzZnk5cnFsZDMzbzU8NUBpajYzZnk5cnFsZDMzbzU8NUBzaDYuMmRzcXJhLS1kMTFzYSNzaDYuMmRzcXJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7691355252276103958"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7691355227961773334",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 57,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAIwi0AIdBE1ALf9AOXCptVqS1BCBitSlvCQi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Wg5y0urHjmb3Tz0H%2Fm3Z2zORqyE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260930154637-7691355227961773334-eng-US.vtt?signature=11ABH2iJNmJf5VFt6wH66",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a36572215b880c342579ec5a6c63a9eb/6b200c1e/video/tos/useast5/tos-useast5-v-0068c799-tx/f374423530ce42b5807c78f4fd5f6980/?a=1988&bti=ODszNWYuMDE6&&bt=2074&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzhqOnI5cjhsZDMzbzczNUBpMzhqOnI5cjhsZDMzbzczNUAwNS5xMmRzcXJhLS1kMTFzYSMwNS5xMmRzcXJhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260930154637-7691355227961773334-ron-RO.vtt?signature=1iz7hPR4WojTVWLOjdRvm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3db82d8e67049ab323241b192c43848c/6b200c1e/video/tos/useast5/tos-useast5-v-0068c799-tx/76ed9967de794366a1e3007e92d9b3f3/?a=1988&bti=ODszNWYuMDE6&&bt=2074&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzhqOnI5cjhsZDMzbzczNUBpMzhqOnI5cjhsZDMzbzczNUAwNS5xMmRzcXJhLS1kMTFzYSMwNS5xMmRzcXJhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAIwi0AIdBE1ALf9AOXCptVqS1BCBitSlvCQi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Wg5y0urHjmb3Tz0H%2Fm3Z2zORqyE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 41500,
+      "shareCount": 1761,
+      "playCount": 747200,
+      "collectCount": 3668,
+      "commentCount": 322,
+      "repostCount": 0,
+      "mentions": [
+        "@La Roche-Posay"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6826977490638111749",
+          "name": "larocheposay",
+          "nickName": "La Roche-Posay",
+          "profileUrl": "https://www.tiktok.com/@6826977490638111749"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectbylarocheposay",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "effaclar",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7690249404669791510",
+      "text": "Am fost înșelat cu…",
+      "textLanguage": "ro",
+      "createTime": 1790525723,
+      "createTimeISO": "2026-09-27T16:15:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3886d6c433815e133301015243b34dd8/6b1dbd94/video/tos/no1a/tos-no1a-v-2370-no/osBrjvACEki8B65lpABQR4iZBHAY9lPACEa5n/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=anc5PHQ5cjpuZDMzbzU8NUBpanc5PHQ5cjpuZDMzbzU8NUBnNDJyMmRrL3BhLS1kMTFzYSNnNDJyMmRrL3BhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7690249412836068118"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7690249404669791510",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 79,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAoFA51eFyeVLLAVIIjejgWGAICIIWAA2Mc3QA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=837OV3ZZsU3DpuYyrbJn8pk4rrE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260927161523-7690249404669791510-eng-US.vtt?signature=10GCMjLXeFb4vaj2kU9mu",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4ca649b9122dffaa01d21d3bb19eff08/6b200c34/video/tos/useast5/tos-useast5-v-0068c799-tx/e1454e4e051e46049284ab71adef450a/?a=1988&bti=ODszNWYuMDE6&&bt=1182&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M3k0bm45cnZuZDMzbzczNUBpM3k0bm45cnZuZDMzbzczNUA1ZXItMmRrLnBhLS1kMTFzYSM1ZXItMmRrLnBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260927161523-7690249404669791510-ron-RO.vtt?signature=BlMdJwMkLpPi4DKf0vNv",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/02017328b5d7f10d5f470e55c9e6414e/6b200c34/video/tos/useast5/tos-useast5-v-0068c799-tx/9c858951d3794ff18a099360f6df2397/?a=1988&bti=ODszNWYuMDE6&&bt=1182&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=M3k0bm45cnZuZDMzbzczNUBpM3k0bm45cnZuZDMzbzczNUA1ZXItMmRrLnBhLS1kMTFzYSM1ZXItMmRrLnBhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAoFA51eFyeVLLAVIIjejgWGAICIIWAA2Mc3QA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=837OV3ZZsU3DpuYyrbJn8pk4rrE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 83000,
+      "shareCount": 11900,
+      "playCount": 967600,
+      "collectCount": 6511,
+      "commentCount": 739,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7688389441592855810",
+      "text": "Race Week la Monza cu Gillette!\n#Gillette #RaceReady #AdioIritatii #GilletteProGlide\n\nAlt Text: Sergiu se barbiereste cand primeste un apel de la Gillette daca vrea sa mearga la Race Week-ul de la Monza. Acesta confirma si pleaca cu avionul, apoi ia trenul se aseaza la coada ajunge la Monza unde are loc cursa. O data ajuns acolo Sergiu este uimit de tot ceea ce descopera si urmareste cu maxima atentie intreaga experienta.",
+      "textLanguage": "ro",
+      "createTime": 1790092669,
+      "createTimeISO": "2026-09-22T15:57:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0e806b5169eb087e332d50fd888b1c8b/6b1dbd63/video/tos/no1a/tos-no1a-v-2370-no/ogLXkutqyJCeWIfOI2bpFm1GQeneYW4IQ5kAQG/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=Ojc4ODU1NWllNGRmOztkPEBpMzdyOHc5cnlkZDMzbzU8NUBjYy0xXmBhXjYxYy82X2IuYSM2cmtrMmRzXm1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7688389473236699926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7688389441592855810",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAAAhjIQILAV5lZeySLIlZFDOvr4fIAeGFUjA3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=q00xceounJyUYt8q76CZfTPFM8A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260922155749-7688389441592855810-eng-US.vtt?signature=1Bpi2V8ObpdzicQg7kjtq",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1233b1645ba1b869e7b78dcddb2268bb/6b200c03/video/tos/useast5/tos-useast5-v-0068c799-tx/828a10000a3f43c9889d193fd3a7a7d7/?a=1988&bti=ODszNWYuMDE6&&bt=8273&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzVneXg5cndkZDMzbzczNUBpMzVneXg5cndkZDMzbzczNUBfaDAvMmRrXm1hLS1kMTFzYSNfaDAvMmRrXm1hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260922155749-7688389441592855810-ron-RO.vtt?signature=3jBhD92FV479kfPsn95b",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d9d22ac72e04d9efab97bd5c6f650e7f/6b200c03/video/tos/useast5/tos-useast5-v-0068c799-tx/3ef6b73a63da449eb2f7b5072f2ebaf4/?a=1988&bti=ODszNWYuMDE6&&bt=8273&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzVneXg5cndkZDMzbzczNUBpMzVneXg5cndkZDMzbzczNUBfaDAvMmRrXm1hLS1kMTFzYSNfaDAvMmRrXm1hLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAAAhjIQILAV5lZeySLIlZFDOvr4fIAeGFUjA3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=q00xceounJyUYt8q76CZfTPFM8A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 7507,
+      "shareCount": 86,
+      "playCount": 179800,
+      "collectCount": 459,
+      "commentCount": 63,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gillette",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "raceready",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "adioiritatii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gilletteproglide",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7687664766499786006",
+      "text": "Insula iubirii 2026",
+      "textLanguage": "ro",
+      "createTime": 1789923943,
+      "createTimeISO": "2026-09-20T17:05:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/46fb8787511d1ee48fac36e3dea8e075/6b1dbd90/video/tos/no1a/tos-no1a-v-2370-no/oQByJTDiseBfKCnqxMNUkLBEgG3FQUqtFYgC6x/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=ZzQ0ZTM1ZzpnMzxkZWg8ZUBpanJvNXU5cjM0ZDMzbzU8NUAtMWA0Xl8tXjAxY2I1MDEtYSNlYWZnMmRjMmxhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7687664921286970134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7687664766499786006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 75,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogOgnjE3ACIEBokqR98BFecMoEIVIEFwd62sfD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=RmbwfjFLC5ml1UipTUzmAH0pxcA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260920170543-7687664766499786006-eng-US.vtt?signature=rrGhfh6KoFHpKNn2eC9p",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/04d4016a50a1f874e916f0f4c52f7294/6b200c30/video/tos/useast5/tos-useast5-v-0068c799-tx/64bdfa79de58496cb1cace15f7beb812/?a=1988&bti=ODszNWYuMDE6&&bt=2518&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzZzbm45cmc0ZDMzbzczNUBpMzZzbm45cmc0ZDMzbzczNUBycXEtMmRzMWxhLS1kMTFzYSNycXEtMmRzMWxhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260920170543-7687664766499786006-ron-RO.vtt?signature=1ctXCCQntDa680sGbYDdf",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/71961e8ca03edcdf786e99a12a047964/6b200c30/video/tos/useast5/tos-useast5-v-0068c799-tx/849f233d16b44750818f2862e36863eb/?a=1988&bti=ODszNWYuMDE6&&bt=2518&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzZzbm45cmc0ZDMzbzczNUBpMzZzbm45cmc0ZDMzbzczNUBycXEtMmRzMWxhLS1kMTFzYSNycXEtMmRzMWxhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogOgnjE3ACIEBokqR98BFecMoEIVIEFwd62sfD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=RmbwfjFLC5ml1UipTUzmAH0pxcA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 22500,
+      "shareCount": 3273,
+      "playCount": 219100,
+      "collectCount": 1165,
+      "commentCount": 145,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7684326880408882454",
+      "text": "Măcar așa faci rost de niște Cashback! 😏\n@Gillette ",
+      "textLanguage": "ro",
+      "createTime": 1789146780,
+      "createTimeISO": "2026-09-11T17:13:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0ff2065191a65165951dafc3acb1d8e9/6b1dbd64/video/tos/no1a/tos-no1a-v-2370-no/o8VFIIjoEDEzSAAAKbeDfFT40LIceIwMTGSWwA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=amtmOXY5cjo2ZDMzbzU8NUBpamtmOXY5cjo2ZDMzbzU8NUBmZi4wMmRrYWZhLS1kMTFzYSNmZi4wMmRrYWZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7684326898087758614"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7684326880408882454",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 31,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o83fEAkERkwfAaCXNgADqIApEAEqp3DmPapFFC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=80OK69H93deZzHryw4Je1e0C4ro%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260911171300-7684326880408882454-eng-US.vtt?signature=1aRalldSl5ZCcVLQYRmKe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/175e3815742e7750c633e391c0c4ea9f/6b200c04/video/tos/useast5/tos-useast5-v-0068c799-tx/a4629e3ba242418baaf1d0c3d8e69b34/?a=1988&bti=ODszNWYuMDE6&&bt=2032&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajVuZHg5cnc2ZDMzbzczNUBpajVuZHg5cnc2ZDMzbzczNUBwcTBkMmRjX2ZhLS1kMTFzYSNwcTBkMmRjX2ZhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260911171300-7684326880408882454-ron-RO.vtt?signature=CEo0WhcbCrIofnT5itMq",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/726100c3524ec78f8664db0c1bfc12e0/6b200c04/video/tos/useast5/tos-useast5-v-0068c799-tx/38c79b62d15446bba4959ef87a8c9342/?a=1988&bti=ODszNWYuMDE6&&bt=2032&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=ajVuZHg5cnc2ZDMzbzczNUBpajVuZHg5cnc2ZDMzbzczNUBwcTBkMmRjX2ZhLS1kMTFzYSNwcTBkMmRjX2ZhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o83fEAkERkwfAaCXNgADqIApEAEqp3DmPapFFC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=80OK69H93deZzHryw4Je1e0C4ro%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 25500,
+      "shareCount": 801,
+      "playCount": 415000,
+      "collectCount": 1302,
+      "commentCount": 146,
+      "repostCount": 0,
+      "mentions": [
+        "@Gillette"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6907656063014896645",
+          "name": "gillette",
+          "nickName": "Gillette",
+          "profileUrl": "https://www.tiktok.com/@6907656063014896645"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7683111074408779030",
+      "text": "🙏🏼",
+      "textLanguage": "un",
+      "createTime": 1788863706,
+      "createTimeISO": "2026-09-08T10:35:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b668db08639313727b7d3654db521bb8/6b1dbd7b/video/tos/no1a/tos-no1a-v-2370-no/osNPIUFzAuIc4vDfLADEITPrTTVA5DEoAeEFfx/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=M3Fkd285cnF4ZDMzbzU8NUBpM3Fkd285cnF4ZDMzbzU8NUBpY2xoMmQ0NmNhLS1kMTFzYSNpY2xoMmQ0NmNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7683111101180955414"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7683111074408779030",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 54,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AQAE3AjT5IVA5ffAsPEeNklVUDIFFYIajLvE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=2RNf6ePNczm8ubk3MBiSdze8Zz8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260908103506-7683111074408779030-eng-US.vtt?signature=iGp2WeVaq1uczl70UpfV",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/76499aeac46e53ec06c30c8ea8476633/6b200c1b/video/tos/useast5/tos-useast5-v-0068c799-tx/e4a0cb662ba24b76aa9ed9741c7bc6dd/?a=1988&bti=ODszNWYuMDE6&&bt=2139&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzNobms5cjh4ZDMzbzczNUBpMzNobms5cjh4ZDMzbzczNUBtYDQvMmRzNmNhLS1kMTFzYSNtYDQvMmRzNmNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Q4uGR1mdT7fE86wjS/records/subtitle-sergiusmer-20260908103506-7683111074408779030-ron-RO.vtt?signature=1JgiHvz6Qb9CMRuJViBJf",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/cb1fe59fc03ddb04c83264ed9741ce14/6b200c1b/video/tos/useast5/tos-useast5-v-0068c799-tx/f5b184b9010e4c40838021e50ecaa9c9/?a=1988&bti=ODszNWYuMDE6&&bt=2139&ft=4KLMeMMD8Zmo0vhKEC4jVYledpWrKsd.&mime_type=video_mp4&rc=MzNobms5cjh4ZDMzbzczNUBpMzNobms5cjh4ZDMzbzczNUBtYDQvMmRzNmNhLS1kMTFzYSNtYDQvMmRzNmNhLS1kMTFzcw%3D%3D&l=20261212153148F47798B136501F5BFAB4&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AQAE3AjT5IVA5ffAsPEeNklVUDIFFYIajLvE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=2RNf6ePNczm8ubk3MBiSdze8Zz8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 48200,
+      "shareCount": 636,
+      "playCount": 385700,
+      "collectCount": 2073,
+      "commentCount": 3627,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7682466953658633494",
+      "text": "ÎNCEPE ȘCOALA! 🔥\n\nMadatorricelli-Catel (Parodie)",
+      "textLanguage": "ro",
+      "createTime": 1788713730,
+      "createTimeISO": "2026-09-06T16:55:30.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6970381685738324997",
+        "name": "sergiusmerea",
+        "profileUrl": "https://www.tiktok.com/@sergiusmerea",
+        "nickName": "Sergiu Smerea",
+        "verified": false,
+        "signature": "IG:sergiusmerea",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1622925423,
+        "hasActiveStory": false,
+        "following": 64,
+        "friends": 18,
+        "fans": 790200,
+        "heart": 18800000,
+        "video": 248,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Sergiu Smerea",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b726315a16725b05e06fe1ef1a34b8a6/6b1dbd8a/video/tos/no1a/tos-no1a-v-2370-no/oQJTMQAuQ4VAsfoBQD2AyIWAVOsfbL8zf4EnYN/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Thy_YcVXq8Zmo&mime_type=audio_mpeg&rc=amZoNHE5cjRzZDMzbzU8NUBpamZoNHE5cjRzZDMzbzU8NUBpal9zMmRramJhLS1kMTFzYSNpal9zMmRramJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153148F47798B136501F5BFAB4&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0816cc4457c50f34e3ca8614bb30b743~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3cb4a1f&x-expires=1797260400&x-signature=4O%2BA%2FADPtWRwGY61J8BcuUpz1uE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7682466971233471254"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@sergiusmerea/video/7682466953658633494",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfdsqb3EEaZAF6CnAkEAgFmqBAnCuDzEIwfRQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=y0K84B%2BqZSEJ%2FOh0g%2BzPB6Jszk8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfdsqb3EEaZAF6CnAkEAgFmqBAnCuDzEIwfRQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=y0K84B%2BqZSEJ%2FOh0g%2BzPB6Jszk8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 116500,
+      "shareCount": 61800,
+      "playCount": 1600000,
+      "collectCount": 16044,
+      "commentCount": 1648,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "sergiusmerea",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

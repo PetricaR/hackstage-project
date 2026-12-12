@@ -1,0 +1,3131 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "mariofresh"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "DY2LGtZXR1zu87sly",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7717260982346632470",
+      "text": "Stai ",
+      "textLanguage": "it",
+      "createTime": 1796814851,
+      "createTimeISO": "2026-12-09T11:14:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "sonny",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/ogrQb3gEEGDCEkbFBVBeArHyzAWFJUAAEtIWf4/?a=1180&bti=ODszNWYuMDE6&&bt=126&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=anB5cXM5cjQ0ZjMzbzU8NUBpanB5cXM5cjQ0ZjMzbzU8NUBhZGppMmRrbTVhLS1kMTFzYSNhZGppMmRrbTVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176044&VSignature=ng5bCRTt7Js7Nq5nBHsocA&btag=e00070000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/f74c3eac9fd482e6d1321c2aabcc00d0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=a33bbcb7&x-expires=1797260400&x-signature=B47F9uv7FLNEBIAm84jbXUmnUlw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/f74c3eac9fd482e6d1321c2aabcc00d0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=a33bbcb7&x-expires=1797260400&x-signature=B47F9uv7FLNEBIAm84jbXUmnUlw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7714697513715796758"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7717260982346632470",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQATlDGlIAknJJBEeFOEcvbPXIMRgqFVrZBj2f~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=X%2B%2F61dMaRYBWxQA%2FgjbO1gqKTsQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Hd93nKQDTJsWzq7It/records/subtitle-mariofresh-20261209111411-7717260982346632470-ron-RO.vtt?signature=1mut93dW34Iw6MsWwpJMm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/e682ebed175e896d8357c2288f2768ce/6b200c6c/video/tos/no1a/tos-no1a-v-0037-no/5d6b17da169f4797898b32d3c9777510/?a=1988&bti=ODszNWYuMDE6&&bt=1168&ft=4b~OyMP78Zmo0qjKEC4jVOqz4pWrKsd.&mime_type=video_mp4&rc=Mzxwcng5cnNtZjMzbzczNUBpMzxwcng5cnNtZjMzbzczNUBvcm4xMmRzYWBhLS1kMTFzYSNvcm4xMmRzYWBhLS1kMTFzcw%3D%3D&l=20261212233351480D38A403E9FF809BBB&btag=e00070000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Hd93nKQDTJsWzq7It/records/subtitle-mariofresh-20261209111411-7717260982346632470-eng-US.vtt?signature=1cJHzrmbbI7CcG5HRla37",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/42f448423b7ee5610a64982952bb7ae7/6b200c6c/video/tos/no1a/tos-no1a-v-0037-no/c93cfba5f60b49aaa71ebe245a60a30b/?a=1988&bti=ODszNWYuMDE6&&bt=1168&ft=4b~OyMP78Zmo0qjKEC4jVOqz4pWrKsd.&mime_type=video_mp4&rc=Mzxwcng5cnNtZjMzbzczNUBpMzxwcng5cnNtZjMzbzczNUBvcm4xMmRzYWBhLS1kMTFzYSNvcm4xMmRzYWBhLS1kMTFzcw%3D%3D&l=20261212233351480D38A403E9FF809BBB&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQATlDGlIAknJJBEeFOEcvbPXIMRgqFVrZBj2f~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=X%2B%2F61dMaRYBWxQA%2FgjbO1gqKTsQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 813,
+      "shareCount": 56,
+      "playCount": 12800,
+      "collectCount": 22,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717235330683817238",
+      "text": "Toata lumea care vede asta sa-i zica lu’ mamuca mea La Multi Ani❤️❤️❤️ @claudia-g te iubesc❤️❤️❤️",
+      "textLanguage": "ro",
+      "createTime": 1796808879,
+      "createTimeISO": "2026-12-09T09:34:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "De ziua ta",
+        "musicAuthor": "3 Sud Est",
+        "musicOriginal": false,
+        "musicAlbum": "Imi plac ochii tai",
+        "playUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/okrDdfPBDBknFHRtD4EeHcQ3nBQY2K7g6MZttC",
+        "coverMediumUrl": "https://p16-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ogvOaA4EzgQfMZEOeAAP6IAOIFzP3sDrXezDFC.jpeg",
+        "originalCoverMediumUrl": "https://p16-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ogvOaA4EzgQfMZEOeAAP6IAOIFzP3sDrXezDFC.jpeg",
+        "musicId": "6723236152574216193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7717235330683817238",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQQRCkrASiar0uYyDFISQGFAfAAC4gfkEQEAaV~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=mitiZxDHIviwTzlhmaOE3upbiLc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQQRCkrASiar0uYyDFISQGFAfAAC4gfkEQEAaV~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=mitiZxDHIviwTzlhmaOE3upbiLc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1299,
+      "shareCount": 17,
+      "playCount": 24200,
+      "collectCount": 23,
+      "commentCount": 101,
+      "repostCount": 0,
+      "mentions": [
+        "@claudia-g"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7200006782491198470",
+          "name": "claudia.galatanu",
+          "nickName": "claudia-g",
+          "profileUrl": "https://www.tiktok.com/@7200006782491198470"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716572137275936022",
+      "text": "@Miruna Gavrila 😈",
+      "textLanguage": "un",
+      "createTime": 1796654469,
+      "createTimeISO": "2026-12-07T14:41:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "EFRA",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/8db0756f24adedc303b3151cf8e3485f/6b1ebafd/video/tos/no1a/tos-no1a-v-2370-no/owlEsSCqiYKxlgaAvvAUiA12ZVJWAEmEBaBA2/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M3RsbnA5cjlzZjMzbzU8NUBpM3RsbnA5cjlzZjMzbzU8NUBkcmRuMmRrNl5hLS1kMTFzYSNkcmRuMmRrNl5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/04194adb83db54c901441c9a9b6b9859~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=14dd7bb2&x-expires=1797260400&x-signature=KT2tkAVov2W%2BvPeJ%2BjGbTLjSr0k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/04194adb83db54c901441c9a9b6b9859~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=14dd7bb2&x-expires=1797260400&x-signature=KT2tkAVov2W%2BvPeJ%2BjGbTLjSr0k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7716236902688475926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7716572137275936022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUYoE3aqFBUBLAA5YxAWvlEAiBxiaIxgpYbAP~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=kb2IooeMeoaI2g1xVgvOBWgpmXs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUYoE3aqFBUBLAA5YxAWvlEAiBxiaIxgpYbAP~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=kb2IooeMeoaI2g1xVgvOBWgpmXs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 6889,
+      "shareCount": 158,
+      "playCount": 132500,
+      "collectCount": 274,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [
+        "@Miruna Gavrila"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6701371748015178758",
+          "name": "mirunagavrila",
+          "nickName": "Miruna Gavrila",
+          "profileUrl": "https://www.tiktok.com/@6701371748015178758"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716175238563663126",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796562055,
+      "createTimeISO": "2026-12-06T13:00:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "MIM1624",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/useast2a/tos-useast2a-v-27dcd7/b328b5b23afb4e05a6cb4adb10e4e006/?a=1180&bti=ODszNWYuMDE6&&bt=126&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=video_mp4&rc=M25vNmc6Zjs6OzMzNzU8M0BpM25vNmc6Zjs6OzMzNzU8M0BlbnJqcjQwZWNgLS1kMTZzYSNlbnJqcjQwZWNgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176066&VSignature=nmlClI7o4zPjsvWmf5hqmA&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/798d657c725ad5e7ec998fb6c56ed2aa~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=4918021e&x-expires=1797260400&x-signature=pTkhkMHKp04AYxTfeI3XhKakbrE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/798d657c725ad5e7ec998fb6c56ed2aa~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=4918021e&x-expires=1797260400&x-signature=pTkhkMHKp04AYxTfeI3XhKakbrE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7070221086322854661"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7716175238563663126",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/9de647c0a8834137861130f6daed678e~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=JqQt%2F11v4Qe1tpwVlxAjkVw%2Fr9w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my3&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/9de647c0a8834137861130f6daed678e~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=JqQt%2F11v4Qe1tpwVlxAjkVw%2Fr9w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my3&ftpl=1"
+      },
+      "diggCount": 996,
+      "shareCount": 99,
+      "playCount": 15700,
+      "collectCount": 19,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/9de647c0a8834137861130f6daed678e~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=JqQt%2F11v4Qe1tpwVlxAjkVw%2Fr9w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my3&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/9de647c0a8834137861130f6daed678e~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=JqQt%2F11v4Qe1tpwVlxAjkVw%2Fr9w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my3&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715427824701721878",
+      "text": "🎅🏼 fii bun",
+      "textLanguage": "ro",
+      "createTime": 1796388033,
+      "createTimeISO": "2026-12-04T12:40:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/7f6dc4ff3760579b3ae8b39938f5fc7d/6b1ebaf3/video/tos/no1a/tos-no1a-v-2370-no/oQAOAfU6DFArFAyURgEfHGIlEBkIXm4gtEJc5C/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amQ4eXA5cm46ZjMzbzU8NUBpamQ4eXA5cm46ZjMzbzU8NUA2bF9pMmRjcDVhLS1kMTFzYSM2bF9pMmRjcDVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7714805030553651990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7715427824701721878",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o8AFCYwld7rQfBql3YDrGQ8fkEaREPFgSZgEi7~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=s5TlDtMgzMduCpDYX1Kir3DZdGY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o8AFCYwld7rQfBql3YDrGQ8fkEaREPFgSZgEi7~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=s5TlDtMgzMduCpDYX1Kir3DZdGY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 502,
+      "shareCount": 5,
+      "playCount": 14000,
+      "collectCount": 18,
+      "commentCount": 39,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715390637335481622",
+      "text": "Non serve altro🇮🇹",
+      "textLanguage": "it",
+      "createTime": 1796379375,
+      "createTimeISO": "2026-12-04T10:16:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/035d9ead3a7cd966283f3d59a987718b/6b1ebafe/video/tos/no1a/tos-no1a-v-2370-no/okEESPACYKBEA08jZBSicipvXcBacxAPlASAk/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M3F3bm45cnY8ZjMzbzU8NUBpM3F3bm45cnY8ZjMzbzU8NUAvbGVlMmQ0MjZhLS1kMTFzYSMvbGVlMmQ0MjZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7715390662987778838"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7715390637335481622",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 31,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owEvfAREEFAfuIASArAgjbMgkCFLJkEDpPvrEs~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=p%2BSFtcv3DiRv0h0EbzkW6J%2BIP1Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owEvfAREEFAfuIASArAgjbMgkCFLJkEDpPvrEs~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=p%2BSFtcv3DiRv0h0EbzkW6J%2BIP1Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1227,
+      "shareCount": 14,
+      "playCount": 25100,
+      "collectCount": 39,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715118527434198294",
+      "text": "@Miruna Gavrila 😂😂😂",
+      "textLanguage": "un",
+      "createTime": 1796316016,
+      "createTimeISO": "2026-12-03T16:40:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYqcHcDxEFCtEEBE6AEkAmUAF1ZdfJVRrf3AgM/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M2ZvcXQ5cnZzZjMzbzU8NUBpM2ZvcXQ5cnZzZjMzbzU8NUBxbG5uMmRjajVhLS1kMTFzYSNxbG5uMmRjajVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176043&VSignature=24Ri5CAuUMO9ndNm5X16eA&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7715118530420804375"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7715118527434198294",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oU7vOEbBuIYUAApA1ZAbpAniBxHGaBm2ihbER~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qL3MlfNu7YoDDA6V4bwdbtCdBcU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oU7vOEbBuIYUAApA1ZAbpAniBxHGaBm2ihbER~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qL3MlfNu7YoDDA6V4bwdbtCdBcU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1929,
+      "shareCount": 113,
+      "playCount": 29900,
+      "collectCount": 37,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [
+        "@Miruna Gavrila"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6701371748015178758",
+          "name": "mirunagavrila",
+          "nickName": "Miruna Gavrila",
+          "profileUrl": "https://www.tiktok.com/@6701371748015178758"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715061468647132418",
+      "text": "Testez muzica nelansata in Dubai:)))",
+      "textLanguage": "ro",
+      "createTime": 1796302735,
+      "createTimeISO": "2026-12-03T12:58:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/7f6dc4ff3760579b3ae8b39938f5fc7d/6b1ebaf3/video/tos/no1a/tos-no1a-v-2370-no/oQAOAfU6DFArFAyURgEfHGIlEBkIXm4gtEJc5C/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amQ4eXA5cm46ZjMzbzU8NUBpamQ4eXA5cm46ZjMzbzU8NUA2bF9pMmRjcDVhLS1kMTFzYSM2bF9pMmRjcDVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7714805030553651990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7715061468647132418",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQZL1CIzPABgwOAGE1ACB84RdSi4Ii1inApPfA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=I8H4imNX290skmYuwzvS6vkrsm0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQZL1CIzPABgwOAGE1ACB84RdSi4Ii1inApPfA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=I8H4imNX290skmYuwzvS6vkrsm0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 532,
+      "shareCount": 22,
+      "playCount": 11300,
+      "collectCount": 10,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714960956333362454",
+      "text": "Good Morning toata lumeaaaa💪🏼💪🏼💪🏼",
+      "textLanguage": "en",
+      "createTime": 1796279335,
+      "createTimeISO": "2026-12-03T06:28:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/7f6dc4ff3760579b3ae8b39938f5fc7d/6b1ebaf3/video/tos/no1a/tos-no1a-v-2370-no/oQAOAfU6DFArFAyURgEfHGIlEBkIXm4gtEJc5C/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amQ4eXA5cm46ZjMzbzU8NUBpamQ4eXA5cm46ZjMzbzU8NUA2bF9pMmRjcDVhLS1kMTFzYSM2bF9pMmRjcDVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7714805030553651990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7714960956333362454",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0QCAqlfARlrFFAfEwCWRD4DgE1EkVAV4LEYIA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=Cg4XDRQBmJfaxG2M5XFU2lrX%2B%2Fk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0QCAqlfARlrFFAfEwCWRD4DgE1EkVAV4LEYIA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=Cg4XDRQBmJfaxG2M5XFU2lrX%2B%2Fk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 432,
+      "shareCount": 5,
+      "playCount": 9315,
+      "collectCount": 16,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714805007501085974",
+      "text": "@Lazy Ed Mami 💥💥💥💥💥",
+      "textLanguage": "un",
+      "createTime": 1796243023,
+      "createTimeISO": "2026-12-02T20:23:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/7f6dc4ff3760579b3ae8b39938f5fc7d/6b1ebaf3/video/tos/no1a/tos-no1a-v-2370-no/oQAOAfU6DFArFAyURgEfHGIlEBkIXm4gtEJc5C/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amQ4eXA5cm46ZjMzbzU8NUBpamQ4eXA5cm46ZjMzbzU8NUA2bF9pMmRjcDVhLS1kMTFzYSM2bF9pMmRjcDVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7714805030553651990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7714805007501085974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 20,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o4ERzEEA5AWS3gkkE95NfNgIDfAVFFAcZCArHQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=z%2BFZNfZFrKOd4%2FwsTS1oKQtvqHk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o4ERzEEA5AWS3gkkE95NfNgIDfAVFFAcZCArHQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=z%2BFZNfZFrKOd4%2FwsTS1oKQtvqHk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1054,
+      "shareCount": 59,
+      "playCount": 17600,
+      "collectCount": 52,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [
+        "@Lazy Ed Mami"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6766339734635414534",
+          "name": "iamlazyed",
+          "nickName": "Lazy Ed Mami",
+          "profileUrl": "https://www.tiktok.com/@6766339734635414534"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714693061950934294",
+      "text": "Ghiciti",
+      "textLanguage": "ro",
+      "createTime": 1796216965,
+      "createTimeISO": "2026-12-02T13:09:25.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "InsulaIubirii",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/bc1d72ed56ab4773004ebb6a3c9d36a1/6b1ebaee/video/tos/no1a/tos-no1a-v-2370-no/oUID3sCEDKeG6fRMAAATLrelowLLuVIVAE9EtV/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amp0cm45cmc4ZTMzbzU8NUBpamp0cm45cmc4ZTMzbzU8NUByb19jMmRjNmthLS1kMTFzYSNyb19jMmRjNmthLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/49f21d19ce5dbc66368755d15ff0ac33~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=47d56baa&x-expires=1797260400&x-signature=58vktfkpty8QZGV8kW6g4Vbxfgk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/49f21d19ce5dbc66368755d15ff0ac33~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=47d56baa&x-expires=1797260400&x-signature=58vktfkpty8QZGV8kW6g4Vbxfgk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7705189117683829526"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7714693061950934294",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYQGWIAGQoFDIF2M7WELfDAAIAIQgeAINAeLjM~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=LWsiR3ud%2Fs8O2TcYt87nTvKXTaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Hd93nKQDTJsWzq7It/records/subtitle-mariofresh-20261202130925-7714693061950934294-ron-RO.vtt?signature=1J74ypxUHutvAtqYP2cCf",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/75e1db0b85cd358855090c4df9066129/6b200c67/video/tos/no1a/tos-no1a-v-0037-no/682def28cc884187b4297e871c899ed6/?a=1988&bti=ODszNWYuMDE6&&bt=1386&ft=4b~OyMP78Zmo0qjKEC4jVOqz4pWrKsd.&mime_type=video_mp4&rc=amhlcm85cm80ZjMzbzczNUBpamhlcm85cm80ZjMzbzczNUBrL29fMmRjYTVhLS1kMTFzYSNrL29fMmRjYTVhLS1kMTFzcw%3D%3D&l=20261212233351480D38A403E9FF809BBB&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYQGWIAGQoFDIF2M7WELfDAAIAIQgeAINAeLjM~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=LWsiR3ud%2Fs8O2TcYt87nTvKXTaI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 3186,
+      "shareCount": 83,
+      "playCount": 106800,
+      "collectCount": 102,
+      "commentCount": 52,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714072928010128662",
+      "text": "Again❤️",
+      "textLanguage": "en",
+      "createTime": 1796072574,
+      "createTimeISO": "2026-11-30T21:02:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/8379a8b10648ae1104c4c081ae94ed03/6b1ebaf5/video/tos/no1a/tos-no1a-v-2370-no/ok3ZkBD5NYgAJ8giACABlHlPiaAFAw9IEgEuk/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=ajhsdXc5cjN4ZjMzbzU8NUBpajhsdXc5cjN4ZjMzbzU8NUAxLWhmMmQ0NjNhLS1kMTFzYSMxLWhmMmQ0NjNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7714072960143411990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7714072928010128662",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 22,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMS3Bf29DLgWFQpIyNE5eAEHGDIILheAj5j6OA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=vTepboaJFhoEUoJScp4rbzv7Ycw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMS3Bf29DLgWFQpIyNE5eAEHGDIILheAj5j6OA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=vTepboaJFhoEUoJScp4rbzv7Ycw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 14400,
+      "shareCount": 729,
+      "playCount": 210500,
+      "collectCount": 670,
+      "commentCount": 44,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713651773835103510",
+      "text": "@EFRA ❤️❤️❤️ @Lazy Ed Mami ",
+      "textLanguage": "un",
+      "createTime": 1795974512,
+      "createTimeISO": "2026-11-29T17:48:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/d1d31cda5ef4ab0efe2ae6e1e096cd67/6b1ebaf9/video/tos/no1a/tos-no1a-v-2370-no/oYASZjOcBEAXWMxKB1iAyAE5qAfn1ACEiXw6Kh/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M2RlaGs5cnY5ZjMzbzU8NUBpM2RlaGs5cnY5ZjMzbzU8NUBfX2ZiMmRzXjNhLS1kMTFzYSNfX2ZiMmRzXjNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7713651782374804246"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7713651773835103510",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0wAAM7IvWpxdEZiAkGOHYB4BEiBAbAxlaxMW~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5DDt8bsYIlk4HHJuOm32SLHGIq0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Hd93nKQDTJsWzq7It/records/subtitle-mariofresh-20261129174832-7713651773835103510-ron-RO.vtt?signature=vnQM2Zl9hwliIQ9IjvcI",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/b4177db8f830eb1c343e2fc8bb4db0f4/6b200c79/video/tos/no1a/tos-no1a-v-0037-no/8c0cef4e8f4a41ed99de20c07667422e/?a=1988&bti=ODszNWYuMDE6&&bt=4372&ft=4b~OyMP78Zmo0qjKEC4jVOqz4pWrKsd.&mime_type=video_mp4&rc=ajdlbG45cjU5ZjMzbzczNUBpajdlbG45cjU5ZjMzbzczNUAyazJyMmRrMTNhLS1kMTFzYSMyazJyMmRrMTNhLS1kMTFzcw%3D%3D&l=20261212233351480D38A403E9FF809BBB&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0wAAM7IvWpxdEZiAkGOHYB4BEiBAbAxlaxMW~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5DDt8bsYIlk4HHJuOm32SLHGIq0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 15500,
+      "shareCount": 796,
+      "playCount": 245600,
+      "collectCount": 854,
+      "commentCount": 80,
+      "repostCount": 0,
+      "mentions": [
+        "@EFRA",
+        "@Lazy Ed Mami"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6765835552903808006",
+          "name": "efraim.official1",
+          "nickName": "EFRA",
+          "profileUrl": "https://www.tiktok.com/@6765835552903808006"
+        },
+        {
+          "id": "6766339734635414534",
+          "name": "iamlazyed",
+          "nickName": "Lazy Ed Mami",
+          "profileUrl": "https://www.tiktok.com/@6766339734635414534"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713170121258192150",
+      "text": "Pe tren @Miruna Gavrila ",
+      "textLanguage": "ro",
+      "createTime": 1795862371,
+      "createTimeISO": "2026-11-28T10:39:31.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7713170121258192150",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okeWZPjAImGFfKCIGrL7DEA2L4A7IAFmVeAItA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=JD%2F1FghNmUyuCtDoWnOKl0LFjG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okeWZPjAImGFfKCIGrL7DEA2L4A7IAFmVeAItA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=JD%2F1FghNmUyuCtDoWnOKl0LFjG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 5581,
+      "shareCount": 200,
+      "playCount": 138600,
+      "collectCount": 140,
+      "commentCount": 28,
+      "repostCount": 0,
+      "mentions": [
+        "@Miruna Gavrila"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6701371748015178758",
+          "name": "mirunagavrila",
+          "nickName": "Miruna Gavrila",
+          "profileUrl": "https://www.tiktok.com/@6701371748015178758"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712532309844462870",
+      "text": "@Fresh Records ",
+      "textLanguage": "un",
+      "createTime": 1795713869,
+      "createTimeISO": "2026-11-26T17:24:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/okALaD9GBEA0QIzWBiiAyZEnJAf81ACEinwkKh/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=MzxoPG05cm05ZjMzbzU8NUBpMzxoPG05cm05ZjMzbzU8NUA1MS4wMmRzajFhLS1kMTFzYSM1MS4wMmRzajFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176050&VSignature=r1RxXDbW7nLVHlPx9MTSCw&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7712532329679964950"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7712532309844462870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osGIjNfkWIIGIpLfaDELaUZIIRGDDAA7hAel1U~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=rUaIlIe5XDB0aCVfIzlhMxZwKO0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Hd93nKQDTJsWzq7It/records/subtitle-mariofresh-20261126172429-7712532309844462870-ron-RO.vtt?signature=1x5pOS5LzY0SLBz4EAgQC",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/269e4ca3524d626e3977006f51ff9e45/6b200c72/video/tos/no1a/tos-no1a-v-0037-no/90e03ecbaa404bc4bbb0f5dab68ecf7e/?a=1988&bti=ODszNWYuMDE6&&bt=3566&ft=4b~OyMP78Zmo0qjKEC4jVOqz4pWrKsd.&mime_type=video_mp4&rc=ajY2dHk5cmY5ZjMzbzczNUBpajY2dHk5cmY5ZjMzbzczNUBjb2VkMmQ0ajFhLS1kMTFzYSNjb2VkMmQ0ajFhLS1kMTFzcw%3D%3D&l=20261212233351480D38A403E9FF809BBB&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osGIjNfkWIIGIpLfaDELaUZIIRGDDAA7hAel1U~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=rUaIlIe5XDB0aCVfIzlhMxZwKO0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 2021,
+      "shareCount": 26,
+      "playCount": 45900,
+      "collectCount": 41,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [
+        "@Fresh Records"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7548160053984003095",
+          "name": "freshrecordsro",
+          "nickName": "Fresh Records",
+          "profileUrl": "https://www.tiktok.com/@7548160053984003095"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712207950848298262",
+      "text": "Spuneti voi;)",
+      "textLanguage": "ro",
+      "createTime": 1795638346,
+      "createTimeISO": "2026-11-25T20:25:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7712207950848298262",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 23,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogtAEFAFVIAjARAgUDEBRRQ0eKiIDf7CkJvrUO~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=skPN%2ByjYbvcUsOj2r9IVcrOpFn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogtAEFAFVIAjARAgUDEBRRQ0eKiIDf7CkJvrUO~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=skPN%2ByjYbvcUsOj2r9IVcrOpFn8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1084,
+      "shareCount": 71,
+      "playCount": 26700,
+      "collectCount": 41,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712121071998176534",
+      "text": "10 ouâ crudi",
+      "textLanguage": "sv",
+      "createTime": 1795618120,
+      "createTimeISO": "2026-11-25T14:48:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "RADA®",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/3cb3ac814e6a5aec96171fd7d9bff66d/6b1ebafd/video/tos/alisg/tos-alisg-v-27dcd7/owEJKTIN7Af6APDRBgf4FPCQA5I9MAWiBsBrnU/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M3hueXc5cnJmZjMzODU8NEBpM3hueXc5cnJmZjMzODU8NEByZTVnMmRrcDBhLS1kMS1zYSNyZTVnMmRrcDBhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/1b48dff9cde8a6ef340ff52590c5faa1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=41afaaa9&x-expires=1797260400&x-signature=Bvk8nQIdns%2F3m%2F1f%2Bg2qM9fYaR4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/1b48dff9cde8a6ef340ff52590c5faa1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=41afaaa9&x-expires=1797260400&x-signature=Bvk8nQIdns%2F3m%2F1f%2Bg2qM9fYaR4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7712078330798836500"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7712121071998176534",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 29,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMHbXcGpEBR9AixBAYVEvAMiADaw4NI1aUvAB~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=vq%2FREvRKsdc5BBQZSnkjJo%2Fkn2w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMHbXcGpEBR9AixBAYVEvAMiADaw4NI1aUvAB~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=vq%2FREvRKsdc5BBQZSnkjJo%2Fkn2w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 857,
+      "shareCount": 16,
+      "playCount": 31000,
+      "collectCount": 27,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712090361199349014",
+      "text": "Ce facem aici????",
+      "textLanguage": "ro",
+      "createTime": 1795610967,
+      "createTimeISO": "2026-11-25T12:49:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Lazy Ed Mami",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/8029d63ede4bb67b76d1bede6dde2d43/6b1ebafb/video/tos/no1a/tos-no1a-v-2370-no/o0ELAPdAkfWIeDdARAGPzIzNIAeTIHLAAOAowD/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M2g0cm45cng6ZjMzbzU8NUBpM2g0cm45cng6ZjMzbzU8NUBwZ2BjMmRjZS1hLS1kMTFzYSNwZ2BjMmRjZS1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/acc88353ad36068bbca5768ed525371e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=50a7abb1&x-expires=1797260400&x-signature=PLUyYy3c47IEy5Y%2FtAykDIu6Qtk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/acc88353ad36068bbca5768ed525371e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=50a7abb1&x-expires=1797260400&x-signature=PLUyYy3c47IEy5Y%2FtAykDIu6Qtk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7710295559533366038"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7712090361199349014",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUrAkkGcWCzEtAFR8FuImVaAABEegrfAzl2DEZ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=YcKStMvVxruAJ6mWKnG13zf%2B%2FkA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUrAkkGcWCzEtAFR8FuImVaAABEegrfAzl2DEZ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=YcKStMvVxruAJ6mWKnG13zf%2B%2FkA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 668,
+      "shareCount": 10,
+      "playCount": 19900,
+      "collectCount": 28,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711378001757211926",
+      "text": "Ca răspuns pentru @Anca Stancu \nDaca face @Gabriellahahlingag video pe sunet, trecem la negocieri🤝",
+      "textLanguage": "ro",
+      "createTime": 1795445110,
+      "createTimeISO": "2026-11-23T14:45:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7711378001757211926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0PTnYAarBUQ2GXBAvEREEd9p8RA3wBiAIAAi~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=hRhZLeAcZdpol2vnklqy4fXA8Sw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0PTnYAarBUQ2GXBAvEREEd9p8RA3wBiAIAAi~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=hRhZLeAcZdpol2vnklqy4fXA8Sw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 15800,
+      "shareCount": 593,
+      "playCount": 603600,
+      "collectCount": 494,
+      "commentCount": 110,
+      "repostCount": 0,
+      "mentions": [
+        "@Anca Stancu",
+        "@Gabriellahahlingag"
+      ],
+      "detailedMentions": [
+        {
+          "id": "176561770767974400",
+          "name": "ancastancu",
+          "nickName": "Anca Stancu",
+          "profileUrl": "https://www.tiktok.com/@176561770767974400"
+        },
+        {
+          "id": "7126483325611443206",
+          "name": "gabriellahahlingagg",
+          "nickName": "Gabriellahahlingag",
+          "profileUrl": "https://www.tiktok.com/@7126483325611443206"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711340480381979926",
+      "text": "Nu judeca o coperta dupa carte… #balans ",
+      "textLanguage": "ro",
+      "createTime": 1795436379,
+      "createTimeISO": "2026-11-23T12:19:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/aba24e07b56bd560c133c96aa9c8ec37/6b1ebaf7/video/tos/no1a/tos-no1a-v-2370-no/oUeAsLeIfACDWdMImQDgTlElAvQoLHoAG2AG0Q/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=anU6dHc5cjY2ZjMzbzU8NUBpanU6dHc5cjY2ZjMzbzU8NUAuZnJoMmRrNS9hLS1kMTFzYSMuZnJoMmRrNS9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7711345676965219094"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7711340480381979926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 24,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQX1EAEZCkAnfEIrABFfFCgYkL1A9nENRADsEZ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=mA1tBtHvcS%2BZKmHDMEvepDFLegk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oQX1EAEZCkAnfEIrABFfFCgYkL1A9nENRADsEZ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=mA1tBtHvcS%2BZKmHDMEvepDFLegk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 7599,
+      "shareCount": 559,
+      "playCount": 139500,
+      "collectCount": 267,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "balans",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711069690633800982",
+      "text": "Scz",
+      "textLanguage": "ro",
+      "createTime": 1795373326,
+      "createTimeISO": "2026-11-22T18:48:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "RADA®",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/7fdf46dbd23e773b245ca722057ccddb/6b1ebafb/video/tos/alisg/tos-alisg-v-27dcd7/oUA3DAzRKUPCPvCidBjKcoYRBAEaAiaGIlzAE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzs8M205cmluZTMzODU8NEBpMzs8M205cmluZTMzODU8NEAyMF9iMmQ0YG9hLS1kMS1zYSMyMF9iMmQ0YG9hLS1kMS1zcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/1b48dff9cde8a6ef340ff52590c5faa1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=41afaaa9&x-expires=1797260400&x-signature=Bvk8nQIdns%2F3m%2F1f%2Bg2qM9fYaR4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/1b48dff9cde8a6ef340ff52590c5faa1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=41afaaa9&x-expires=1797260400&x-signature=Bvk8nQIdns%2F3m%2F1f%2Bg2qM9fYaR4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707706504875084565"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7711069690633800982",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 27,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMrAkUDFNC2EzAFReFHIgQ0AAAEwg1fA9kODE6~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=9Cu2g4LBTPNpkK%2B1%2FxHgshYk%2B84%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMrAkUDFNC2EzAFReFHIgQ0AAAEwg1fA9kODE6~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=9Cu2g4LBTPNpkK%2B1%2FxHgshYk%2B84%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 2135,
+      "shareCount": 83,
+      "playCount": 42000,
+      "collectCount": 108,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710994383360789782",
+      "text": "Gen:))))))",
+      "textLanguage": "en",
+      "createTime": 1795355792,
+      "createTimeISO": "2026-11-22T13:56:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7710994383360789782",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 17,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogBs03wCaUAABIsFI4vBa9ANEiYAyiAEbpLjx~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=7M2f13EvvwRo%2BEJ7qw3J%2FFxNwkM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogBs03wCaUAABIsFI4vBa9ANEiYAyiAEbpLjx~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=7M2f13EvvwRo%2BEJ7qw3J%2FFxNwkM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 17800,
+      "shareCount": 1559,
+      "playCount": 389700,
+      "collectCount": 878,
+      "commentCount": 85,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710636820547112214",
+      "text": "E piesă sau e invitație?",
+      "textLanguage": "ro",
+      "createTime": 1795272541,
+      "createTimeISO": "2026-11-21T14:49:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/o0BefCDA42AFcFJjr6vjzAkUgIiABRZIAApGEx/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M3E6bG45cnI5ZjMzbzU8NUBpM3E6bG45cnI5ZjMzbzU8NUByZTNyMmRzbS1hLS1kMTFzYSNyZTNyMmRzbS1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176059&VSignature=ZFso8ChgZHxEVF0aHeHvGA&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7710282256593521430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7710636820547112214",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 28,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0a6kFDeREFUaQAatDEIR9CAXA8grpA7Arf2vA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=NhRou9nWuirdXKpOnNwKvdDYsBw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o0a6kFDeREFUaQAatDEIR9CAXA8grpA7Arf2vA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=NhRou9nWuirdXKpOnNwKvdDYsBw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 3058,
+      "shareCount": 270,
+      "playCount": 45300,
+      "collectCount": 406,
+      "commentCount": 23,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710282248985087254",
+      "text": "Trimite-i fără context😈",
+      "textLanguage": "ro",
+      "createTime": 1795189985,
+      "createTimeISO": "2026-11-20T15:53:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/o0BefCDA42AFcFJjr6vjzAkUgIiABRZIAApGEx/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=M3E6bG45cnI5ZjMzbzU8NUBpM3E6bG45cnI5ZjMzbzU8NUByZTNyMmRzbS1hLS1kMTFzYSNyZTNyMmRzbS1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176059&VSignature=ZFso8ChgZHxEVF0aHeHvGA&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7710282256593521430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7710282248985087254",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 28,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oULrEvztAAAlARfjgIF6A2kDgfxJYcGEFECAAQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qDm3OED%2Fbm9MUnCE%2FAjyl9ruJS8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oULrEvztAAAlARfjgIF6A2kDgfxJYcGEFECAAQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qDm3OED%2Fbm9MUnCE%2FAjyl9ruJS8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 4163,
+      "shareCount": 401,
+      "playCount": 63100,
+      "collectCount": 532,
+      "commentCount": 48,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709571981854657814",
+      "text": "Situatie",
+      "textLanguage": "nl",
+      "createTime": 1795024615,
+      "createTimeISO": "2026-11-18T17:56:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7709571981854657814",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owPQ9YKaIB526BuBAqEmE953pB3D8vBiAIAAi~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qsPqPkkN1TEzTXgP7QLA221jrQs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owPQ9YKaIB526BuBAqEmE953pB3D8vBiAIAAi~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qsPqPkkN1TEzTXgP7QLA221jrQs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 2554,
+      "shareCount": 47,
+      "playCount": 52300,
+      "collectCount": 93,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709121896415087894",
+      "text": "@adriansimionescu47 💪🏼💪🏼💪🏼",
+      "textLanguage": "un",
+      "createTime": 1794919823,
+      "createTimeISO": "2026-11-17T12:50:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7709121896415087894",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okmRjIsGAeAKtsWLeArGWAAuIO4HxeQeJbvHyQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=op0PChTzLDPSeNtzR7cQNRkV9jw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okmRjIsGAeAKtsWLeArGWAAuIO4HxeQeJbvHyQ~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=op0PChTzLDPSeNtzR7cQNRkV9jw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 5945,
+      "shareCount": 435,
+      "playCount": 102200,
+      "collectCount": 356,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [
+        "@adriansimionescu47"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6995619556304372741",
+          "name": "adriansimionescu47",
+          "nickName": "adriansimionescu47",
+          "profileUrl": "https://www.tiktok.com/@6995619556304372741"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708057009219800342",
+      "text": "E Sâmbătă searaaaaaa😬😬😬",
+      "textLanguage": "ro",
+      "createTime": 1794671881,
+      "createTimeISO": "2026-11-14T15:58:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7708057009219800342",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 24,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oE4ToFFjIDVDemIUhAAhAlQrEfJIfiLE4cIAIA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=ud3AcwqE%2BD1qquzM8hyWUF3ngzI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oE4ToFFjIDVDemIUhAAhAlQrEfJIfiLE4cIAIA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=ud3AcwqE%2BD1qquzM8hyWUF3ngzI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1105,
+      "shareCount": 72,
+      "playCount": 23900,
+      "collectCount": 89,
+      "commentCount": 37,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707706704720317718",
+      "text": "💪🏼💪🏼💪🏼 ",
+      "textLanguage": "un",
+      "createTime": 1794590321,
+      "createTimeISO": "2026-11-13T17:18:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7707706704720317718",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIgEwDF97ED7vfAAZkAgfhE8q3I9RQUFkAm0RC~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5%2FsNXlkV78vQ3ChEQNy7kQo7maQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIgEwDF97ED7vfAAZkAgfhE8q3I9RQUFkAm0RC~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5%2FsNXlkV78vQ3ChEQNy7kQo7maQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 884,
+      "shareCount": 88,
+      "playCount": 40900,
+      "collectCount": 33,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707666796504943894",
+      "text": "❤️‍🔥",
+      "textLanguage": "un",
+      "createTime": 1794581028,
+      "createTimeISO": "2026-11-13T14:43:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7707666796504943894",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 22,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocRPIFBNA0RINBiqK5kiiCIeIByftsZ3SgBIEH~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=iQepZmZbOOCz%2FxoNoXFKXkzI5f0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocRPIFBNA0RINBiqK5kiiCIeIByftsZ3SgBIEH~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=iQepZmZbOOCz%2FxoNoXFKXkzI5f0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 1228,
+      "shareCount": 58,
+      "playCount": 23500,
+      "collectCount": 81,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707385209066458390",
+      "text": "S-a facut ceva frumos😨😨",
+      "textLanguage": "ro",
+      "createTime": 1794515466,
+      "createTimeISO": "2026-11-12T20:31:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6681728026336461830",
+        "name": "mariofresh",
+        "profileUrl": "https://www.tiktok.com/@mariofresh",
+        "nickName": "Mario",
+        "verified": true,
+        "signature": "INSTAGRAM: @mariofresh",
+        "bioLink": "https://mario.bfan.link/poze-cu-blitz",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1555711254,
+        "hasActiveStory": false,
+        "following": 289,
+        "friends": 145,
+        "fans": 393600,
+        "heart": 12200000,
+        "video": 1210,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Mario",
+        "musicOriginal": true,
+        "playUrl": "https://v58.tiktokcdn.com/video/tos/no1a/tos-no1a-v-2370-no/oYAiAeWgGLDVLAMoZ2IIEaEg7DIEef1AqzTjQE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIqYcVXq8Zmo&mime_type=audio_mpeg&rc=amVzbnQ5cjY1ZTMzbzU8NUBpamVzbnQ5cjY1ZTMzbzU8NUBjaS1rMmQ0MW9hLS1kMTFzYSNjaS1rMmQ0MW9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212233351480D38A403E9FF809BBB&VExpiration=1797176061&VSignature=q3P6m0hiLaM8YSBWtFv5Ow&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a482c0aee2bcef148644f1384de755d5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=39436c4a&x-expires=1797260400&x-signature=WM5GI4ohmkp7LOFsoesxsf7zTpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+        "musicId": "7707385213101591299"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mariofresh/video/7707385209066458390",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYIuEJa9gIpRAEcgqAIDVgF2E2F2kifIC2AfDA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=xC%2F6gm9Yc%2FCva4qFDGCnXBRVZuE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYIuEJa9gIpRAEcgqAIDVgF2E2F2kifIC2AfDA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=xC%2F6gm9Yc%2FCva4qFDGCnXBRVZuE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my3"
+      },
+      "diggCount": 2493,
+      "shareCount": 164,
+      "playCount": 44400,
+      "collectCount": 208,
+      "commentCount": 32,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "179729883",
+          "name": "ALI ISSA 0338",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "328981370",
+          "name": "Dark",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "34812923",
+          "name": "Midnight",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mariofresh",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

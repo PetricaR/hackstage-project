@@ -1,0 +1,3861 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "dan_has_the_munchies"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "dFVm5OH1zVfHlwako",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7624278441801551126",
+      "text": "Al doilea cel mai bun restaurant din lume: Asador Etxebarri ⭐️ Inspector Munchies Approved ✅ \n\n#MichelinMunchies #AsadorEtxebarri #MunchiesInSpain #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1775165660,
+      "createTimeISO": "2026-04-02T21:34:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/dcc4befad94c0e2e48210067268665f6/6b1dbe86/video/tos/no1a/tos-no1a-v-2370-no/oUMexQITjohcLeGuLGALlndxgewKTJIDJAHGdE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=ZjZoaDo8aDxoNTc3ZWdoZUBpMzxkZms5cnNoOjMzbzU8NUBjMTY1Ll5iXmAxLjQyYTJeYSNea2ZlMmQ0LjRhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7624278505865546519"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7624278441801551126",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 107,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQDfuFCmAbkReDkRQKwFBC1QWYEEzpWkgIBdQz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=u26inmPYVxGSZV4oWt4vXjIrhcI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20260402213420-7624278441801551126-ron-RO.vtt?signature=p69px6NqFvl0bk5Kcp1L",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8a709caf7a57e53ded46a9f0e1dd78d8/6b200d26/video/tos/useast5/tos-useast5-v-0068c799-tx/0a53110d68104c9ab62ca9fb939eca99/?a=1988&bti=ODszNWYuMDE6&&bt=2709&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajs0cGw5cjNoOjMzbzczNUBpajs0cGw5cjNoOjMzbzczNUBmMWEtMmRjLjRhLS1kMTFzYSNmMWEtMmRjLjRhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20260402213420-7624278441801551126-eng-US.vtt?signature=1wwYDMqbjgrPwT9YQtdaA",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6c77290213a71fb53192ea8ab29c44dd/6b200d26/video/tos/useast5/tos-useast5-v-0068c799-tx/1d162e444aa540dbb6f2dde2d2b97f2e/?a=1988&bti=ODszNWYuMDE6&&bt=2709&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajs0cGw5cjNoOjMzbzczNUBpajs0cGw5cjNoOjMzbzczNUBmMWEtMmRjLjRhLS1kMTFzYSNmMWEtMmRjLjRhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQDfuFCmAbkReDkRQKwFBC1QWYEEzpWkgIBdQz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=u26inmPYVxGSZV4oWt4vXjIrhcI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 42700,
+      "shareCount": 2507,
+      "playCount": 645400,
+      "collectCount": 2956,
+      "commentCount": 163,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "michelinmunchies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "asadoretxebarri",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinspain",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7478411545018469654",
+      "text": "Ecole hôtelière de Lausanne - Berceau des Sens 👨🏼‍🎓 Facultatea de papile gustative 👀\n\n#munchiesinlausanne #munchiesinbucharest #munchiesinromania #inspectormunchies  #undemancam  #tiktokromania #romania #bucuresti #viralromania #fyp #fypromania #mancare #food #foodie",
+      "textLanguage": "fr",
+      "createTime": 1741203378,
+      "createTimeISO": "2025-03-05T19:36:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5a166819451cad27c8f8467a573f1a0f/6b1dbeb3/video/tos/no1a/tos-no1a-v-2370-no/oEkCuGuRfIYZfDAl2eAA4PgReRIfZ2eYBA2TTZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=anF5a3I5cmdkeTMzbzU8NUBpanF5a3I5cmdkeTMzbzU8NUBzXzQzMmRzYzFgLS1kMTFzYSNzXzQzMmRzYzFgLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7478411559297895190"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7478411545018469654",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 152,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oo89fAB53pDC7iIAz58YPASCwErIBpGIAA5FiM~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2F04TQO%2BiflGnicTe8NdahwwCFGI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20250305193618-7478411545018469654-eng-US.vtt?signature=1ok5TytpkxGbpGw84Himy",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/dc1aeb970e46f78ea55b08ce13aa9a7f/6b200d53/video/tos/useast8/tos-useast8-v-0068c799-tx2/23b9385a35f24d7492bd4894fd33a83f/?a=1988&bti=ODszNWYuMDE6&&bt=3478&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=Mzhtbnk5cnZkeTMzbzczNUBpMzhtbnk5cnZkeTMzbzczNUByZmduMmQ0YTFgLS1kMTFzYSNyZmduMmQ0YTFgLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20250305193618-7478411545018469654-ron-RO.vtt?signature=DGx6sdVUslE9ggkQIuMH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a605ceab033cf70da423148577f78392/6b200d53/video/tos/useast8/tos-useast8-v-0068c799-tx2/a9ebbf6d7b6e43f2a951011e4f47954d/?a=1988&bti=ODszNWYuMDE6&&bt=3478&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=Mzhtbnk5cnZkeTMzbzczNUBpMzhtbnk5cnZkeTMzbzczNUByZmduMmQ0YTFgLS1kMTFzYSNyZmduMmQ0YTFgLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oo89fAB53pDC7iIAz58YPASCwErIBpGIAA5FiM~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2F04TQO%2BiflGnicTe8NdahwwCFGI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 57200,
+      "shareCount": 3324,
+      "playCount": 677000,
+      "collectCount": 4927,
+      "commentCount": 362,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinlausanne",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "inspectormunchies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "undemancam",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bucuresti",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "viralromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mancare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "food",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foodie",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7397106030435421473",
+      "text": "Review: Mirazur - TREI STELE MICHELIN - Menton, Franta. ⭐️⭐️⭐️\n\n#munchiesinthemichelinguide #munchiesinmenton #munchiesinfrance #mirazur #michelinguide #munchiesinbucharest  #tiktokromania #menton #finedining #viralromania #fyp #fypromania #mancare #food #foodie \n  ",
+      "textLanguage": "ro",
+      "createTime": 1722272965,
+      "createTimeISO": "2024-07-29T17:09:25.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1828e21ce21c7033212e14ded24a09a8/6b1dbeee/video/tos/useast2a/tos-useast2a-v-2370-euttp/oUCJBiQEE3mA83UMEBnAHPiAspjqzDfeyHC1Zm/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=ajptdWw5cm12dDMzZjU8M0BpajptdWw5cm12dDMzZjU8M0BlbC1vMmRjbWdgLS1kMWNzYSNlbC1vMmRjbWdgLS1kMWNzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7397106073093065505"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7397106030435421473",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 211,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/c6c0b2822cf74ce7967a8d48f3f973e8_1722272968~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=b6ItEdbMg1Itesldpofkp%2BGmpz8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20240729170925-7397106030435421473-eng-US.vtt?signature=NIRlH7COy5efcw1U3cxi",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0ec3699fd5b0808aedc685d902853580/6b200d8e/video/tos/useast5/tos-useast5-v-0068c799-tx/84f82307d02342abb9b4034493a90a0e/?a=1988&bti=ODszNWYuMDE6&&bt=2629&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=MzVscW45cjd2dDMzZjczM0BpMzVscW45cjd2dDMzZjczM0ByXm5kMmRrbWdgLS1kMWNzYSNyXm5kMmRrbWdgLS1kMWNzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00058000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20240729170925-7397106030435421473-ron-RO.vtt?signature=DEB5zEej9XM13O7XzrVu",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bb5dbe20dfd36a8c1f9776b73d7c33c4/6b200d8e/video/tos/useast5/tos-useast5-v-0068c799-tx/c8a95bbbc9ec429b806b13d9fc9f1f2c/?a=1988&bti=ODszNWYuMDE6&&bt=2629&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=MzVscW45cjd2dDMzZjczM0BpMzVscW45cjd2dDMzZjczM0ByXm5kMmRrbWdgLS1kMWNzYSNyXm5kMmRrbWdgLS1kMWNzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/c6c0b2822cf74ce7967a8d48f3f973e8_1722272968~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=b6ItEdbMg1Itesldpofkp%2BGmpz8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 131700,
+      "shareCount": 15800,
+      "playCount": 2000000,
+      "collectCount": 11221,
+      "commentCount": 865,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinthemichelinguide",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinmenton",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinfrance",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mirazur",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "michelinguide",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "menton",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "finedining",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "viralromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mancare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "food",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foodie",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718129229677726998",
+      "text": "APPROVED sau NOT APPROVED - Editia de Londra 🕵🏽 Tu in care loc vrei sa ajungi? 👀\n\n#MunchiesInLondon #MunchiesLondra #MunchiesNoodleInn #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1797017002,
+      "createTimeISO": "2026-12-11T19:23:22.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/049fe129a4e2e6f51b42182759626f86/6b1dbe7b/video/tos/no1a/tos-no1a-v-2370-no/okOreEGOemAL1LTvWCqbtAIoAIe4DYqIAAcJIM/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=amRpPHE5cmU3ZjMzbzU8NUBpamRpPHE5cmU3ZjMzbzU8NUBrM2UtMmRjb2JhLS1kMTFzYSNrM2UtMmRjb2JhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7718129248636013334"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7718129229677726998",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 96,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ospPadAaAExIpNixsBEi9iAicM3AqA51BBYTG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=4p5Oem72%2B0Efyp%2FS%2BtaU6XsE2O0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261211192322-7718129229677726998-ron-RO.vtt?signature=1A32HwsN1OLuI6noK5ZWR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/55ea3cb701cb981cd94eb01c0a461f7d/6b200d1b/video/tos/useast5/tos-useast5-v-0068c799-tx/a0764917d873431f9f99628a3475fce1/?a=1988&bti=ODszNWYuMDE6&&bt=11061&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amRpb245cjU3ZjMzbzczNUBpamRpb245cjU3ZjMzbzczNUAvY3AvMmRjb2JhLS1kMTFzYSMvY3AvMmRjb2JhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ospPadAaAExIpNixsBEi9iAicM3AqA51BBYTG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=4p5Oem72%2B0Efyp%2FS%2BtaU6XsE2O0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 4517,
+      "shareCount": 446,
+      "playCount": 52600,
+      "collectCount": 649,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinlondon",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchieslondra",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesnoodleinn",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717386816030231830",
+      "text": "Imi traiesc visul ❤️ va multumesc ca sunteti aici 🥇\n\n#InspectorMunchies ",
+      "textLanguage": "ro",
+      "createTime": 1796844146,
+      "createTimeISO": "2026-12-09T19:22:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6db4c7a38fc2f009e7353767f44f54b9/6b1dbe63/video/tos/no1a/tos-no1a-v-2370-no/ownZE1A5jAIiKqDGCBEAK2Uf6SWwyiEBAYyAAN/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M2Q8bHA5cnd0ZjMzbzU8NUBpM2Q8bHA5cnd0ZjMzbzU8NUAtZC9wMmRjaGBhLS1kMTFzYSMtZC9wMmRjaGBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7717386837594213142"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7717386816030231830",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 72,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8rtkyzO4B0QaAFR2FLQnOtG4GE2gefQ3lVDEc~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VJdmgqVbIwCPV8gNilRGBqvpxYs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261209192226-7717386816030231830-ron-RO.vtt?signature=1Rzaq2LnBG6ndTiJAHdn",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6c54c2d2c65cc9e12c8e2a65850a79e4/6b200d03/video/tos/useast5/tos-useast5-v-0068c799-tx/3350948ecfec49b79b309d83853b0a5f/?a=1988&bti=ODszNWYuMDE6&&bt=1532&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M3RmbnU5cnh0ZjMzbzczNUBpM3RmbnU5cnh0ZjMzbzczNUA0X3MwMmQ0ZmBhLS1kMTFzYSM0X3MwMmQ0ZmBhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8rtkyzO4B0QaAFR2FLQnOtG4GE2gefQ3lVDEc~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VJdmgqVbIwCPV8gNilRGBqvpxYs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 424,
+      "shareCount": 8,
+      "playCount": 8447,
+      "collectCount": 2,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "inspectormunchies",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717010370568801558",
+      "text": "Dupa o cafea de 10.000 de euro la Roma, am zis s-o dau din suparare in finantare. Asa am ajuns la ziua lui BT Mic, care in 10 ani a finantat peste 50.000 de afaceri mici.\n\nVlad Dobrescu si Vlad Flueraru au lansat o piesa pentru toti cei care dau din coate pentru afacerea lor! 👀\n\n(AD) @Banca Transilvania \n\n#MunchiesInBucharest #MunchiesInRomania #MunchiesBancaTransilvania #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1796756501,
+      "createTimeISO": "2026-12-08T19:01:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/74c11d64129c80543d59954525abc778/6b1dbe4d/video/tos/no1a/tos-no1a-v-2370-no/ocJYQgAxEEgHikAFFVrUYDBBGEAqkfAfgCgFAJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=ajNpOGo5cjk4ZjMzbzU8NUBpajNpOGo5cjk4ZjMzbzU8NUBsczU1MmQ0NWBhLS1kMTFzYSNsczU1MmQ0NWBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7717010404560030486"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7717010370568801558",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 50,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYxZYApiavIEABzAAEUBjAIsY3xAEBhdBVipc~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o8BQIAe4QWAgdMAAgjeMIjPKKiUAgKWhvLe8FE.image?dr=9634&x-expires=1797260400&x-signature=nBHy9kNuqXpvVo3zOnXqKfzSpbI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261208190141-7717010370568801558-ron-RO.vtt?signature=40SkohR7Sfjqju7wqlpa",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fb7a9021f8a5899154ea42c67286ceac/6b200ced/video/tos/useast5/tos-useast5-v-0068c799-tx/f6af30ed491145c79b38cea175d1eb48/?a=1988&bti=ODszNWYuMDE6&&bt=2777&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M243eXU5cjU4ZjMzbzczNUBpM243eXU5cjU4ZjMzbzczNUBpNDFxMmRjNWBhLS1kMTFzYSNpNDFxMmRjNWBhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYxZYApiavIEABzAAEUBjAIsY3xAEBhdBVipc~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o8BQIAe4QWAgdMAAgjeMIjPKKiUAgKWhvLe8FE.image?dr=9634&x-expires=1797260400&x-signature=nBHy9kNuqXpvVo3zOnXqKfzSpbI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 2430,
+      "shareCount": 136,
+      "playCount": 41100,
+      "collectCount": 90,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [
+        "@Banca Transilvania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7027031552091079685",
+          "name": "banca_transilvania",
+          "nickName": "Banca Transilvania",
+          "profileUrl": "https://www.tiktok.com/@7027031552091079685"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesbancatransilvania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716661493206617367",
+      "text": "Tod’s Festive Feast NU este Inspector Munchies approved.. 🙅🏽‍♂️\n\n#MunchiesInLondon #MunchiesLondra #MunchiesTodsFestiveFeast #fypromania ",
+      "textLanguage": "en",
+      "createTime": 1796675269,
+      "createTimeISO": "2026-12-07T20:27:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c6ab77f4aab1d7a9f39a78fb1f317607/6b1dbe5d/video/tos/no1a/tos-no1a-v-2370-no/osfIAMsAxrfiEgEjF6gFBUrDBoAxFEJXbhkCAF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=amZkaWo5cmxrZjMzbzU8NUBpamZkaWo5cmxrZjMzbzU8NUBsLXNkMmQ0YV9hLS1kMTFzYSNsLXNkMmQ0YV9hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7716661518025181974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7716661493206617367",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 66,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0LBIQCrFgAQdARIAEeYfAvAuDJDFF8bxkjLhE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ftasuYKFySFzBjZME%2B1Fg0%2BKzPc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261207202749-7716661493206617367-ron-RO.vtt?signature=1mlsoXczZ7wzTQJvWmdTS",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4a7bc75237f1d984608533e71b11a179/6b200cfd/video/tos/useast5/tos-useast5-v-0068c799-tx/99571afb36904aa7959dcbdd75878996/?a=1988&bti=ODszNWYuMDE6&&bt=3013&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=am40NW05cjRrZjMzbzczNUBpam40NW05cjRrZjMzbzczNUBscmJkMmRzYF9hLS1kMTFzYSNscmJkMmRzYF9hLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0LBIQCrFgAQdARIAEeYfAvAuDJDFF8bxkjLhE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ftasuYKFySFzBjZME%2B1Fg0%2BKzPc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 21200,
+      "shareCount": 1034,
+      "playCount": 393500,
+      "collectCount": 1005,
+      "commentCount": 71,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinlondon",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchieslondra",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiestodsfestivefeast",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715158201468996886",
+      "text": "La noi in familie, „te iubesc” se spune mai rar. In schimb, auzi mereu „ti-am facut ce-ti place”, „mai vrei o portie?” sau „ti-am pus si la pachet?”.\n\nIar de sarbatori, toate aceste gesturi se aduna in jurul mesei, unde bunica are grija sa nu lipseasca nimic. Nici cartofii prajiti cu Heinz!\n\nPentru mine, asta e cel mai frumos mod de a spune TE IUBESC. ❤️ \n\n@Heinz Romania (P)\n\n#MunchiesChristmas #MunchiesHeinz",
+      "textLanguage": "ro",
+      "createTime": 1796325254,
+      "createTimeISO": "2026-12-03T19:14:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6fcfcec59ca4fe149ae04ee2e022af1c/6b1dbe5e/video/tos/no1a/tos-no1a-v-2370-no/okEAEItf345EepoTKvIWyAFeHAdDGAALE4xoRD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=anN1anI5cjV1ZjMzbzU8NUBpanN1anI5cjV1ZjMzbzU8NUAwZW9wMmRrczVhLS1kMTFzYSMwZW9wMmRrczVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7715158217106688790"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY8WGqjBIeMIVG4QJfX8DQAwLYAfgAFv34AIpA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UIsjt8Y8MJGhJs2nualfqGU8RFk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261203191414-7715158201468996886-ron-RO.vtt?signature=1NzCWefUPfnktL1qwuOum",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/acbe26f8f7d5d8ec4ebb187330ef64ab/6b200cfe/video/tos/useast5/tos-useast5-v-0068c799-tx/f1554b0917de4732a5e7152224391318/?a=1988&bti=ODszNWYuMDE6&&bt=1521&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amU2bm45cm51ZjMzbzczNUBpamU2bm45cm51ZjMzbzczNUAzZGVlMmRzcDVhLS1kMTFzYSMzZGVlMmRzcDVhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY8WGqjBIeMIVG4QJfX8DQAwLYAfgAFv34AIpA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UIsjt8Y8MJGhJs2nualfqGU8RFk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 711,
+      "shareCount": 13,
+      "playCount": 14500,
+      "collectCount": 14,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [
+        "@Heinz Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7677863018289939488",
+          "name": "heinzromania",
+          "nickName": "Heinz Romania",
+          "profileUrl": "https://www.tiktok.com/@7677863018289939488"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchieschristmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesheinz",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714038532590963970",
+      "text": "24h in Odorhei, un oras cu putin peste 30.000 de locuitori, unde am descoperit o interpretare tare interesanta a gastronomiei locale. De la bao cu limba de vita si kimchi secuiesc, pana la maduva cu panko si usturoi. Bucatarie fusion, dar cu ingrediente locale! 📍 Pava\n\n#MunchiesInOdorhei #MunchiesPava",
+      "textLanguage": "ro",
+      "createTime": 1796064564,
+      "createTimeISO": "2026-11-30T18:49:24.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/89fbc620223e444dea8532daabb21b92/6b1dbe7d/video/tos/no1a/tos-no1a-v-2370-no/oEeei4zIGDLLiq8IAInA3AEN70pAnWIeGoTbIA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M3c4bXc5cmh2ZjMzbzU8NUBpM3c4bXc5cmh2ZjMzbzU8NUBzNG5yMmRjXjNhLS1kMTFzYSNzNG5yMmRjXjNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7714038559124081430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7714038532590963970",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 98,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIyQQkmyYDATxRfrFcFtFRrJcErgGBdDQMfSNE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=5r96NJNNWhaXVyAZdEPDPl9Shro%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261130184924-7714038532590963970-ron-RO.vtt?signature=12p8wufHxhwa91NAIilpY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/95763ba1da2e310fc3019dc6e4ad86ed/6b200d1d/video/tos/useast5/tos-useast5-v-0068c799-tx/b48b85bbe49b4904a9875aab5ca853ea/?a=1988&bti=ODszNWYuMDE6&&bt=2536&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajZzbHA5cjl2ZjMzbzczNUBpajZzbHA5cjl2ZjMzbzczNUA2XzFwMmQ0NTNhLS1kMTFzYSM2XzFwMmQ0NTNhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIyQQkmyYDATxRfrFcFtFRrJcErgGBdDQMfSNE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=5r96NJNNWhaXVyAZdEPDPl9Shro%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 4951,
+      "shareCount": 639,
+      "playCount": 82300,
+      "collectCount": 682,
+      "commentCount": 24,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinodorhei",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiespava",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713664261486054678",
+      "text": "INSPECTOR MUNCHIES: CAZUL VASELOR MURDARE 🕵🏽\n\nResturi de mancare uscate de 72 de ore, grasime si pete suspecte pe pahare. Un caz care parea imposibil de rezolvat, pana cand la locul faptei a intervenit Somat Excellence Premium 5in1! Verdictul? Caz rezolvat, vase curate si un inspector gata de urmatoarea investigatie!\n\n(AD)\n\n#Somat #SomatExcellence5in1 #SomatCaps #72hours",
+      "textLanguage": "ro",
+      "createTime": 1795977420,
+      "createTimeISO": "2026-11-29T18:37:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ba67590050e4107105e8c126c090d4e1/6b1dbe4b/video/tos/no1a/tos-no1a-v-2370-no/ogBFMMfhAjGj1iAK7wxABnyZihECcECwEGAA86/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=ajlmams5cm06ZjMzbzU8NUBpajlmams5cm06ZjMzbzU8NUBgYGgvMmRzLjNhLS1kMTFzYSNgYGgvMmRzLjNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7713664275252464406"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7713664261486054678",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 48,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAAixoxIEEPXv28UYaiBMBpMriHBAwWyAcAw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=1DSu65E61rwcoVaitu5K%2BYyIWAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261129183700-7713664261486054678-eng-US.vtt?signature=ss8Y9xasiCZnIXZAYVC9",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4a6c12db1dcf2fc97ac30b29af4b698a/6b200ceb/video/tos/useast5/tos-useast5-v-0068c799-tx/3320dd4d7bca4d0795ffeece91711c32/?a=1988&bti=ODszNWYuMDE6&&bt=1169&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajZtPHY5cnk6ZjMzbzczNUBpajZtPHY5cnk6ZjMzbzczNUBjMy5kMmQ0LTNhLS1kMTFzYSNjMy5kMmQ0LTNhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261129183700-7713664261486054678-ron-RO.vtt?signature=pzVLtk1FP9YCwFEKNjTh",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bc2876abc62524dfdaa20ab71e06bc85/6b200ceb/video/tos/useast5/tos-useast5-v-0068c799-tx/6dcb60e4a4244b6b8813b175cadf7214/?a=1988&bti=ODszNWYuMDE6&&bt=1169&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajZtPHY5cnk6ZjMzbzczNUBpajZtPHY5cnk6ZjMzbzczNUBjMy5kMmQ0LTNhLS1kMTFzYSNjMy5kMmQ0LTNhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAAixoxIEEPXv28UYaiBMBpMriHBAwWyAcAw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=1DSu65E61rwcoVaitu5K%2BYyIWAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 137,
+      "shareCount": 1,
+      "playCount": 9494,
+      "collectCount": 2,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "somat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "somatexcellence5in1",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "somatcaps",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "72hours",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712525730751548694",
+      "text": "BEHIND THE SCENES la Coca-Cola HBC Romania! 👀\n\nDe la o mica preforma la 65.000 de sticle pe ora si un depozit automatizat care functioneaza pe intuneric. Am descoperit ce se intampla in spatele unei bauturi pe care o comand atat de des la restaurant, dar despre al carei proces de productie stiam atat de putine lucruri.\n\nPeste un miliard de litri de bauturi produse anual in Romania. Impresionant!\n\nCoca-Cola, aici, de 35 de ani! ❤️ @Coca-Cola (AD)\n\n#MunchiesInRomania #MunchiesCocaCola #MunchiesBehindTheScenes #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1795712336,
+      "createTimeISO": "2026-11-26T16:58:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ea5b2c2113719ef65856d080fe34ae7d/6b1dbe97/video/tos/no1a/tos-no1a-v-2370-no/oIQsK0QBIiqrFdBCDk1KJBcAhMQSyR5fwBjiUE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=NDtlNzo5aGZpaGUzaTk5NkBpamRnbm45cnA5ZjMzbzU8NUBjMS81MDYzNTUxYy5fYi81YSMtMGllMmRjXjFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7712525807192689430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7712525730751548694",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 124,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A2lM7kGgASAhwqA5LAIfjX6FefWALQITAmIE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BFcnw4DDmsDVkHnph3r%2B3eY%2BI44%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261126165856-7712525730751548694-ron-RO.vtt?signature=POvi7WoCMgcvkYKtnGsL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2cd6f0f75ff00b4f0e01ea238bd688f3/6b200d37/video/tos/useast5/tos-useast5-v-0068c799-tx/5b2c0ab42a1e49289f239867d4a44ce8/?a=1988&bti=ODszNWYuMDE6&&bt=3261&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amhpZHI5cnU5ZjMzbzczNUBpamhpZHI5cnU5ZjMzbzczNUBpZmpgMmRrNjFhLS1kMTFzYSNpZmpgMmRrNjFhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A2lM7kGgASAhwqA5LAIfjX6FefWALQITAmIE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BFcnw4DDmsDVkHnph3r%2B3eY%2BI44%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 13400,
+      "shareCount": 2928,
+      "playCount": 196300,
+      "collectCount": 839,
+      "commentCount": 155,
+      "repostCount": 0,
+      "mentions": [
+        "@Coca-Cola"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6808618235111736326",
+          "name": "cocacola",
+          "nickName": "Coca-Cola",
+          "profileUrl": "https://www.tiktok.com/@6808618235111736326"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiescocacola",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesbehindthescenes",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711827864190078230",
+      "text": "Otto Weiner Kitchen m-a impresionat pe bune! 👀 trebuie sa ajungeti aici, mie mi-a ramas gandul la acel Tafelspitz ⭐️\n\n#MunchiesInRomania #MunchiesInBucharest #MunchiesOttoWienerKitchen #OttoWienerKitchen #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1795549853,
+      "createTimeISO": "2026-11-24T19:50:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/92c316b287a2c66b2513aca054a82cb7/6b1dbe77/video/tos/no1a/tos-no1a-v-2370-no/ocAEIE8YAEEtLLjlTFfefWDDgACttEolRAiYAF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=ajhkeWs5cjl5ZjMzbzU8NUBpajhkeWs5cjl5ZjMzbzU8NUBqX2hmMmQ0Ly9hLS1kMTFzYSNqX2hmMmQ0Ly9hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7711836580255697686"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7711827864190078230",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 92,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o42LgIFZQ1jIAUA30eavXg94WmAq2GffCAIAAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=EJiV3xQQfn3bjAk1no8q%2BuxwMSI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261124195053-7711827864190078230-ron-RO.vtt?signature=6vWz9Qrwc7XNfRrVxcxS",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/212f36d3d08d1dfa9902d235f8c1e8e5/6b200d17/video/tos/useast5/tos-useast5-v-0068c799-tx/b7086a7173c740b7af5122d646296c35/?a=1988&bti=ODszNWYuMDE6&&bt=2306&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajZxd3c5cml4ZjMzbzczNUBpajZxd3c5cml4ZjMzbzczNUBvYDQyMmQ0aC9hLS1kMTFzYSNvYDQyMmQ0aC9hLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o42LgIFZQ1jIAUA30eavXg94WmAq2GffCAIAAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=EJiV3xQQfn3bjAk1no8q%2BuxwMSI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 4821,
+      "shareCount": 1219,
+      "playCount": 77900,
+      "collectCount": 839,
+      "commentCount": 44,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesottowienerkitchen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ottowienerkitchen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710296531429133591",
+      "text": "@munchiesandcream101 este acum pe delivery! 💙 Intra pe @Wolt Romania si da-ti comanda de ce iti este pofta cel mai tare 👀\n\n#MunchiesInRomania #MunchiesInBucharest #MunchiesWolt #MunchiesAndCream #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1795193309,
+      "createTimeISO": "2026-11-20T16:48:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/dec98d222e3e1b31d52ebd24d91cc0cf/6b1dbe7a/video/tos/no1a/tos-no1a-v-2370-no/oYGgWL8hChnUHzkrJtoBFykBeEIiIAFAAAAAfD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzg8ZHM5cnI6ZjMzbzU8NUBpMzg8ZHM5cnI6ZjMzbzU8NUBuZm5sMmRjZy1hLS1kMTFzYSNuZm5sMmRjZy1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7710296560462007062"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7710296531429133591",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 95,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8ncrAfckAQAseRAEcg8IhFEOyAQArAdD0FHCs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sSIQnHNegcce%2FyrPvkCL%2F1CnaOo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261120164829-7710296531429133591-ron-RO.vtt?signature=poCix9YxV9mcIpngHDoy",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5a53dbf86016363bc5fb7ddfc5d90ca2/6b200d1a/video/tos/useast5/tos-useast5-v-0068c799-tx/1796c88e94364bffab968ef3120db9b2/?a=1988&bti=ODszNWYuMDE6&&bt=2376&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M3czaXk5cm06ZjMzbzczNUBpM3czaXk5cm06ZjMzbzczNUBnLzU0MmQ0Zy1hLS1kMTFzYSNnLzU0MmQ0Zy1hLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8ncrAfckAQAseRAEcg8IhFEOyAQArAdD0FHCs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sSIQnHNegcce%2FyrPvkCL%2F1CnaOo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 7878,
+      "shareCount": 1942,
+      "playCount": 99600,
+      "collectCount": 1149,
+      "commentCount": 35,
+      "repostCount": 0,
+      "mentions": [
+        "@munchiesandcream101",
+        "@Wolt Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7667910360871076886",
+          "name": "munchiesandcream101",
+          "nickName": "munchiesandcream101",
+          "profileUrl": "https://www.tiktok.com/@7667910360871076886"
+        },
+        {
+          "id": "7490829928331101206",
+          "name": "wolt.romania",
+          "nickName": "Wolt Romania",
+          "profileUrl": "https://www.tiktok.com/@7490829928331101206"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchieswolt",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesandcream",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709950295907765526",
+      "text": "Nu stii unde sa iti scoti iubita? 👀 @papila.bucharest \n\n#MunchiesInBucharest #MunchiesPapila #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1795112695,
+      "createTimeISO": "2026-11-19T18:24:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/50fd61e9614d4225170f7db3da1929c8/6b1dbe5e/video/tos/no1a/tos-no1a-v-2370-no/oEHfII5IDSt7zDPPAEfvEmAAkFBIAVLoz5cTIf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzo4PHY5cnhtZTMzbzU8NUBpMzo4PHY5cnhtZTMzbzU8NUBrMS5kMmRjcXNhLS1kMTFzYSNrMS5kMmRjcXNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7709950311959366422"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7709950295907765526",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocx9eAGf0PHWvLGrrdKr3AQRAIYfK7XQAAenIh~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9JHFRxnpNTGjn%2FMSYbb18oMiG80%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261119182455-7709950295907765526-ron-RO.vtt?signature=1wMZR9jcSvEy1WKYPOFI6",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0b838007094e70039142c8450c8e01c5/6b200cfe/video/tos/useast5/tos-useast5-v-0068c799-tx/e35273bc29384fa78ff85624b2f8990e/?a=1988&bti=ODszNWYuMDE6&&bt=2308&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M3Q7aHc5cmptZTMzbzczNUBpM3Q7aHc5cmptZTMzbzczNUBnYGAtMmRjcXNhLS1kMTFzYSNnYGAtMmRjcXNhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocx9eAGf0PHWvLGrrdKr3AQRAIYfK7XQAAenIh~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9JHFRxnpNTGjn%2FMSYbb18oMiG80%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 8907,
+      "shareCount": 1256,
+      "playCount": 136400,
+      "collectCount": 2932,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiespapila",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709566767588248854",
+      "text": "Cozonaci pentru Craciun inainte de GTA VI 👀 @Chez Marie Confiserie ❤️ @Petra knows her baking \n\n#MunchiesInBucharest #MunchiesChezMarieConfiserie #MunchiesCozonaci #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1795023400,
+      "createTimeISO": "2026-11-18T17:36:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/391613cc60db634e7bd966cc3f9b6da5/6b1dbe57/video/tos/no1a/tos-no1a-v-2370-no/oYQT8rEAQcJFOEe4DtmW0efeAIDwWGAEwAirt9/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M3BpaXQ5cmR4ZTMzbzU8NUBpM3BpaXQ5cmR4ZTMzbzU8NUA0LWZfMmRzMXJhLS1kMTFzYSM0LWZfMmRzMXJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7709566797015419670"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7709566767588248854",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUxQAIfIGNYQrAxe7SmeP8F5CyfGRGLzQ5uWLn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=qyqCbznt2W1KNPa7FPVQpDHSh1U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261118173640-7709566767588248854-ron-RO.vtt?signature=FXuKTHvUzVFXVFPFCwEh",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6105dc74c2b1dfaa30fbb4f0c4a02c12/6b200cf7/video/tos/useast5/tos-useast5-v-0068c799-tx/d7559d1d544647f0b072558cd756c428/?a=1988&bti=ODszNWYuMDE6&&bt=2181&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=anNrO3k5cmh4ZTMzbzczNUBpanNrO3k5cmh4ZTMzbzczNUA2NDZyMmRjMHJhLS1kMTFzYSM2NDZyMmRjMHJhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUxQAIfIGNYQrAxe7SmeP8F5CyfGRGLzQ5uWLn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=qyqCbznt2W1KNPa7FPVQpDHSh1U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 5979,
+      "shareCount": 549,
+      "playCount": 67100,
+      "collectCount": 726,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [
+        "@Chez Marie Confiserie",
+        "@Petra"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7195977917087876101",
+          "name": "chezmarieconfiserie",
+          "nickName": "Chez Marie Confiserie",
+          "profileUrl": "https://www.tiktok.com/@7195977917087876101"
+        },
+        {
+          "id": "6807371817176515590",
+          "name": "petraxpetrax",
+          "nickName": "Petra",
+          "profileUrl": "https://www.tiktok.com/@6807371817176515590"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "MunchiesInBucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "MunchiesChezMarieConfiserie",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "MunchiesCozonaci",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709200031772986627",
+      "text": "Salveaza restaurantul acesta pentru urmatoarea ta vizita in Brasov ❤️ One Soul - Str. Apollonia Hirscher 12\n\n#MunchiesInBrasov #MunchiesOneSoul #OneSoulBrasov #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1794938014,
+      "createTimeISO": "2026-11-17T17:53:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/f713cc7bc52e5bec4bd185a22db56457/6b1dbe68/video/tos/no1a/tos-no1a-v-2370-no/owBPCUlBn8BECYZCsADoTiy0jAKvliEaAyrA1/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=ajVobm45cjs8ZTMzbzU8NUBpajVobm45cjs8ZTMzbzU8NUBlYnEtMmQ0NnJhLS1kMTFzYSNlYnEtMmQ0NnJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7709200053352729346"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7709200031772986627",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 77,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQBPzUBQn8BIEYpTuADnyiS7uAJvliEaAyxA7~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OnIc4HIsA27NXEhGF4owst%2F1t3U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261117175334-7709200031772986627-ron-RO.vtt?signature=1OMV252BihxQ1ICLxpZet",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6e74864043190fb8f533e574c1500c98/6b200d08/video/tos/useast5/tos-useast5-v-0068c799-tx/25b6f48f1a0e4ac187e63516e973362e/?a=1988&bti=ODszNWYuMDE6&&bt=1745&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amw7N2w5cjg8ZTMzbzczNUBpamw7N2w5cjg8ZTMzbzczNUBsbWAzMmRzNnJhLS1kMTFzYSNsbWAzMmRzNnJhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261117175334-7709200031772986627-eng-US.vtt?signature=G8SU92Cow1fFs4rQH1ra",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/614a24c25b18046141db5c0a824a525d/6b200d08/video/tos/useast5/tos-useast5-v-0068c799-tx/fc24d0c0a3824ce3915eb97df8eca545/?a=1988&bti=ODszNWYuMDE6&&bt=1745&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amw7N2w5cjg8ZTMzbzczNUBpamw7N2w5cjg8ZTMzbzczNUBsbWAzMmRzNnJhLS1kMTFzYSNsbWAzMmRzNnJhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQBPzUBQn8BIEYpTuADnyiS7uAJvliEaAyxA7~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OnIc4HIsA27NXEhGF4owst%2F1t3U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 27600,
+      "shareCount": 3609,
+      "playCount": 358600,
+      "collectCount": 4622,
+      "commentCount": 91,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinbrasov",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesonesoul",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "onesoulbrasov",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708827720024902915",
+      "text": "@selly m-a intrebat care e functionalitatea mea preferata din BT Go, pe care nici macar nu o folosesc inca! 😂\n\nDar abia astept sa deschidem a doua locatie Munchies and Cream, ca sa pot vedea direct din aplicatie toate terminalele POS si cat a incasat fiecare, fara sa mai fac drumuri in plus!\n\nDar oare care e functionalitatea preferata a lui  @Chef Alexandru Iacob din BT Go? 👀 #BTGo\n\n(AD for @Banca Transilvania)",
+      "textLanguage": "ro",
+      "createTime": 1794851325,
+      "createTimeISO": "2026-11-16T17:48:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0fd47f580b4d28b4599efc132ba3e079/6b1dbe54/video/tos/no1a/tos-no1a-v-2370-no/ocGHLUfDIEoZT5VoVQVKDef07DgEEEIAFAABEA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M3k8O245cjNuZTMzbzU8NUBpM3k8O245cjNuZTMzbzU8NUAybXEyMmRjMXFhLS1kMTFzYSMybXEyMmRjMXFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7708827742741793558"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 57,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIIGAAvAIHgAQfLAVuzAfgoeOPrjF3I92ILbov~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ZKf%2Fy80%2BmUgeh%2FvO2IoexzixWZ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261116174845-7708827720024902915-ron-RO.vtt?signature=1JY20OfyAj0B6yD4syNge",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/167afdb405e6adade44f547c8bc8468e/6b200cf4/video/tos/useast5/tos-useast5-v-0068c799-tx/c9f34eb122d646bda8851eb816e71c0c/?a=1988&bti=ODszNWYuMDE6&&bt=1130&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M2ZxbG45cnVuZTMzbzczNUBpM2ZxbG45cnVuZTMzbzczNUBjZC5yMmRrMHFhLS1kMTFzYSNjZC5yMmRrMHFhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIIGAAvAIHgAQfLAVuzAfgoeOPrjF3I92ILbov~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ZKf%2Fy80%2BmUgeh%2FvO2IoexzixWZ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 2897,
+      "shareCount": 67,
+      "playCount": 44700,
+      "collectCount": 160,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [
+        "@selly",
+        "@Chef Alexandru Iacob",
+        "@Banca Transilvania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "18102438",
+          "name": "selly",
+          "nickName": "selly",
+          "profileUrl": "https://www.tiktok.com/@18102438"
+        },
+        {
+          "id": "7635005699566617622",
+          "name": "chef.alexandru.ia",
+          "nickName": "Chef Alexandru Iacob",
+          "profileUrl": "https://www.tiktok.com/@7635005699566617622"
+        },
+        {
+          "id": "7027031552091079685",
+          "name": "banca_transilvania",
+          "nickName": "Banca Transilvania",
+          "profileUrl": "https://www.tiktok.com/@7027031552091079685"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "btgo",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708307569118285078",
+      "text": "De la linistea satului Viscri, direct in Poiana Brasov, la Swissôtel! 👀  \n\nDe data aceasta, pentru doua experiente gastronomice putin diferite: o cina la patru maini si ALPÉTIT, un brunch alpin cu 5 preparate semnate de chefii Alex Dumitru si Lucian Toma, unde bucataria de munte s-a intalnit cu lumea cafelei. ❤️ @Nespresso \n\nSi da, am regasit aici si cestile realizate de Viscri Ceramics, despre care v-am povestit in episodul trecut. Un detaliu mic, dar cu o poveste frumoasa in spate! ☕ \n\n(AD) #MunchiesNespresso #MunchiesInRomania #MunchiesInPoianaBrasov #MunchiesSwissHotel #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1794730223,
+      "createTimeISO": "2026-11-15T08:10:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/260b045369272b5026ef8d0c1ac973bd/6b1dbe75/video/tos/no1a/tos-no1a-v-2370-no/oAfs7FAELQDEYSABzuDoIVMXeIBkaYTOWFeoju/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=aDg0ZWQ7OGY3OzRpZDplNUBpM25yZ3M5cjNwZTMzbzU8NUBjNTYxMV4xNV4xLzIvYmNeYSNjZm5kMmQ0ZnBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7708307691801774870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 90,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oofG5LmALEDEgeAxmbDcIVIPeIijoajDWFNIHo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HfGPMmRjZ2bDxZasOOwalHYTvhc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261115081023-7708307569118285078-ron-RO.vtt?signature=loCwBjS0BMyX1iXDii3G",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/14bef944238fac9f7cc1b2af356c04ce/6b200d15/video/tos/useast5/tos-useast5-v-0068c799-tx/8d131fe0d88441d79ecf33f49ffa9c00/?a=1988&bti=ODszNWYuMDE6&&bt=3473&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=anZnZ205cnNwZTMzbzczNUBpanZnZ205cnNwZTMzbzczNUAzcC1gMmRrZXBhLS1kMTFzYSMzcC1gMmRrZXBhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oofG5LmALEDEgeAxmbDcIVIPeIijoajDWFNIHo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HfGPMmRjZ2bDxZasOOwalHYTvhc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 4297,
+      "shareCount": 540,
+      "playCount": 62700,
+      "collectCount": 360,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@Nespresso"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6837456080575071238",
+          "name": "nespresso",
+          "nickName": "Nespresso",
+          "profileUrl": "https://www.tiktok.com/@6837456080575071238"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesnespresso",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinpoianabrasov",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesswisshotel",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707959866022841622",
+      "text": "n Viscri pare ca timpul a stat in loc. Asta pana la prima cafea a diminetii, cand satul prinde viata prin zumzetul catorva restaurante (printre care si @Viscri32 unde eu m-am si cazat), pasii localnicilor si mestesugurile pastrate de generatii.\n\nDe la paine de casa pana la olarit, fiecare are povestea lui. Inclusiv cestile realizate de Viscri Ceramics, cu sprijinul Nespresso, pentru Viscri 32 si Swissôtel Poiana Brasov, care este chiar urmatoarea mea oprire! 👀 Soon… @Nespresso \n\n(AD) #MunchiesInRomania #MunchiesInViscri #MunchiesViscri32 #MunchiesNespresso #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1794649268,
+      "createTimeISO": "2026-11-14T09:41:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1e3999ae2e6ec111f0da3abdd81020d0/6b1dbe92/video/tos/no1a/tos-no1a-v-2370-no/ocyIkEfeIeEABLTDo3AREaFEDdAzAV4LD5LCDs/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=am04Omw5cmc1ZTMzbzU8NUBpam04Omw5cmc1ZTMzbzU8NUAtaWYvMmRzbXBhLS1kMTFzYSMtaWYvMmRzbXBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7707959913045166870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 119,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okAAFELqkiZAAR9IZ14fCiLfDBvP5BE2VFDiIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zAGjZpa04k0hb0MAK%2B6YRufD5kg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261114094108-7707959866022841622-ron-RO.vtt?signature=1HKnPydWXj53CAMdWM3uI",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e5ec7f95d0e11780f67e6e0311941324/6b200d32/video/tos/useast5/tos-useast5-v-0068c799-tx/4152c8ecf6f24e969537b93f82cef0d9/?a=1988&bti=ODszNWYuMDE6&&bt=3329&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amc7b2o5cmQ1ZTMzbzczNUBpamc7b2o5cmQ1ZTMzbzczNUBwZWtzMmRrbXBhLS1kMTFzYSNwZWtzMmRrbXBhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okAAFELqkiZAAR9IZ14fCiLfDBvP5BE2VFDiIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zAGjZpa04k0hb0MAK%2B6YRufD5kg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 15700,
+      "shareCount": 1604,
+      "playCount": 140700,
+      "collectCount": 2331,
+      "commentCount": 72,
+      "repostCount": 0,
+      "mentions": [
+        "@Viscri32",
+        "@Nespresso"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7483469054142268438",
+          "name": "viscri32",
+          "nickName": "Viscri32",
+          "profileUrl": "https://www.tiktok.com/@7483469054142268438"
+        },
+        {
+          "id": "6837456080575071238",
+          "name": "nespresso",
+          "nickName": "Nespresso",
+          "profileUrl": "https://www.tiktok.com/@6837456080575071238"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinviscri",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesviscri32",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesnespresso",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707369161537621270",
+      "text": "Mi-a placut maxim la Maytrei, restaurant indian situat in mirobolantul Centru Vechi 👀 SUPER APPROVED 🔍🔍🔍 Tu l-ai incercat? ✅\n\n#MunchiesInBucharest #MunchiesBucuresti #MunchiesMaytrei #MunchiesIndian #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1794511727,
+      "createTimeISO": "2026-11-12T19:28:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/52b74fd8a9ac766824b535b992c53d3d/6b1dbe72/video/tos/no1a/tos-no1a-v-2370-no/o8AAPIEEEFgqya9fVEFk2YDaK3NZBUCeDBhJA7/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M2k4OHc5cnY0ZTMzbzU8NUBpM2k4OHc5cnY0ZTMzbzU8NUAyaF9zMmRrM29hLS1kMTFzYSMyaF9zMmRrM29hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7707369175064283926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7707369161537621270",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 87,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQHE3JltIn2Eke9ChstDfF6RNtAFAAhgA18qQW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=oiu2HaU4mXIue7K4y0iX8BMGyhI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261112192847-7707369161537621270-ron-RO.vtt?signature=ECMV48z36sSI9byo0Ngj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9d54634322bfae607d1e657b70924e16/6b200d12/video/tos/useast5/tos-useast5-v-0068c799-tx/3e9c925157244e5d89cf2ca0babeb730/?a=1988&bti=ODszNWYuMDE6&&bt=2091&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=am5reXM5cjk0ZTMzbzczNUBpam5reXM5cjk0ZTMzbzczNUBwcV5iMmQ0Mm9hLS1kMTFzYSNwcV5iMmQ0Mm9hLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQHE3JltIn2Eke9ChstDfF6RNtAFAAhgA18qQW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=oiu2HaU4mXIue7K4y0iX8BMGyhI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 23100,
+      "shareCount": 5009,
+      "playCount": 291600,
+      "collectCount": 5270,
+      "commentCount": 59,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesbucuresti",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesmaytrei",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesindian",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706606051117911318",
+      "text": "Hikari Radisson Blu 🕵🏽 Ce restaurant sa inspectez data viitoare la Cluj? 👀\n\n#MunchiesInCluj #MunchiesInRomania #MunchiesCluj #MunchiesHikari #reelsromania ",
+      "textLanguage": "ro",
+      "createTime": 1794334056,
+      "createTimeISO": "2026-11-10T18:07:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/67119afafdd2bc56132c2a792e1ecc63/6b1dbe5b/video/tos/no1a/tos-no1a-v-2370-no/oYWLE5FqAekqRxTzFADCE18hJDqgXBDUA1EEfk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=amtqeWo5cnRvZTMzbzU8NUBpamtqeWo5cnRvZTMzbzU8NUBwa2RkMmRrbm1hLS1kMTFzYSNwa2RkMmRrbm1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7706606075117718294"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7706606051117911318",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 64,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oolgYbZiavpE9Bq1GUdWpAIIz0vEIBNQBXiC1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=l%2BzApqH7i8yPhwQYpNDWlXpkCXQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261110180736-7706606051117911318-ron-RO.vtt?signature=1Sg0wS6SxC6tfvRSF0fWv",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c423e993ccfd192f33248d59c143b84c/6b200cfb/video/tos/useast5/tos-useast5-v-0068c799-tx/d9ff5deb0b6d469da4ea4824733e3017/?a=1988&bti=ODszNWYuMDE6&&bt=2298&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=Mzs2dG45cm5vZTMzbzczNUBpMzs2dG45cm5vZTMzbzczNUAuXmhmMmRrbm1hLS1kMTFzYSMuXmhmMmRrbm1hLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oolgYbZiavpE9Bq1GUdWpAIIz0vEIBNQBXiC1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=l%2BzApqH7i8yPhwQYpNDWlXpkCXQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 7692,
+      "shareCount": 755,
+      "playCount": 109300,
+      "collectCount": 604,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesincluj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiescluj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchieshikari",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "reelsromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705500174734331158",
+      "text": "Eggcetera is INSPECTOR MUNCHIES APPROVED ✅\n\n#MunchiesInCluj #MunchiesEggcetera #InspectorMunchies #fypromania ",
+      "textLanguage": "en",
+      "createTime": 1794076571,
+      "createTimeISO": "2026-11-07T18:36:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/120c763f67b0c368e9cc54bfe284558b/6b1dbe67/video/tos/no1a/tos-no1a-v-2370-no/oYf5Av8EtfE23A5VEPAETbZFofDKJ8oILDWDA2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M3A6cHk5cjpwZTMzbzU8NUBpM3A6cHk5cjpwZTMzbzU8NUBfYWM0MmRzc2thLS1kMTFzYSNfYWM0MmRzc2thLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7705500176957311766"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7705500174734331158",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 76,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osFzeAj8tIAOJIgVO3LeLFAfv3OA84QKjAGVIz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Sd6RWKT4iWp5GPXQJiJLkcdSAEg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261107183611-7705500174734331158-eng-US.vtt?signature=19NIA9ZPfuEYAmBw1SJhw",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0410df6e7d44025437fea51b624b6078/6b200d07/video/tos/useast5/tos-useast5-v-0068c799-tx/fec436ad652e47c5b6e16aa12162e4bf/?a=1988&bti=ODszNWYuMDE6&&bt=3966&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M2tpdHc5cjdwZTMzbzczNUBpM2tpdHc5cjdwZTMzbzczNUAua25oMmRjc2thLS1kMTFzYSMua25oMmRjc2thLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261107183611-7705500174734331158-ron-RO.vtt?signature=1y306PBIeLMSYz1KHkoGr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c3ff6b706b47c5eb2ef1cb94e1e587cd/6b200d07/video/tos/useast5/tos-useast5-v-0068c799-tx/e27a0c6e158142ca9625416c971685a2/?a=1988&bti=ODszNWYuMDE6&&bt=3966&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M2tpdHc5cjdwZTMzbzczNUBpM2tpdHc5cjdwZTMzbzczNUAua25oMmRjc2thLS1kMTFzYSMua25oMmRjc2thLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osFzeAj8tIAOJIgVO3LeLFAfv3OA84QKjAGVIz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Sd6RWKT4iWp5GPXQJiJLkcdSAEg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 7057,
+      "shareCount": 1383,
+      "playCount": 108800,
+      "collectCount": 1112,
+      "commentCount": 23,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesincluj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchieseggcetera",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "inspectormunchies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704762526222847254",
+      "text": "Chef’s Table de la Argentine 👀 Cea mai noua experienta de tip OMAKASE din Bucuresti 🍣\n\n#MunchiesInBucharest #MunchiesArgentine #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1793904825,
+      "createTimeISO": "2026-11-05T18:53:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/75f5fa1f09a93c49dd10502b1fa5c3b8/6b1dbe7d/video/tos/no1a/tos-no1a-v-2370-no/osXCEklf8DCL0ZAzANF7FJqADUbgsBp7EWfzsE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=amZzcHc5cmlnZTMzbzU8NUBpamZzcHc5cmlnZTMzbzU8NUBma15zMmQ0LmphLS1kMTFzYSNma15zMmQ0LmphLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7704762555662617366"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7704762526222847254",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 98,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osVHIZLIAGIfhAAAgolFeLW1FLIrvQe8ja2ZWA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=y99P652zgvV9kh1WL7fK3s1ek5s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261105185345-7704762526222847254-eng-US.vtt?signature=1OwUReWUybH0NEbX27E0p",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a9f05e92086768ab016b9e66e2e704fa/6b200d1d/video/tos/useast5/tos-useast5-v-0068c799-tx/5902617116f8413ebd10395aaa08698d/?a=1988&bti=ODszNWYuMDE6&&bt=1847&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amp3ZnY5cjlmZTMzbzczNUBpamp3ZnY5cjlmZTMzbzczNUBoX2drMmRzc2phLS1kMTFzYSNoX2drMmRzc2phLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261105185345-7704762526222847254-ron-RO.vtt?signature=FmYjuM90LJvhSs7KkYAj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/23a8986fb74afb840a345f6c7955c2f4/6b200d1d/video/tos/useast5/tos-useast5-v-0068c799-tx/fa8362535eaf4b41b8199890d098a6ed/?a=1988&bti=ODszNWYuMDE6&&bt=1847&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amp3ZnY5cjlmZTMzbzczNUBpamp3ZnY5cjlmZTMzbzczNUBoX2drMmRzc2phLS1kMTFzYSNoX2drMmRzc2phLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osVHIZLIAGIfhAAAgolFeLW1FLIrvQe8ja2ZWA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=y99P652zgvV9kh1WL7fK3s1ek5s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 9740,
+      "shareCount": 1332,
+      "playCount": 162700,
+      "collectCount": 1152,
+      "commentCount": 70,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinbucharest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesargentine",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704353321808579862",
+      "text": "Nu fi si tu un prieten nepregatit si urmareste toti pasii din ghid! Asta pentru a profita la maxim de… eMAG BLACK FRIDAY!!! 💙 Care pe bune ca e doar o zi: 06/11/2026 👀 Save the date! @emagromania \n\n#AD #eMAGBlackFriday #eMAGBF26",
+      "textLanguage": "ro",
+      "createTime": 1793809549,
+      "createTimeISO": "2026-11-04T16:25:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b99220411dddb724beec36168dc817c2/6b1dbe9e/video/tos/no1a/tos-no1a-v-2370-no/oMtAILELQIA8HTAANlo1dkIrfwupGeXDISRVeW/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M2h0cXk5cjhvZTMzbzU8NUBpM2h0cXk5cjhvZTMzbzU8NUBwZG4uMmQ0bWlhLS1kMTFzYSNwZG4uMmQ0bWlhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7704353361893640982"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 131,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYAAFEIqkEMAARjIyzrfCFX6DD9wv1Etmctfjg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=eQhLB2Mwvs549Y3aTjze9iX%2Fo%2BE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261104162549-7704353321808579862-eng-US.vtt?signature=cxozZxawDQUA1GyRGyQf",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3b614d39fc423ee07933995a989d3699/6b200d3e/video/tos/useast5/tos-useast5-v-0068c799-tx/e69d2e0ffba74b20b3b801cf76ad6616/?a=1988&bti=ODszNWYuMDE6&&bt=1215&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=anA6ank5cjZvZTMzbzczNUBpanA6ank5cjZvZTMzbzczNUBvYGhqMmQ0bGlhLS1kMTFzYSNvYGhqMmQ0bGlhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261104162549-7704353321808579862-ron-RO.vtt?signature=1e2uOcfPlsK11sqV4IejX",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6aeaa3896f3445c244e6cfeef90e83c5/6b200d3e/video/tos/useast5/tos-useast5-v-0068c799-tx/b1a52a31f86c4c9b9ad63dee68f97263/?a=1988&bti=ODszNWYuMDE6&&bt=1215&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=anA6ank5cjZvZTMzbzczNUBpanA6ank5cjZvZTMzbzczNUBvYGhqMmQ0bGlhLS1kMTFzYSNvYGhqMmQ0bGlhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYAAFEIqkEMAARjIyzrfCFX6DD9wv1Etmctfjg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=eQhLB2Mwvs549Y3aTjze9iX%2Fo%2BE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 861,
+      "shareCount": 23,
+      "playCount": 23200,
+      "collectCount": 42,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [
+        "@emagromania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6810399612827321350",
+          "name": "emagromania",
+          "nickName": "emagromania",
+          "profileUrl": "https://www.tiktok.com/@6810399612827321350"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "emagblackfriday",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "emagbf26",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703992152472194326",
+      "text": "Cea mai buna deschidere a anului 2026 👀 Yuso Yum din Cluj Napoca ❤️\n\n#MunchiesInCluj #MunchiesInClujNapoca #MunchiesYuso #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1793725458,
+      "createTimeISO": "2026-11-03T17:04:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/32b19eacb880b62cc47872c492cb7dd3/6b1dbe7d/video/tos/no1a/tos-no1a-v-2370-no/o0BgNsEMIFgqW66fKjFkrCbbPwQPWUCeDBhJQ2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=aTw5NGdnZDxpaDhnZzw2NUBpamd3NXU5cjg0ZTMzbzU8NUAwNmBeNDJiXmIxMzQvYDYxYSM0amVjMmRrNWlhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7703992195141602070"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7703992152472194326",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 98,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIBCofQq2wEIBXAIAm9iAIBSFCdiEKWP1Qo9AD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=nudQozyBAv%2Bj29q3S8iL7yK0S64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261103170418-7703992152472194326-eng-US.vtt?signature=6m1e7QVitJ0GbvJxKZJl",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c610dc47d06dc17a90dc89487b5abd60/6b200d1d/video/tos/useast5/tos-useast5-v-0068c799-tx/61a9a9f720254164ba6e8227fc940cb0/?a=1988&bti=ODszNWYuMDE6&&bt=2306&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajdxcnA5cnc0ZTMzbzczNUBpajdxcnA5cnc0ZTMzbzczNUAucTVkMmRrNGlhLS1kMTFzYSMucTVkMmRrNGlhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261103170418-7703992152472194326-ron-RO.vtt?signature=657Ql5SzNiBt98udkLFS",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f8b5611a2897be1bfad07d0af4e9b556/6b200d1d/video/tos/useast5/tos-useast5-v-0068c799-tx/4f3e6fdac9834ca4a29d260b0f607e54/?a=1988&bti=ODszNWYuMDE6&&bt=2306&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=ajdxcnA5cnc0ZTMzbzczNUBpajdxcnA5cnc0ZTMzbzczNUAucTVkMmRrNGlhLS1kMTFzYSMucTVkMmRrNGlhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIBCofQq2wEIBXAIAm9iAIBSFCdiEKWP1Qo9AD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=nudQozyBAv%2Bj29q3S8iL7yK0S64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 17600,
+      "shareCount": 2243,
+      "playCount": 210500,
+      "collectCount": 2384,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesincluj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinclujnapoca",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesyuso",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703671161632099606",
+      "text": "24h in Cluj-Napoca cu Munchies 👀 Ce loc am ratat?!\n\n🛌: @vibrehotel \n☕️: @olivocoffeeculture \n🥐: Merom Bakery \n🍜: Yuso \n🐟: C’est La Vie rooftop \n\nIn ce oras sa mai vin? ❤️\n\n#MunchiesInCluj #MunchiesInClujNapoca #fypro ",
+      "textLanguage": "ro",
+      "createTime": 1793650721,
+      "createTimeISO": "2026-11-02T20:18:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/56392bd2fa3a816e7009802cb4c68502/6b1dbe7b/video/tos/no1a/tos-no1a-v-2370-no/oUqDEoiUCDEQzgAAe8DBfFC4AFkukEcXJP6VkA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M2tldXY5cjxpZTMzbzU8NUBpM2tldXY5cjxpZTMzbzU8NUBjZ2UyMmQ0LWhhLS1kMTFzYSNjZ2UyMmQ0LWhhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7703671168783387414"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7703671161632099606",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 95,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAPiaAAYBqiABjDoAXEEIry6BY9E8IwAC4up9~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zJoJoTJjxbPL0taGyQxjNcBHkIU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261102201841-7703671161632099606-eng-US.vtt?signature=1Ob4ghZPtxwPO647uIRgi",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2eacd7ae60b5dea40eefc85641a3bb63/6b200d1a/video/tos/useast5/tos-useast5-v-0068c799-tx/70b0aa53e9cf4c6c9b8ca1e52453c6c6/?a=1988&bti=ODszNWYuMDE6&&bt=2575&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=Mzdnd285cjdpZTMzbzczNUBpMzdnd285cjdpZTMzbzczNUBjaGFhMmRrLWhhLS1kMTFzYSNjaGFhMmRrLWhhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261102201841-7703671161632099606-ron-RO.vtt?signature=1mNfnHKQ0vLmFP5fhKPgT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/12892ee7ef7df6ff68b47c32cf95fc6c/6b200d1a/video/tos/useast5/tos-useast5-v-0068c799-tx/92f4d7b8a79b4b90be1c430431300449/?a=1988&bti=ODszNWYuMDE6&&bt=2575&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=Mzdnd285cjdpZTMzbzczNUBpMzdnd285cjdpZTMzbzczNUBjaGFhMmRrLWhhLS1kMTFzYSNjaGFhMmRrLWhhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAPiaAAYBqiABjDoAXEEIry6BY9E8IwAC4up9~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zJoJoTJjxbPL0taGyQxjNcBHkIU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 11500,
+      "shareCount": 959,
+      "playCount": 120600,
+      "collectCount": 1197,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [
+        "@vibrehotel",
+        "@olivocoffeeculture"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7238952828684780570",
+          "name": "vibre.hotel",
+          "nickName": "vibrehotel",
+          "profileUrl": "https://www.tiktok.com/@7238952828684780570"
+        },
+        {
+          "id": "7129768658032919557",
+          "name": "olivocoffeeculture",
+          "nickName": "olivocoffeeculture",
+          "profileUrl": "https://www.tiktok.com/@7129768658032919557"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesincluj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinclujnapoca",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702879148192173334",
+      "text": "Cinnamon Rolls the Munchies way 👀 @munchiesandcream101 disponibili de azi in locatia de pe Calea Victoriei 101 ❤️ Enjoy them warm! \n\n#MunchiesAndCream #CinnamonRolls #MunchiesCinnamonRolls #reelsromania ",
+      "textLanguage": "ro",
+      "createTime": 1793466316,
+      "createTimeISO": "2026-10-31T17:05:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3bfefd7fa2551559f8aab26811329fa8/6b1dbe6b/video/tos/no1a/tos-no1a-v-2370-no/ogpheCAOIIfrGVAWHPrQMG6GmIeWQWAeAJWLHm/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=amllc2o5cm40ZTMzbzU8NUBpamllc2o5cm40ZTMzbzU8NUBnX2FmMmQ0c2dhLS1kMTFzYSNnX2FmMmQ0c2dhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7702879167880858390"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7702879148192173334",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 80,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQZ8mAUaDIE4FEIVLzFfLDAnnHhofWIMjSDeIG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=2qGuCfbpu%2B7wjpCNe2QGfQBgxVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261031170516-7702879148192173334-ron-RO.vtt?signature=17lyrNIcY8KIOmf4mArXR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f61c5b3552495431c12d2f8d9e3d0a11/6b200d0b/video/tos/useast5/tos-useast5-v-0068c799-tx/df21246d588b4c0a9ad05293d076a423/?a=1988&bti=ODszNWYuMDE6&&bt=3146&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=MzpvOXg5cms0ZTMzbzczNUBpMzpvOXg5cms0ZTMzbzczNUBfNjUzMmRrc2dhLS1kMTFzYSNfNjUzMmRrc2dhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261031170516-7702879148192173334-eng-US.vtt?signature=1swBJYqymfKopxfwKDBP1",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0261c2e51c80ad0574e9f5c11aae1e36/6b200d0b/video/tos/useast5/tos-useast5-v-0068c799-tx/269617ab19114ad79fd0aa2892831473/?a=1988&bti=ODszNWYuMDE6&&bt=3146&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=MzpvOXg5cms0ZTMzbzczNUBpMzpvOXg5cms0ZTMzbzczNUBfNjUzMmRrc2dhLS1kMTFzYSNfNjUzMmRrc2dhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQZ8mAUaDIE4FEIVLzFfLDAnnHhofWIMjSDeIG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=2qGuCfbpu%2B7wjpCNe2QGfQBgxVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 13600,
+      "shareCount": 3155,
+      "playCount": 197900,
+      "collectCount": 1870,
+      "commentCount": 35,
+      "repostCount": 0,
+      "mentions": [
+        "@munchiesandcream101"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7667910360871076886",
+          "name": "munchiesandcream101",
+          "nickName": "munchiesandcream101",
+          "profileUrl": "https://www.tiktok.com/@7667910360871076886"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesandcream",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cinnamonrolls",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiescinnamonrolls",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "reelsromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702526693126327574",
+      "text": "Mancarea buna nu tine cont de reguli! 🙅🏽‍♂️ Asa ca spune NU regulilor si DA poftelor, alaturi de Fanta! 🍊\n\n(AD) @FANTA \n\n#MunchiesInRomania #MunchiesInClujNapoca #MunchiesFanta #Fanta",
+      "textLanguage": "ro",
+      "createTime": 1793384255,
+      "createTimeISO": "2026-10-30T18:17:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ad5c184b90920ba0f52e382de3134840/6b1dbe65/video/tos/no1a/tos-no1a-v-2370-no/oovg3mQycACiGVaEAE5A6ABLCtfw01oTBKEkiD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=MzV1bnQ5cmpnZTMzbzU8NUBpMzV1bnQ5cmpnZTMzbzU8NUBhZmxqMmRrcmZhLS1kMTFzYSNhZmxqMmRrcmZhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7702526702060112662"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 74,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osDF0ECSI6RkH8A9Rf6dJQNaqnAvwDre5AEgAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=5AoO5%2BfamwTS%2FvV56rnR4Cb%2FnqA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261030181735-7702526693126327574-ron-RO.vtt?signature=XezQPG1OrjPQA39343yk",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0d6c55cc8bf8cdc0dead24ba8524768d/6b200d05/video/tos/useast5/tos-useast5-v-0068c799-tx/8a9c53950f024325abcf03c16a6812e7/?a=1988&bti=ODszNWYuMDE6&&bt=1299&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M3RtcnE5cmZnZTMzbzczNUBpM3RtcnE5cmZnZTMzbzczNUBsajBpMmRrcmZhLS1kMTFzYSNsajBpMmRrcmZhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261030181735-7702526693126327574-eng-US.vtt?signature=QWR2HWvcZqh2ZPj8vqhH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/017bbc58766ab35d39557d633946da55/6b200d05/video/tos/useast5/tos-useast5-v-0068c799-tx/af842a3f60aa4e9e8ae7de6d49ba8809/?a=1988&bti=ODszNWYuMDE6&&bt=1299&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=M3RtcnE5cmZnZTMzbzczNUBpM3RtcnE5cmZnZTMzbzczNUBsajBpMmRrcmZhLS1kMTFzYSNsajBpMmRrcmZhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osDF0ECSI6RkH8A9Rf6dJQNaqnAvwDre5AEgAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=5AoO5%2BfamwTS%2FvV56rnR4Cb%2FnqA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 1480,
+      "shareCount": 11,
+      "playCount": 26000,
+      "collectCount": 39,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [
+        "@FANTA"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7179479265736852523",
+          "name": "fantaeurope",
+          "nickName": "FANTA",
+          "profileUrl": "https://www.tiktok.com/@7179479265736852523"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesinromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinclujnapoca",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesfanta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fanta",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702163994261458198",
+      "text": "Cel mai nou KBBQ din tara? 👀\n\n#MunchiesInCluj #MunchiesInClujNapoca #MunchiesWeiKBBQ #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1793299807,
+      "createTimeISO": "2026-10-29T18:50:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/b97db1764619228c8df0e948a5526965/6b1dbe76/video/tos/no1a/tos-no1a-v-2370-no/owOZVBX2kYJB15ZiZCjBAplPiaQ6AuzwMDIRW/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=PDZnZjVkZzQ4NmdmN2k3aUBpanRyN205cnNzZTMzbzU8NUA0MTBgMTQwNjAxMzAuXi1gYSNuNF4tMmQ0XmVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7702164045818497814"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7702163994261458198",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 91,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osXVFEfDkQpvR3qELKfiP4k5HBsAKEVXFL3VQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xQIKUDw9evX6Wz9Kl8Uqj03ppv0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261029185007-7702163994261458198-ron-RO.vtt?signature=1ucGckjgqGkKvH6n63Bv3",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ae878a88678bef7562d17e0f1b6fc49f/6b200d16/video/tos/useast5/tos-useast5-v-0068c799-tx/a987b0fc82714a6d8db2a203e6c97e45/?a=1988&bti=ODszNWYuMDE6&&bt=3034&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=amw8dG45cm9zZTMzbzczNUBpamw8dG45cm9zZTMzbzczNUA1a2hmMmRjXmVhLS1kMTFzYSM1a2hmMmRjXmVhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osXVFEfDkQpvR3qELKfiP4k5HBsAKEVXFL3VQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=xQIKUDw9evX6Wz9Kl8Uqj03ppv0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 22000,
+      "shareCount": 5534,
+      "playCount": 282800,
+      "collectCount": 3694,
+      "commentCount": 41,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesincluj",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesinclujnapoca",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesweikbbq",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701812690163010818",
+      "text": "Prajiturile de la @fructescu.ro , afacerea Valentinei 🕵🏽\n\n#MunchiesMission #InspectorMunchies #MunchiesFructescu #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1793218013,
+      "createTimeISO": "2026-10-28T20:06:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "10566154",
+        "name": "dan_has_the_munchies",
+        "profileUrl": "https://www.tiktok.com/@dan_has_the_munchies",
+        "nickName": "Dan Has The Munchies",
+        "verified": false,
+        "signature": "Inspectez restaurante cu o diplomă de la\n🤓 École hôtelière de Lausanne 🤓",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "android": "",
+            "ios": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1443155154,
+        "hasActiveStory": false,
+        "following": 391,
+        "friends": 221,
+        "fans": 262900,
+        "heart": 13200000,
+        "video": 889,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Dan Has The Munchies",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/dfa2dcf8615518c91b2cc90205e04d0e/6b1dbe6a/video/tos/no1a/tos-no1a-v-2370-no/oAIAIIseKejI8UoTBqxVeALvsAtGzHALEO3CED/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThCGYcVXq8Zmo&mime_type=audio_mpeg&rc=M2tycHc5cnI4ZTMzbzU8NUBpM2tycHc5cnI4ZTMzbzU8NUBvYmNzMmQ0X2VhLS1kMTFzYSNvYmNzMmQ0X2VhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121535237DB58F2823BCBC53798E&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7e198f7bd732d9b8d35b9705f64384af~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f77e9d48&x-expires=1797260400&x-signature=uhLmbdrdOM3z10FSyKXBWn4sb5k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7701812702150249238"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@dan_has_the_munchies/video/7701812690163010818",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 78,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIiAISZfSddEzrCItVc1cAirjAiB9DwCAtzuiB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Yo9ytJFsQYhQi%2BPataGb1Kc35iE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261028200653-7701812690163010818-eng-US.vtt?signature=pH6VluYLPUBK7cOhNdhG",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/de906319405182d8499387b056c1ff53/6b200d09/video/tos/useast5/tos-useast5-v-0068c799-tx/510dbc8ec1e04f7bbaaa8f2bee9221b2/?a=1988&bti=ODszNWYuMDE6&&bt=1854&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=am13bHA5cmQ4ZTMzbzczNUBpam13bHA5cmQ4ZTMzbzczNUBjZTZpMmRzX2VhLS1kMTFzYSNjZTZpMmRzX2VhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hT9nrvduDctqzzLr2/records/subtitle-dan_has_th-20261028200653-7701812690163010818-ron-RO.vtt?signature=1vMfw5A2T9DA5EH6aedJ1",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b9e04ada224a202a83fb7f99899314f5/6b200d09/video/tos/useast5/tos-useast5-v-0068c799-tx/694f4bc75ab44e57b3f5cade8d4ac253/?a=1988&bti=ODszNWYuMDE6&&bt=1854&ft=4KLMeMzm8Zmo0taKEC4jVbOOQpWrKsd.&mime_type=video_mp4&rc=am13bHA5cmQ4ZTMzbzczNUBpam13bHA5cmQ4ZTMzbzczNUBjZTZpMmRzX2VhLS1kMTFzYSNjZTZpMmRzX2VhLS1kMTFzcw%3D%3D&l=202612121535237DB58F2823BCBC53798E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIiAISZfSddEzrCItVc1cAirjAiB9DwCAtzuiB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Yo9ytJFsQYhQi%2BPataGb1Kc35iE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 35200,
+      "shareCount": 1824,
+      "playCount": 459600,
+      "collectCount": 2327,
+      "commentCount": 185,
+      "repostCount": 0,
+      "mentions": [
+        "@fructescu.ro"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7066943327471993861",
+          "name": "fructescu.ro",
+          "nickName": "fructescu.ro",
+          "profileUrl": "https://www.tiktok.com/@7066943327471993861"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "munchiesmission",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "inspectormunchies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "munchiesfructescu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "dan_has_the_munchies",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "cYmkMwelbKKSVhC5p",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 6,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 52,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "On0sXihw14IQGxNAn"
+  ],
+  "posts_rescraped": 6,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715445048997675798",
+      "text": "Faină reclama , dar pot să jur ca nu folosește maioneza pt decorate salata",
+      "created": "2026-12-04T13:48:06.000Z",
+      "likes": 11,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715188146028872450",
+      "text": "Ce dragut ai facut aceasta reclama. Love it ! ❤️",
+      "created": "2026-12-03T21:11:10.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715320217200018209",
+      "text": "Ai un frate?Daca da cine e,ca semeni cu cineva.",
+      "created": "2026-12-04T05:44:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715219140403987239",
+      "text": "Clipul 35/200 până mergem să mâncăm undeva în Europa",
+      "created": "2026-12-03T23:11:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715423198746051350",
+      "text": "Frumoasa bluza si decorul!",
+      "created": "2026-12-04T12:23:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715445489152262934",
+      "text": "Ce frumos este videoclipul!",
+      "created": "2026-12-04T13:49:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715390502184272673",
+      "text": "❤️",
+      "created": "2026-12-04T10:16:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715158740034962198",
+      "text": "😍😍😍",
+      "created": "2026-12-03T19:16:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7715158201468996886",
+      "comment_id": "7715993755942699815",
+      "text": "🥰🥰🥰",
+      "created": "2026-12-06T01:18:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7711149492124680982",
+      "text": "alpin o sa aiba un decor fire rau 🔥",
+      "created": "2026-11-23T00:00:00.000Z",
+      "likes": 28,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7708312048745202454",
+      "text": "Susțin creatori mici",
+      "created": "2026-11-15T08:28:23.000Z",
+      "likes": 16,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7708357693648831264",
+      "text": "Clipul 25/200 până mergem să mâncăm undeva în Europa (arată superb sushi ul)",
+      "created": "2026-11-15T11:25:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7717950592035422998",
+      "text": "Am decorat și noi la exterior 😅🎅",
+      "created": "2026-12-11T07:50:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7709519006511727382",
+      "text": "",
+      "created": "2026-11-18T14:31:40.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7708520732754838294",
+      "text": "Cred ca ți-ar plăcea Restaurant Muma, Colești, Bihor. Merită încercat.",
+      "created": "2026-11-15T21:57:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7708370498120270614",
+      "text": "Adoor🤎❤️",
+      "created": "2026-11-15T12:14:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7709527825804428054",
+      "text": "prea 🔝 hotelul ăsta",
+      "created": "2026-11-18T15:06:11.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7708332764538667798",
+      "text": "",
+      "created": "2026-11-15T09:49:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708307569118285078",
+      "comment_id": "7711702133188248342",
+      "text": "Sa mergi și la Lebădă Luxury Resort & Spa în Delta Dunării!",
+      "created": "2026-11-24T11:43:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7707963419785773856",
+      "text": "Clipul 24/200 până mergem să mâncăm undeva în Europa (arată superb sushi ul)",
+      "created": "2026-11-14T09:55:11.000Z",
+      "likes": 12,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7708387549090644758",
+      "text": "unde vad marcajul ca e reclama aceasta postare?",
+      "created": "2026-11-15T13:21:39.000Z",
+      "likes": 0,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7708077251600663299",
+      "text": "Fina mea lucrează la viscri și stă acolo",
+      "created": "2026-11-14T17:17:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7708818794144482070",
+      "text": "Trebuie să cumpăr paharele alea numai decât 😬😬😬😬😬😬😬😬🤦🏻‍♂️",
+      "created": "2026-11-16T17:14:35.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7707997462753559328",
+      "text": "Mă bucur ca ți-a plăcut la noi ❤️",
+      "created": "2026-11-14T12:07:19.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7707978062466417430",
+      "text": "foarte frumoase cescutele🥰",
+      "created": "2026-11-14T10:52:20.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7708086818834629398",
+      "text": "bine ca acum teai dus cand eu am plecat",
+      "created": "2026-11-14T17:53:57.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7708043089823253270",
+      "text": "Hai și în Rupea ie tot un Oraș săsesc",
+      "created": "2026-11-14T15:04:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7707960172450333462",
+      "text": "daca ajungi in bacău e un must try amasya kebab, e bestială!!!",
+      "created": "2026-11-14T09:42:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7707959866022841622",
+      "comment_id": "7712628426130375446",
+      "text": "Dar nu vorbește nimeni despre semnificația caselor și a arhitecturi . Culoarea albastru semnifică puritate , curat și statutul familiei , cu cat era mai intens și curat albastrul , acea familie era mai înstărită pentru ca era văr cu pigment mineral , sau la casele mai sărace se făcea cu flori violete care se mesteca cu sulfat de cupru , piatră vânătă , deci acea culoare reprezintă ceva , oameni din sat au fost oameni muncitori , și în zona ardealului mai ales !",
+      "created": "2026-11-26T23:38:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7709503860990444290",
+      "text": "Parca semanati :)) asa ca verisorii",
+      "created": "2026-11-18T13:32:55.000Z",
+      "likes": 41,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7708830551407870742",
+      "text": "În Constanța ?",
+      "created": "2026-11-16T18:00:28.000Z",
+      "likes": 0,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7709255636291732256",
+      "text": "Felicitari Dan!🥰",
+      "created": "2026-11-17T21:29:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7709394369795441430",
+      "text": "Eu zic ca La Brașov deschide",
+      "created": "2026-11-18T06:28:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7709088201960768278",
+      "text": "Si daca incasezi cash?",
+      "created": "2026-11-17T10:40:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7713747415103701782",
+      "text": "Care presedinte????🙄🤣🤣🤣",
+      "created": "2026-11-30T00:01:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7708864518940017430",
+      "text": "deschide în Galați, va zic eu 💯",
+      "created": "2026-11-16T20:11:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7709198743488856840",
+      "text": "seii",
+      "created": "2026-11-17T17:48:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7708838532026270486",
+      "text": "angajari faceti",
+      "created": "2026-11-16T18:30:59.000Z",
+      "likes": 7,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7708827720024902915",
+      "comment_id": "7709193716955824918",
+      "text": "[Inimă roz][Inimă roz][Inimă roz]",
+      "created": "2026-11-17T17:29:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7702744394617668384",
+      "text": "Clipul 15/200 până mergem să mâncăm undeva în Europa",
+      "created": "2026-10-31T08:22:50.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7702565183583437590",
+      "text": "Mici cu muștar, șefu 🤣",
+      "created": "2026-10-30T20:47:15.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7702562613277016854",
+      "text": "bro,citește ți mesajele....",
+      "created": "2026-10-30T20:37:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7702588738409169686",
+      "text": "E ca la fotbal. Iubești echipa și la bine și la rău. Dacă iubești mâncarea o iubești și când e fine dining,și când e o shaorma în picioare.❤️",
+      "created": "2026-10-30T22:18:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7702599198164091681",
+      "text": "frumos, la ce e reclamă, la Fanta? foarte faină reclama, felicitări",
+      "created": "2026-10-30T22:59:15.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7704825114793362198",
+      "text": "M jkkjjjjjjkkkkkkkkkkkkkkkk",
+      "created": "2026-11-05T22:57:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7702526693126327574",
+      "comment_id": "7702863510666412823",
+      "text": "🥵🥵🥵",
+      "created": "2026-10-31T16:05:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "comment_id": "7704354316618908438",
+      "text": "primul",
+      "created": "2026-11-04T16:30:11.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "comment_id": "7704363322761626390",
+      "text": "Doamne, ce îmi place timbrul vocii tale!😍",
+      "created": "2026-11-04T17:04:50.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "comment_id": "7704389127780827937",
+      "text": "Clipul 19/200 până mergem să mâncăm undeva în Europa",
+      "created": "2026-11-04T18:44:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "comment_id": "7704400490670670614",
+      "text": "Exact asaa!",
+      "created": "2026-11-04T19:29:05.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "comment_id": "7704381478335480598",
+      "text": "ești cel mai tare creator de conținut din România",
+      "created": "2026-11-04T18:15:23.000Z",
+      "likes": 24,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@dan_has_the_munchies/video/7704353321808579862",
+      "comment_id": "7704372667113505558",
+      "text": "[Applause][Applause][Applause][Applause][Applause]",
+      "created": "2026-11-04T17:41:01.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

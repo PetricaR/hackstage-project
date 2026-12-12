@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:dayana",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Dayana\nInternal id: talent:dayana\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- youtube: https://www.youtube.com/@dayana-official (DAYANA), followers 20400\n\nFind this person's OWN official account on each of these platforms: instagram\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/itsdayanaofficial/ [review; followers=?; name on profile=?; handle tagged by Global Records in 'Loca' Moonlight x Dayana post]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"instagram\",\"status\":\"found\",\"handle\":\"itsdayanaofficial\",\"url\":\"https://www.instagram.com/itsdayanaofficial/\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Directly cross-linked in the Links section of Dayana's confirmed official YouTube channel (https://www.youtube.com/@dayana-official), listed as her official Instagram in descriptions of her Global Records music videos, cited in her July 2025 Acasa La Maruta podcast interview, and recorded on her Wikidata entry Q130260421.\",\"sources\":[\"https://www.youtube.com/@dayana-official\",\"https://www.instagram.com/itsdayanaofficial/\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 17,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1307
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 721
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1307,
+  "total_output_tokens": 721,
+  "total_thought_tokens": 1557,
+  "total_tokens": 3585,
+  "total_tool_use_tokens": 0
+ }
+}

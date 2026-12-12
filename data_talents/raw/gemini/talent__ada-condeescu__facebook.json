@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:ada-condeescu",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Ada Condeescu\nInternal id: talent:ada-condeescu\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- facebook: https://www.facebook.com/adacondeescuofficial/ [review; followers=?; name on profile=?; official page]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"facebook\", \"status\": \"found\", \"handle\": \"ada.condeescu\", \"url\": \"https://www.facebook.com/ada.condeescu\", \"display_name\": \"Ada Condeescu\", \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"Libertatea directly embedded a Facebook post from https://www.facebook.com/ada.condeescu/posts/10209705005318398 belonging to Romanian actress Ada Condeescu. Major Romanian outlets including TVMania and Click continue to cite her active public Facebook posts under the name Ada Condeescu as recently as November and December 2026, with the December 2026 photo ID sequence matching her personal profile account rather than a separate page. The previously unconfirmed candidate facebook.com/adacondeescuofficial/ could not be browsed directly [2.1] and had zero corroboration or cross-links across web searches, Wikipedia, or Wikidata.\", \"sources\": [\"https://www.facebook.com/ada.condeescu/posts/10209705005318398\", \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWWMI9Eeas6qRlRxYL9BpPjQ9kRQmdhJXabEwSGXVGNyQ1rdROaqdAfATT-u20mBZ5ArkccQuhlqfMq8jiiKsdcSGLWS5JhnezpohxndcNN-Zo3K2u1mrLR5KP9F6FXxeplHTLJhdPGb3H9w3K5LRLcGA4mJrVdD6KYOgXXjJsGtixvULJ4r0Q_5kEfHCz9MDtlbKImXulcSRfamk5taisH3utaWVO6W4sge2Cfy0=\", \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVRjVLbFLDRrUiGjDx1Dd4oP17Al_LASgiT7d1LCAn_HUZKyhhTiPim8me-QxHVUPYpFX4xqIKXsXUL3TdCZ0AQS5-1_8qEIwv4nmKLEAURiSw05VlJXp9Vt4QfonE3t92v4aQMnIZ11l0TT0134nh8Tjfdg_Q3vCjl59_e41IAwSLctOQhyBYA_8Mf-hbvgn5x5wYtt5UpRE=\", \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELuU1VnJcCPKjS-wLzI3xO0a4e8bLDmF6SYrr9VRsu0U3IaWzi9p8lDCXPG7NrAOEP6qLvHGMyGMliALgRJfQA0FN3tIJ02ZPVz1sq_tbL_NHSLs9T4x9v95MPvwK4aMavbcsoAzBsDWZyD3ZC6omeGBmGJA2eF_BOW5MMKKUWSkRGrfASKWogUSseM6QmzYja\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 48,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1274
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 2494
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1274,
+  "total_output_tokens": 2494,
+  "total_thought_tokens": 5634,
+  "total_tokens": 9402,
+  "total_tool_use_tokens": 0
+ }
+}

@@ -1,0 +1,4250 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "https://www.tiktok.com/@selly/video/7705055309894552854"
+    ],
+    "commentsPerPost": 50,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "6FZveAxP2A8miSGf7",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 12,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 420,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "L1XIb3FohgAFsoDHo"
+  ],
+  "posts_rescraped": 12,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705005787660075798",
+      "text": "Hai ba la Galați",
+      "created": "2026-11-06T10:38:26.000Z",
+      "likes": 9,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705079188722729750",
+      "text": "Selly ❤️❤️❤️",
+      "created": "2026-11-06T15:22:51.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705083723020960534",
+      "text": "Am fost la galați și nu s a întâmplat mai nimic",
+      "created": "2026-11-06T15:40:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705003338031285014",
+      "text": "primu",
+      "created": "2026-11-06T10:29:26.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7706385457647239958",
+      "text": "Președintele României!",
+      "created": "2026-11-10T03:53:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705008628500529953",
+      "text": "SELLY NU AM PRINS BILET LA UN LEU EU SI PRIETENELE MELE AM STAT TREZE TOATA NOAPTEA IN LOC SA DORM CA AVEM ȘCOALĂ NU E FRUMOS🧏🏻‍♀️❗️",
+      "created": "2026-11-06T10:49:41.000Z",
+      "likes": 6,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705011035018806048",
+      "text": "Selly nu am prins bilet la un leu am stat cu 10 fete toată noaptea ca să prindem în loc să dormim❗️",
+      "created": "2026-11-06T10:58:32.000Z",
+      "likes": 5,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705700993794736918",
+      "text": "Con ducha o no?",
+      "created": "2026-11-08T07:35:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705435998062215958",
+      "text": "Selly câți ani o sa țină beach pleas?",
+      "created": "2026-11-07T14:27:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7709848745139520278",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-19T11:51:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705550069018592022",
+      "text": "[Großes LOL][Großes LOL][Großes LOL]",
+      "created": "2026-11-07T21:50:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705000711863422230",
+      "comment_id": "7705322077944234774",
+      "text": "angajează la eMag?😂@ツPaulツ",
+      "created": "2026-11-07T07:06:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705142733869941526",
+      "text": "O zi foarte proasta sa nu fiu in gl",
+      "created": "2026-11-06T19:29:22.000Z",
+      "likes": 672,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705351503855272726",
+      "text": "bine pe sistem iosiff ❤️👏🏽",
+      "created": "2026-11-07T08:59:58.000Z",
+      "likes": 18,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705113968051110678",
+      "text": "Primu",
+      "created": "2026-11-06T17:37:52.000Z",
+      "likes": 4,
+      "replies": 5,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705122669025493782",
+      "text": "12",
+      "created": "2026-11-06T18:11:51.000Z",
+      "likes": 15,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705114898703074070",
+      "text": "",
+      "created": "2026-11-06T17:41:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705699508026688278",
+      "text": "bun rau baiatu la vioara 🔥🔥",
+      "created": "2026-11-08T07:30:50.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7706385521152639766",
+      "text": "Președintele României!",
+      "created": "2026-11-10T03:53:20.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705139803503133462",
+      "text": "",
+      "created": "2026-11-06T19:18:08.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705124499318620950",
+      "text": "Bravoo, băieți! 👏👏👏",
+      "created": "2026-11-06T18:18:38.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705422397239673622",
+      "text": "a intrat pe 7 acordeonu",
+      "created": "2026-11-07T13:34:45.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705116439645405974",
+      "text": "Reg",
+      "created": "2026-11-06T17:47:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705114053945049878",
+      "text": "primu",
+      "created": "2026-11-06T17:37:59.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7707601127315161878",
+      "text": "Ti-am dat un mesaj in privat!🥰🤗",
+      "created": "2026-11-13T10:29:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7706122969571803926",
+      "text": "😎",
+      "created": "2026-11-09T10:53:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705699617522762518",
+      "text": "da ma da 🔥🔥",
+      "created": "2026-11-08T07:30:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705115873023296278",
+      "text": "bravo Iosif👏👏👏👏👏",
+      "created": "2026-11-06T17:45:15.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705486900614644502",
+      "text": "gami iar nu avea portofelul la el😂",
+      "created": "2026-11-07T17:45:10.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705192112224305942",
+      "text": "ce bine ii sta lui selly lantul de la gravito🫣",
+      "created": "2026-11-06T22:41:01.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705895150249509654",
+      "text": "îmi dai urmărire te rog frumos",
+      "created": "2026-11-08T20:09:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705421898657727254",
+      "text": "bag pwla ca eu nu am venit",
+      "created": "2026-11-07T13:32:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705143645154919190",
+      "text": "noua nu ne ai dat nimic și ne am rupt și gâtul pe acolo",
+      "created": "2026-11-06T19:33:14.000Z",
+      "likes": 38,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705126351335293718",
+      "text": "@🌷oana: selly, nu inteleg cum matematics nu e considerat talent in romania. un prieten de al surorii mele a venit la talent show, si au fost dati afara dupa ce au asteptat toata ziua sa concureze…mi se pare jalnic sa faci asta, sunt fana de a ta dar te rog sa remediezi problema",
+      "created": "2026-11-06T18:26:07.000Z",
+      "likes": 2,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705860738921202454",
+      "text": "[Putere][Putere][Putere]",
+      "created": "2026-11-08T17:55:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705860628824458006",
+      "text": "[Inimă roșie][Inimă roșie][Inimă roșie]",
+      "created": "2026-11-08T17:55:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705860487325516566",
+      "text": "[Putere][Putere][Putere]",
+      "created": "2026-11-08T17:54:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705114090642277142",
+      "text": "🤣🤣🤣",
+      "created": "2026-11-06T17:38:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153678485521174",
+      "text": "Ce bine stau în pat",
+      "created": "2026-09-05T20:40:13.000Z",
+      "likes": 612,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682192301503185686",
+      "text": "Bună de unde pot lua mașina ?",
+      "created": "2026-09-05T23:10:25.000Z",
+      "likes": 27,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682165374020977431",
+      "text": "vrăjeală, trebuia făcută tombolă cu bilet. așa electronic nu merge",
+      "created": "2026-09-05T21:25:35.000Z",
+      "likes": 73,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682312889245696790",
+      "text": "Ce extragere 😅😅 foarte corecta 🤣",
+      "created": "2026-09-06T06:58:43.000Z",
+      "likes": 7,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682160241211507489",
+      "text": "Dar de ce a spus la final,hai să o vedem(pe câștigătoare)dacă nu știa genul?",
+      "created": "2026-09-05T21:05:32.000Z",
+      "likes": 9,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682294842329187075",
+      "text": "\"nici noi nu stim\"\ncu 2secunde inainte sa fie afisat: \"hai s-o vedem\" 🤣",
+      "created": "2026-09-06T05:48:54.000Z",
+      "likes": 24,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682168207881323286",
+      "text": "Cum fix din Constanța s-a câștigat ? 😂😂 Cel mai bine era cu tombolă și era mai credibil",
+      "created": "2026-09-05T21:36:39.000Z",
+      "likes": 22,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682220589105758998",
+      "text": "Sandu Denisa, lasa un comentariu daca ai primit masina",
+      "created": "2026-09-06T01:01:12.000Z",
+      "likes": 67,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682286511131329302",
+      "text": "S-a terminat Nibiru?",
+      "created": "2026-09-06T05:16:24.000Z",
+      "likes": 11,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682154280102429462",
+      "text": "Bine ca dăm masini chinezesti, in loc de ceva din vest",
+      "created": "2026-09-05T20:42:19.000Z",
+      "likes": 11,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153551052981014",
+      "text": "fa și mie cadou șeii ✌🏿🩷",
+      "created": "2026-09-05T20:39:36.000Z",
+      "likes": 16,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153758335304470",
+      "text": "Bine ca nam fost eu",
+      "created": "2026-09-05T20:40:23.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682255607822517014",
+      "text": "vrajeala",
+      "created": "2026-09-06T03:16:49.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682163261355852546",
+      "text": "multumesc mult pt cadoul oferit iubitei mele, ea conduce BYD si eu golf 4 1.9 alh",
+      "created": "2026-09-05T21:17:27.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682168706931409686",
+      "text": "De unde știai ca nu e acolo?",
+      "created": "2026-09-05T21:38:25.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153596758852374",
+      "text": "zicețimi când devide popular",
+      "created": "2026-09-05T20:39:50.000Z",
+      "likes": 8,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7683561469372154646",
+      "text": "Bună. Vreau ajutor pentru cazare 2027 . La un preț rezonabil",
+      "created": "2026-09-09T15:43:13.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682428389609259798",
+      "text": "Când se returnează banii pentru concertul Vanila din 27.08.2026 ??",
+      "created": "2026-09-06T14:26:12.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682825810839077654",
+      "text": "vrem să construiți urgent până în 2030 festival nibiru in franciza in zona Brăila Galați distanta numai 15 km intre 2 orașe cu număr total de 500 de mii de locuitori, veți avea minim 25 mii vizitatori 5 la sută din locuitori zilnic deci profitul e asigurat , la nibiru Costinești ați avut în medie 50 mii clienți zilnic cu transport greu de departe din constanta Mangalia tot cu 500 mii locuitori și turiști veniți la mare pe moment , deci este posibil să luați în considerare sugestia mea . 3",
+      "created": "2026-09-07T16:08:24.000Z",
+      "likes": 2,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682418974390764310",
+      "text": "Factura",
+      "created": "2026-09-06T13:49:40.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682735282978390806",
+      "text": "Nici nu o arătat mașina totul este o scenă falsă",
+      "created": "2026-09-07T10:17:19.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682336060647654166",
+      "text": "Dacă era bmw mai ziceam",
+      "created": "2026-09-06T08:28:11.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682644686766801686",
+      "text": "am încercat sa intru pe site ul cu pose si îmi arată indisponibil",
+      "created": "2026-09-07T04:26:25.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7684330015001346838",
+      "text": "Selly îmi dai folow te rog",
+      "created": "2026-09-11T17:25:26.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682380413763568406",
+      "text": "Coincidenta!!",
+      "created": "2026-09-06T11:20:01.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705237616047850262",
+      "text": "Maine poimaine aud ca vine si michael jackson in galati..",
+      "created": "2026-11-07T01:39:05.000Z",
+      "likes": 359,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705114124648973078",
+      "text": "Ajut creatori mici❤️❤️❤️",
+      "created": "2026-11-06T17:38:31.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705178558540743446",
+      "text": "Ba Iosif e bun pe vioara",
+      "created": "2026-11-06T21:48:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7683623723913741079",
+      "text": "Sandu Denis între timp",
+      "created": "2026-09-09T19:44:46.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682928571941700374",
+      "text": "Eu vreau să o văd pe Sandu Denisa.\no fi vre-o rudă de la Constanța.🤷‍♀️Să faci postare să o vedem și noi.",
+      "created": "2026-09-07T22:47:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153864272691990",
+      "text": "First?",
+      "created": "2026-09-05T20:40:55.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682465317790319362",
+      "text": "felicitări Selly!\nSunt din jud Constanta.\nAbia aștept 2027 sa fim sănătoși sa ne revedem cu bine ptr vara viitoare..🥰🥰🥰🥰",
+      "created": "2026-09-06T16:49:33.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682362374292947734",
+      "text": "puteți băga plăți cash la nibiru?",
+      "created": "2026-09-06T10:10:07.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153669844271894",
+      "text": "iubesc sa ajut creatori mici",
+      "created": "2026-09-05T20:40:03.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7687506562366210838",
+      "text": "Shelly adu KATSEYE la Nibiru",
+      "created": "2026-09-20T06:52:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7684305614894400288",
+      "text": "Bai selly eu vr sa vin cu prietena mea din franta dar zii si tu niste artisti sa o convingi , ca eu ascult tot , dar ea mai asa , zii si tu cativa , un lil wayne cv",
+      "created": "2026-09-11T15:50:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682405338150716182",
+      "text": "Președintele României!",
+      "created": "2026-09-06T12:56:45.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682499665569317654",
+      "text": "Vine bad bunny la beach please?",
+      "created": "2026-09-06T19:02:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682461876404355862",
+      "text": "ziua 11 cand il intreb pe shelly pt 2 bilete gratis la beach please✌️🥰",
+      "created": "2026-09-06T16:36:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153459274679063",
+      "text": "Primu",
+      "created": "2026-09-05T20:39:18.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682857298404606722",
+      "text": "Bro what is this what typa language is this[Crying][Pray] i searched shelly from brawl stars my dude",
+      "created": "2026-09-07T18:10:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682338247921877782",
+      "text": "Au aplaudat dacă e..",
+      "created": "2026-09-06T08:36:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153783522132758",
+      "text": "Al 19 lea îmi dai un Kukirin g2??😅😅😅",
+      "created": "2026-09-05T20:40:27.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153204209435414",
+      "text": "Al 3",
+      "created": "2026-09-05T20:38:16.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682168059049804566",
+      "text": "da bună extragerea ce vrăjeală offf",
+      "created": "2026-09-05T21:35:55.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153843014550294",
+      "text": "Suportăm creatori mici.",
+      "created": "2026-09-05T20:40:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682153651003835158",
+      "text": "coincidenta?",
+      "created": "2026-09-05T20:40:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682785339408515862",
+      "text": "",
+      "created": "2026-09-07T13:31:24.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7688327849860596503",
+      "text": "mama ta e profesoara mea de mateeeeee",
+      "created": "2026-09-22T11:59:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7684253435726332694",
+      "text": "mda",
+      "created": "2026-09-11T12:28:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7683561409308934934",
+      "text": "Bună. Ajută și pe",
+      "created": "2026-09-09T15:42:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7684634261220344598",
+      "text": "sunt aici din 2019",
+      "created": "2026-09-12T13:06:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7682152611734113558",
+      "comment_id": "7682824472747033366",
+      "text": "Am avut combinatie va pup😅",
+      "created": "2026-09-07T16:03:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676522659698459414",
+      "text": "opa 😂😂😂😂😂😂😂",
+      "created": "2026-08-21T16:29:02.000Z",
+      "likes": 6457,
+      "replies": 24,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676527599942746902",
+      "text": "sa mor eu daca mai calc vreodata la nibiru",
+      "created": "2026-08-21T16:48:16.000Z",
+      "likes": 3211,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676601514516988694",
+      "text": "Octavian e animalul meu spiritual",
+      "created": "2026-08-21T21:34:54.000Z",
+      "likes": 137,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676579389332964118",
+      "text": "Ala care a zis ca ar ierta-o daca il înșală, o sa fie inselat candva, ca deh, se iartă😂",
+      "created": "2026-08-21T20:09:02.000Z",
+      "likes": 15,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676762937062736662",
+      "text": "cred și eu că este atras de altă prietenă de-a ei 😂😂",
+      "created": "2026-08-22T08:01:30.000Z",
+      "likes": 6,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676509167826010902",
+      "text": "care sunt șansele sa vina Ivbelc la Nibiru 2027?",
+      "created": "2026-08-21T15:36:36.000Z",
+      "likes": 18,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676760512025363222",
+      "text": "Sa ai locația unu la altu, asta e încrederea din ziua de azi🤣",
+      "created": "2026-08-22T07:52:02.000Z",
+      "likes": 16,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676506953674097430",
+      "text": "al treilea bine ba selare",
+      "created": "2026-08-21T15:28:01.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7677213317798216470",
+      "text": "În felul ăsta nibiru nu mai e pentru famili😂😂😂 e pentru cei single",
+      "created": "2026-08-23T13:08:57.000Z",
+      "likes": 13,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676600391967261462",
+      "text": "Chair voiam să vin la nibiru",
+      "created": "2026-08-21T21:30:46.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676550651283292950",
+      "text": "Il cred..",
+      "created": "2026-08-21T18:17:32.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676840856623760150",
+      "text": "da, sa faceti cand vin si eu cu barbati-miu😂😂",
+      "created": "2026-08-22T13:03:37.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676533675220386592",
+      "text": "acolo se cuplează oameni pe viață 🤣",
+      "created": "2026-08-21T17:11:42.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7677496605159883542",
+      "text": "Toni și Alina mergând împreună la Nibiru pe viață de acum",
+      "created": "2026-08-24T07:28:46.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676812900455482135",
+      "text": "S",
+      "created": "2026-08-22T11:15:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676933616816014102",
+      "text": "bă Selly scoate nibirul că ai tineretul pe jumate",
+      "created": "2026-08-22T19:03:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676838561535214358",
+      "text": "Scoate asta din ferstival. Ca daca ma prinde nevasta mea. Cu asa ce va. Sunt mort 🤣😂😂😂",
+      "created": "2026-08-22T12:54:59.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7679871332523328278",
+      "text": "cine e Roxana ?😀",
+      "created": "2026-08-30T17:03:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676506371660137248",
+      "text": "firstt",
+      "created": "2026-08-21T15:25:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676530957558055702",
+      "text": "Hopaaaaa",
+      "created": "2026-08-21T17:01:09.000Z",
+      "likes": 117,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676767671159554838",
+      "text": "cre ca toni ramane cu alina",
+      "created": "2026-08-22T08:19:59.000Z",
+      "likes": 13,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676727318815818518",
+      "text": "Hai ca pana la urma o sa vina Toni cu Alina la Nibiru🤣",
+      "created": "2026-08-22T05:43:53.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676562965851980566",
+      "text": "respect TONI😁",
+      "created": "2026-08-21T19:05:18.000Z",
+      "likes": 19,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676589115522007830",
+      "text": "Salut selly aș vrea să vin și eu la poligraf ?te rog zi 👍🏽",
+      "created": "2026-08-21T20:46:55.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676682985207268118",
+      "text": "asta e ultimul vere",
+      "created": "2026-08-22T02:52:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7681759685632410390",
+      "text": "Președintele României!",
+      "created": "2026-09-04T19:11:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7681976377571050262",
+      "text": "am visat urat azi noapte 😂😂😂",
+      "created": "2026-09-05T09:12:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676505968343466774",
+      "text": "primu șelare",
+      "created": "2026-08-21T15:24:06.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700235149404799766",
+      "text": "tot fara notificări push despre tranzacții a ramas☠️☠️",
+      "created": "2026-10-24T14:05:31.000Z",
+      "likes": 47,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700393641977889558",
+      "text": "Sa scoata taxele de transfer spre alte banci ca sunt de rahat in 2026",
+      "created": "2026-10-25T00:21:36.000Z",
+      "likes": 25,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699764041712108310",
+      "text": "Arată ca Revolut",
+      "created": "2026-10-23T07:38:07.000Z",
+      "likes": 24,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699931115677008643",
+      "text": "Este nasol rauu",
+      "created": "2026-10-23T18:25:51.000Z",
+      "likes": 18,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700695103364989698",
+      "text": "e f prost design-ul, era mult mai bun inainte",
+      "created": "2026-10-25T19:50:28.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699538174351147798",
+      "text": "Când o să faci card virtual cu beach please?",
+      "created": "2026-10-22T17:00:49.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700687829646459670",
+      "text": "Cea mai hoață bancă posibilă la ce bancă mai ai comision pe transfer spre alte conturi. Comision pentru retrageri de la alte atm uri. Ma uimesc cand aud de la colegi cate si mai cate. BT si CECBANK😂😂",
+      "created": "2026-10-25T19:22:00.000Z",
+      "likes": 4,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699520911880176406",
+      "text": "Primul 👌🏻",
+      "created": "2026-10-22T15:54:04.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700534249523364630",
+      "text": "Revolut este cel mai bun aplicație.",
+      "created": "2026-10-25T09:26:24.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699521170371052310",
+      "text": "Sustin creatorii mici",
+      "created": "2026-10-22T15:54:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699982921444770563",
+      "text": "Revolut V2😂😂",
+      "created": "2026-10-23T21:46:54.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699526315036787478",
+      "text": "Dar poți să faci împrumut la ei",
+      "created": "2026-10-22T16:14:58.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699521032651342594",
+      "text": "Primul 💪 cea mai tare bancă BT !!!!!",
+      "created": "2026-10-22T15:54:29.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699555272847000342",
+      "text": "eu nu",
+      "created": "2026-10-22T18:07:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7708660490654319382",
+      "text": "cea mai proasta banca",
+      "created": "2026-11-16T07:00:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699521794780873494",
+      "text": "Or",
+      "created": "2026-10-22T15:57:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700693933915587350",
+      "text": "",
+      "created": "2026-10-25T19:45:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7701793146455769878",
+      "text": "da da doar ptr IOS pe android aceeași mâncare de pește",
+      "created": "2026-10-28T18:51:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699521292987761430",
+      "text": "te pup selly zici că suntem la ora de financiara",
+      "created": "2026-10-22T15:55:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7700632280919163651",
+      "text": "Cred ca e singura banca din romania care nu a integrat inca platile prin ropay, ca sa ia ei comisioane. Orice alta banca are mai putine comisioane decat ei, si cel mai probabil si aplicatia mai buna",
+      "created": "2026-10-25T15:46:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7702819349892170498",
+      "text": "Președintele României!",
+      "created": "2026-10-31T13:13:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699521150242652950",
+      "text": "Wowww",
+      "created": "2026-10-22T15:55:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699926524695413526",
+      "text": "susțin creatori mici!",
+      "created": "2026-10-23T18:07:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699824968628208406",
+      "text": "@Cățănaș🥷🏿:ziua 1 in care te rog sa imi dai bilet la beach please ca sa il vad pe idolul meu la care ma uit de mic @xSlayder ca sa il vad cum canta",
+      "created": "2026-10-23T11:34:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699520812567708438",
+      "text": "lrimu",
+      "created": "2026-10-22T15:53:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7705881514001138455",
+      "text": "Design nou Brv brv au băgat reguli noi la carduri ptr copii",
+      "created": "2026-11-08T19:16:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679963292533526",
+      "text": "Fata este martor?",
+      "created": "2026-08-11T07:57:32.000Z",
+      "likes": 301,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672860633281594134",
+      "text": "Napoleon nu a fost rege.",
+      "created": "2026-08-11T19:38:23.000Z",
+      "likes": 15,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672729046141453078",
+      "text": "Cel cu cămașa trebuia să câștige (părerea mea) 🤔la ultima întrebare ridică primul mâna și sigur știa răspunsul",
+      "created": "2026-08-11T11:07:51.000Z",
+      "likes": 4,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672680165736448791",
+      "text": "Charlie kirk la nibiru?😳",
+      "created": "2026-08-11T07:58:16.000Z",
+      "likes": 85,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7673239673628918550",
+      "text": "dar fata ce făcea ? eu cred că era în juriu ..😅",
+      "created": "2026-08-12T20:09:15.000Z",
+      "likes": 21,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679051504796438",
+      "text": "ajut creatorii mici👍👍👍",
+      "created": "2026-08-11T07:53:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672795326181442326",
+      "text": "La mine",
+      "created": "2026-08-11T15:25:03.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672736031616353046",
+      "text": "Monahisa",
+      "created": "2026-08-11T11:34:58.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672859771813970710",
+      "text": "Prima!",
+      "created": "2026-08-11T19:35:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672732228048782102",
+      "text": "selly adu bug mafia plsss",
+      "created": "2026-08-11T11:20:06.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672691711495455510",
+      "text": "Matei Jucan e peste tot😎",
+      "created": "2026-08-11T08:42:54.000Z",
+      "likes": 19,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7673185602581807894",
+      "text": "Napoleon nu a fost rege",
+      "created": "2026-08-12T16:39:22.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672680443083391766",
+      "text": "",
+      "created": "2026-08-11T07:59:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679601923588886",
+      "text": "primul",
+      "created": "2026-08-11T07:56:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679488991396631",
+      "text": "😂😂😂 Bun",
+      "created": "2026-08-11T07:55:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672717928915354390",
+      "text": "la ultima intrebare cu raspunsul \"Napoleon\" se vede clar ca celalalt băiat (Cosmin) a ridicat mana primul. Fiind la egalitate, consider ca a fost o eroare si el trebuia sa câștige premiul.",
+      "created": "2026-08-11T10:24:33.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672696355583984406",
+      "text": "A rupt băiatul istoria la 179 💪",
+      "created": "2026-08-11T09:00:55.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672823941123064598",
+      "text": "acel cod qr nu are nicio roata 😂",
+      "created": "2026-08-11T17:15:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679423712084758",
+      "text": "prima",
+      "created": "2026-08-11T07:55:26.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7674912679202603798",
+      "text": "38 de minute a durat , Anglia impotriva la o tara/insula din asta micuta.",
+      "created": "2026-08-17T08:21:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679504917512982",
+      "text": "al 13 te iubescccc",
+      "created": "2026-08-11T07:55:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7673401398550430486",
+      "text": "Greșit răspunsul la prima întrebare.. Regimul comunist nu a căzut inca😂... Surpriza!!!",
+      "created": "2026-08-13T06:37:26.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7673235513130173206",
+      "text": "Selly te rog dă-mi șarpele de 3m ca l-am câștigat și nu mi l-au dat am dat 300lei",
+      "created": "2026-08-12T19:53:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7673440194732999446",
+      "text": "Fata :",
+      "created": "2026-08-13T09:07:23.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672749597051323158",
+      "text": "Vrem nibiru winter 😩",
+      "created": "2026-08-11T12:27:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7681662368451363606",
+      "text": "Celălalt băiat a ridicat mâna primul la ultima întrebare",
+      "created": "2026-09-04T12:53:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672740631613997847",
+      "text": "shelly adul pe @IDEA$^H ★˙ in bizz house",
+      "created": "2026-08-11T11:52:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672727591987626774",
+      "text": "cei de la filologie care au mâncat istoria pe pâine 👉",
+      "created": "2026-08-11T11:01:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672714834107122454",
+      "text": "Bună Selly, vreau să merg cu iubitul meu la Luis Gabriel, pe 30 august și vrem bilete la categoria A, cu loc la masă, biletele sunt nominale? Trebuie să le cumpărăm separat sau le pot lua eu pe amândouă ?",
+      "created": "2026-08-11T10:12:39.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672678897502192406",
+      "text": "prima hahaha",
+      "created": "2026-08-11T07:53:11.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672670767666774806",
+      "text": "cum procedam in legatura cu tombola,as vrea sa fac o oferta la un vitel ,dar nu an fondurile necesare",
+      "created": "2026-08-11T08:16:31.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672681635401450262",
+      "text": "Le știam pe toate 🥰",
+      "created": "2026-08-11T08:03:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672681068491178774",
+      "text": "Napoleon nu a fost rege a fost împărat 😁😁😁intrebare capcana 😁😁😁",
+      "created": "2026-08-11T08:01:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672678947700835094",
+      "text": "doilea",
+      "created": "2026-08-11T07:53:40.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672682082687206166",
+      "text": "sama chemati cand ajunge virall",
+      "created": "2026-08-11T08:05:52.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679704516641558",
+      "text": "Primu",
+      "created": "2026-08-11T07:56:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679400395293462",
+      "text": "Selly cine canta pe 19 august la Nibiru???",
+      "created": "2026-08-11T07:55:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679174465766166",
+      "text": "primul",
+      "created": "2026-08-11T07:54:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717203229339452182",
+      "text": "Selly mai faci filmul buzz hause???",
+      "created": "2026-12-09T07:31:11.000Z",
+      "likes": 21,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717700367251276567",
+      "text": "Buzz house 3 când",
+      "created": "2026-12-10T15:40:03.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716978256533553943",
+      "text": "Vreau bilet la beach please sunt primul",
+      "created": "2026-12-08T16:57:39.000Z",
+      "likes": 9,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716998497967244054",
+      "text": "Am încercat să cumpăr din prima secundă pe site am stat eu și încă 5 prieteni și la toți ne a dat eroare am stat le am băgat în coș și când să plătesc nu am putut deoarece mi a dat eroare",
+      "created": "2026-12-08T18:16:11.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717012243901465366",
+      "text": "selly mai faci buzz house?",
+      "created": "2026-12-08T19:09:31.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717333120195019538",
+      "text": "ziua 1 incercand sa il conving pe Selly sa il aduca pe Carlas Dreams la Beach Please",
+      "created": "2026-12-09T15:54:15.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717364355160326934",
+      "text": "Rege mai faci buzz house 4?",
+      "created": "2026-12-09T17:56:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716983121480516374",
+      "text": "Eu",
+      "created": "2026-12-08T17:16:18.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717729189255955222",
+      "text": "Fuego what are you doing here?",
+      "created": "2026-12-10T17:31:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717154461294691094",
+      "text": "dacă venim cu crai la tine ne primești ?? 🫶crai de,la Lupeni",
+      "created": "2026-12-09T04:29:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7718395857888346882",
+      "text": "DAY 1 OF TRYING TO REACH OUT TO SELLY TO GIVE ME A NEW TICKET BECAUSE MY OLD ONE GOT STOLEN SOMEHOW",
+      "created": "2026-12-12T12:38:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717699030999188246",
+      "text": "am primit 200 lei si au invalizi pentru ca contul bancar nui bun Inselatorie",
+      "created": "2026-12-10T15:34:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717042884276781846",
+      "text": "Lasa adresa ca te saturii de colindatorii pana pe 24 😂",
+      "created": "2026-12-08T21:08:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7718044923153253142",
+      "text": "selly când mai faci buzz house",
+      "created": "2026-12-11T13:56:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717394459646264086",
+      "text": "Selly aduci Gorillaz în 2028 sau în 2029 la Beach Please? sau RockDays? :)))))",
+      "created": "2026-12-09T19:52:30.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716978946223063830",
+      "text": "vreau bilet la galaxia te rog mi am luat la beach please dar nu am bani si pentru galaxia😭",
+      "created": "2026-12-08T17:00:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716978952175813399",
+      "text": "Bă, nush, mă duc să-l întreb pe Grindeanu, îmi zici când îl găsesc la birou?",
+      "created": "2026-12-08T17:00:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717958828361237287",
+      "text": "doar în România?",
+      "created": "2026-12-11T08:22:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717549214200414998",
+      "text": "vreau si eu 1k euro ?😂😅",
+      "created": "2026-12-10T05:53:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717390273487487766",
+      "text": "Acuma ascultam o melodie de la Voltaj si m am emoționat total. Ei nu vin ? sau cel putin la rock days sa vina daca nu constant pe promenada",
+      "created": "2026-12-09T19:36:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7718187312068838166",
+      "text": "selly de ce nu il mai aduci pe nle",
+      "created": "2026-12-11T23:09:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717636401919476486",
+      "text": "În decembrie",
+      "created": "2026-12-10T11:31:00.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717357696097813270",
+      "text": "in August ești valabil?",
+      "created": "2026-12-09T17:29:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717281012905018134",
+      "text": "Mi-e mi-a reușit",
+      "created": "2026-12-09T12:32:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716980628390724374",
+      "text": "Bilete din seara asta unde sunt pe eMag sau siteeee",
+      "created": "2026-12-08T17:06:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717430078120215318",
+      "text": "Nu mai faci buzzhouse anul asta?",
+      "created": "2026-12-09T22:10:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717003656567096086",
+      "text": "Am încercat să cumpăr din prima secundă pe site am stat eu și încă 5 prieteni și la toți ne a dat eroare am stat le am băgat în coș și când să plătesc nu am putut deoarece mi a dat eroare",
+      "created": "2026-12-08T18:36:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7718017644570280726",
+      "text": "șeli😍😍😍😍 te iubescccccccc",
+      "created": "2026-12-11T12:12:00.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7705011819925439265",
+      "text": "Selly nu am prins bilet la un leu am stat cu 10 fete toată noaptea ca să prindem în loc să dormim❗️",
+      "created": "2026-11-06T11:02:06.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699520805759304470",
+      "text": "Altfel vad acei 5 lei de pe cont",
+      "created": "2026-10-22T15:53:27.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699910981278876438",
+      "text": "tot varza e",
+      "created": "2026-10-23T17:07:31.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7701530313076425494",
+      "text": "să mă cac în update ul tău că amu nu mai merge să mă conectez pe cont",
+      "created": "2026-10-28T01:54:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699795978493641494",
+      "text": "O sa vina si la BT pay kiddo actualizarea?",
+      "created": "2026-10-23T09:41:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7702571219427590914",
+      "text": "E mai nasoală decat inainte",
+      "created": "2026-10-30T21:10:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7704176244291765022",
+      "text": "Daca se acceptă Donațiile e Beton cu P mare !",
+      "created": "2026-11-04T04:58:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699946795933893398",
+      "text": "@Cris MJ",
+      "created": "2026-10-23T19:26:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699520934260835094",
+      "text": "[Inocent][Inocent][Inocent]",
+      "created": "2026-10-22T15:54:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717700388291740422",
+      "text": "Please make FLEXI option available for tickets purchased in November as well! It wasn’t offered when we bought our tickets, and it’s unfair to introduce it later without giving existing ticket holders the same opportunity. We should have the option to upgrade too!",
+      "created": "2026-12-10T15:39:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716982578385912598",
+      "text": "Colindătorii mă evită😂😂",
+      "created": "2026-12-08T17:14:36.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717715222861169430",
+      "text": "tot anu 🤣😂😂🫣",
+      "created": "2026-12-10T16:37:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717747382506783510",
+      "text": "Anunți și tu un artist la K-pop days?????",
+      "created": "2026-12-10T18:41:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717728787375129366",
+      "text": "Selly am vrut și eu să iau un bilet cu 50% reducere dar nu a mers plata și când am dat să plătesc din nou nu a mai mers cuponul mi-l reactivezi și mie?",
+      "created": "2026-12-10T17:29:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717431199652315926",
+      "text": "Mise pare mie sau a zis bine primesc",
+      "created": "2026-12-09T22:15:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717167313230267158",
+      "text": "reclama la cola 😅😅😅",
+      "created": "2026-12-09T05:14:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707628514870231830",
+      "text": "pentru biletele luate de black Friday de pe emag cand primim emailurile cu biletele?",
+      "created": "2026-11-13T12:15:45.000Z",
+      "likes": 6,
+      "replies": 5,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7708474099355042582",
+      "text": "totuși ce profit ai avut cu Nibiru?",
+      "created": "2026-11-15T18:56:44.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7708128794636288790",
+      "text": "selly sper ca anul asta faci mai mic golden circle ul",
+      "created": "2026-11-14T20:36:41.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707622486246310678",
+      "text": "SELLLLLLLYYYYYYYYYYYYYY POȚI SA RAPUNZI E CV SERIOSSSSSSS",
+      "created": "2026-11-13T11:52:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707747447038935810",
+      "text": "Selly Președinte !Scoate țara din datori!!!😁",
+      "created": "2026-11-13T19:57:17.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707709340179104535",
+      "text": "Coca coaa😂😂😂",
+      "created": "2026-11-13T17:29:17.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707689886560043808",
+      "text": "Șelly am nevoie de o mașină (electrică dacă se poate) să o bag pe taxi și o plătesc în rate.\nPoate sa rămână pe numele tău până o achit.\nsă mă întorc în România acasă",
+      "created": "2026-11-13T16:13:40.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7708076932874142486",
+      "text": "selly poti face un videoclip ca va urmaresc",
+      "created": "2026-11-14T17:16:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707609194010166038",
+      "text": "A doua",
+      "created": "2026-11-13T11:00:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7708109567770723074",
+      "text": "SELLY MAI VINO LA GALATI LA ANU TE ROG",
+      "created": "2026-11-14T19:22:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7708377566857102103",
+      "text": "salut zi-mi și mie cum iau legătura sa imi ia bilet pentru mine si soție si trei copi te rog???",
+      "created": "2026-11-15T12:42:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707640763014759190",
+      "text": "",
+      "created": "2026-11-13T13:03:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7712093830950912790",
+      "text": "coca cola",
+      "created": "2026-11-25T13:03:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707608817560109846",
+      "text": "al doilea",
+      "created": "2026-11-13T10:59:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707608765080617750",
+      "text": "ok",
+      "created": "2026-11-13T10:59:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707608607357649667",
+      "text": "primaa",
+      "created": "2026-11-13T10:58:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707609212830991107",
+      "text": "Acum 3 min",
+      "created": "2026-11-13T11:00:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707609074834260758",
+      "text": "Early",
+      "created": "2026-11-13T11:00:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707608957548921623",
+      "text": "Mda",
+      "created": "2026-11-13T10:59:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7708090836118045463",
+      "text": "ba selly vi la ziua lui zandar?",
+      "created": "2026-11-14T18:09:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707609264679813910",
+      "text": "vrem inapoi dozele de 0,33",
+      "created": "2026-11-13T11:01:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7710209946474595094",
+      "text": "reclama nesănătoasă,consumați apa cea mai bună",
+      "created": "2026-11-20T11:13:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707659493274190614",
+      "text": "[Inimă roșie][Inimă roșie][Inimă roșie]",
+      "created": "2026-11-13T14:15:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707610201604113174",
+      "text": "Smecher design ul de ce sa mint",
+      "created": "2026-11-13T11:05:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7707608484975578390",
+      "comment_id": "7707608749956285206",
+      "text": "✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️✌️",
+      "created": "2026-11-13T10:59:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677855322691273495",
+      "text": "“După atâta timp, da” girl……🫠",
+      "created": "2026-08-25T06:40:44.000Z",
+      "likes": 355,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677646147608036118",
+      "text": "sa ma distrez la nibiru❌\no testez pe iubita mea👍",
+      "created": "2026-08-24T17:08:43.000Z",
+      "likes": 181,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645866936910614",
+      "text": "Ajut creatori mici",
+      "created": "2026-08-24T17:07:30.000Z",
+      "likes": 8,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677907756611126038",
+      "text": "ce generație....",
+      "created": "2026-08-25T10:03:50.000Z",
+      "likes": 34,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677697631493423894",
+      "text": "Mai vrem șeiiiii",
+      "created": "2026-08-24T20:28:19.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677878435775038230",
+      "text": "NexT 2027 🙏",
+      "created": "2026-08-25T08:10:00.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7678044734489297686",
+      "text": "Toate au avut explicatie dar selly a facut manevree😂😂😂",
+      "created": "2026-08-25T18:55:20.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7687507211727717142",
+      "text": "Shelly adu KATSEYE la Nibiru",
+      "created": "2026-09-20T06:54:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645353089499937",
+      "text": "Primu",
+      "created": "2026-08-24T17:05:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7680288355322938134",
+      "text": "cât costă un poligraf la Nibiru ?",
+      "created": "2026-08-31T20:01:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7681759429119214338",
+      "text": "Președintele României!",
+      "created": "2026-09-04T19:10:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645702071239446",
+      "text": "Prima",
+      "created": "2026-08-24T17:06:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677688904887223062",
+      "text": "lepiiiiii💪🏽💪🏽💪🏽",
+      "created": "2026-08-24T19:54:22.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677863068507865888",
+      "text": "",
+      "created": "2026-08-25T07:10:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645405739975446",
+      "text": "Primu",
+      "created": "2026-08-24T17:05:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645649010148128",
+      "text": "1",
+      "created": "2026-08-24T17:06:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645593186927382",
+      "text": "Primu",
+      "created": "2026-08-24T17:06:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677895132280685334",
+      "text": "fetelor ori mergeti amandoua ori cautati va altii 🤣",
+      "created": "2026-08-25T09:14:58.000Z",
+      "likes": 9,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645322197910294",
+      "text": "🤟🤟🤟",
+      "created": "2026-08-24T17:05:31.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645494944908054",
+      "text": "❤️❤️❤️",
+      "created": "2026-08-24T17:06:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7677644710005067030",
+      "comment_id": "7677645465605800726",
+      "text": "@selly tag te rog cand e viral 🙏🙏🙏",
+      "created": "2026-08-24T17:06:05.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705860465242637078",
+      "text": "[Inimă roșie][Inimă roșie][Inimă roșie]",
+      "created": "2026-11-08T17:54:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7705571910801883926",
+      "text": "✨✨✨",
+      "created": "2026-11-07T23:15:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705113544173440278",
+      "comment_id": "7707935438577058582",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-14T08:06:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676607068023259906",
+      "text": "Ea când a răspuns ?",
+      "created": "2026-08-21T21:56:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676775539802374934",
+      "text": "Maaamaaa :))) top formatul asta 😂",
+      "created": "2026-08-22T08:50:37.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676522214942147351",
+      "text": "ultimu",
+      "created": "2026-08-21T16:27:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676629054816060182",
+      "text": "nu cred că mai vin la nibiru ne auzim când iei un concediu in alta țară 😂",
+      "created": "2026-08-21T23:21:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676544901767004951",
+      "text": "vreau si eu cu sotul plss😁🤣",
+      "created": "2026-08-21T17:55:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676786676589789975",
+      "text": "Am crezut ca e tacsu",
+      "created": "2026-08-22T09:33:33.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676572704112968470",
+      "text": "",
+      "created": "2026-08-21T19:43:08.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676566977896448790",
+      "text": "",
+      "created": "2026-08-21T19:20:48.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676513820156232470",
+      "text": "le ai băgat Mortu in casa la toți",
+      "created": "2026-08-21T15:54:39.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676568270829093665",
+      "text": "...ok live-uri nu ai facut de la Nibiru ,dar de ce nu a fost absolut nimic pe youtube ,in conditiile in care te pregateai sa lansezi Nibiru te bateai cu pumnii in piept ca o sa fie content garla pe youtube ...si ce a fost ? fix NIMIC ,in conditiile in care YOUTUBUL ROMANESC ESTE MORT la ora actuala ...nu puteai sa pui astea pe canal ? sau MINTE-MA FRUMOS de la Nibiru ...ZERO ...dar sa dam din gura stim ...",
+      "created": "2026-08-21T19:25:52.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676558850488582934",
+      "text": "Vulpița la Nibiru înainte de GTA 6?",
+      "created": "2026-08-21T18:49:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676552378778665750",
+      "text": "el e atras macar de ea?",
+      "created": "2026-08-21T18:24:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676506495546508054",
+      "text": "al doilea Șelare",
+      "created": "2026-08-21T15:26:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676916162622898966",
+      "text": "",
+      "created": "2026-08-22T17:56:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676950178385265430",
+      "text": "😁😁😁",
+      "created": "2026-08-22T20:07:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676928294294127382",
+      "text": "😁😁😁",
+      "created": "2026-08-22T18:43:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676900319741461270",
+      "text": "Nu mai vin la anu Selly",
+      "created": "2026-08-22T16:54:25.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676845118778868502",
+      "text": "2 bilete=2 despărțiri",
+      "created": "2026-08-22T13:20:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693907026040701718",
+      "text": "Oscahrr piatshri",
+      "created": "2026-10-07T12:49:19.000Z",
+      "likes": 70,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693904923210056470",
+      "text": "poți să vorbești cu lando și piastri da nu cu Russell, kimi, fernando sau leclerc.",
+      "created": "2026-10-07T12:41:22.000Z",
+      "likes": 22,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693954718226678550",
+      "text": "da cu verstappen când ??",
+      "created": "2026-10-07T15:54:31.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7700964731108442902",
+      "text": "Uite ca ca eu am avut sansa sa fac si poze cu cei 2 mondiali ia zi,daca vrei iti arat si acreditarile active international 🥰🥰",
+      "created": "2026-10-26T13:16:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693911291829076758",
+      "text": "Deschide nibiru de Halloween",
+      "created": "2026-10-07T13:06:06.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693913592374887190",
+      "text": "Bine ca nu imi apare 😭",
+      "created": "2026-10-07T13:14:52.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694845936486777623",
+      "text": "cheers😄",
+      "created": "2026-10-10T04:25:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693885148999238433",
+      "text": "Seli",
+      "created": "2026-10-07T11:24:16.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693925497332515606",
+      "text": "ce zice voyo?",
+      "created": "2026-10-07T14:01:03.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7697272088055268118",
+      "text": "eu am deschis",
+      "created": "2026-10-16T14:27:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694360850979226390",
+      "text": "Auzi Shelly chiar vi la Deva shopping city?",
+      "created": "2026-10-08T18:10:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694688728576951063",
+      "text": "",
+      "created": "2026-10-09T15:22:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7696847512620532502",
+      "text": "Aștept să mă sune să-i cer un milion până la salariu 😂",
+      "created": "2026-10-15T11:00:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7695409431287448342",
+      "text": "Si ce sa fac cu ei pe Facetime?",
+      "created": "2026-10-11T13:59:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7702818873234408214",
+      "text": "Președintele României!",
+      "created": "2026-10-31T13:11:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693902609191846678",
+      "text": "Era mai fain daca era Russell, Kimi, Halmiton, Alonso sau Leclerc dar e bine si asa, si vorbesc cu ei in engleza???",
+      "created": "2026-10-07T12:32:23.000Z",
+      "likes": 20,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693930335646155552",
+      "text": "SI daca nu suntem fani Mclaren? 😳",
+      "created": "2026-10-07T14:19:35.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694250401377288982",
+      "text": "semnul meu in viata…",
+      "created": "2026-10-08T11:01:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693919594952426262",
+      "text": "fan mecrarăn✨✨",
+      "created": "2026-10-07T13:38:07.000Z",
+      "likes": 18,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693938406056919830",
+      "text": "Președintele României!",
+      "created": "2026-10-07T14:50:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694017270029386529",
+      "text": "R I P",
+      "created": "2026-10-07T19:56:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7701679360943964950",
+      "text": "🥰🥰🥰",
+      "created": "2026-10-28T11:29:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699522336888521495",
+      "text": "[Malu][Malu][Malu]",
+      "created": "2026-10-22T15:59:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7699521243254637334",
+      "text": "😌😌😌",
+      "created": "2026-10-22T15:55:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7699520477101886742",
+      "comment_id": "7712887567515992854",
+      "text": "erau bune și niște notificați pentru încasări.\nele sunt disponibile doar când primești de la clienții BT😒 in rest ai variantă cu sms ce nu mă încălzește deloc.\nși trebuie făcut cumva să se vadă tot istoricul de transferuri cu o persoană!\n@Banca Transilvania",
+      "created": "2026-11-27T16:23:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7680285355216077590",
+      "text": "Ala din stanga e colegu ala de zice ca nu stie nimic si dupa ia 10",
+      "created": "2026-08-31T19:50:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672716575057380118",
+      "text": "dați și voi un subscribe la acest canal de youtube🫡",
+      "created": "2026-08-11T10:19:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672739858565956354",
+      "text": "Trebuia sa asculti de sfatul lui @Matei Jucan 😕🥲",
+      "created": "2026-08-11T11:49:43.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7705459654318555926",
+      "text": "😂😂😂",
+      "created": "2026-11-07T15:59:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672851270075941654",
+      "text": "👀👀👀",
+      "created": "2026-08-11T19:01:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672704197490033441",
+      "text": "😂😂😂",
+      "created": "2026-08-11T09:31:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679202692383510",
+      "text": "💕💕💕",
+      "created": "2026-08-11T07:54:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716998328110187286",
+      "text": "Bun Selly bune bilete",
+      "created": "2026-12-08T18:15:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716986357457650454",
+      "text": "Oricând si eu 🙏🙏🥰",
+      "created": "2026-12-08T17:29:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716987032245732118",
+      "text": "Ai 100 de lei pună manie",
+      "created": "2026-12-08T17:31:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716979107062350614",
+      "text": "adul pe Ken la beach please",
+      "created": "2026-12-08T17:00:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717612932435936033",
+      "text": "Să-mi bag de nu te caut vara viitoare",
+      "created": "2026-12-10T10:00:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717002205229269782",
+      "text": "ce ai cautat la Grindeanu in parlament",
+      "created": "2026-12-08T18:30:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7718043709511500546",
+      "text": "Buna selly , ma intrebam daca ai putea ajuta liceul meu cu o favoare ? Tocmai ce liceul meu a fost vandalizat si ma intrebam daca ai putea sa ajuti?",
+      "created": "2026-12-11T13:52:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716985836525191958",
+      "text": "✌️",
+      "created": "2026-12-08T17:27:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717643400514732833",
+      "text": "🥰🥰🥰",
+      "created": "2026-12-10T11:58:40.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7716980422621872918",
+      "text": "😁😁😁",
+      "created": "2026-12-08T17:05:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717246228245660438",
+      "text": "😎😎😎",
+      "created": "2026-12-09T10:18:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717195297035338518",
+      "text": "toate că toate respect pentru ceea ce faci dar avem o rugăminte la tine să nu le faci campanie celor nealesi care ne conduc acum",
+      "created": "2026-12-09T07:00:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717178423643259670",
+      "text": "Asta era , să am ce baga la cola pe magazine .. Minte fraților , nu e adevărat 😂",
+      "created": "2026-12-09T05:56:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717163129809797911",
+      "text": "💞💞💞💞",
+      "created": "2026-12-09T04:56:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7716977966730759446",
+      "comment_id": "7717728816199598850",
+      "text": "👍",
+      "created": "2026-12-10T17:30:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705093169335059207",
+      "text": "până la urmă ce artist internațional vine la Rock Days?",
+      "created": "2026-11-06T16:16:49.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705095720517190422",
+      "text": "Selly adu-l pe Ken Carson la Beach please anul ăsta baaa",
+      "created": "2026-11-06T16:27:23.000Z",
+      "likes": 17,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705506995680609046",
+      "text": "Da da da 🙈",
+      "created": "2026-11-07T19:03:13.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7706385125705810711",
+      "text": "Președintele României!",
+      "created": "2026-11-10T03:53:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705097622616687382",
+      "text": "O să fie buzz house 4 ?",
+      "created": "2026-11-06T16:34:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705400592050864918",
+      "text": "când mai vi la Galați",
+      "created": "2026-11-07T12:10:12.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705056261008474902",
+      "text": "Primuuu dar smecher ma",
+      "created": "2026-11-06T13:53:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705736062223926038",
+      "text": "asta am facut cu colegi mei in tabară.",
+      "created": "2026-11-08T09:51:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705058527900009224",
+      "text": "al doilea",
+      "created": "2026-11-06T14:02:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705484288347554582",
+      "text": "daily",
+      "created": "2026-11-07T17:34:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705077303391011606",
+      "text": "[Inimă roșie][Inimă roșie][Inimă roșie]",
+      "created": "2026-11-06T15:15:42.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7705055309894552854",
+      "comment_id": "7705823989537506070",
+      "text": "😂😂",
+      "created": "2026-11-08T15:33:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676547862779478806",
+      "text": "",
+      "created": "2026-08-21T18:06:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676508220957147937",
+      "text": "A SAPTEAAAA",
+      "created": "2026-08-21T15:32:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7677261970525242134",
+      "text": "se mai întâmplă",
+      "created": "2026-08-23T16:17:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693884668811182870",
+      "text": "Apa",
+      "created": "2026-10-07T11:22:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693884615106708246",
+      "text": "thirdd",
+      "created": "2026-10-07T11:22:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694372467682362115",
+      "text": "AM AUZIT EU CUMVA LANDO?",
+      "created": "2026-10-08T18:55:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7693995479664149270",
+      "text": "broo ce te ai bronzat😂😂",
+      "created": "2026-10-07T18:32:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694638906491781940",
+      "text": "Cine e primul International 2027?",
+      "created": "2026-10-09T12:09:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694654282977198870",
+      "text": "[Inimă roșie][Inimă roșie][Inimă roșie]",
+      "created": "2026-10-09T13:09:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7694582812103672598",
+      "text": "Selly, faci reducere la biletele beach please de black Friday?",
+      "created": "2026-10-09T08:31:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679881369781014",
+      "text": "Numai bile șeyyy",
+      "created": "2026-08-11T07:57:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672678972954641174",
+      "text": ".",
+      "created": "2026-08-11T07:53:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672740629751055126",
+      "text": "shelly adul pe @IDᄃΛ$Ή ✮⋆˙ in bizz house",
+      "created": "2026-08-11T11:52:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7676505358306921750",
+      "comment_id": "7676757570666087190",
+      "text": "😳😳😳",
+      "created": "2026-08-22T07:41:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7693883694318128406",
+      "comment_id": "7695109366546416406",
+      "text": "Te rog răspunde la clipul de la @Bubble Waffles Iași | Desert",
+      "created": "2026-10-10T18:34:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668706432782942998",
+      "text": "daca la kpop days vin cu mama prietenei mele pot parintii mei sa faca o imputernicire notariala si acord parental ca sa intru cu ele?",
+      "created": "2026-07-31T14:57:51.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426831078507286",
+      "text": "Ajut creatorii mici..",
+      "created": "2026-07-30T20:52:51.000Z",
+      "likes": 7,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668582974158291734",
+      "text": "Nu pot să creeeed!! Doamna Liliana!!! 🥹🥹🥹 Cea mai superbă doamnă învățătoare ❤️❤️",
+      "created": "2026-07-31T06:59:14.000Z",
+      "likes": 77,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7669394912663847702",
+      "text": "Ce dragut",
+      "created": "2026-08-02T11:29:30.000Z",
+      "likes": 17,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427007827739414",
+      "text": "slaut selly raspundemi te rog si dca poti sami dai 100 de euro daca vrei",
+      "created": "2026-07-30T20:53:37.000Z",
+      "likes": 12,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7669129353573548822",
+      "text": "baiat destept, felicitari🙏🙏🙏",
+      "created": "2026-08-01T18:19:02.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668439415087006486",
+      "text": "Ba selly tu ești asta?",
+      "created": "2026-07-30T21:41:47.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7669028274982716182",
+      "text": "Ce frumooos❤️",
+      "created": "2026-08-01T11:46:44.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668994063901655830",
+      "text": "Nu te potolești până nu desparți pe cineva.😂😂",
+      "created": "2026-08-01T09:34:11.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668943736500454166",
+      "text": "44 👏👏👏👏👏RESPECT",
+      "created": "2026-08-01T06:19:13.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668568820395508502",
+      "text": "Bravo.👏👏👏👏👏👏",
+      "created": "2026-07-31T06:04:20.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668607416259068675",
+      "text": "felicitări 👏💪💪💪",
+      "created": "2026-07-31T08:33:44.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7669162897071276822",
+      "text": "A fost foarte misto o sa mai vin",
+      "created": "2026-08-01T20:29:10.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427493346902806",
+      "text": "ajut creatori mici..",
+      "created": "2026-07-30T20:55:25.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668623961785533186",
+      "text": "Pe viata😂😂😂...",
+      "created": "2026-07-31T09:37:51.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426948195975958",
+      "text": "prima",
+      "created": "2026-07-30T20:53:15.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668654162418615062",
+      "text": "salut am o problema nu imi raspunde nimeni la mesaje",
+      "created": "2026-07-31T11:35:07.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7671138879265850134",
+      "text": "Frumos! ❤️",
+      "created": "2026-08-07T04:18:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7675351567171584790",
+      "text": "biletele pe viață nu o să țină mult",
+      "created": "2026-08-18T12:44:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7674019981642695446",
+      "text": "C",
+      "created": "2026-08-14T22:37:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7672462802896978690",
+      "text": "",
+      "created": "2026-08-10T17:54:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7686215596279218966",
+      "text": "ai dat interview doamnei mele de la scoala😂😂😂 deaia scria asa ca asa scrie pe tabla si trecam clasa a 3a",
+      "created": "2026-09-16T19:22:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668980066097791766",
+      "text": "Au castigat pe viata dar nu mai vin de la anul, vor liniste 😳👀😂",
+      "created": "2026-08-01T08:39:52.000Z",
+      "likes": 166,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668638527475942166",
+      "text": "",
+      "created": "2026-07-31T10:34:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427311506948886",
+      "text": "Primul",
+      "created": "2026-07-30T20:54:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427161364120342",
+      "text": "primu",
+      "created": "2026-07-30T20:54:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426993591780118",
+      "text": "Prima ce frumos",
+      "created": "2026-07-30T20:53:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426940752216854",
+      "text": "primaa",
+      "created": "2026-07-30T20:53:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427580295332630",
+      "text": "",
+      "created": "2026-07-30T20:55:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427168587318018",
+      "text": "primuuu",
+      "created": "2026-07-30T20:54:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668439303991264022",
+      "text": "",
+      "created": "2026-07-30T21:41:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427082565059350",
+      "text": "Primu",
+      "created": "2026-07-30T20:53:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427228484944662",
+      "text": "Primaaaaaa",
+      "created": "2026-07-30T20:54:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668438262936388374",
+      "text": "M-am bucurat să o revad pe doamna invatatoare 🩷. Au trecut 22 ani, dar amintirile din clasele primare au rămas la fel de frumoase. A fost o învățătoare deosebită, iar ceea ce a oferit copiilor se vede și după atâta timp 👏👏👏",
+      "created": "2026-07-30T21:37:23.000Z",
+      "likes": 187,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426737785537302",
+      "text": "Nu am eu net sau așa e videoclipul",
+      "created": "2026-07-30T20:52:34.000Z",
+      "likes": 1,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668574310589022998",
+      "text": "Puteai să zici ca le mai dai doar la anul ca pe celălalt nu l mai apuca",
+      "created": "2026-07-31T06:25:56.000Z",
+      "likes": 3,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427825234494230",
+      "text": "selly com daca nu nu vin la Nibiru!!!",
+      "created": "2026-07-30T20:56:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668698812374713110",
+      "text": "Selly fă un scaner la intrare ca la aeroport și așa nu se mai face aglomerație aia la intrare.Succes și felicitări pt ceea ce ați făcut!",
+      "created": "2026-07-31T14:28:21.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426772837761814",
+      "text": "primul, ms de 5x promenada mâine",
+      "created": "2026-07-30T20:52:43.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668616547623797526",
+      "text": "șeli deschizi și în 2027?",
+      "created": "2026-07-31T09:09:14.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7680645067232756502",
+      "text": "Da mi si mie bilet pe viata la Nibiru de ziua mea azi este.",
+      "created": "2026-09-01T19:05:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427055076442902",
+      "text": "Primu",
+      "created": "2026-07-30T20:53:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7669061760087671574",
+      "text": "Ce frumooos❤️",
+      "created": "2026-08-01T13:56:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427538461131542",
+      "text": "Primul",
+      "created": "2026-07-30T20:55:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668427645214589718",
+      "text": "primu",
+      "created": "2026-07-30T20:56:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668433203787318038",
+      "text": "Prima",
+      "created": "2026-07-30T21:17:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7669601239567139606",
+      "text": "Da bravo",
+      "created": "2026-08-03T00:50:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7668426896477684502",
+      "text": "",
+      "created": "2026-07-30T20:53:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7707373285027775255",
+      "text": "Cea mai mizerabilă experiență cu eMAG! Vinde produse cu defecte, plimba oamenii cu săptămânile și pune boți să plaseze comenzi aiurea în loc să rezolva problemele. O bătaie de joc pe banii omului!🤦‍♂️🤦‍♂️🤦‍♂️",
+      "created": "2026-11-12T19:45:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7668426147264302358",
+      "comment_id": "7676289745886233366",
+      "text": "Da pe viată cică. ei daca mai trăiesc 2,3 ani",
+      "created": "2026-08-21T01:25:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672679073680196374",
+      "text": "",
+      "created": "2026-08-11T07:53:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@selly/video/7672678148865232130",
+      "comment_id": "7672680406379037462",
+      "text": "primu",
+      "created": "2026-08-11T07:59:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

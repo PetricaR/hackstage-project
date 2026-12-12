@@ -1,0 +1,35 @@
+{
+  "handle": "inna",
+  "started_at": "2026-12-12T12:45:43.237627+00:00",
+  "since": "2025-12-12",
+  "budget": 0.55,
+  "monthly_usage_before": 0.43563427187862397,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "CfJUIQBmdlu4dRcJS",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0
+    },
+    {
+      "step": "posts",
+      "run_id": "OXBzATjrgDUwJWFlb",
+      "status": "SUCCEEDED",
+      "items": 98,
+      "errors": 0,
+      "spent_so_far_usd": 0.2673
+    },
+    {
+      "step": "tagged",
+      "run_id": "m7G1bpFEHhOrf89BO",
+      "status": "SUCCEEDED",
+      "items": 21,
+      "errors": 0,
+      "spent_so_far_usd": 0.2673
+    }
+  ],
+  "monthly_usage_after": 0.702932411343646,
+  "spent_usd": 0.2673
+}

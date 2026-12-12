@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:alex-lav",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Alex Lav\nInternal id: talent:alex-lav\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCST-d_5q04czmC1X3QVjzUw [review; followers=31700; name on profile=LAV; YouTube API search; title 'LAV' matches name; 31700 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- tiktok: https://www.tiktok.com/@alexlav4video [not_found; followers=?; name on profile=?; listed with instagram.com/alexlavsw in LAV - ORFAN video description (~2022)]  [the link we have no longer resolves on the platform]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@alexlavsww\",\"url\":\"https://www.youtube.com/@alexlavsww\",\"display_name\":\"LAV\",\"followers\":28800,\"verified_badge\":false,\"confidence\":\"medium\",\"evidence\":\"Candidate channel UCST-d_5q04czmC1X3QVjzUw uses handle @alexlavsww, display name LAV, 28.8K subscribers, and 146 videos. Its handle closely matches Alex Lav's @alexlavsw handle on Instagram and TikTok, and it actively uploads Romanian comedy Shorts through December 2026. An older smaller channel @lav5922 (654 subscribers) also exists.\",\"sources\":[\"https://www.youtube.com/channel/UCST-d_5q04czmC1X3QVjzUw\",\"https://www.youtube.com/@alexlavsww\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"@alexlavsw\",\"url\":\"https://www.tiktok.com/@alexlavsw\",\"display_name\":\"LAV\",\"followers\":93300,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Active Romanian TikTok account @alexlavsw with display name LAV, matching his known Instagram handle alexlavsw and replacing the defunct @alexlav4video handle. Listed on influData (Nov 2026) with 93.3K followers and bio 'actor business inquiries: @adela@wbt.ro' (Romanian talent agency WBT), and explicitly attributed to Romanian content creator Lav.alex on TikTok.\",\"sources\":[\"https://www.tiktok.com/@alexlavsw\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 40,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1375
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1723
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1375,
+  "total_output_tokens": 1723,
+  "total_thought_tokens": 5205,
+  "total_tokens": 8303,
+  "total_tool_use_tokens": 0
+ }
+}

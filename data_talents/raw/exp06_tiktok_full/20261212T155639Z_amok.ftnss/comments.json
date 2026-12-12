@@ -1,0 +1,190 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "https://www.tiktok.com/@amok.ftnss/video/7671214581137820950"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "9IBLZhn4aDpnDS0FK",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 2,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 15,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "7gaF7uOKZOahGuVHL"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7664051840094733078",
+      "text": "cine mai mănâncă mc in 2026",
+      "created": "2026-07-19T01:56:27.000Z",
+      "likes": 594,
+      "replies": 19,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663939727382807298",
+      "text": "Fresh Deluxe fara maioneza, 500kcal, 33g proteina",
+      "created": "2026-07-18T18:40:42.000Z",
+      "likes": 247,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663884887397434134",
+      "text": "Cartofi și sos?\nNUUU",
+      "created": "2026-07-18T15:07:55.000Z",
+      "likes": 608,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663881978064061206",
+      "text": "Mc puisorul cate calorii are?",
+      "created": "2026-07-18T14:56:30.000Z",
+      "likes": 6,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663918564940825366",
+      "text": "Parcă tot e mult având în vedere că din 4 guri le-ai terminat .Sunt chiar curios care fast food are cel mai bun raport calorii/cantitate",
+      "created": "2026-07-18T17:18:38.000Z",
+      "likes": 6,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663914671523922710",
+      "text": "6 nuggets+dublu cheese daca ai 700 kcal libere",
+      "created": "2026-07-18T17:03:32.000Z",
+      "likes": 19,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663930548373537539",
+      "text": "Te pup rege! 5 hamburgeri la un omad, ce zici? 😎",
+      "created": "2026-07-18T18:05:02.000Z",
+      "likes": 13,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663911014077104918",
+      "text": "kfc",
+      "created": "2026-07-18T16:49:09.000Z",
+      "likes": 7,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663898847975441175",
+      "text": "Burger King TE ROG 🤤",
+      "created": "2026-07-18T16:02:03.000Z",
+      "likes": 20,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7663880721680829718",
+      "comment_id": "7663967495943160599",
+      "text": "KFC clar",
+      "created": "2026-07-18T20:28:22.000Z",
+      "likes": 20,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7671214581137820950",
+      "comment_id": "7671230871072342806",
+      "text": "Pot baga 10 waffles pentru extra boost de energie?😂😂😂 Te apreciez, esti top!💪🏻",
+      "created": "2026-08-07T10:14:02.000Z",
+      "likes": 5,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7671214581137820950",
+      "comment_id": "7671215731090637590",
+      "text": "rel",
+      "created": "2026-08-07T09:15:22.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7671214581137820950",
+      "comment_id": "7671281609764602646",
+      "text": "învață @not.velche 😂",
+      "created": "2026-08-07T13:30:50.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7671214581137820950",
+      "comment_id": "7671221578106569474",
+      "text": "🥰",
+      "created": "2026-08-07T09:38:03.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@amok.ftnss/video/7671214581137820950",
+      "comment_id": "7672416989543400214",
+      "text": "@not.velche",
+      "created": "2026-08-10T14:56:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

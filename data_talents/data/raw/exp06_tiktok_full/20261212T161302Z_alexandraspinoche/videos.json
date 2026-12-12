@@ -1,0 +1,2873 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "alexandraspinoche"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "mV8sXb60qdftBSCsg",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7577785249149488406",
+      "text": "2 in 1 @Huda Beauty Icy Nude palette ❄️🧊 #icynude #hudabeauty #eyeshadow #eyeshadowpalette #makeup ",
+      "textLanguage": "en",
+      "createTime": 1764340623,
+      "createTimeISO": "2025-11-28T14:37:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Moonlight Romance.",
+        "musicAuthor": "Runway90s",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/27d31d6ceed4ff7433650d05d4623228/6b1dc70a/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/c5edd8f1e7ea4af5b883f9b0783d29a6/?a=1233&bti=ODszNWYuMDE6&&bt=109&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mp4&rc=M3R2NDY6ZjVkNjMzZjU8M0BpM3R2NDY6ZjVkNjMzZjU8M0Azbl82cjRfcWlgLS1kMWNzYSMzbl82cjRfcWlgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-giso/eb5911fa4e3bbb6bdeeaefee37965f27~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=af0449a1&x-expires=1797264000&x-signature=Z1k0TPLtSKcNb18DH76KJIJ0w04%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-giso/eb5911fa4e3bbb6bdeeaefee37965f27~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=af0449a1&x-expires=1797264000&x-signature=Z1k0TPLtSKcNb18DH76KJIJ0w04%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "6983586034592336666"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7577785249149488406",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ca30c8607dd14a4c973e65ceecae1c32~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=5yTMFhn9eACFYCLRY6ERwnPLQvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ca30c8607dd14a4c973e65ceecae1c32~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=5yTMFhn9eACFYCLRY6ERwnPLQvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+      },
+      "diggCount": 21800,
+      "shareCount": 894,
+      "playCount": 195600,
+      "collectCount": 2148,
+      "commentCount": 58,
+      "repostCount": 0,
+      "mentions": [
+        "@Huda Beauty"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6613926240453148678",
+          "name": "hudabeauty",
+          "nickName": "Huda Beauty",
+          "profileUrl": "https://www.tiktok.com/@6613926240453148678"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "icynude",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "hudabeauty",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "eyeshadow",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "eyeshadowpalette",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ca30c8607dd14a4c973e65ceecae1c32~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=5yTMFhn9eACFYCLRY6ERwnPLQvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ca30c8607dd14a4c973e65ceecae1c32~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=5yTMFhn9eACFYCLRY6ERwnPLQvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9a54f103ef704813a9449a980293083d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2BIkU%2FCg%2FB2msQ0SGHDkUBV3UBxA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9a54f103ef704813a9449a980293083d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2BIkU%2FCg%2FB2msQ0SGHDkUBV3UBxA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        }
+      ],
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7577389479757991190",
+      "text": "treat yourself! @Huda Beauty Icy Nude palette 🧊❄️ #icynude #hudabeauty #eyeshadowpalette #makeup #wintermakeup ",
+      "textLanguage": "en",
+      "createTime": 1764248476,
+      "createTimeISO": "2025-11-27T13:01:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "I think you should treat yourself",
+        "musicAuthor": "Luke Franchina",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3ad3d213d7121910f15e335d04c03b16/6b1dc701/video/tos/useast5/tos-useast5-v-27dcd7-tx/f0b2ec36efee430d89ff37642c4f6a97/?a=1233&bti=ODszNWYuMDE6&&bt=107&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mp4&rc=Mzd3eTs6Zjx1OTMzZzU8NEBpMzd3eTs6Zjx1OTMzZzU8NEBxX2NlcjQwcmlgLS1kMS9zYSNxX2NlcjQwcmlgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/84c5a8ecc6bcb9538317269baf59cfbf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ec0a926d&x-expires=1797264000&x-signature=TfFn90HVpf%2BH6k7f47%2FHRY8K4iA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/84c5a8ecc6bcb9538317269baf59cfbf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ec0a926d&x-expires=1797264000&x-signature=TfFn90HVpf%2BH6k7f47%2FHRY8K4iA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7037929016489151279"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7577389479757991190",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oghobguEA0R8AIvE8CFpASADgfkQAFh5fEKEC3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=mJ0oN%2Fa6rAmT%2BDNgqaWDnZuljII%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20251127130116-7577389479757991190-eng-US.vtt?signature=12tvuPEilviVGivsm0rQr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/de5b784a6b521df43bec6cf76dce2fe7/6b20159b/video/tos/useast5/tos-useast5-v-0068c799-tx/c8360406cd084e38be9a7a2a832bbf56/?a=1988&bti=ODszNWYuMDE6&&bt=2414&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=and3OHU5cjg3NzMzbzczNUBpand3OHU5cjg3NzMzbzczNUAycGpfMmRza2hhLS1kMTFzYSMycGpfMmRza2hhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oghobguEA0R8AIvE8CFpASADgfkQAFh5fEKEC3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=mJ0oN%2Fa6rAmT%2BDNgqaWDnZuljII%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 18700,
+      "shareCount": 1273,
+      "playCount": 120800,
+      "collectCount": 1871,
+      "commentCount": 90,
+      "repostCount": 0,
+      "mentions": [
+        "@Huda Beauty"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6613926240453148678",
+          "name": "hudabeauty",
+          "nickName": "Huda Beauty",
+          "profileUrl": "https://www.tiktok.com/@6613926240453148678"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "icynude",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "hudabeauty",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "eyeshadowpalette",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "wintermakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718399775678254358",
+      "text": "am făcut o coroniță de Crăciun la @AFI Brașov.🎄 Mulțumesc pentru invitație și cadourile drăguțe! 💌",
+      "textLanguage": "ro",
+      "createTime": 1797079999,
+      "createTimeISO": "2026-12-12T12:53:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Stylish Bossa Nova, beautiful Brazilian Jazz that fits well in calm cafes and lounges(1406018)",
+        "musicAuthor": "ricca",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oMYIHGK4eQ0HomgAeu1ScfoDLUHIP2XFAeiQMk",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/501e939ffa8542a0a7e921d2cff5c560~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/501e939ffa8542a0a7e921d2cff5c560~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7210843430833653762"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7718399775678254358",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 239,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogAHkE9ID8qOUCQxgEf7A2AAxFJjArFE7eoRld~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Dz5MehVLl2wwy36LFxL8GhjMKpE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261212125319-7718399775678254358-ron-RO.vtt?signature=xW7mkWUAnwmgjE53Djef",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/70e6ded051fa29df7818262d3025d6d9/6b201683/video/tos/useast5/tos-useast5-v-0068c799-tx/57c6446392c14f549a0b541fc3596d9b/?a=1988&bti=ODszNWYuMDE6&&bt=11033&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M3c0NW05cjpuZjMzbzczNUBpM3c0NW05cjpuZjMzbzczNUBkZ2FkMmRrM2JhLS1kMTFzYSNkZ2FkMmRrM2JhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogAHkE9ID8qOUCQxgEf7A2AAxFJjArFE7eoRld~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Dz5MehVLl2wwy36LFxL8GhjMKpE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 95,
+      "shareCount": 16,
+      "playCount": 681,
+      "collectCount": 10,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [
+        "@AFI Brașov"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6898272816249046017",
+          "name": "afibrasov",
+          "nickName": "AFI Brașov",
+          "profileUrl": "https://www.tiktok.com/@6898272816249046017"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717381639965478167",
+      "text": "some places stay with you 🩶 insta: alexandra.spinoche",
+      "textLanguage": "en",
+      "createTime": 1796842941,
+      "createTimeISO": "2026-12-09T19:02:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original - ꜱᴇʀᴇɴᴅɪᴘɪᴀ_ꜱᴏɴɢ",
+        "musicAuthor": "ꜱᴇʀᴇɴᴅɪᴘɪᴀ_ꜱᴏɴɢ",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/05600c56c449d4caa02003810679f9c4/6b1dc722/video/tos/alisg/tos-alisg-v-27dcd7/oQe7TbAyeEQ5N9XQXGTTzgC2eIDgLovswgAYGM/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=OGQ3NThlZWU1NDU8NzppO0Bpamd3Nm05cmRqOjMzODU8NEA2Xi4zLTNgNWIxMV4vMy4yYSNxYDQzMmRjY2ZhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5aab7c6eae0eb0cae67a55de8b9bcc2e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3b0eb7f5&x-expires=1797264000&x-signature=e04xhTG6bSop%2BMrsydS8xs%2Fajec%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5aab7c6eae0eb0cae67a55de8b9bcc2e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3b0eb7f5&x-expires=1797264000&x-signature=e04xhTG6bSop%2BMrsydS8xs%2Fajec%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7630513583459175175"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7717381639965478167",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIBXApxjIiAAUCNAE1iBxbfzIAtOwLvHCSZd0I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=MCNb0wEDrVHaYZQg%2FLy0mHR8iVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIBXApxjIiAAUCNAE1iBxbfzIAtOwLvHCSZd0I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=MCNb0wEDrVHaYZQg%2FLy0mHR8iVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 117,
+      "shareCount": 2,
+      "playCount": 971,
+      "collectCount": 6,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716947582139895062",
+      "text": "lucruri interesante din Japonia 🪭🎎🥢 mulțumesc, @Ilinca Teodorescu 🫶🏻",
+      "textLanguage": "ro",
+      "createTime": 1796741882,
+      "createTimeISO": "2026-12-08T14:58:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Aesthetic vibes",
+        "musicAuthor": "TopGoat",
+        "musicOriginal": false,
+        "musicAlbum": "Aesthetic vibes",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oUCVzlDgtxQfWCEnaficgXeEQntFIaUYDMAFub",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oMAeQLXsFuwzWGbeEcgDLeAOBAIatUVgAACaE5~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oMAeQLXsFuwzWGbeEcgDLeAOBAIatUVgAACaE5~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7663581299357485073"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7716947582139895062",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 129,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0SAILALGQA8BjAAmAIMHXgDekaxGeWFIf9W3g~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oc0rEkCv3DAvGuAdABF2FRrAAEEg9CdGIffaYE.image?dr=9634&x-expires=1797264000&x-signature=Hom4fa0vPq%2FDGTrnfT75LhZFHQ4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261208145802-7716947582139895062-ron-RO.vtt?signature=12HjSs9RQ6MpqRkd3C510",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8aa4a1ba577f751c1db2342b9e14f126/6b201615/video/tos/useast5/tos-useast5-v-0068c799-tx/32592117199249fda2c7c102856b83a2/?a=1988&bti=ODszNWYuMDE6&&bt=2201&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M3E1OHc5cnI0ZjMzbzczNUBpM3E1OHc5cnI0ZjMzbzczNUBjZzZzMmRraWBhLS1kMTFzYSNjZzZzMmRraWBhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0SAILALGQA8BjAAmAIMHXgDekaxGeWFIf9W3g~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oc0rEkCv3DAvGuAdABF2FRrAAEEg9CdGIffaYE.image?dr=9634&x-expires=1797264000&x-signature=Hom4fa0vPq%2FDGTrnfT75LhZFHQ4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 132,
+      "shareCount": 3,
+      "playCount": 1362,
+      "collectCount": 13,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [
+        "@Ilinca Teodorescu"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6705861008555541510",
+          "name": "ilincateodorescu",
+          "nickName": "Ilinca Teodorescu",
+          "profileUrl": "https://www.tiktok.com/@6705861008555541510"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716912389504912662",
+      "text": "Calla Tote Bag XL & L @CHARLESKEITHOFFICIAL 🤎 insta: alexandra.spinoche",
+      "textLanguage": "es",
+      "createTime": 1796733688,
+      "createTimeISO": "2026-12-08T12:41:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Adonai Michel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5fdaf71e2b86f9d08971099e588f3ec3/6b1dc767/video/tos/useast8/tos-useast8-v-27dcd7-tx2/ooEAc1kKcAnAhAEm55EBAiiit9BwuDAs0fPNpq/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=amg5PHM5cjlpOzMzaTU8NEBpamg5PHM5cjlpOzMzaTU8NEA0NmtuMmRzYWJhLS1kMTJzYSM0NmtuMmRzYWJhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/450990ddf881c86945a98a8ae00a75d7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=20a65d63&x-expires=1797264000&x-signature=yYo6XrgJQ7w2goBdkfeUZ7eKzTk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/450990ddf881c86945a98a8ae00a75d7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=20a65d63&x-expires=1797264000&x-signature=yYo6XrgJQ7w2goBdkfeUZ7eKzTk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7646257355939744542"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7716912389504912662",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 104,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooYIvrV0LDeLIIXvDcFAArQEjApcAH3fIAFWAf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=X1%2F%2BDuH%2FLzaAKFslesiAu%2F5jslw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261208124128-7716912389504912662-ron-RO.vtt?signature=1OcNEODZlQ1eeiE2WMvwV",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9faaed7c417a690df7ee424fbe390524/6b2015fc/video/tos/useast5/tos-useast5-v-0068c799-tx/b50b79717b0b461999980a51e667b453/?a=1988&bti=ODszNWYuMDE6&&bt=1906&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=MzZmaXY5cnF5ZjMzbzczNUBpMzZmaXY5cnF5ZjMzbzczNUBzYF9sMmRzaF9hLS1kMTFzYSNzYF9sMmRzaF9hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooYIvrV0LDeLIIXvDcFAArQEjApcAH3fIAFWAf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=X1%2F%2BDuH%2FLzaAKFslesiAu%2F5jslw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 484,
+      "shareCount": 34,
+      "playCount": 8741,
+      "collectCount": 81,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [
+        "@CHARLESKEITHOFFICIAL"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6872269950838309890",
+          "name": "charleskeithofficial",
+          "nickName": "CHARLESKEITHOFFICIAL",
+          "profileUrl": "https://www.tiktok.com/@6872269950838309890"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716655241319484674",
+      "text": "turul bibliotecii, ep. 8 — filozofie 🏛️📜🪶 (prezentat de soțul meu 🤭) insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1796673813,
+      "createTimeISO": "2026-12-07T20:03:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleep Soudly",
+        "musicAuthor": "GALAGA SERENITY SOUNDS",
+        "musicOriginal": false,
+        "musicAlbum": "Sleep Soudly",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oskMEVY0gafZCIGqmDMDrvFttvBQQBfFBFQCDt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7408446243087583249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7716655241319484674",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 259,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAkoFGdRKILvEIdFErxgWED7FTfAACiAAQfuAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=La9K5fo0wlOL%2FK4B%2F0qeJ9R%2FcS0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261207200333-7716655241319484674-ron-RO.vtt?signature=1hB9q8lignI7SiZtDxvFx",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f6e964480a55bf072a0981b1c24d124d/6b201697/video/tos/useast5/tos-useast5-v-0068c799-tx/bac9a28755da40b2b36e4d121d41f894/?a=1988&bti=ODszNWYuMDE6&&bt=1737&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=MzVtcXc5cmRrZjMzbzczNUBpMzVtcXc5cmRrZjMzbzczNUBeZXNhMmRjLV9hLS1kMTFzYSNeZXNhMmRjLV9hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAkoFGdRKILvEIdFErxgWED7FTfAACiAAQfuAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=La9K5fo0wlOL%2FK4B%2F0qeJ9R%2FcS0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 885,
+      "shareCount": 19,
+      "playCount": 7907,
+      "collectCount": 114,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716528154944523523",
+      "text": "“just because” gifts. 🤍 mulțumesc pentru surpriză, @Andreea Diaconu! 🫂",
+      "textLanguage": "ro",
+      "createTime": 1796644228,
+      "createTimeISO": "2026-12-07T11:50:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleep Soudly",
+        "musicAuthor": "GALAGA SERENITY SOUNDS",
+        "musicOriginal": false,
+        "musicAlbum": "Sleep Soudly",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oskMEVY0gafZCIGqmDMDrvFttvBQQBfFBFQCDt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7408446243087583249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7716528154944523523",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 154,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogDWAkACICmFaEE9YfRnEIjFj2TfpgiaABAAFr~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=%2FR%2Bet0%2B2B8rgDIoGe9uV9IMmiLQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261207115028-7716528154944523523-ron-RO.vtt?signature=1vL3eIDLx3t2LhPDqguCE",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f6985329d4ec4d7d6c51d8760fdc8a89/6b20162e/video/tos/useast5/tos-useast5-v-0068c799-tx/9588cbd302c54f87be7639cb83801a34/?a=1988&bti=ODszNWYuMDE6&&bt=2341&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=anI7O2w5cjU8ZjMzbzczNUBpanI7O2w5cjU8ZjMzbzczNUBzMjIxMmQ0bF9hLS1kMTFzYSNzMjIxMmQ0bF9hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogDWAkACICmFaEE9YfRnEIjFj2TfpgiaABAAFr~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=%2FR%2Bet0%2B2B8rgDIoGe9uV9IMmiLQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 315,
+      "shareCount": 13,
+      "playCount": 4138,
+      "collectCount": 19,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [
+        "@Andreea Diaconu"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6690154364516434950",
+          "name": "deadtha",
+          "nickName": "Andreea Diaconu",
+          "profileUrl": "https://www.tiktok.com/@6690154364516434950"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715124182438268163",
+      "text": "nothing more attractive than someone who pays attention 🫶🏻 insta: alexandra.spinoche",
+      "textLanguage": "en",
+      "createTime": 1796317334,
+      "createTimeISO": "2026-12-03T17:02:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Soul Is the Summit",
+        "musicAuthor": "HARSTON MATTHEW XAVIER",
+        "musicOriginal": false,
+        "musicAlbum": "Soul Is the Summit",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8AZLhZEAiM2YtJuYaBhYUvnHW4iQ5JmriSI5",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oMRqPa4EP5kiiAniyrB4nAYhGAUAuAZpWnA2E~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oMRqPa4EP5kiiAniyrB4nAYhGAUAuAZpWnA2E~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7651165765442209793"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7715124182438268163",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o40R7owIiKBAiSXiNiBvA1oBxANCICAAEDJmfk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=R28J37GCiIPSgajIgGgZcQ2a7s8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o40R7owIiKBAiSXiNiBvA1oBxANCICAAEDJmfk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=R28J37GCiIPSgajIgGgZcQ2a7s8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 99,
+      "shareCount": 5,
+      "playCount": 1313,
+      "collectCount": 4,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714802529187482902",
+      "text": "insta: alexandra.spinoche #christmasmovies ",
+      "textLanguage": "en",
+      "createTime": 1796242445,
+      "createTimeISO": "2026-12-02T20:14:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - ChristmasVibes",
+        "musicAuthor": "ChristmasVibes",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9640b28469144ade298f5cb712e47de4/6b1dc717/video/tos/no1a/tos-no1a-v-2370-no/oc2YAIFRTzPQUEze3eebM5mGDWdGoDLZIL8LQE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=MzY0ZWZlPDc1OjU2NGUzNUBpajhpZms5cnV2OzMzbzU8NUBeMGFeYjZiNl4xNTRjYi5eYSNrLzM2MmQ0cG9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/24eb44f5b4476cfc52fe090496acfaa5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b5f22809&x-expires=1797264000&x-signature=seYSDw%2F%2FBiZKJQoR7zuKJL7m8%2BU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/24eb44f5b4476cfc52fe090496acfaa5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b5f22809&x-expires=1797264000&x-signature=seYSDw%2F%2FBiZKJQoR7zuKJL7m8%2BU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7653813045252197142"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7714802529187482902",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fac6276deca64ace834601b39b00af0b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=apvki8YzahPoi2R0%2BJgNyOOsCj4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fac6276deca64ace834601b39b00af0b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=apvki8YzahPoi2R0%2BJgNyOOsCj4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+      },
+      "diggCount": 82,
+      "shareCount": 18,
+      "playCount": 931,
+      "collectCount": 36,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "christmasmovies",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fac6276deca64ace834601b39b00af0b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=apvki8YzahPoi2R0%2BJgNyOOsCj4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fac6276deca64ace834601b39b00af0b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=apvki8YzahPoi2R0%2BJgNyOOsCj4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/eac3f0abfed34db792c215ac1caee5ba~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2B14wDe1x2gtfT8ALlBlUjkEtv0Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/eac3f0abfed34db792c215ac1caee5ba~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2B14wDe1x2gtfT8ALlBlUjkEtv0Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cf352fbf91994de6b3eee3434f7600a7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FgVIANWPfQVZZUAi9voWVM%2B0YUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cf352fbf91994de6b3eee3434f7600a7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FgVIANWPfQVZZUAi9voWVM%2B0YUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/efbd1e57aadc42dbb612a3f9f1eab7ff~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=V7nfw%2FEABq9rIrrJjCoetrbgCdQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/efbd1e57aadc42dbb612a3f9f1eab7ff~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=V7nfw%2FEABq9rIrrJjCoetrbgCdQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/5edbb83799ba4bfdbe9f065a956352d3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=XmgAogpZ6tcB5NH9HXzx25YBdmo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/5edbb83799ba4bfdbe9f065a956352d3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=XmgAogpZ6tcB5NH9HXzx25YBdmo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d4581d4d2f7649a8b181fdcad269dcad~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=IfjJ0Kv%2B8oUx%2B4cz2nsDvAbH1eA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d4581d4d2f7649a8b181fdcad269dcad~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=IfjJ0Kv%2B8oUx%2B4cz2nsDvAbH1eA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ead52183a23343cdb5b18ed291558430~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=S690%2BNxiDRvhC52%2Bj9jiPOJYIbE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ead52183a23343cdb5b18ed291558430~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=S690%2BNxiDRvhC52%2Bj9jiPOJYIbE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/43c0a8ae8df843ebb227eebf886ff356~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0DSKj0kmrvmRRWiRkbmCNm6dqfY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/43c0a8ae8df843ebb227eebf886ff356~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0DSKj0kmrvmRRWiRkbmCNm6dqfY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/876d5f66996b46eaa1ffbd0832696121~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nE0PjAkDpQvGkqYXFjp%2BP6ui9YQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/876d5f66996b46eaa1ffbd0832696121~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nE0PjAkDpQvGkqYXFjp%2BP6ui9YQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/20137fb21cc74c568a1f14cf51cf5101~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0EUrADlUy0cESG87mXXJaL3qWwY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/20137fb21cc74c568a1f14cf51cf5101~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0EUrADlUy0cESG87mXXJaL3qWwY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4eaf34f4f7894d6581281d93cc7ae3fc~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=UXs%2BMyadIT7z8PYzAnvu5nPeptc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4eaf34f4f7894d6581281d93cc7ae3fc~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=UXs%2BMyadIT7z8PYzAnvu5nPeptc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ba7933db49134b1d9d195a332ec3ffa7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2FVW0C7gipG1mw43MBdQAi9ry5IE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ba7933db49134b1d9d195a332ec3ffa7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2FVW0C7gipG1mw43MBdQAi9ry5IE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0f40ba13937040d5afdb045b28825714~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=4NYgIUPru%2B9YmURkLAOUi1Bzt80%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0f40ba13937040d5afdb045b28825714~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=4NYgIUPru%2B9YmURkLAOUi1Bzt80%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/68450f0dc7114a3d9cdccfc230d53a08~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OxF2FnfZbAsZsv9Rx682Hm2J%2FY8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/68450f0dc7114a3d9cdccfc230d53a08~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OxF2FnfZbAsZsv9Rx682Hm2J%2FY8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/69a6adb8ddb2444ca78dacb13b1a45ae~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=G3YchH0bvXmK8bV7AlpEevLrzBc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/69a6adb8ddb2444ca78dacb13b1a45ae~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=G3YchH0bvXmK8bV7AlpEevLrzBc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b846dce2cdf749c499579d35be063498~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=hOtwACrzRm%2Byw%2FQSGu%2FY8CARUK0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b846dce2cdf749c499579d35be063498~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=hOtwACrzRm%2Byw%2FQSGu%2FY8CARUK0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1010a54ac0e244fbb03b50f0282127fe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=SwohB2%2B0oVDZk3%2Bi5%2Byv5hUWlDg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1010a54ac0e244fbb03b50f0282127fe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=SwohB2%2B0oVDZk3%2Bi5%2Byv5hUWlDg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713282008528768259",
+      "text": "zara is in its bambi era 🦌🤎",
+      "textLanguage": "en",
+      "createTime": 1795888421,
+      "createTimeISO": "2026-11-28T17:53:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "You Say Things (You Know That I Like)",
+        "musicAuthor": "Pink Mario",
+        "musicOriginal": false,
+        "musicAlbum": "You Say Things (You Know That I Like)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oMiaDf1aaExgMJ61YOQAFCf1IFzeFgvXoD01M5",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oICABtFoQEXAAZzEhF3fBFm9DDRdJ5EgF3eZ5g~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oICABtFoQEXAAZzEhF3fBFm9DDRdJ5EgF3eZ5g~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7509158063028766737"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7713282008528768259",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocLv9iBISB1AhxCqFwA0AES2EfORLMCioZIAYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=eYOOUE7%2ByRaE2UALzUGb7C4wyRE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocLv9iBISB1AhxCqFwA0AES2EfORLMCioZIAYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=eYOOUE7%2ByRaE2UALzUGb7C4wyRE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 76,
+      "shareCount": 2,
+      "playCount": 951,
+      "collectCount": 4,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713256853643218198",
+      "text": "cod 15% reducere la o comandă unică: ALEXANDRAS15 pe site-ul @Enroush 🩷",
+      "textLanguage": "ro",
+      "createTime": 1795882566,
+      "createTimeISO": "2026-11-28T16:16:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Little Things",
+        "musicAuthor": "Adrián Berenguer",
+        "musicOriginal": false,
+        "musicAlbum": "Immaterial",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0vPWChcBMiOQY6xBmiOopsyUAfLz1AIidwZWz",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oAEAYPXaICLABAzthiEFCLIDGWGnfMAreeN1Ng~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oAEAYPXaICLABAzthiEFCLIDGWGnfMAreeN1Ng~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "6981828410792216577"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7713256853643218198",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 88,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AsdJEeGsI9AQWPKfGVkyLfAkJKAAPIVSfAQR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Ys56tyg0bhGPACsph8Dl8xOYQlI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261128161606-7713256853643218198-eng-US.vtt?signature=uPbrPCnyo9BKNvoy0SOc",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/71d407413ca7ae2698b8dd97e4b65170/6b2015ec/video/tos/useast5/tos-useast5-v-0068c799-tx/798b0fbe81714a009855ad0155cff099/?a=1988&bti=ODszNWYuMDE6&&bt=1744&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=anVybnA5cmdpZjMzbzczNUBpanVybnA5cmdpZjMzbzczNUA2NGduMmRzazJhLS1kMTFzYSM2NGduMmRzazJhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261128161606-7713256853643218198-ron-RO.vtt?signature=L5Wrj3Q2ao3aNfZnIZrY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b3881a57866d549e5bbfe5522941070d/6b2015ec/video/tos/useast5/tos-useast5-v-0068c799-tx/502dfc7819c84a8288047617d775e478/?a=1988&bti=ODszNWYuMDE6&&bt=1744&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=anVybnA5cmdpZjMzbzczNUBpanVybnA5cmdpZjMzbzczNUA2NGduMmRzazJhLS1kMTFzYSM2NGduMmRzazJhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AsdJEeGsI9AQWPKfGVkyLfAkJKAAPIVSfAQR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Ys56tyg0bhGPACsph8Dl8xOYQlI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 65,
+      "shareCount": 17,
+      "playCount": 895,
+      "collectCount": 8,
+      "commentCount": 24,
+      "repostCount": 0,
+      "mentions": [
+        "@Enroush"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6825324738287748101",
+          "name": "enroush",
+          "nickName": "Enroush",
+          "profileUrl": "https://www.tiktok.com/@6825324738287748101"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712031749219388694",
+      "text": "testăm makeup (în special natasha denona) 🩷 insta: alexandra.spinoche @Sephora Romania ",
+      "textLanguage": "ro",
+      "createTime": 1795597329,
+      "createTimeISO": "2026-11-25T09:02:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleep Soudly",
+        "musicAuthor": "GALAGA SERENITY SOUNDS",
+        "musicOriginal": false,
+        "musicAlbum": "Sleep Soudly",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oskMEVY0gafZCIGqmDMDrvFttvBQQBfFBFQCDt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7408446243087583249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7712031749219388694",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 233,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQABkIPQDOAQqCSjgEfBAeAAZFkVArFEvxsR7N~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=o%2B17AU4b9qyz4Fh3t2uIgma8u%2FA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261125090209-7712031749219388694-ron-RO.vtt?signature=O7TzUEBOYWiIUYuDD662",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7220b62d8fb8c1e109b7ad29edb806ab/6b20167d/video/tos/useast5/tos-useast5-v-0068c799-tx/0dda27656cdc4a84a1111fc6fadda4ee/?a=1988&bti=ODszNWYuMDE6&&bt=2108&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=MzlmeG05cjNkZjMzbzczNUBpMzlmeG05cjNkZjMzbzczNUBjLzE0MmRrNTBhLS1kMTFzYSNjLzE0MmRrNTBhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQABkIPQDOAQqCSjgEfBAeAAZFkVArFEvxsR7N~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=o%2B17AU4b9qyz4Fh3t2uIgma8u%2FA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 143,
+      "shareCount": 2,
+      "playCount": 1690,
+      "collectCount": 11,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [
+        "@Sephora Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6997039714625766406",
+          "name": "sephora.romania",
+          "nickName": "Sephora Romania",
+          "profileUrl": "https://www.tiktok.com/@6997039714625766406"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711808093306359062",
+      "text": "geantă casual tommy jeans @ABOUT YOU official 👖 insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1795545249,
+      "createTimeISO": "2026-11-24T18:34:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleep Soudly",
+        "musicAuthor": "GALAGA SERENITY SOUNDS",
+        "musicOriginal": false,
+        "musicAlbum": "Sleep Soudly",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oskMEVY0gafZCIGqmDMDrvFttvBQQBfFBFQCDt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7408446243087583249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7711808093306359062",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 99,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogIRLLse2KAVWyGeQeQEAQAAIPsAEFrfvAJAGT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=AQcXJmiIYNPd6lD0KCrtS0BoeHU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261124183409-7711808093306359062-ron-RO.vtt?signature=1eYbbKOcbxKDEvUTE9Tpm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4330e7acecf75184b60fd31ad00066da/6b2015f7/video/tos/useast5/tos-useast5-v-0068c799-tx/b48ecf0684374d55a7157fe87cffaa91/?a=1988&bti=ODszNWYuMDE6&&bt=3750&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M3NraXQ5cjR3ZjMzbzczNUBpM3NraXQ5cjR3ZjMzbzczNUA0NHJfMmRjZS9hLS1kMTFzYSM0NHJfMmRjZS9hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogIRLLse2KAVWyGeQeQEAQAAIPsAEFrfvAJAGT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=AQcXJmiIYNPd6lD0KCrtS0BoeHU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 118,
+      "shareCount": 1,
+      "playCount": 1308,
+      "collectCount": 9,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [
+        "@ABOUT YOU official"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6762082235866448902",
+          "name": "aboutyou",
+          "nickName": "ABOUT YOU official",
+          "profileUrl": "https://www.tiktok.com/@6762082235866448902"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711768416125865238",
+      "text": "ugg classic ultra mini @ABOUT YOU official 🤎 insta: alexandra.spinoche",
+      "textLanguage": "en",
+      "createTime": 1795536011,
+      "createTimeISO": "2026-11-24T16:00:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleep Soudly",
+        "musicAuthor": "GALAGA SERENITY SOUNDS",
+        "musicOriginal": false,
+        "musicAlbum": "Sleep Soudly",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oskMEVY0gafZCIGqmDMDrvFttvBQQBfFBFQCDt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7408446243087583249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7711768416125865238",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogILQAFARa0BASDrWFAWfnI28StEKEAgkhbRCe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=YfmEzSNlX3NLuK%2BLiv3%2FKIErm0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261124160011-7711768416125865238-ron-RO.vtt?signature=yevhTQhVTeEY3vp8kkjm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/82b2b8350ad242ede7da7ff3d324af1e/6b2015d2/video/tos/useast5/tos-useast5-v-0068c799-tx/4818e9082ba240458545f6472af48273/?a=1988&bti=ODszNWYuMDE6&&bt=2423&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M3dncWw5cnl1ZjMzbzczNUBpM3dncWw5cnl1ZjMzbzczNUBsLzRjMmRzNS9hLS1kMTFzYSNsLzRjMmRzNS9hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogILQAFARa0BASDrWFAWfnI28StEKEAgkhbRCe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=YfmEzSNlX3NLuK%2BLiv3%2FKIErm0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 197,
+      "shareCount": 4,
+      "playCount": 4537,
+      "collectCount": 15,
+      "commentCount": 27,
+      "repostCount": 0,
+      "mentions": [
+        "@ABOUT YOU official"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6762082235866448902",
+          "name": "aboutyou",
+          "nickName": "ABOUT YOU official",
+          "profileUrl": "https://www.tiktok.com/@6762082235866448902"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711736731309034774",
+      "text": "rhode pocket blush (freckle 🐞) + pocket bronze (sunbed ☀️) insta: alexandra.spinoche @Sephora Romania ",
+      "textLanguage": "en",
+      "createTime": 1795528634,
+      "createTimeISO": "2026-11-24T13:57:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleep Soudly",
+        "musicAuthor": "GALAGA SERENITY SOUNDS",
+        "musicOriginal": false,
+        "musicAlbum": "Sleep Soudly",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oskMEVY0gafZCIGqmDMDrvFttvBQQBfFBFQCDt",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIe2IAgGNCXvSONLIAArTFIraDsfevqA5zItG1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7408446243087583249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7711736731309034774",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 185,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okfl7AAWWALbIUGFFWLIA9GzICAjlmAIEfe1Iy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=OLDoT6RW6ICMMMPjFvEWIOL85Uw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261124135714-7711736731309034774-ron-RO.vtt?signature=GdYi9zENm9fvqE5ax2gI",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3741fc428255a69b70a41095ef073b36/6b20164d/video/tos/useast5/tos-useast5-v-0068c799-tx/b19fc0e7c87044c4a5736afcabe1b59b/?a=1988&bti=ODszNWYuMDE6&&bt=2197&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M3hxZnU5cmRzZjMzbzczNUBpM3hxZnU5cmRzZjMzbzczNUA0aF40MmRrYy9hLS1kMTFzYSM0aF40MmRrYy9hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okfl7AAWWALbIUGFFWLIA9GzICAjlmAIEfe1Iy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=OLDoT6RW6ICMMMPjFvEWIOL85Uw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 173,
+      "shareCount": 3,
+      "playCount": 1592,
+      "collectCount": 8,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [
+        "@Sephora Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6997039714625766406",
+          "name": "sephora.romania",
+          "nickName": "Sephora Romania",
+          "profileUrl": "https://www.tiktok.com/@6997039714625766406"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710676977002253590",
+      "text": "turul bibliotecii, ep. 7 — literatură clasică în română, partea a 2-a ⛲️ insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1795281889,
+      "createTimeISO": "2026-11-21T17:24:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Tchaikovsky \"Dance of the Reed Flutes\"(1257471)",
+        "musicAuthor": "kzy",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/f019b29613384c74bd6fc89fc861bdf2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7109499374296401922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7710676977002253590",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 111,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYp1xFqEEQAIgOApdDfPCAgARAVBrDkUFADeCi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=2Y27wm0V%2FSL6cIEj2UtWfEZkjEc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261121172449-7710676977002253590-ron-RO.vtt?signature=1Q6cuCEm3D4eFCmGnyOWd",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a88c5660480e8a6926b18334b7d89762/6b201603/video/tos/useast5/tos-useast5-v-0068c799-tx/052f0e5ee133403fb29c4dafb6e2e71d/?a=1988&bti=ODszNWYuMDE6&&bt=1538&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M2ptbHQ5cmx3ZjMzbzczNUBpM2ptbHQ5cmx3ZjMzbzczNUBsZzItMmRjNC1hLS1kMTFzYSNsZzItMmRjNC1hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYp1xFqEEQAIgOApdDfPCAgARAVBrDkUFADeCi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=2Y27wm0V%2FSL6cIEj2UtWfEZkjEc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 1020,
+      "shareCount": 46,
+      "playCount": 9289,
+      "collectCount": 143,
+      "commentCount": 27,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710225417717959939",
+      "text": "“brașov diaries” — daily vlogs despre viața mea la Brașov 🫶🏻 insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1795176753,
+      "createTimeISO": "2026-11-20T12:12:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Tchaikovsky \"Dance of the Reed Flutes\"(1257471)",
+        "musicAuthor": "kzy",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/f019b29613384c74bd6fc89fc861bdf2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7109499374296401922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7710225417717959939",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 96,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAlD6DAxQAkv5MAEiFcEGokAeIARgAFurAC0Kf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=31nzHXqgHNPEnsbbuk9aLeepmy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261120121233-7710225417717959939-ron-RO.vtt?signature=XfhSWk5NuGPJTOqCgwSY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0d01261e1669f116f61ac84252af9615/6b2015f4/video/tos/useast5/tos-useast5-v-0068c799-tx/7c02149caaa346d7af3efc555ff5cba5/?a=1988&bti=ODszNWYuMDE6&&bt=2890&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=Mztwb285cjk2ZjMzbzczNUBpMztwb285cjk2ZjMzbzczNUByYWwuMmQ0Zi1hLS1kMTFzYSNyYWwuMmQ0Zi1hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAlD6DAxQAkv5MAEiFcEGokAeIARgAFurAC0Kf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=31nzHXqgHNPEnsbbuk9aLeepmy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 295,
+      "shareCount": 7,
+      "playCount": 2449,
+      "collectCount": 16,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709922489253711107",
+      "text": "📍Weggis, Switzerland 🏞️ insta: alexandra.spinoche",
+      "textLanguage": "en",
+      "createTime": 1795106222,
+      "createTimeISO": "2026-11-19T16:37:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Paper Moon Static",
+        "musicAuthor": "Marnie Cusk",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4BBClQoCiu1Ot5OIqiBzkfCMoTqgYwqACje4Z",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4FIDIK1gCWfAbnuZFfc5qDBsAogUEtr2AC1AH~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4FIDIK1gCWfAbnuZFfc5qDBsAogUEtr2AC1AH~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7684150471292291098"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7709922489253711107",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAjJkxZGQHaMfYtAeLAQSGZ9KeDrAWIIaAGRf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=P2Zm067uqfT%2Fvy%2BdTGmNISWGAi0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIAjJkxZGQHaMfYtAeLAQSGZ9KeDrAWIIaAGRf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=P2Zm067uqfT%2Fvy%2BdTGmNISWGAi0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 61,
+      "shareCount": 1,
+      "playCount": 770,
+      "collectCount": 4,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709905836809669910",
+      "text": "ce makeup am luat cu mine în Elveția? 🏔️ insta: alexandra.spinoche @Sephora Romania @douglas_romania @Notino RO #makeupbag ",
+      "textLanguage": "ro",
+      "createTime": 1795102344,
+      "createTimeISO": "2026-11-19T15:32:24.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - Peaceful Melody World",
+        "musicAuthor": "Peaceful Melody World",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/bef1e95c4e5a8195be574cd9977edd73/6b1dc93e/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oAn1iUQqiI9PZALQYCAByPZhGlMLP0Xg7ImEr/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=NjxkPDYzOjpoNmc1NTM2aEBpajNwbWw5cnVydDMzODU8NEA1Li5fY2A0NTQxLzYvLmAuYSNfMHJnMmQ0NmxgLS1kMS1zcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e000a0000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4157895b2e4a80b2d98542b9df1ad1a7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f4e87915&x-expires=1797264000&x-signature=Kj2jdXIZ5Jp8yFqKDkFfVAFfVMI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4157895b2e4a80b2d98542b9df1ad1a7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f4e87915&x-expires=1797264000&x-signature=Kj2jdXIZ5Jp8yFqKDkFfVAFfVMI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7399842004651264784"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7709905836809669910",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 301,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ORJPLfgQGBPMAA0oAAeGI0regfGMEWQAQiLK~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=HEh5mYiwso9dCYsHC6LhNJAFVzw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261119153224-7709905836809669910-ron-RO.vtt?signature=9F7JQH2uDRNYbOKDPdc6",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/eddf1b394bac349e77a87b8011a7218b/6b2016c1/video/tos/useast5/tos-useast5-v-0068c799-tx/4a1a7cb2d4a0485bb7b24f8f6d60d4cf/?a=1988&bti=ODszNWYuMDE6&&bt=1480&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=MzNpZG45cjlrZTMzbzczNUBpMzNpZG45cjlrZTMzbzczNUAxY2ReMmRzYHNhLS1kMTFzYSMxY2ReMmRzYHNhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00060000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ORJPLfgQGBPMAA0oAAeGI0regfGMEWQAQiLK~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=HEh5mYiwso9dCYsHC6LhNJAFVzw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 119,
+      "shareCount": 1,
+      "playCount": 1238,
+      "collectCount": 10,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [
+        "@Sephora Romania",
+        "@douglas_romania",
+        "@Notino RO"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6997039714625766406",
+          "name": "sephora.romania",
+          "nickName": "Sephora Romania",
+          "profileUrl": "https://www.tiktok.com/@6997039714625766406"
+        },
+        {
+          "id": "6886779171034121221",
+          "name": "douglas_romania",
+          "nickName": "douglas_romania",
+          "profileUrl": "https://www.tiktok.com/@6886779171034121221"
+        },
+        {
+          "id": "7362028046189200416",
+          "name": "notino_ro",
+          "nickName": "Notino RO",
+          "profileUrl": "https://www.tiktok.com/@7362028046189200416"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeupbag",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708485285935369494",
+      "text": "ce părere aveți despre seria “A Court of Thorns and Roses”? 🧚🏻🏹🥀 #acotar #sarahjmaas ",
+      "textLanguage": "ro",
+      "createTime": 1794771597,
+      "createTimeISO": "2026-11-15T19:39:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Three Celtic Elves",
+        "musicAuthor": "Kley Kley",
+        "musicOriginal": false,
+        "musicAlbum": "Three Celtic Elves",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/osQgYgBZZe5cClDmPFTzfddEKtrtjEJgQoH2BM",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o0dBAQnIf6DDkB3FgkQCxfE2FtCZFAvgQcdkAI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o0dBAQnIf6DDkB3FgkQCxfE2FtCZFAvgQcdkAI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7381535166206773265"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7708485285935369494",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 106,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIFoXqA9eAQeHUPlAGjVriFgKILILIAwSBAgfn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=hE6ZVSArE189MYt7r5c5sfcIS%2Bc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261115193957-7708485285935369494-ron-RO.vtt?signature=5vbcIupqsKQ2N9EprjEk",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/983a0b60bffbc819be4f0cff64a12d88/6b2015fe/video/tos/useast5/tos-useast5-v-0068c799-tx/3d0be702028c424ca82a6ad0d8acb637/?a=1988&bti=ODszNWYuMDE6&&bt=2587&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=am06dHc5cjQzZTMzbzczNUBpam06dHc5cjQzZTMzbzczNUAvMHBoMmRraXFhLS1kMTFzYSMvMHBoMmRraXFhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIFoXqA9eAQeHUPlAGjVriFgKILILIAwSBAgfn~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=hE6ZVSArE189MYt7r5c5sfcIS%2Bc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 217,
+      "shareCount": 7,
+      "playCount": 2959,
+      "collectCount": 17,
+      "commentCount": 30,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "acotar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sarahjmaas",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707343064800496918",
+      "text": "există păpădii atât de mari? 😳 insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1794505652,
+      "createTimeISO": "2026-11-12T17:47:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Barbie Fairytopia/Mermaidia Themes",
+        "musicAuthor": "Sarah Frances",
+        "musicOriginal": false,
+        "musicAlbum": "Harp in Barbie Classics",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ow3QtASWDeCIJ9dgYZVnQFmjC0TrcQkofBybBm",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ogMLJkADtCBTAaz5tXv0KVEgsfZOhe8AcQhEBG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ogMLJkADtCBTAaz5tXv0KVEgsfZOhe8AcQhEBG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7259925956566648834"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7707343064800496918",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okVAIcr5yFmIfAFj1LSQ37LAA6I8APfHWueDEw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Kf%2BVfMQDzMucW%2FWSRntLfdP0Fco%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261112174732-7707343064800496918-ron-RO.vtt?signature=HWyeMUkCdeechrB5oGxC",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/960bd646765524311c3eb2faaa827402/6b2015a3/video/tos/useast5/tos-useast5-v-0068c799-tx/bc62e02004f2488eac803f153dfcd43e/?a=1988&bti=ODszNWYuMDE6&&bt=6436&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=MzZ0d3U5cnl5ZTMzbzczNUBpMzZ0d3U5cnl5ZTMzbzczNUAzZnFfMmQ0Zm5hLS1kMTFzYSMzZnFfMmQ0Zm5hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okVAIcr5yFmIfAFj1LSQ37LAA6I8APfHWueDEw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Kf%2BVfMQDzMucW%2FWSRntLfdP0Fco%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 3662,
+      "shareCount": 519,
+      "playCount": 48600,
+      "collectCount": 209,
+      "commentCount": 51,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706963107230452994",
+      "text": "grwm în Elveția 🇨🇭⛰️ insta: alexandra.spinoche ",
+      "textLanguage": "ro",
+      "createTime": 1794417187,
+      "createTimeISO": "2026-11-11T17:13:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - Peaceful Melody World",
+        "musicAuthor": "Peaceful Melody World",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/bef1e95c4e5a8195be574cd9977edd73/6b1dc93e/video/tos/useast5/tos-useast5-ve-27dcd7c799-tx/oAn1iUQqiI9PZALQYCAByPZhGlMLP0Xg7ImEr/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=NjxkPDYzOjpoNmc1NTM2aEBpajNwbWw5cnVydDMzODU8NEA1Li5fY2A0NTQxLzYvLmAuYSNfMHJnMmQ0NmxgLS1kMS1zcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e000a0000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4157895b2e4a80b2d98542b9df1ad1a7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f4e87915&x-expires=1797264000&x-signature=Kj2jdXIZ5Jp8yFqKDkFfVAFfVMI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4157895b2e4a80b2d98542b9df1ad1a7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f4e87915&x-expires=1797264000&x-signature=Kj2jdXIZ5Jp8yFqKDkFfVAFfVMI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7399842004651264784"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7706963107230452994",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 244,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQEeBf7QEi4kIio3OAqgiCx0EuRlAA9yDFEAO8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=MWaAkO59Vd81QMZNuzAEqkE68ZY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261111171307-7706963107230452994-ron-RO.vtt?signature=CQmfQLtq14P2DsPhfFMr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c0de4eef7a63d5c56f0d26f071f2a726/6b201688/video/tos/useast5/tos-useast5-v-0068c799-tx/58b94d09390e4885ba7f27f6f720a63a/?a=1988&bti=ODszNWYuMDE6&&bt=2546&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M3NzcHI5cmZkZTMzbzczNUBpM3NzcHI5cmZkZTMzbzczNUBxazFgMmQ0MG5hLS1kMTFzYSNxazFgMmQ0MG5hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQEeBf7QEi4kIio3OAqgiCx0EuRlAA9yDFEAO8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=MWaAkO59Vd81QMZNuzAEqkE68ZY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 103,
+      "shareCount": 4,
+      "playCount": 1113,
+      "collectCount": 7,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706543421321678102",
+      "text": "ce părere aveți de nuanțele astea? @Sephora Romania #natashadenona ",
+      "textLanguage": "ro",
+      "createTime": 1794319476,
+      "createTimeISO": "2026-11-10T14:04:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Tchaikovsky \"Dance of the Reed Flutes\"(1257471)",
+        "musicAuthor": "kzy",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/f019b29613384c74bd6fc89fc861bdf2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7109499374296401922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7706543421321678102",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 70,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0BipI0cAJBEvB8JiAJMBaztDkIYAHEvAAMML~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=TijMRo0p%2BOTPQ%2Fv2%2BKBDNeDqPmM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261110140436-7706543421321678102-eng-US.vtt?signature=epbLxI2fSOSE5DPyfI4Q",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3462ef1667fdd27d6b1fa808b4db4174/6b2015da/video/tos/useast5/tos-useast5-v-0068c799-tx/4516b2d8501448488df7ec81c75f9a5f/?a=1988&bti=ODszNWYuMDE6&&bt=2160&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=amZ5OHU5cnZsZTMzbzczNUBpamZ5OHU5cnZsZTMzbzczNUBfZmNrMmRrM21hLS1kMTFzYSNfZmNrMmRrM21hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261110140436-7706543421321678102-ron-RO.vtt?signature=1uZDigYeWZ3ArAz8gjAd3",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fcd419bef49649234546a497bb50ddad/6b2015da/video/tos/useast5/tos-useast5-v-0068c799-tx/51f14ab2fcc04625a703ca121669aad5/?a=1988&bti=ODszNWYuMDE6&&bt=2160&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=amZ5OHU5cnZsZTMzbzczNUBpamZ5OHU5cnZsZTMzbzczNUBfZmNrMmRrM21hLS1kMTFzYSNfZmNrMmRrM21hLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0BipI0cAJBEvB8JiAJMBaztDkIYAHEvAAMML~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=TijMRo0p%2BOTPQ%2Fv2%2BKBDNeDqPmM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 80,
+      "shareCount": 3,
+      "playCount": 1089,
+      "collectCount": 5,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [
+        "@Sephora Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6997039714625766406",
+          "name": "sephora.romania",
+          "nickName": "Sephora Romania",
+          "profileUrl": "https://www.tiktok.com/@6997039714625766406"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "natashadenona",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702508240046804246",
+      "text": "turul bibliotecii, ep. 6 — literatură clasică în română, partea 1 🪶📜 insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1793379959,
+      "createTimeISO": "2026-10-30T17:05:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Tchaikovsky \"Dance of the Reed Flutes\"(1257471)",
+        "musicAuthor": "kzy",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/f019b29613384c74bd6fc89fc861bdf2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7109499374296401922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7702508240046804246",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 111,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIDEnSTmFDz58kgkliFDg5IERAeaAp2fEACqAM~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Iicnv1MrbamPR2jvMh4V7AHrINU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261030170559-7702508240046804246-ron-RO.vtt?signature=qVPkbmskhylIi8QyuFnw",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/336a6899ed729645cdc73f30a9241aa0/6b201603/video/tos/useast5/tos-useast5-v-0068c799-tx/01b7b9eb9e9941dfa53f7f04236fafb1/?a=1988&bti=ODszNWYuMDE6&&bt=1504&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=am05eWs5cjVmZTMzbzczNUBpam05eWs5cjVmZTMzbzczNUBrNGdmMmRjcGZhLS1kMTFzYSNrNGdmMmRjcGZhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261030170559-7702508240046804246-eng-US.vtt?signature=Wlf6Y0MKWduHiWgwbqA",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/106d71364c39e7da312bee7c00fcb7d5/6b201603/video/tos/useast5/tos-useast5-v-0068c799-tx/ed2e9a320a27431da6ee5006947ccb51/?a=1988&bti=ODszNWYuMDE6&&bt=1504&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=am05eWs5cjVmZTMzbzczNUBpam05eWs5cjVmZTMzbzczNUBrNGdmMmRjcGZhLS1kMTFzYSNrNGdmMmRjcGZhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIDEnSTmFDz58kgkliFDg5IERAeaAp2fEACqAM~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Iicnv1MrbamPR2jvMh4V7AHrINU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 881,
+      "shareCount": 22,
+      "playCount": 10200,
+      "collectCount": 132,
+      "commentCount": 41,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702153836294622486",
+      "text": "the hardest part is leaving the house 🥲 insta: alexandra.spinoche",
+      "textLanguage": "en",
+      "createTime": 1793297441,
+      "createTimeISO": "2026-10-29T18:10:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "take my breath away by berlin",
+        "musicAuthor": "𓆩ᥫ᭡𓆪",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/880360661ae9897bccdcf871b9a8f9d1/6b1dc6fb/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/06958192a62f40c1af64e3d3c1f2ada4/?a=1233&bti=ODszNWYuMDE6&&bt=99&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mp4&rc=am43PDs6ZmdyZDMzNzU8M0Bpam43PDs6ZmdyZDMzNzU8M0AybmgvcjRfbTZgLS1kMTZzYSMybmgvcjRfbTZgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/565b4809101c92fa0497fe83dd4f49b6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e491c96e&x-expires=1797264000&x-signature=IDAc%2BIfsi6azJxN0Bx8CoVMiEOY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/565b4809101c92fa0497fe83dd4f49b6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e491c96e&x-expires=1797264000&x-signature=IDAc%2BIfsi6azJxN0Bx8CoVMiEOY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7103175726295485189"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7702153836294622486",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4xRIAHEjICfPgH2GAAxeQAxIAkVHqDX5fDLFF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jH%2FEIk1b3lLnHZ2NtauXbpy7So4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4xRIAHEjICfPgH2GAAxeQAxIAkVHqDX5fDLFF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jH%2FEIk1b3lLnHZ2NtauXbpy7So4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 131,
+      "shareCount": 2,
+      "playCount": 1867,
+      "collectCount": 4,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701789784842243350",
+      "text": "looks like Twilight to me 🌲🌫️",
+      "textLanguage": "en",
+      "createTime": 1793212679,
+      "createTimeISO": "2026-10-28T18:37:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "som original",
+        "musicAuthor": "~♧",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8e43ab29b5bc899c2124e3f6bd12841d/6b1dc80d/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/okAAe3DEEBQkNOwbCyeJBODvxUliTUC1nBcJAP/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=ang4Ozo6Zm12bTMzNzU8M0Bpang4Ozo6Zm12bTMzNzU8M0BsY15xcjRfZi1gLS1kMTZzYSNsY15xcjRfZi1gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00058000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2a43e808fc44300a934f0d89a66103c4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d31be3a4&x-expires=1797264000&x-signature=62vTUwXEuaDT%2BQb4dhVZE87hT%2Bc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2a43e808fc44300a934f0d89a66103c4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d31be3a4&x-expires=1797264000&x-signature=62vTUwXEuaDT%2BQb4dhVZE87hT%2Bc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7260305381601954566"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7701789784842243350",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owA7EihMDuYzBQBBBpaaijEAAQnJDBWxAIivQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=0ZjQvtiQGju0zeF5p9BvJymdMcM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owA7EihMDuYzBQBBBpaaijEAAQnJDBWxAIivQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=0ZjQvtiQGju0zeF5p9BvJymdMcM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 94,
+      "shareCount": 1,
+      "playCount": 1103,
+      "collectCount": 6,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701751437071617302",
+      "text": "mergeți pe insta (alexandra.spinoche) să vedeți dump-ul cu inspirație twilight/new moon 🫶🏻🌲",
+      "textLanguage": "ro",
+      "createTime": 1793203752,
+      "createTimeISO": "2026-10-28T16:09:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "som original",
+        "musicAuthor": "~♧",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8e43ab29b5bc899c2124e3f6bd12841d/6b1dc80d/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/okAAe3DEEBQkNOwbCyeJBODvxUliTUC1nBcJAP/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7Th~vPcVXq8Zmo&mime_type=audio_mpeg&rc=ang4Ozo6Zm12bTMzNzU8M0Bpang4Ozo6Zm12bTMzNzU8M0BsY15xcjRfZi1gLS1kMTZzYSNsY15xcjRfZi1gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212161307170507EDC6CB36541330&btag=e00058000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2a43e808fc44300a934f0d89a66103c4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d31be3a4&x-expires=1797264000&x-signature=62vTUwXEuaDT%2BQb4dhVZE87hT%2Bc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/2a43e808fc44300a934f0d89a66103c4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d31be3a4&x-expires=1797264000&x-signature=62vTUwXEuaDT%2BQb4dhVZE87hT%2Bc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+        "musicId": "7260305381601954566"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7701751437071617302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0AFg4qnAPR9EnaEFhAHQIQDEgfk4ABC48fWE1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=yr1VowVj8wiOp7cFakNWddft8G8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261028160912-7701751437071617302-eng-US.vtt?signature=1buW3qjrT0zQZu8SmyZju",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f4c40184ccf14998fb7b7b824a00052b/6b2015d8/video/tos/useast5/tos-useast5-v-0068c799-tx/604799df650e4a67b4e0bcfa2ca4a734/?a=1988&bti=ODszNWYuMDE6&&bt=2041&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=Mzk7M285cmU0ZTMzbzczNUBpMzk7M285cmU0ZTMzbzczNUBgZTQxMmRzbWVhLS1kMTFzYSNgZTQxMmRzbWVhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261028160912-7701751437071617302-ron-RO.vtt?signature=1dZKt1IZruVFS3ymDnDfn",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4d6c053436a9b8b342e49e01991e9b52/6b2015d8/video/tos/useast5/tos-useast5-v-0068c799-tx/8dbe6ffb14644a3a8af839de0689b547/?a=1988&bti=ODszNWYuMDE6&&bt=2041&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=Mzk7M285cmU0ZTMzbzczNUBpMzk7M285cmU0ZTMzbzczNUBgZTQxMmRzbWVhLS1kMTFzYSNgZTQxMmRzbWVhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0AFg4qnAPR9EnaEFhAHQIQDEgfk4ABC48fWE1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=yr1VowVj8wiOp7cFakNWddft8G8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 193,
+      "shareCount": 4,
+      "playCount": 2005,
+      "collectCount": 10,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701436496204631318",
+      "text": "primul maraton de citit pe care îl fac de când ne-am mutat la brașov 🤓⏱️ insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1793130424,
+      "createTimeISO": "2026-10-27T19:47:04.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Rêverie - Debussy , Soft Piano(1078620)",
+        "musicAuthor": "Noi m knot",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/6d35c784c2104e70b7306525e58c6e26",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "6997815575967713282"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7701436496204631318",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 221,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AAycEQIWAr32gfFfFQBCHXU7eymRAKDKfGAi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=zVV6Azh1Xba8TZYYzCiTSC%2BtCRo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261027194704-7701436496204631318-ron-RO.vtt?signature=rCLUfYlLQ0VEcrs3eR9X",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4852763d5e20590095aab891f65a43b3/6b201671/video/tos/useast5/tos-useast5-v-0068c799-tx/2b61b6f8837c48fdbd5e9baae2440f1c/?a=1988&bti=ODszNWYuMDE6&&bt=1634&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=am08NXU5cmRpZTMzbzczNUBpam08NXU5cmRpZTMzbzczNUAvNmRjMmRjcWRhLS1kMTFzYSMvNmRjMmRjcWRhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AAycEQIWAr32gfFfFQBCHXU7eymRAKDKfGAi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=zVV6Azh1Xba8TZYYzCiTSC%2BtCRo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 1613,
+      "shareCount": 37,
+      "playCount": 19700,
+      "collectCount": 134,
+      "commentCount": 38,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7700889525626653974",
+      "text": "“brașov diaries” — daily vlogs despre viața mea la brașov 🫶🏻 insta: alexandra.spinoche",
+      "textLanguage": "ro",
+      "createTime": 1793003075,
+      "createTimeISO": "2026-10-26T08:24:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6708450414461436934",
+        "name": "alexandraspinoche",
+        "profileUrl": "https://www.tiktok.com/@alexandraspinoche",
+        "nickName": "Alexandra Spînoche",
+        "verified": false,
+        "signature": "🧚🏻 digital diary\nig: alexandra.spinoche\n✉️ ilinca.teodorescu@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1561904249,
+        "hasActiveStory": true,
+        "following": 98,
+        "friends": 64,
+        "fans": 13100,
+        "heart": 572900,
+        "video": 773,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Tchaikovsky \"Dance of the Reed Flutes\"(1257471)",
+        "musicAuthor": "kzy",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/f019b29613384c74bd6fc89fc861bdf2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast8",
+        "musicId": "7109499374296401922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@alexandraspinoche/video/7700889525626653974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 150,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4kC3G6AGw9Do7y4AAARkBf5EQFFfDEqgIUQaG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=tSop7IYgzM97ZDv9f5eOTZsygI8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261026082435-7700889525626653974-eng-US.vtt?signature=9IY1u8t2Rcz2imRBaCHx",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/13e7501838d258e46fcea3666377c66c/6b20162a/video/tos/useast5/tos-useast5-v-0068c799-tx/9379e7fc2e32409babd5a5cb30562c77/?a=1988&bti=ODszNWYuMDE6&&bt=2591&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M2RlcXQ5cmlqZTMzbzczNUBpM2RlcXQ5cmlqZTMzbzczNUBvanFuMmRjcGNhLS1kMTFzYSNvanFuMmRjcGNhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/ANEjNGLSmPKaYJ2P2/records/subtitle-alexandras-20261026082435-7700889525626653974-ron-RO.vtt?signature=eQm5RiB7FxVcFjXHzMpc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d02da7702884b4c75686b85e644a158a/6b20162a/video/tos/useast5/tos-useast5-v-0068c799-tx/f249f0251c4d4923a2fd733f557349bf/?a=1988&bti=ODszNWYuMDE6&&bt=2591&ft=4KLMeMzm8Zmo0BdxEC4jV9HbQpWrKsd.&mime_type=video_mp4&rc=M2RlcXQ5cmlqZTMzbzczNUBpM2RlcXQ5cmlqZTMzbzczNUBvanFuMmRjcGNhLS1kMTFzYSNvanFuMmRjcGNhLS1kMTFzcw%3D%3D&l=20261212161307170507EDC6CB36541330&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4kC3G6AGw9Do7y4AAARkBf5EQFFfDEqgIUQaG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=tSop7IYgzM97ZDv9f5eOTZsygI8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+      },
+      "diggCount": 887,
+      "shareCount": 25,
+      "playCount": 12500,
+      "collectCount": 105,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "alexandraspinoche",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:domino",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: DOMINO\nInternal id: talent:domino\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/@domino.official [review; followers=2430; name on profile=DOMINO; producer/pianist 'newly signed by the most prominent independent label in Eastern Europe']  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@domino.official\", \"url\": \"https://www.youtube.com/@domino.official\", \"display_name\": \"DOMINO\", \"followers\": 2430, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Confirmed official YouTube channel of Romanian music producer, composer, and pianist DOMINO (Costel Dominteanu), signed to Global Records. Official Global Records video descriptions explicitly link to @domino.official (channel ID UCiz8-h08vD8fm3pVsCmCklA) as DOMINO's official YouTube channel. The channel uses the exact artist bio from Global Records, displays 2.43K subscribers, and includes his official Releases tab featuring collaborations with Alina Eremia, Theo Rose, wrs, and Alessandra.\", \"sources\": [\"https://www.youtube.com/@domino.official\", \"https://www.youtube.com/channel/UCiz8-h08vD8fm3pVsCmCklA\", \"http://globalrecords.com\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 6,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1289
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 474
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1289,
+  "total_output_tokens": 474,
+  "total_thought_tokens": 1997,
+  "total_tokens": 3760,
+  "total_tool_use_tokens": 0
+ }
+}

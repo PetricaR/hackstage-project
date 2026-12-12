@@ -1,0 +1,53 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Db0AE2AOIF8/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "RYbXqLRjucNuYZFXm",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Db0AE2AOIF8/",
+      "comment_id": "17995304640040755",
+      "text": "I need a picture of that hairstyle, so I can try it on myself 🥹🙏🏻🙏🏻🙏🏻🙏🏻",
+      "timestamp": "2026-08-11T02:40:43.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db0AE2AOIF8/",
+      "comment_id": "18065282432750749",
+      "text": "Ce draguuut ❤️❤️❤️",
+      "timestamp": "2026-08-09T10:00:39.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db0AE2AOIF8/",
+      "comment_id": "18161274448482741",
+      "text": "Ce cool e freza 🤌🏼🤌🏼",
+      "timestamp": "2026-08-09T08:46:24.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db0AE2AOIF8/",
+      "comment_id": "18083491544658172",
+      "text": "Absolutely slaying this look! ✨",
+      "timestamp": "2026-08-09T08:37:43.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

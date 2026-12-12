@@ -1,0 +1,49 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@edivacariu/video/7715893851868663062"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "sd3dQb0hZLGIL056u",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 1,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 1,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "OLoVaUE0OaioKmqlI"
+  ],
+  "posts_rescraped": 1,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@edivacariu/video/7715893851868663062",
+      "comment_id": "7715953266035622689",
+      "text": "👏👏👏",
+      "created": "2026-12-05T22:39:59.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

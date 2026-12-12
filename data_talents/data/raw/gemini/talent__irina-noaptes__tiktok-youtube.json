@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:irina-noaptes",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Irina Noaptes\nInternal id: talent:irina-noaptes\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"No official personal YouTube channel was found for actress Irina Noaptes (Irina Noapteș); YouTube search results only show third-party appearances such as podcast interviews on Ameritat cu Nasrin, theater clips on Teatrul Elisabeta, MetropolaTV, and a cover on NOVA MUSIC Academy.\", \"sources\": []}, {\"platform\": \"tiktok\", \"status\": \"found\", \"handle\": \"irina_noaptes\", \"url\": \"https://www.tiktok.com/@irina_noaptes\", \"display_name\": \"Irina Noapteș\", \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Official TikTok account confirmed as @irina_noaptes (display name Irina Noapteș), which posts personal videos using #irinanoaptes and tagging co-star Cezara Munteanu, matches her Instagram handle irina_noaptes, and is tagged by podcast channel Ameritat cu Nasrin as actress @irina_noaptes and by Situationship co-star Bromania as @Irina Noapteș.\", \"sources\": [\"https://www.tiktok.com/@irina_noaptes\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 32,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1247
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1503
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1247,
+  "total_output_tokens": 1503,
+  "total_thought_tokens": 2474,
+  "total_tokens": 5224,
+  "total_tool_use_tokens": 0
+ }
+}

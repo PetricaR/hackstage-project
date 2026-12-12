@@ -1,0 +1,605 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "https://www.tiktok.com/@costimax23/video/7714680447741054230",
+      "https://www.tiktok.com/@costimax23/video/7691711408047705366"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "8oRepQRy8uE02ANab",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 7,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 56,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "TXzqRrHeb2QAHIETC"
+  ],
+  "posts_rescraped": 7,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692387145131082518",
+      "text": "Susțin creatori mici",
+      "created": "2026-10-03T10:31:32.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692392491384292118",
+      "text": "Chear a căzut telefonul la ultima ?",
+      "created": "2026-10-03T10:52:05.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692385727750423299",
+      "text": "Primul",
+      "created": "2026-10-03T10:25:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692475949782385441",
+      "text": "goat",
+      "created": "2026-10-03T16:15:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692485058300871446",
+      "text": "Da da",
+      "created": "2026-10-03T16:51:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692385519339193110",
+      "text": "primu",
+      "created": "2026-10-03T10:25:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692386048768606998",
+      "text": "Prima",
+      "created": "2026-10-03T10:27:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692385522409423638",
+      "text": "aolo",
+      "created": "2026-10-03T10:25:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7692385586481365782",
+      "text": "3",
+      "created": "2026-10-03T10:25:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7692385145537563926",
+      "comment_id": "7713614308815700758",
+      "text": "",
+      "created": "2026-11-29T15:23:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696561104822354710",
+      "text": "ok",
+      "created": "2026-10-14T16:28:22.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696212593758683907",
+      "text": "Ai șosete Florin Salam nu ca FootShop😂😂😂",
+      "created": "2026-10-13T17:56:01.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696231837484434209",
+      "text": "goat",
+      "created": "2026-10-13T19:10:33.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696197766334858006",
+      "text": "Vai",
+      "created": "2026-10-13T16:58:29.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696205274135446294",
+      "text": "Următoarea pereche o vei primi de la ea, una de papuci. :))",
+      "created": "2026-10-13T17:27:44.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696196754533843734",
+      "text": "Ca americanii 🤣🤣🤣🤣🤣",
+      "created": "2026-10-13T16:54:27.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696233746278400790",
+      "text": "😂😂😂",
+      "created": "2026-10-13T19:18:02.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7696196471909141782",
+      "comment_id": "7696460014567539478",
+      "text": "🥰❤️",
+      "created": "2026-10-14T09:56:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7691711408047705366",
+      "comment_id": "7691722988546786080",
+      "text": "goat",
+      "created": "2026-10-01T15:33:52.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7691711408047705366",
+      "comment_id": "7691716412218622742",
+      "text": "Secunda 36 preferata mea 😂😂😂",
+      "created": "2026-10-01T15:08:44.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7691711408047705366",
+      "comment_id": "7691712856525488904",
+      "text": "primul",
+      "created": "2026-10-01T14:54:22.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7691711408047705366",
+      "comment_id": "7691753860348592918",
+      "text": "",
+      "created": "2026-10-01T17:33:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7691711408047705366",
+      "comment_id": "7691796808092025622",
+      "text": "",
+      "created": "2026-10-01T20:20:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7691711408047705366",
+      "comment_id": "7691976222884971286",
+      "text": "🥰❤️",
+      "created": "2026-10-02T07:57:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7704977507141649174",
+      "text": "Pe bune",
+      "created": "2026-11-06T08:48:48.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7704975160289592086",
+      "text": "Bravo tușule",
+      "created": "2026-11-06T08:39:32.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7712135464182465302",
+      "text": "la noi e Natural Frate",
+      "created": "2026-11-25T15:45:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7705071557430166294",
+      "text": "Ba e prea top aparatu asta de la Braun!",
+      "created": "2026-11-06T14:53:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7705058823548175126",
+      "text": "Ma gandeam sa imi las si eu cioc Costica. Dar nu pe fatzã ca sunt sensibil.",
+      "created": "2026-11-06T14:04:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7705015347649299203",
+      "text": "Cică “hai băieți la make-up” 😆😆😆",
+      "created": "2026-11-06T11:15:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704974176850890006",
+      "comment_id": "7705035248476996374",
+      "text": "❤️🥰",
+      "created": "2026-11-06T12:33:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701772961397392150",
+      "text": "Câine înțelegător",
+      "created": "2026-10-28T17:33:05.000Z",
+      "likes": 4,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701754334199169814",
+      "text": "Primul",
+      "created": "2026-10-28T16:20:44.000Z",
+      "likes": 3,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701774098607489795",
+      "text": "Oficial clipul meu preferaaaaat😂😂🤭",
+      "created": "2026-10-28T17:37:24.000Z",
+      "likes": 9,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701755303289750294",
+      "text": "Ce negociere😂❤️",
+      "created": "2026-10-28T16:24:38.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701791102838244098",
+      "text": "Mulțumim ❤️!",
+      "created": "2026-10-28T18:43:38.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7702166646366110486",
+      "text": "stie sa negocieze💪💪🤣",
+      "created": "2026-10-29T19:00:40.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7702154274743206678",
+      "text": "Ce faci frate ?",
+      "created": "2026-10-29T18:12:58.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701997795339027222",
+      "text": ",,multe pliculețe\"",
+      "created": "2026-10-29T08:05:49.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701754802200494870",
+      "text": "Primuuu",
+      "created": "2026-10-28T16:22:41.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7701753496843848982",
+      "comment_id": "7701774631516275479",
+      "text": "Fy😂😂😂😂",
+      "created": "2026-10-28T17:39:41.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704787364199482134",
+      "text": "bun . dar, snițere?",
+      "created": "2026-11-05T20:30:25.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704989652789658390",
+      "text": "Cel mai bun la reduceri este Emag ❤️‍🔥",
+      "created": "2026-11-06T09:36:04.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704977882388955926",
+      "text": "Iti vopsesti ciocul? Ma intereseaza culoarea.",
+      "created": "2026-11-06T08:50:16.000Z",
+      "likes": 4,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7705057297341137686",
+      "text": "La multi ani Costica ! Initial credeam ca ai implinit 120 de kile. 😅",
+      "created": "2026-11-06T13:58:13.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704762883326853910",
+      "text": "Pai si fc 27?",
+      "created": "2026-11-05T18:55:28.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7705036013672203030",
+      "text": "Ce smecherie!🥰",
+      "created": "2026-11-06T12:35:27.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7705071922841404182",
+      "text": "Baaaaaa 😂😂😂😂",
+      "created": "2026-11-06T14:54:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704761556869317398",
+      "text": "🤣🤣🤣🤣🤣🤣🤣genial",
+      "created": "2026-11-05T18:50:12.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704777300194460438",
+      "text": "Bun rău 😂😂😂😂",
+      "created": "2026-11-05T19:51:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7704757779768167702",
+      "comment_id": "7704759301627577110",
+      "text": "Primu",
+      "created": "2026-11-05T18:41:40.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7714680447741054230",
+      "comment_id": "7714683980809863958",
+      "text": "top 10 cele mai proaste reclame",
+      "created": "2026-12-02T12:35:00.000Z",
+      "likes": 3,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7714680447741054230",
+      "comment_id": "7714731216851567382",
+      "text": "Lets get it brosky !!",
+      "created": "2026-12-02T15:38:00.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7714680447741054230",
+      "comment_id": "7714685752373740310",
+      "text": "Ideei bune de cadouri ‼️",
+      "created": "2026-12-02T12:41:33.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7714680447741054230",
+      "comment_id": "7714682672308470550",
+      "text": "primu",
+      "created": "2026-12-02T12:29:43.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@costimax23/video/7714680447741054230",
+      "comment_id": "7715184662281650966",
+      "text": "🥰❤️",
+      "created": "2026-12-03T20:57:53.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

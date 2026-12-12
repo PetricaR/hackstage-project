@@ -1,0 +1,35 @@
+{
+  "handle": "bromania",
+  "started_at": "2026-12-12T12:48:30.954931+00:00",
+  "since": "2025-12-12",
+  "budget": 0.36,
+  "monthly_usage_before": 0.9874779046795844,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "eJ2MBW7se9cJr50Gi",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0
+    },
+    {
+      "step": "posts",
+      "run_id": "9vqbmfNl4RSfjMaQl",
+      "status": "SUCCEEDED",
+      "items": 46,
+      "errors": 0,
+      "spent_so_far_usd": 0.06
+    },
+    {
+      "step": "tagged",
+      "run_id": "pnWiIzQAdJ0q8J7vt",
+      "status": "SUCCEEDED",
+      "items": 21,
+      "errors": 0,
+      "spent_so_far_usd": 0.1842
+    }
+  ],
+  "monthly_usage_after": 1.171651816767478,
+  "spent_usd": 0.1842
+}

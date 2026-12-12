@@ -1,0 +1,146 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@bisoipetrut/video/7716609909709622550",
+      "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "KGsFfhHLJmNdkMpvO",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 2,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [
+    {
+      "error": "Post not found or private.",
+      "errorCode": "POST_NOT_FOUND_OR_PRIVATE",
+      "url": "https://www.tiktok.com/@bisoipetrut/video/7716609909709622550"
+    }
+  ],
+  "comment_datasets": [
+    "nNHieEnab7D6FPUQ6"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7704733678466859798",
+      "text": "ok vlogul cînd?",
+      "created": "2026-11-05T17:01:58.000Z",
+      "likes": 45,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7705146473319203606",
+      "text": "de ce nu sunt noile modele și pentru Samsung",
+      "created": "2026-11-06T19:43:56.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7706148414408966934",
+      "text": "Mi-am luat husa cu codul tău , sunt curios de mystery box",
+      "created": "2026-11-09T12:32:12.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7704729092641374998",
+      "text": "am vrut sa scriu primul și a apărut jumate de Românie",
+      "created": "2026-11-05T16:44:10.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7704847027076121366",
+      "text": "Tu nu apari:)",
+      "created": "2026-11-06T00:24:07.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7704756157948232470",
+      "text": "vere puneti si la s26 ultra frate sa imi cumpar",
+      "created": "2026-11-05T18:29:11.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7707711398579585814",
+      "text": "Bravo ba",
+      "created": "2026-11-13T17:37:21.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7713337040607806230",
+      "text": "",
+      "created": "2026-11-28T21:27:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7704728236793987842",
+      "text": "Primu❤️❤️❤️",
+      "created": "2026-11-05T16:41:00.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bisoipetrut/video/7704727273735376150",
+      "comment_id": "7705393689867305750",
+      "text": "",
+      "created": "2026-11-07T11:43:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

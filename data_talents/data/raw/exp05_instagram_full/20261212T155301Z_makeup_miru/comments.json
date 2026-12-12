@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgiFvS7Mqmm/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "gDHqogO3G14DxL7g8",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18131450651489953",
+      "text": "Ce creion e?",
+      "timestamp": "2026-12-06T12:59:04.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18121887862965710",
+      "text": "Ce fain 😍",
+      "timestamp": "2026-12-04T21:12:48.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "17922234078529170",
+      "text": "Face toti banii! Arata de milioane si cu totul special. Pigmentul din ruj arata dintii mai albi (valabil la toate nuanțele). 👏❤️",
+      "timestamp": "2026-12-04T19:32:01.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18112598999249193",
+      "text": "Îmi plac enormmm😍❤️❤️❤️",
+      "timestamp": "2026-12-04T19:31:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18619554505067410",
+      "text": "Imi plac maxim si sunt mare fan Maybelline dar astea sunt sticky dupa ce le aplici si se usuca. Da’ Le folosesc si asa 😂",
+      "timestamp": "2026-12-04T17:30:53.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18380159638210878",
+      "text": "Cat de frumoss estee😍",
+      "timestamp": "2026-12-04T17:10:59.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18016064435988929",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-12-04T16:55:34.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18148281601587799",
+      "text": "Ador 😍",
+      "timestamp": "2026-12-04T16:47:01.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18082370600444047",
+      "text": "Superba❤️",
+      "timestamp": "2026-12-04T16:31:27.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgiFvS7Mqmm/",
+      "comment_id": "18112135286249691",
+      "text": "❤😘😘😘",
+      "timestamp": "2026-12-04T16:29:09.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

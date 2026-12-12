@@ -1,0 +1,2970 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "cristinai.olaru"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "Yhg5pv1m9GoOGj2DX",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7529219479172254978",
+      "text": "Am rupt norma @Theo Rose ",
+      "textLanguage": "ro",
+      "createTime": 1753033022,
+      "createTimeISO": "2025-07-20T17:37:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "valentinaaa",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/cff376cf4f7e0865813dbddb51140209/6b1ec096/video/tos/no1a/tos-no1a-v-2370-no/ocAo5DL9kIGfJaAEFUAAedIeQ0InTpnLIAUEQD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M2xpbXA5cjw1NDMzbzU8NUBpM2xpbXA5cjw1NDMzbzU8NUAybWprMmQ0LnFhLS1kMTFzYSMybWprMmQ0LnFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/c24bc581ea391b8019a1eb16d5e34ed2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=14d43385&x-expires=1797260400&x-signature=LtKkJfPqb7E7U0CzUO5kStXi6qI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/c24bc581ea391b8019a1eb16d5e34ed2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=14d43385&x-expires=1797260400&x-signature=LtKkJfPqb7E7U0CzUO5kStXi6qI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7528365561236015894"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7529219479172254978",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEUvAi610yBBU9uHoaRCIZnI9i8KVQBE1zYD2~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=LzPEywQVFA2MsloMyK6rhLMZKKs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20250720173702-7529219479172254978-eng-US.vtt?signature=5wg3P2cWjHAhWiJqImo4",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/32d5d160d8f572ee428dcc3b7dd568b2/6b201215/video/tos/no1a/tos-no1a-v-0037-no/c6150269bba0460786269fd5519a019b/?a=1988&bti=ODszNWYuMDE6&&bt=5754&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M2o5ZnA5cnRsNDMzbzczNUBpM2o5ZnA5cnRsNDMzbzczNUBrYm5yMmRrZXJhLS1kMTFzYSNrYm5yMmRrZXJhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20250720173702-7529219479172254978-ron-RO.vtt?signature=1ppsKyEp1KS2cLvybpkpl",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/084d8b114d0e8b2bdf1dd3a15a2a84ed/6b201215/video/tos/no1a/tos-no1a-v-0037-no/5b430526551841fc88927b59e82ccdd7/?a=1988&bti=ODszNWYuMDE6&&bt=5754&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M2o5ZnA5cnRsNDMzbzczNUBpM2o5ZnA5cnRsNDMzbzczNUBrYm5yMmRrZXJhLS1kMTFzYSNrYm5yMmRrZXJhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEUvAi610yBBU9uHoaRCIZnI9i8KVQBE1zYD2~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=LzPEywQVFA2MsloMyK6rhLMZKKs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 105900,
+      "shareCount": 6384,
+      "playCount": 864300,
+      "collectCount": 6601,
+      "commentCount": 200,
+      "repostCount": 0,
+      "mentions": [
+        "@Theo Rose"
+      ],
+      "detailedMentions": [
+        {
+          "id": "1185110",
+          "name": "theorose",
+          "nickName": "Theo Rose",
+          "profileUrl": "https://www.tiktok.com/@1185110"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7463148832801508630",
+      "text": "Mă declar obsedată de această mascara 👀 #vamplashextender #pupamilano #pupalovers @PUPA Milano @Andreea Zamfir @The Face Analyst ",
+      "textLanguage": "ro",
+      "createTime": 1737649750,
+      "createTimeISO": "2025-01-23T16:29:10.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "joão victor",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/4c906273b67b99d38911aa984cd98816/6b1ec0ca/video/tos/useast2a/tos-useast2a-v-27dcd7/osVZDfgpUEiJItKA1AmQFB4LIlJZCAXADBPAXf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=MzNoaWo5cnRzczMzNzU8M0BpMzNoaWo5cnRzczMzNzU8M0Atay5hMmRjXmZgLS1kMTZzYSMtay5hMmRjXmZgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/4b4e3f43fbbaa1605604e2adabf7c2db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=71db2b14&x-expires=1797260400&x-signature=Xrf57gFtJ05zqO8dgWg6RMKHbgE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/4b4e3f43fbbaa1605604e2adabf7c2db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=71db2b14&x-expires=1797260400&x-signature=Xrf57gFtJ05zqO8dgWg6RMKHbgE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7378467842295991045"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7463148832801508630",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 47,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMcyBf7qCimSIlbJlAzwiBLSEqITAAs9CCUAm7~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=EWZcazfOrNbE%2FGNBlwxWOL6QODU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20250123162910-7463148832801508630-eng-US.vtt?signature=19GVaTtGFWJ6QEnBgBnqB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/a92252417e53b18cde316c1ce887bc5f/6b20123c/video/tos/no1a/tos-no1a-v-0037-no/16177b0607144e589f5930d4668912b2/?a=1988&bti=ODszNWYuMDE6&&bt=3140&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajRwZHI5cnk5eDMzbzczNUBpajRwZHI5cnk5eDMzbzczNUBsaWhpMmQ0bzZgLS1kMTFzYSNsaWhpMmQ0bzZgLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20250123162910-7463148832801508630-ron-RO.vtt?signature=jPpyLihgFTmh2Tzp9ktj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/aef3c960c55de4e76647ee90d94d2459/6b20123c/video/tos/no1a/tos-no1a-v-0037-no/03230f6b4baf45889a7d412fb0a66cc2/?a=1988&bti=ODszNWYuMDE6&&bt=3140&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajRwZHI5cnk5eDMzbzczNUBpajRwZHI5cnk5eDMzbzczNUBsaWhpMmQ0bzZgLS1kMTFzYSNsaWhpMmQ0bzZgLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMcyBf7qCimSIlbJlAzwiBLSEqITAAs9CCUAm7~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=EWZcazfOrNbE%2FGNBlwxWOL6QODU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 11200,
+      "shareCount": 2936,
+      "playCount": 3500000,
+      "collectCount": 4103,
+      "commentCount": 108,
+      "repostCount": 0,
+      "mentions": [
+        "@PUPA Milano",
+        "@Andreea Zamfir",
+        "@The Face Analyst"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7337332070706447393",
+          "name": "pupamilano",
+          "nickName": "PUPA Milano",
+          "profileUrl": "https://www.tiktok.com/@7337332070706447393"
+        },
+        {
+          "id": "305815053230997505",
+          "name": "andreeazamfir10",
+          "nickName": "Andreea Zamfir",
+          "profileUrl": "https://www.tiktok.com/@305815053230997505"
+        },
+        {
+          "id": "6763958651218510854",
+          "name": "thefaceanalyst",
+          "nickName": "The Face Analyst",
+          "profileUrl": "https://www.tiktok.com/@6763958651218510854"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "vamplashextender",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pupamilano",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pupalovers",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7395903065909398816",
+      "text": "Se simte ritmul 😍 #balans #romania #fypシ #foryou ",
+      "textLanguage": "ro",
+      "createTime": 1721992879,
+      "createTimeISO": "2024-07-26T11:21:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Romania Drift",
+        "musicAuthor": "Balkandreea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/90f81e5d57413af979f3f207b87bf4f2/6b1ec0b4/video/tos/no1a/tos-no1a-v-2370c710-no/okLngNAEeEEfAmGjo6XsOfIguLTOILVAyeIIGO/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=ajh3dnM5cm43dDMzZjU8M0Bpajh3dnM5cm43dDMzZjU8M0BnZm5zMmRjMF9gLS1kMWNzYSNnZm5zMmRjMF9gLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2e5e57cfaaf9351c5d310f23fdff4ad6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=5a201d61&x-expires=1797260400&x-signature=ah%2BSCdputgHyzgRvCEpLRrX5sWI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2e5e57cfaaf9351c5d310f23fdff4ad6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=5a201d61&x-expires=1797260400&x-signature=ah%2BSCdputgHyzgRvCEpLRrX5sWI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7392168187901758240"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7395903065909398816",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 25,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/f8b1c6577d044d49b294b8135f6c3738_1721992882~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xqfPBv%2FJX8kNgUW4igEtO6pB9PM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/f8b1c6577d044d49b294b8135f6c3738_1721992882~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xqfPBv%2FJX8kNgUW4igEtO6pB9PM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 95600,
+      "shareCount": 703,
+      "playCount": 1600000,
+      "collectCount": 5069,
+      "commentCount": 349,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "balans",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypシ",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717665022704389398",
+      "text": "Nu credeam ca o sa mi placa asa mult cu ruj rosu 🥵",
+      "textLanguage": "ro",
+      "createTime": 1796908921,
+      "createTimeISO": "2026-12-10T13:22:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Seventhu",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/71309072606b6be80d4b56d10c4af76e/6b1ec0c9/video/tos/maliva/tos-maliva-v-27dcd7c799-us/o8AeMTEeTKIpDkHeCTGZryLSAJc2AEGItPLAIo/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M3ltbms5cmw8bzMzZzU8NEBpM3ltbms5cmw8bzMzZzU8NEAuaWxpMmRjYGpgLS1kMS9zYSMuaWxpMmRjYGpgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/9dff0ce8484a36593f05c6b6c2f4aa98~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=beb6076a&x-expires=1797260400&x-signature=BDkEY%2BYQfRShQ%2F%2BVzG7Z64lI9ZY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/9dff0ce8484a36593f05c6b6c2f4aa98~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=beb6076a&x-expires=1797260400&x-signature=BDkEY%2BYQfRShQ%2F%2BVzG7Z64lI9ZY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7308381518072990506"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7717665022704389398",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIcCN3Bxi18rjpaw0IzIAA2Cq8NIIyCfw1Vr0i~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=8eXHK1Pz0UAz4CEuK8HH7bqjcQM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIcCN3Bxi18rjpaw0IzIAA2Cq8NIIyCfw1Vr0i~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=8eXHK1Pz0UAz4CEuK8HH7bqjcQM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 67,
+      "shareCount": 0,
+      "playCount": 415,
+      "collectCount": 1,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716195653675765014",
+      "text": "Cum încerca ea să prindă fulgii 🥹🥹🥹🥹",
+      "textLanguage": "ro",
+      "createTime": 1796566811,
+      "createTimeISO": "2026-12-06T14:20:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "culturedo",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/2b9ae5c582ecb4d7257618ff0e5b4140/6b1ec0a7/video/tos/no1a/tos-no1a-v-2370-no/osHsfeD0FAQtw7hmAMEkSMchosXIIgAfAfe16E/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=MztoOXA5cnVpeTMzbzU8NUBpMztoOXA5cnVpeTMzbzU8NUA2cGleMmRjY2xgLS1kMTFzYSM2cGleMmRjY2xgLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/a1ef9a05acb759678f5f1a565c5a4bac~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=c5a30907&x-expires=1797260400&x-signature=RBEamwSj3iRSrFHjM86%2FWE2NMpA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/a1ef9a05acb759678f5f1a565c5a4bac~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=c5a30907&x-expires=1797260400&x-signature=RBEamwSj3iRSrFHjM86%2FWE2NMpA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7489758720927353622"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7716195653675765014",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oovAYivIBBAViJG2yWExAaYbM5AxEoApMBDV1~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CGL6HSvR197p4ijj7lPlG4cQWus%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261206142011-7716195653675765014-eng-US.vtt?signature=wxgQAnJN0qkQXqoafpyF",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1d61a3764f516906572ebb847d036f94/6b201219/video/tos/no1a/tos-no1a-v-0037-no/aefaec72141b4720b1c007ec5ce7a1ff/?a=1988&bti=ODszNWYuMDE6&&bt=4650&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M2Vocm85cjxwZjMzbzczNUBpM2Vocm85cjxwZjMzbzczNUBrZ21fMmQ0cF5hLS1kMTFzYSNrZ21fMmQ0cF5hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261206142011-7716195653675765014-ron-RO.vtt?signature=qOu3xxcBEnkAJIygkHVC",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/3b19e4e27d29c3441ad01d2136375f02/6b201219/video/tos/no1a/tos-no1a-v-0037-no/cb9fb5ca4bf447c3a861fc65baaf125a/?a=1988&bti=ODszNWYuMDE6&&bt=4650&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M2Vocm85cjxwZjMzbzczNUBpM2Vocm85cjxwZjMzbzczNUBrZ21fMmQ0cF5hLS1kMTFzYSNrZ21fMmQ0cF5hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oovAYivIBBAViJG2yWExAaYbM5AxEoApMBDV1~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CGL6HSvR197p4ijj7lPlG4cQWus%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 98,
+      "shareCount": 5,
+      "playCount": 886,
+      "collectCount": 1,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716192740450766082",
+      "text": "Atât de inoceeeent 🤍✨",
+      "textLanguage": "ro",
+      "createTime": 1796566130,
+      "createTimeISO": "2026-12-06T14:08:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "مـسَـلّـم (unraveled)",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/9fd31eaad2d79bc653e6fd0ba45f652c/6b1ec0b6/video/tos/alisg/tos-alisg-v-27dcd7/oogG83crIyfowJLAUe7ETSCebRxTCJoWwgDXDj/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=ODQ3OjllZ2hmM2VpZjw8Z0BpanhtZnY5cjw0OzMzODU8NEBhY2IuLzUyNjMxYWEuLy4xYSNzZTNfMmQ0MWphLS1kMS1zcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/de8b3b57d11e624a09b0993a39ff02f3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bfef7ae2&x-expires=1797260400&x-signature=sIf7u2MCh9MgGQUc%2FLjCpMViFEk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/de8b3b57d11e624a09b0993a39ff02f3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bfef7ae2&x-expires=1797260400&x-signature=sIf7u2MCh9MgGQUc%2FLjCpMViFEk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7650509830263753480"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7716192740450766082",
+      "videoMeta": {
+        "height": 1022,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osAAnAEIEFgrwUFfzbFkVmAl8HxXREAfDCWRA4~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=fwNqhB%2BsmY915kXov%2F64wB3XGZU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osAAnAEIEFgrwUFfzbFkVmAl8HxXREAfDCWRA4~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=fwNqhB%2BsmY915kXov%2F64wB3XGZU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 70,
+      "shareCount": 0,
+      "playCount": 449,
+      "collectCount": 2,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715508919619079446",
+      "text": "Nu îmi vine să cred ca e decembrieeeeeeee",
+      "textLanguage": "ro",
+      "createTime": 1796406913,
+      "createTimeISO": "2026-12-04T17:55:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𝙨𝙝𝙮𝙧𝙖 ꨄ︎",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/0c35059dd4d63181c7709061f67dd2ec/6b1ec0a5/video/tos/no1a/tos-no1a-v-2370-no/osEcGEA0ACXoFi5193ABpwAKySCfBIVAzEA2i9/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=amxpd3c5cjd0MzMzbzU8NUBpamxpd3c5cjd0MzMzbzU8NUBvZmpeMmRjMl9hLS1kMTFzYSNvZmpeMmRjMl9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/6cc535964b270fb55ea55dcf1d5eb3cf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=4c88219b&x-expires=1797260400&x-signature=TgmBcl7M9KV0PvuVD08iMqqxbwM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/6cc535964b270fb55ea55dcf1d5eb3cf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=4c88219b&x-expires=1797260400&x-signature=TgmBcl7M9KV0PvuVD08iMqqxbwM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7500642422187330326"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7715508919619079446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocRnEFAFuQDowRHgPTEEB5Qvomf9DftBkourkl~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=sx6JmRIC3bOC5NQNMF7ChfuhMYI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocRnEFAFuQDowRHgPTEEB5Qvomf9DftBkourkl~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=sx6JmRIC3bOC5NQNMF7ChfuhMYI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 81,
+      "shareCount": 4,
+      "playCount": 597,
+      "collectCount": 3,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714750509122456854",
+      "text": "E de anul trecut, dar se potrivește prea bineeeeeeeee",
+      "textLanguage": "ro",
+      "createTime": 1796230335,
+      "createTimeISO": "2026-12-02T16:52:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Remi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/40c1ec6500ce812c29e52529d9d54566/6b1ec09f/video/tos/no1a/tos-no1a-v-2370-no/oYBzEATaB8xO6AAF7lDWEAAZipavLqY1ZiTEC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=ajdvbXY5cmRvNzMzbzU8NUBpajdvbXY5cmRvNzMzbzU8NUBtM2ouMmRrZ2xhLS1kMTFzYSNtM2ouMmRrZ2xhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/4824e1dd4e88e4b2c4ce32f535d7e7e2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=218d826f&x-expires=1797260400&x-signature=vg0YQfTKuw7O8kGhKDAHzOje8Go%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/4824e1dd4e88e4b2c4ce32f535d7e7e2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=218d826f&x-expires=1797260400&x-signature=vg0YQfTKuw7O8kGhKDAHzOje8Go%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7579938166686157590"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7714750509122456854",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMdxIkJElDAMTfRWSEFmFRrFkE3gBB7EIYfnQE~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ajmE6SpPNlL5G%2BnAkoTnc7RuXrY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261202165215-7714750509122456854-ron-RO.vtt?signature=zwYYRpLWvhbL94N7teAR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/bfe09ae59fb6f6e550755a64e2c5b697/6b20121c/video/tos/no1a/tos-no1a-v-0037-no/7bc7092ed1b04462bfcd7bd8e0596ffe/?a=1988&bti=ODszNWYuMDE6&&bt=6744&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajQ2Om05cnM3ZjMzbzczNUBpajQ2Om05cnM3ZjMzbzczNUAxYm8uMmRjbDVhLS1kMTFzYSMxYm8uMmRjbDVhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMdxIkJElDAMTfRWSEFmFRrFkE3gBB7EIYfnQE~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ajmE6SpPNlL5G%2BnAkoTnc7RuXrY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 164,
+      "shareCount": 5,
+      "playCount": 1117,
+      "collectCount": 1,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714733005062835478",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796226256,
+      "createTimeISO": "2026-12-02T15:44:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original",
+        "musicAuthor": "Juan Carlos Pimienta",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/53aca0168e536081eaceb6683f6570ca/6b1ec0bd/video/tos/no1a/tos-no1a-v-2370c710-no/okLfRugffEIGhjDgADTKrNEKyEGeFoAtS8AINg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=anFxb2o5cm52bzMzZjU8M0BpanFxb2o5cm52bzMzZjU8M0AvYWAxMmRjZXNgLS1kMWNzYSMvYWAxMmRjZXNgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/8abaea3c4ba63a04a2934f3e8afae94e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bc381d98&x-expires=1797260400&x-signature=g%2BMSqZOf%2B87edK91oqT0bwBBCfg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/8abaea3c4ba63a04a2934f3e8afae94e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bc381d98&x-expires=1797260400&x-signature=g%2BMSqZOf%2B87edK91oqT0bwBBCfg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7313785055262935841"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7714733005062835478",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oACUu7IwyCAi4iBPMNIG5ifnT1BGCAJIGCN1dQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=NfTGZwOPp3OAi3z9xwIb%2BLRwkgY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oACUu7IwyCAi4iBPMNIG5ifnT1BGCAJIGCN1dQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=NfTGZwOPp3OAi3z9xwIb%2BLRwkgY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 35,
+      "shareCount": 0,
+      "playCount": 402,
+      "collectCount": 0,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714679242797141270",
+      "text": "Skincare-ul devine din ce în ce mai interesant! 🧬✨\n\nAm descoperit noul Revitalift Filler PDRN+ Serum de la @L’Oréal Paris , cu PDRN+ Vegan obținut prin biotehnologie și 3 tipuri de acid hialuronic, pentru hidratare intensă și un ten cu aspect mai neted și mai plin. ❤️\n\nVoi l-ați încercat? 👀\n\n#skincare #pdrn #revitaliftfiller #paidprojectbylorealparis ",
+      "textLanguage": "ro",
+      "createTime": 1796213744,
+      "createTimeISO": "2026-12-02T12:15:44.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Cristina I. Olaru",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/e382f2e3f83dc11307a6b57c69b7c890/6b1ec0c5/video/tos/no1a/tos-no1a-v-2370-no/o8DgFAnLDYAfyg8vCMFbkaJ1PBfjryFQEwgBUE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=PDs5PDc2NTg1PDNpZ2Q0OEBpajozcng5cnczZjMzbzU8NUBjMDIyMGNhNV4xMjJiLTVhYSNwYDMvMmRjazVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7714679305816541974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7714679242797141270",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogIZeGjIQLAefQggQW4AqcoGIDLVpFIGBUZz4G~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RyKjw1vZcGwYiMYO0bFI6H2P8w4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261202121544-7714679242797141270-eng-US.vtt?signature=1iCV4KaX3u87VUQ5fNAZB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/26fbead1eecc8b4c552d0d96d40d57c2/6b201245/video/tos/no1a/tos-no1a-v-0037-no/25a78ffa0c66485699159a021fc26dd9/?a=1988&bti=ODszNWYuMDE6&&bt=5117&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M252NWs5cmgzZjMzbzczNUBpM252NWs5cmgzZjMzbzczNUBrM2lpMmRjaTVhLS1kMTFzYSNrM2lpMmRjaTVhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261202121544-7714679242797141270-ron-RO.vtt?signature=mnR2sh809houw4juLxcA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/4bd6367c38750adda82b15f616469aa3/6b201245/video/tos/no1a/tos-no1a-v-0037-no/b15c37c24cbb4d3c9fdb0943e683fd71/?a=1988&bti=ODszNWYuMDE6&&bt=5117&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M252NWs5cmgzZjMzbzczNUBpM252NWs5cmgzZjMzbzczNUBrM2lpMmRjaTVhLS1kMTFzYSNrM2lpMmRjaTVhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogIZeGjIQLAefQggQW4AqcoGIDLVpFIGBUZz4G~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RyKjw1vZcGwYiMYO0bFI6H2P8w4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 119,
+      "shareCount": 3,
+      "playCount": 2933,
+      "collectCount": 9,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [
+        "@L’Oréal Paris"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6836085430951101446",
+          "name": "lorealparis",
+          "nickName": "L’Oréal Paris",
+          "profileUrl": "https://www.tiktok.com/@6836085430951101446"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "skincare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pdrn",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "revitaliftfiller",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paidprojectbylorealparis",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714294207900355862",
+      "text": "🤣🤣🤣🤣 punct ",
+      "textLanguage": "ro",
+      "createTime": 1796124093,
+      "createTimeISO": "2026-12-01T11:21:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Deep Mind",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/5098022eb066a9d7218fc10e82e4b87d/6b1ec0b4/video/tos/no1a/tos-no1a-v-2370-no/oQhh2eenPAeNGSAIAmMISfMg8snLIAnJVQQeAF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=ajtma205cjZ5ZDMzbzU8NUBpajtma205cjZ5ZDMzbzU8NUBhYzM0MmRzZm1hLS1kMTFzYSNhYzM0MmRzZm1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/d0de9969b1c83d942874514b3363ab81~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f372f5c4&x-expires=1797260400&x-signature=KPw4gluSRsYtzrVDSzN5ihIxfik%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/d0de9969b1c83d942874514b3363ab81~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f372f5c4&x-expires=1797260400&x-signature=KPw4gluSRsYtzrVDSzN5ihIxfik%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7688762811857652502"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7714294207900355862",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQqrBdFXEj3FHIWAmgyQDkAXRzFVDFJ3EffQIk~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=yumZ5OCpUfiLGIAwekWzqzxvt94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261201112133-7714294207900355862-ron-RO.vtt?signature=cYnFKnP4RPsE38kkkR4S",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/909cfed490ae78dc98ec8a0019e62d9c/6b201218/video/tos/no1a/tos-no1a-v-0037-no/1f3a1c14cc07437a9f23587379d01034/?a=1988&bti=ODszNWYuMDE6&&bt=5782&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=MzdkM3U5cnJkZjMzbzczNUBpMzdkM3U5cnJkZjMzbzczNUA2NGlkMmRzbTRhLS1kMTFzYSM2NGlkMmRzbTRhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQqrBdFXEj3FHIWAmgyQDkAXRzFVDFJ3EffQIk~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=yumZ5OCpUfiLGIAwekWzqzxvt94%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 87,
+      "shareCount": 3,
+      "playCount": 598,
+      "collectCount": 1,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713272545004358934",
+      "text": "Cum am prins asta random pe filmare :))) micile gesturi contează ",
+      "textLanguage": "ro",
+      "createTime": 1795886217,
+      "createTimeISO": "2026-11-28T17:16:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "vinn",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/65e75c96e901b06d641ca3efbd17804a/6b1ec09f/video/tos/no1a/tos-no1a-v-2370-no/o4Pa4heCFABiAvgt2NBtkpEHfEAo01JgGixUDu/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=amdkdXA5cnhnOjMzbzU8NUBpamdkdXA5cnhnOjMzbzU8NUBsc2dqMmQ0NXBhLS1kMTFzYSNsc2dqMmQ0NXBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/36861aaa9942760ae30b188c6d0feaab~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=cbecd71f&x-expires=1797260400&x-signature=qMJ9%2BPO70XUfn90Tk9RMzFIvqtk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/36861aaa9942760ae30b188c6d0feaab~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=cbecd71f&x-expires=1797260400&x-signature=qMJ9%2BPO70XUfn90Tk9RMzFIvqtk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7636086748208007958"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7713272545004358934",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okejQIiWer3bw4YWbeDhQZ5GADLRLWAhFIGICI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=da%2BtXqL7MRe4dCXsDWAOZASnR3g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261128171657-7713272545004358934-eng-US.vtt?signature=4r04H8HbBW69n9mxlgP4",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/5777aee2e7810cc1d53701b6d51e0771/6b201214/video/tos/no1a/tos-no1a-v-0037-no/f451072028f14d04b097f70d1ba82f82/?a=1988&bti=ODszNWYuMDE6&&bt=2764&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajlzc3Q5cnBqZjMzbzczNUBpajlzc3Q5cnBqZjMzbzczNUBzMWVuMmRzbDJhLS1kMTFzYSNzMWVuMmRzbDJhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261128171657-7713272545004358934-ron-RO.vtt?signature=1bjIaa9f0Nw3ji44U46VD",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "8:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/a57c0e271a323c8d1f9b7e46384c4aa9/6b201214/video/tos/no1a/tos-no1a-v-0037-no/f37cdfa0b0b04693aaedcf4dd2b6b551/?a=1988&bti=ODszNWYuMDE6&&bt=2764&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajlzc3Q5cnBqZjMzbzczNUBpajlzc3Q5cnBqZjMzbzczNUBzMWVuMmRzbDJhLS1kMTFzYSNzMWVuMmRzbDJhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okejQIiWer3bw4YWbeDhQZ5GADLRLWAhFIGICI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=da%2BtXqL7MRe4dCXsDWAOZASnR3g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 109,
+      "shareCount": 1,
+      "playCount": 1777,
+      "collectCount": 2,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712863032443030806",
+      "text": "Rare sunt momentele cu Balerina așa.. dar Cappuccino s-a învățat să doarmă lângă perna mea ",
+      "textLanguage": "ro",
+      "createTime": 1795790872,
+      "createTimeISO": "2026-11-27T14:47:52.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "bluflor",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/c692fe55337dc2a5908848281beb604a/6b1ec0a5/video/tos/alisg/tos-alisg-v-2370c799-sg/okBHAqDZEAlYsEi7LfEDKQxiwZhi4A2oAlBAi1/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M3BsdGs5cmZqZTMzaTU8NEBpM3BsdGs5cmZqZTMzaTU8NEBlXzJmMmRzbTBhLS1kMTJzYSNlXzJmMmRzbTBhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/cc3e63c178d3ece37735d495e475dbf4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=844678a0&x-expires=1797260400&x-signature=yp0cdQIEsmjV4LhTUC9o0DBK274%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/cc3e63c178d3ece37735d495e475dbf4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=844678a0&x-expires=1797260400&x-signature=yp0cdQIEsmjV4LhTUC9o0DBK274%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7694132440012507935"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7712863032443030806",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocZrBJBHEJBFr0mA9gaICYKYRgofDFCpEfqIik~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Ch%2FPlZMKPQ37NJx0CVS75CEo1i8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocZrBJBHEJBFr0mA9gaICYKYRgofDFCpEfqIik~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Ch%2FPlZMKPQ37NJx0CVS75CEo1i8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 100,
+      "shareCount": 2,
+      "playCount": 631,
+      "collectCount": 1,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711805152491097366",
+      "text": "Mare chinuiala, Doamne… 🤣🤣 Voi știți să mâncați cu bețișoarele? 🥢",
+      "textLanguage": "ro",
+      "createTime": 1795544566,
+      "createTimeISO": "2026-11-24T18:22:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Cristina I. Olaru",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/9f4f86a03ec1a2543842f635565ba2dd/6b1ec0ad/video/tos/no1a/tos-no1a-v-2370-no/oQILXrp8EiCdCF6A1AkIAgFqE4ABBoDnUIffJt/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M3BrOG05cnh3ZjMzbzU8NUBpM3BrOG05cnh3ZjMzbzU8NUBuaTFzMmQ0Xy9hLS1kMTFzYSNuaTFzMmQ0Xy9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7711805173412268822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7711805152491097366",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 32,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o093CfgWDFIrFYNEdLEqdiIfBBkQhylgzbR0SA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=R6PA%2BwI5LfVinPu%2B305BePfiLo4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261124182246-7711805152491097366-ron-RO.vtt?signature=2TIzGQGMXoijDF8flqyc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/fa541307d605895f5e7c45f247212112/6b20122d/video/tos/no1a/tos-no1a-v-0037-no/029f36b8cbb9434ba3fecdee920ca107/?a=1988&bti=ODszNWYuMDE6&&bt=2044&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=amp1ZHM5cjp3ZjMzbzczNUBpamp1ZHM5cjp3ZjMzbzczNUBgMmxsMmRjNi9hLS1kMTFzYSNgMmxsMmRjNi9hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o093CfgWDFIrFYNEdLEqdiIfBBkQhylgzbR0SA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=R6PA%2BwI5LfVinPu%2B305BePfiLo4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 72,
+      "shareCount": 0,
+      "playCount": 729,
+      "collectCount": 1,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711719626153004310",
+      "text": "Memories 🥐",
+      "textLanguage": "en",
+      "createTime": 1795524658,
+      "createTimeISO": "2026-11-24T12:50:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "amynathalie",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f2f7cac8692457f140f33e82256e98ff/6b1ec0b6/video/tos/no1a/tos-no1a-v-2370c710-no/os3F6UBCIEJmBoA3uf05jIc1pGAl3Df6MAEQCD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=anVkaHQ5cmd2NzMzZjU8NUBpanVkaHQ5cmd2NzMzZjU8NUByL3NiMmRzaGxhLS1kMTNzYSNyL3NiMmRzaGxhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/4c62c62f6cb99326d7c1d422d0661d9c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=4367f70e&x-expires=1797260400&x-signature=UYxzLFqj9YSZColI7x3QI%2Fw9V34%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/4c62c62f6cb99326d7c1d422d0661d9c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=4367f70e&x-expires=1797260400&x-signature=UYxzLFqj9YSZColI7x3QI%2Fw9V34%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7580061931998890785"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7711719626153004310",
+      "videoMeta": {
+        "height": 576,
+        "width": 1024,
+        "duration": 20,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMEFIBFMRiRBAFDrBFQ2fSLGfXsElEDgkVYDBn~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=LeYqhyJ7863Un0lgI21eEZGks6c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261124125058-7711719626153004310-eng-US.vtt?signature=9JVaCUjjIWkauYiSHmsZ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/c97ed5c85ff46b3f0851ec23c2f2e917/6b201221/video/tos/no1a/tos-no1a-v-0037-no/366fbc7a3cd349f48261f2e2ebd463ab/?a=1988&bti=ODszNWYuMDE6&&bt=1377&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajw1O3A5cnNyZjMzbzczNUBpajw1O3A5cnNyZjMzbzczNUBjaW0tMmRjXy9hLS1kMTFzYSNjaW0tMmRjXy9hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMEFIBFMRiRBAFDrBFQ2fSLGfXsElEDgkVYDBn~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=LeYqhyJ7863Un0lgI21eEZGks6c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 47,
+      "shareCount": 0,
+      "playCount": 467,
+      "collectCount": 0,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709235650272185622",
+      "text": "Voie bună și sănătate!! ",
+      "textLanguage": "ro",
+      "createTime": 1794946305,
+      "createTimeISO": "2026-11-17T20:11:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "itsirc 🍂",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/a7e8c9e3eef915b378cd5b82aa712e65/6b1ec0c9/video/tos/no1a/tos-no1a-v-2370-no/owamGeE5oIDIwCPka7VALDhdgeTdEFoceL4UBj/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=OjxmOTxnZzk7OTM7ZTM3N0Bpajw0ZGs5cnFoZTMzbzU8NUAyX2E0MDBiNmMxLjIyLzFeYSMwaC8wMmQ0ajNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/ee498ea28b837f5fafc179c02ee56228~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bad152f7&x-expires=1797260400&x-signature=WKhFjPUKuK5MfY01XIn6Y9xgFqk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/ee498ea28b837f5fafc179c02ee56228~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bad152f7&x-expires=1797260400&x-signature=WKhFjPUKuK5MfY01XIn6Y9xgFqk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7695784637502655254"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7709235650272185622",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYnBELAFtQfo7jMAVRIfDPQLACtrDfkDIQTVH8~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=oUOxyUoOvbjRA2ABq01Lyafuk%2Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYnBELAFtQfo7jMAVRIfDPQLACtrDfkDIQTVH8~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=oUOxyUoOvbjRA2ABq01Lyafuk%2Bg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 133,
+      "shareCount": 2,
+      "playCount": 1930,
+      "collectCount": 3,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708871699231558934",
+      "text": "Nu am crezut ca ar putea sa arate asa un iluminator albastru 🥵 Este de la SensoPro Milano, acolo sunt mai multe nuanțe și le găsiți pe pensulemachiaj.ro. Las poze cu ele în comentarii 🤗 \n\n#notanad #iluminator @PensuleMachiaj.ro ",
+      "textLanguage": "ro",
+      "createTime": 1794861567,
+      "createTimeISO": "2026-11-16T20:39:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Nicole Kidman (Instrumental)",
+        "musicAuthor": "caucause",
+        "musicOriginal": false,
+        "musicAlbum": "Nicole Kidman (Instrumental)",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/ogN8YDUiaPwWnByB1smr3AMMM4sOIAxyrZiH1",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oIJviCfWQzEA9YZDtkgdEfFEIRA2AqMmDRBGB7.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oIJviCfWQzEA9YZDtkgdEfFEIRA2AqMmDRBGB7.jpeg",
+        "musicId": "7695627831099033652"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7708871699231558934",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ose1eAG901fLALjrVm47AHIIAg42DuOgd22tIs~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CKqdFIXd4nFKrytRh2gyMSfkE4A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ose1eAG901fLALjrVm47AHIIAg42DuOgd22tIs~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CKqdFIXd4nFKrytRh2gyMSfkE4A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 74,
+      "shareCount": 2,
+      "playCount": 1317,
+      "collectCount": 4,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [
+        "@PensuleMachiaj.ro"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6981724370616992773",
+          "name": "pensulemachiaj.ro",
+          "nickName": "PensuleMachiaj.ro",
+          "profileUrl": "https://www.tiktok.com/@6981724370616992773"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "notanad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "iluminator",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708329788561198358",
+      "text": "😬😬",
+      "textLanguage": "un",
+      "createTime": 1794735394,
+      "createTimeISO": "2026-11-15T09:36:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Cristina I. Olaru",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/1d17b2742375d606b06375b3d9079c8a/6b1ec096/video/tos/no1a/tos-no1a-v-2370-no/oEId84dT0QWToeLLIVvALpGmLHeAEDkAPQflAr/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M3dtcnM5cjtxZTMzbzU8NUBpM3dtcnM5cjtxZTMzbzU8NUA0YmpmMmRzbnBhLS1kMTFzYSM0YmpmMmRzbnBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7708329801408727830"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7708329788561198358",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okV8XSofgfvcDXxIQ36yXLAwBjLSEIequAhGnI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=vmVxAMiTZ%2BjMvsiLSRwHLtfZn4s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261115093634-7708329788561198358-eng-US.vtt?signature=1IzOCLtLymADq7xRW504j",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/3cc6f34f66b1ee5b43fcb78327ba4d53/6b201216/video/tos/no1a/tos-no1a-v-0037-no/e0c3b6af628a4f309a8edc1497d0191a/?a=1988&bti=ODszNWYuMDE6&&bt=572&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=anQ0OW45cnhxZTMzbzczNUBpanQ0OW45cnhxZTMzbzczNUAwX2lqMmRzbXBhLS1kMTFzYSMwX2lqMmRzbXBhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okV8XSofgfvcDXxIQ36yXLAwBjLSEIequAhGnI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=vmVxAMiTZ%2BjMvsiLSRwHLtfZn4s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 101,
+      "shareCount": 5,
+      "playCount": 817,
+      "collectCount": 1,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707984854574533910",
+      "text": "Va spun din propria experiență 🤗",
+      "textLanguage": "ro",
+      "createTime": 1794655086,
+      "createTimeISO": "2026-11-14T11:18:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𓂃۶ৎ",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f5831f764ba14a14231faf54d85d097f/6b1ec0a1/video/tos/no1a/tos-no1a-v-2370-no/oACAFUbnkEYAAJbIrcZfBFNzGDfDEJIoRKr5Cg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=MzttM245cnA8eTMzbzU8NUBpMzttM245cnA8eTMzbzU8NUBrX18uMmQ0aTNgLS1kMTFzYSNrX18uMmQ0aTNgLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2e41b02946199ee62c66238b56e8b772~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bac1c7c2&x-expires=1797260400&x-signature=OabKO3bH%2FP6SyQFW7ZjTxtpIPvc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2e41b02946199ee62c66238b56e8b772~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=bac1c7c2&x-expires=1797260400&x-signature=OabKO3bH%2FP6SyQFW7ZjTxtpIPvc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7479523305868167958"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7707984854574533910",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8ZJ71EIELAVAReffQFI4oTBv2NDFIAtDDEjB0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=f8ifKBqGrHM5WzgJp0TpYS6qf10%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8ZJ71EIELAVAReffQFI4oTBv2NDFIAtDDEjB0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=f8ifKBqGrHM5WzgJp0TpYS6qf10%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 55,
+      "shareCount": 0,
+      "playCount": 843,
+      "collectCount": 1,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706944409941609750",
+      "text": "Mai ales și cu gama asta Deluxe… @Lidl Romania ce ne faci???? ",
+      "textLanguage": "ro",
+      "createTime": 1794412833,
+      "createTimeISO": "2026-11-11T16:00:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Iustina Ionașcu",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/53d378d9b8e5970ba916e750109e86e8/6b1ec09e/video/tos/no1a/tos-no1a-v-2370c710-no/o0vEArWfH1DLFGErIjNSTeEDgEroeZABPmeyIA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=ajVncm85cm9pcTMzZjU8M0BpajVncm85cm9pcTMzZjU8M0AxXzNnMmRrZXFgLS1kMWNzYSMxXzNnMmRrZXFgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/badb6578c316666129d2673233c655e7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=cff28041&x-expires=1797260400&x-signature=eiegf%2BPlB0Sjg3Y3ZTz36sPbafU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/badb6578c316666129d2673233c655e7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=cff28041&x-expires=1797260400&x-signature=eiegf%2BPlB0Sjg3Y3ZTz36sPbafU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7348459326010329889"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7706944409941609750",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4SPIIdBBIYLoDZD6msQdARiBvJSaBkSiENE0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Sd7Dyb%2F0HtVle4PmFgFg1Vy6Zns%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261111160033-7706944409941609750-ron-RO.vtt?signature=vEu4tIUyThxUwrJolu7G",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/5a160cd05cd04dd05490795e97369bb8/6b201218/video/tos/no1a/tos-no1a-v-0037-no/51cff577634a4d20811ab206588b1dd2/?a=1988&bti=ODszNWYuMDE6&&bt=4893&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajc3bHQ5cnc8ZTMzbzczNUBpajc3bHQ5cnc8ZTMzbzczNUBibi4tMmQ0LW5hLS1kMTFzYSNibi4tMmQ0LW5hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4SPIIdBBIYLoDZD6msQdARiBvJSaBkSiENE0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Sd7Dyb%2F0HtVle4PmFgFg1Vy6Zns%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 4554,
+      "shareCount": 3450,
+      "playCount": 58400,
+      "collectCount": 441,
+      "commentCount": 86,
+      "repostCount": 0,
+      "mentions": [
+        "@Lidl Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7418477900061869089",
+          "name": "lidlromania",
+          "nickName": "Lidl Romania",
+          "profileUrl": "https://www.tiktok.com/@7418477900061869089"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706938534493457686",
+      "text": "Am văzut ca se poate și cu trenul să ajungi până acolo din Paris 🙈 Mi-ar plăcea tare tare mult să fie și la noi în București așa ceva 😩😩 Și apropo, dacă lăsai farfuria plină, plăteai încă 10€ în plus pentru risipa. \n\nUn loc la care m-aș întoarce de 10 ori!!! ",
+      "textLanguage": "ro",
+      "createTime": 1794411464,
+      "createTimeISO": "2026-11-11T15:37:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Cristina I. Olaru",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/b4f24a0bdd3b3e31385f7437143eca9f/6b1ec0c9/video/tos/no1a/tos-no1a-v-2370-no/oM0BfLGmQGrD0IQeiAAFJC8fEelVaoWIn6EAiA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=ajhrank5cmw7ZTMzbzU8NUBpajhrank5cmw7ZTMzbzU8NUAtc2hqMmRra25hLS1kMTFzYSMtc2hqMmRra25hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7706938546791140118"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7706938534493457686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oo8iAZId9gByLiYBDIvFY5H8PVuzShABo0aEi~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=n88YUqq7b29i5%2FBYrqcR%2Fb0zrfE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261111153744-7706938534493457686-ron-RO.vtt?signature=b0kpPwoNZdm3EKSI9M0H",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "8:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/c64954bcd4eb4717e31405cb6a474327/6b201249/video/tos/no1a/tos-no1a-v-0037-no/43c2811242424c85b44a5f2455a938bf/?a=1988&bti=ODszNWYuMDE6&&bt=3772&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=M3dxaHc5cnI7ZTMzbzczNUBpM3dxaHc5cnI7ZTMzbzczNUBoMV4tMmQ0am5hLS1kMTFzYSNoMV4tMmQ0am5hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oo8iAZId9gByLiYBDIvFY5H8PVuzShABo0aEi~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=n88YUqq7b29i5%2FBYrqcR%2Fb0zrfE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 56,
+      "shareCount": 1,
+      "playCount": 601,
+      "collectCount": 4,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706891811758984451",
+      "text": "Outfit check ✨",
+      "textLanguage": "en",
+      "createTime": 1794400587,
+      "createTimeISO": "2026-11-11T12:36:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "AntenaPLAY.ro",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/2b3d85aa43f737a12abcfbf42c440e4d/6b1ec09e/video/tos/useast2a/tos-useast2a-v-27dcd7-aiso/92375ba7612e46bab5840072ba7d8786/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M2doNmg6Zjg8azMzZjU8M0BpM2doNmg6Zjg8azMzZjU8M0BjbXEwcjRnc2pgLS1kMWNzYSNjbXEwcjRnc2pgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/ba8e1bce891bc414aed8c185f1291782~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=b54dc245&x-expires=1797260400&x-signature=SP8P%2BQaj4V86%2FxEA%2BexH%2BXA3%2Fls%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/ba8e1bce891bc414aed8c185f1291782~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=b54dc245&x-expires=1797260400&x-signature=SP8P%2BQaj4V86%2FxEA%2BexH%2BXA3%2Fls%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7236334035157289754"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7706891811758984451",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okg66eGRgWA4Ugf0VrlA7oqeQGsTPY0YYPxLHe~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=KBVlGqAFtHEWS%2BnaRraTuMcfgI4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261111123627-7706891811758984451-eng-US.vtt?signature=1cU5JPjOuEDAtMXaxSPBO",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/6da14d2fc0324757cc99ad10507a94a9/6b201217/video/tos/no1a/tos-no1a-v-0037-no/2e62758cd1b74e8d99862172875bd0eb/?a=1988&bti=ODszNWYuMDE6&&bt=4764&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=MzZ3b205cmY5ZTMzbzczNUBpMzZ3b205cmY5ZTMzbzczNUBxY29uMmRrL25hLS1kMTFzYSNxY29uMmRrL25hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261111123627-7706891811758984451-ron-RO.vtt?signature=15qALxH0fHZzsPhuk0wZy",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/614477d78e32e4cf9538d4e4bdcf2609/6b201217/video/tos/no1a/tos-no1a-v-0037-no/433f781805134f6288c649bca761f377/?a=1988&bti=ODszNWYuMDE6&&bt=4764&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=MzZ3b205cmY5ZTMzbzczNUBpMzZ3b205cmY5ZTMzbzczNUBxY29uMmRrL25hLS1kMTFzYSNxY29uMmRrL25hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okg66eGRgWA4Ugf0VrlA7oqeQGsTPY0YYPxLHe~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=KBVlGqAFtHEWS%2BnaRraTuMcfgI4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 87,
+      "shareCount": 0,
+      "playCount": 726,
+      "collectCount": 0,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706550618269191446",
+      "text": "Eu chiar am încercat să mă înțeleg acolo cu franceza mea de baltă :)))) ",
+      "textLanguage": "ro",
+      "createTime": 1794321148,
+      "createTimeISO": "2026-11-10T14:32:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original - bepbepsongs",
+        "musicAuthor": "bepbepsongs",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/be823aa6ce4df44e9df13291925f2fa7/6b1ec0c9/video/tos/no1a/tos-no1a-v-2370c710-no/oEOaAfyQeQLGMJHZAz4fMeIaLhSMFAfQm8vLAQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=amw6Z245cnhtczMzZjU8M0Bpamw6Z245cnhtczMzZjU8M0Bzay0uMmRjNGNgLS1kMWNzYSNzay0uMmRjNGNgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/7a9accc57a95fa69a2e94e8ce5773795~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d5d6526d&x-expires=1797260400&x-signature=FFFJzwzik%2Bm8dV86Ezwt48fSkjA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/7a9accc57a95fa69a2e94e8ce5773795~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d5d6526d&x-expires=1797260400&x-signature=FFFJzwzik%2Bm8dV86Ezwt48fSkjA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7376671848513194784"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7706550618269191446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 45,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oof7IJwDZqvAIgiDKRHiNEKBBEzleIRzTxkADF~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=S%2Fxap5K%2BPtAGYuSJ4gDLC4pBlgY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261110143228-7706550618269191446-eng-US.vtt?signature=GkMn8hOGn519zbC66LBO",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/ec5fabd21b854faabed08d3f2c6e1dc0/6b20123a/video/tos/no1a/tos-no1a-v-0037-no/93c42fc12e174ba49ba329c71462c39d/?a=1988&bti=ODszNWYuMDE6&&bt=4707&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajw3dWs5cndsZTMzbzczNUBpajw3dWs5cndsZTMzbzczNUBmYm4zMmRzZ21hLS1kMTFzYSNmYm4zMmRzZ21hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          },
+          {
+            "language": "fra-FR",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261110143228-7706550618269191446-fra-FR.vtt?signature=1cm6zSHutpjNqEZXJN8q2",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/976e703034c7c3308e327757bea73de6/6b20123a/video/tos/no1a/tos-no1a-v-0037-no/c5a66fe010a140fb88b3c23898976eef/?a=1988&bti=ODszNWYuMDE6&&bt=4707&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=ajw3dWs5cndsZTMzbzczNUBpajw3dWs5cndsZTMzbzczNUBmYm4zMmRzZ21hLS1kMTFzYSNmYm4zMmRzZ21hLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oof7IJwDZqvAIgiDKRHiNEKBBEzleIRzTxkADF~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=S%2Fxap5K%2BPtAGYuSJ4gDLC4pBlgY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 139,
+      "shareCount": 1,
+      "playCount": 957,
+      "collectCount": 6,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705541859208219926",
+      "text": "Ouuuuiiiii",
+      "textLanguage": "fr",
+      "createTime": 1794086278,
+      "createTimeISO": "2026-11-07T21:17:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "joey",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/b44107c002d5a6aa11710679facb79f2/6b1ec092/video/tos/useast2a/tos-useast2a-v-27dcd7/1a7094e01e984a03988a8b21b9f103ae/?a=1233&bti=ODszNWYuMDE6&&bt=122&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mp4&rc=anU6dng2OXFudjMzZjU8M0BpanU6dng2OXFudjMzZjU8M0BoLWBjYnM0MWlfLS0vMTZzYSNoLWBjYnM0MWlfLS0vMTZzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/ff439c5220d9499cd91004e53922bb54~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=357a4d20&x-expires=1797260400&x-signature=0Aecd4TA%2FnLW0QAAfzHBMkLl9vY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/ff439c5220d9499cd91004e53922bb54~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=357a4d20&x-expires=1797260400&x-signature=0Aecd4TA%2FnLW0QAAfzHBMkLl9vY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "6857647782119918341"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7705541859208219926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMYyEdiarCy1iOBvCBBAIqd7Ig1wlATCw8ijfK~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=WagafSXbJzuaoS9vAKi9Bvh%2FD0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMYyEdiarCy1iOBvCBBAIqd7Ig1wlATCw8ijfK~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=WagafSXbJzuaoS9vAKi9Bvh%2FD0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 106,
+      "shareCount": 0,
+      "playCount": 862,
+      "collectCount": 1,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704304630242544918",
+      "text": "Mi-aș mai dori Musk si Unseen. Sunt prea mistooo. Care este parfumul vostru preferat de la ei? App, sunt reduceri de până la 70% și la comenzi de peste 1000 de lei, mai ai 5% extra. (Până pe 5 noiembrieeee) Pwwwwwpi\n\n@myGeisha #gifted ",
+      "textLanguage": "ro",
+      "createTime": 1793798213,
+      "createTimeISO": "2026-11-04T13:16:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "I think you should treat yourself",
+        "musicAuthor": "Luke Franchina",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/121085acfbca3d19509c7277143287db/6b1ec09b/video/tos/maliva/tos-maliva-v-27dcd7c799-us/f0b2ec36efee430d89ff37642c4f6a97/?a=1233&bti=ODszNWYuMDE6&&bt=107&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mp4&rc=Mzd3eTs6Zjx1OTMzZzU8NEBpMzd3eTs6Zjx1OTMzZzU8NEBxX2NlcjQwcmlgLS1kMS9zYSNxX2NlcjQwcmlgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/84c5a8ecc6bcb9538317269baf59cfbf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=0b7b5c7f&x-expires=1797260400&x-signature=0kwj%2BAbzrjl0hkqkvnzi%2BgrPOFU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/84c5a8ecc6bcb9538317269baf59cfbf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=0b7b5c7f&x-expires=1797260400&x-signature=0kwj%2BAbzrjl0hkqkvnzi%2BgrPOFU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7037929016489151279"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7704304630242544918",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oETEkIMCgA9sFItXRFftyqDBXE6hfEEaEJ3iBr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=o1cM2%2B9MsfTp2rQNR9xPw2L4Y0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261104131653-7704304630242544918-eng-US.vtt?signature=1yULCxf0238dDct7PlAT9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/3c13c9f4011fd4e63be14d1e22c7cab9/6b201216/video/tos/no1a/tos-no1a-v-0037-no/86fca77923514381889f26295f4fcbc2/?a=1988&bti=ODszNWYuMDE6&&bt=1464&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=amVoOHA5cnJsZTMzbzczNUBpamVoOHA5cnJsZTMzbzczNUBzbmtmMmRrcmlhLS1kMTFzYSNzbmtmMmRrcmlhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oETEkIMCgA9sFItXRFftyqDBXE6hfEEaEJ3iBr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=o1cM2%2B9MsfTp2rQNR9xPw2L4Y0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 44,
+      "shareCount": 1,
+      "playCount": 891,
+      "collectCount": 1,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [
+        "@myGeisha"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6771706310553846789",
+          "name": "mygeisha.official",
+          "nickName": "myGeisha",
+          "profileUrl": "https://www.tiktok.com/@6771706310553846789"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gifted",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703703941472685334",
+      "text": "Cel mai expresiv motan =))))) a trecut un an de la acest video 🤣 dar tot amuzant e ",
+      "textLanguage": "ro",
+      "createTime": 1793658360,
+      "createTimeISO": "2026-11-02T22:26:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Cristina I. Olaru",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/bb717c4508d9d984ffaa1e06b5006b12/6b1ec098/video/tos/no1a/tos-no1a-v-2370-no/oYGrvFcUEIHIgu6tQSf3YA5CJAdnqDknFAmfBW/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M3FpNm85cnhqZTMzbzU8NUBpM3FpNm85cnhqZTMzbzU8NUBqYWprMmRjb2hhLS1kMTFzYSNqYWprMmRjb2hhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/7a8d603db5fdf0659a4150f61b2ee557~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=15cc8f31&x-expires=1797260400&x-signature=zXnVq9iL4B00BmXA47%2BlUq20CmY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7703703963785153302"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7703703941472685334",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okhsGVvfeADLCBGHIfMSuqgAULjqh0vjmIIgLw~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=hv9aBSIQOj0f2qsMwEN3pSpZ4Bc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okhsGVvfeADLCBGHIfMSuqgAULjqh0vjmIIgLw~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=hv9aBSIQOj0f2qsMwEN3pSpZ4Bc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 95,
+      "shareCount": 2,
+      "playCount": 699,
+      "collectCount": 0,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703249090196327702",
+      "text": "Nici nu visam la așa ceva 😮 adoooor toate produsele din advent calendar 😍 Merciiiiii @Lancôme I love you 🫶🏻 Voi ce ziceți? Merită sau nu? #LancomeSkincare #LancomeMakeup #LancomeFragrance #gifted ",
+      "textLanguage": "ro",
+      "createTime": 1793552450,
+      "createTimeISO": "2026-11-01T17:00:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Jazz Instrumental",
+        "musicAuthor": "Marco Antonio",
+        "musicOriginal": false,
+        "musicAlbum": "Clube de Jazz",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/os0AIazWBBiMiwtD3ZjAfiD9IAooWMVUsTDGqQ",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMQ1GSuZ7Ef1tZ9BEomgPQD9FrfACBCAAEoaAP.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMQ1GSuZ7Ef1tZ9BEomgPQD9FrfACBCAAEoaAP.jpeg",
+        "musicId": "7501417839058159617"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7703249090196327702",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 165,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osRvrF6jAznQIHIqo2kFE9s5QBafaizOegD4Ex~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=YOL4zW6SqnkqHWycji0J9%2BFG1FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261101170050-7703249090196327702-eng-US.vtt?signature=1mm0URYjkMTbQ5BMmXGXo",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/3d284d45b5ec0d56d9330dd264ebd781/6b2012b2/video/tos/no1a/tos-no1a-v-0037-no/0877d341abb2464ba30b8ef56957935f/?a=1988&bti=ODszNWYuMDE6&&bt=1106&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=Mzc6ZXM5cnhwZTMzbzczNUBpMzc6ZXM5cnhwZTMzbzczNUBeYF5wMmRrcmdhLS1kMTFzYSNeYF5wMmRrcmdhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/eHPy5UwA3WzTDCAf6/records/subtitle-cristinaio-20261101170050-7703249090196327702-ron-RO.vtt?signature=1fpKHYGqnOszxY8TGmRWq",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/80bfeb97704dd5385f01cd7a3c705b11/6b2012b2/video/tos/no1a/tos-no1a-v-0037-no/18f0a7ae95724da79559b9c894ebd58e/?a=1988&bti=ODszNWYuMDE6&&bt=1106&ft=ISpIcAjCg9wUxRo6zTb6~OegB-whPHCfxthD863X2u4ka&mime_type=video_mp4&rc=Mzc6ZXM5cnhwZTMzbzczNUBpMzc6ZXM5cnhwZTMzbzczNUBeYF5wMmRrcmdhLS1kMTFzYSNeYF5wMmRrcmdhLS1kMTFzcw%3D%3D&l=20261212155804336C8896C347EBAAD733&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osRvrF6jAznQIHIqo2kFE9s5QBafaizOegD4Ex~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=YOL4zW6SqnkqHWycji0J9%2BFG1FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 1925,
+      "shareCount": 195,
+      "playCount": 44500,
+      "collectCount": 171,
+      "commentCount": 52,
+      "repostCount": 0,
+      "mentions": [
+        "@Lancôme"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6788059227861566470",
+          "name": "lancome.official",
+          "nickName": "Lancôme",
+          "profileUrl": "https://www.tiktok.com/@6788059227861566470"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "lancomeskincare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lancomemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lancomefragrance",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gifted",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702939524283780374",
+      "text": "Am eu o problemă? Doar mie mi se par pantalonii mari? Și vă roooooooog, Zara, mărimi normale pls, mai ales la geci 😭😭😭",
+      "textLanguage": "ro",
+      "createTime": 1793480373,
+      "createTimeISO": "2026-10-31T20:59:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "@🗣️Narcis🚫🎭",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/df33fdece55009eae90314d036466111/6b1ec0a0/video/tos/useast2a/tos-useast2a-v-2370-euttp/o8cgEazEAKmRIDBwBAoiHZQJEfI71EiASAC3KB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=MzppN3E5cjU1ZTMzZjU8NUBpMzppN3E5cjU1ZTMzZjU8NUBhLWsxMmRjLzJhLS1kMTNzYSNhLWsxMmRjLzJhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/fdaa6967e233e5f25d32a9f35d30397f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=54bc9674&x-expires=1797260400&x-signature=n2szgXCGgj31%2FV%2FMEtLXeTAYEYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/fdaa6967e233e5f25d32a9f35d30397f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=54bc9674&x-expires=1797260400&x-signature=n2szgXCGgj31%2FV%2FMEtLXeTAYEYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7694999228484946721"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7702939524283780374",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogAaJIKyVLz7riDYAGDCfe6zLQvgIgejWIOCMA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=evHT25PhzZnKGckwQ3xv8PK8JIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogAaJIKyVLz7riDYAGDCfe6zLQvgIgejWIOCMA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=evHT25PhzZnKGckwQ3xv8PK8JIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 5363,
+      "shareCount": 526,
+      "playCount": 88100,
+      "collectCount": 186,
+      "commentCount": 30,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702147691962273046",
+      "text": "Cam așa e ..",
+      "textLanguage": "ro",
+      "createTime": 1793296011,
+      "createTimeISO": "2026-10-29T17:46:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Who run the world by muxisium on sc",
+        "musicAuthor": "Flo’ 🤍",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/d295c5561ec745833d2253e7058a753c/6b1ec0a1/video/tos/no1a/tos-no1a-v-2370c710-no/o8hEEPEjFDR9AAzTAotAfjBnA1EEtAlshccymK/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=MzdreTg6ZnBzbTMzZjU8M0BpMzdreTg6ZnBzbTMzZjU8M0AtMzVlcjRfaWVgLS1kMWNzYSMtMzVlcjRfaWVgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/487d6b1c5f2261c6399b28fbf3a3229f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=181fd1ea&x-expires=1797260400&x-signature=5QNLtUzFsoEGgCMqbINHRxBHdxA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/487d6b1c5f2261c6399b28fbf3a3229f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=181fd1ea&x-expires=1797260400&x-signature=5QNLtUzFsoEGgCMqbINHRxBHdxA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7269824442962955040"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7702147691962273046",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUXQkQDegAYHFYk8RFfj4qDBxj45iEE8RyCRIH~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=AInwMWgiAJeq5MdEyB%2BZF7nnyBA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUXQkQDegAYHFYk8RFfj4qDBxj45iEE8RyCRIH~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=AInwMWgiAJeq5MdEyB%2BZF7nnyBA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 154,
+      "shareCount": 0,
+      "playCount": 1609,
+      "collectCount": 4,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7700931574728068374",
+      "text": "Liquid matte mousse de la @Huda Beauty în nuanța baby pink 🩷 ",
+      "textLanguage": "ro",
+      "createTime": 1793012863,
+      "createTimeISO": "2026-10-26T11:07:43.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "18497749",
+        "name": "cristinai.olaru",
+        "profileUrl": "https://www.tiktok.com/@cristinai.olaru",
+        "nickName": "Cristina I. Olaru",
+        "verified": false,
+        "signature": "For collabs: adela@wbt.ro 💌\n📷 cristina.olarru 📷",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448860365,
+        "hasActiveStory": false,
+        "following": 1110,
+        "friends": 380,
+        "fans": 72100,
+        "heart": 3700000,
+        "video": 2231,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "aveajune",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/a745d987ee58b9496830599f2d3d20a4/6b1ec099/video/tos/useast2a/tos-useast2a-v-2370-euttp/ocZB0AaRAiAGSrxmgAilCt8tEhADbFKECviJK/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHFGcp9GZmo0P&mime_type=audio_mpeg&rc=M3ZkM2s5cmRwZTMzZjU8NUBpM3ZkM2s5cmRwZTMzZjU8NUBlMC5nMmRrbjVhLS1kMTNzYSNlMC5nMmRrbjVhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212155804336C8896C347EBAAD733&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/e3fc7e6cc445d496c25eb10f42f58797~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=239a6816&x-expires=1797260400&x-signature=k8O9Zu%2BlVu3nyxqh6R%2F2qg3d%2Btg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/e3fc7e6cc445d496c25eb10f42f58797~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=239a6816&x-expires=1797260400&x-signature=k8O9Zu%2BlVu3nyxqh6R%2F2qg3d%2Btg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7697053236481575712"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@cristinai.olaru/video/7700931574728068374",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocGEONdIQQ2Eks3BJfKDfFSRJ7AFDJzg2g5qQo~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Tzz%2FfH5W1wRKG%2FczrNrxBz3ZlTs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocGEONdIQQ2Eks3BJfKDfFSRJ7AFDJzg2g5qQo~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Tzz%2FfH5W1wRKG%2FczrNrxBz3ZlTs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 304,
+      "shareCount": 13,
+      "playCount": 11200,
+      "collectCount": 77,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Huda Beauty"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6613926240453148678",
+          "name": "hudabeauty",
+          "nickName": "Huda Beauty",
+          "profileUrl": "https://www.tiktok.com/@6613926240453148678"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "452208839173",
+          "name": "DVD",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "cristinai.olaru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "https://www.instagram.com/p/Dg0WkYoh5Dj/",
+      "https://www.instagram.com/p/Dgk9glpOMki/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "rZOJ7Lw50VbhaCCtP",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "comment_id": "18345757399262707",
+      "text": "😂😂😂😂😂",
+      "timestamp": "2026-12-08T20:34:14.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "comment_id": "17897815464435217",
+      "text": "😂😂😂😂😂❤️❤️",
+      "timestamp": "2026-12-05T17:09:58.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "comment_id": "18157920451529469",
+      "text": "😂😂😂😂😂😂😂😂",
+      "timestamp": "2026-12-03T20:35:26.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "comment_id": "18129872549013958",
+      "text": "🤣🤣🤣🤣",
+      "timestamp": "2026-12-03T16:11:40.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "comment_id": "18156925531472371",
+      "text": "Am leșinat 😂😂😂😂",
+      "timestamp": "2026-12-03T15:16:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgfX0TuugdQ/",
+      "comment_id": "17884256394547472",
+      "text": "Mamaie 😂",
+      "timestamp": "2026-12-03T14:52:30.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgk9glpOMki/",
+      "comment_id": "18009183251793920",
+      "text": "😍👏",
+      "timestamp": "2026-12-06T06:58:20.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dg0WkYoh5Dj/",
+      "comment_id": "18119510687180796",
+      "text": "🥂🥂",
+      "timestamp": "2026-12-11T20:31:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

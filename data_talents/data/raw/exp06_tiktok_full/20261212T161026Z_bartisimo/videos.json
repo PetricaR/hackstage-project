@@ -1,0 +1,3810 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "bartisimo"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "bYUWRpaedrdZth5Bn",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7677594763302046998",
+      "text": "sponsor me @NYX Professional Makeup 😛 #art #makeup #custompainting #nyx #creativetiktok ",
+      "textLanguage": "en",
+      "createTime": 1787579339,
+      "createTimeISO": "2026-08-24T13:48:59.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "RALLY FUNKED",
+        "musicAuthor": "VYNXCIUZ",
+        "musicOriginal": false,
+        "musicAlbum": "RALLY FUNKED",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4wtfgAGhF1VeY7LIDL6QKQm1GYxe4dAumYczf",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIMeW2AaEEIj6bADd6Qa4DtC8E5dgfAfAFiFBz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIMeW2AaEEIj6bADd6Qa4DtC8E5dgfAfAFiFBz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7528024783184906241"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8BIASfjTFqxxEEDIqEDi8fdIJ8ogriAFkM8rR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=4xUErJxwRRUfQ0Z5kI45xQfQj6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20260824134859-7677594763302046998-eng-US.vtt?signature=1r6A1xORUcAJZX4q6lvs3",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3bc038bcfc468dfd65abcbbdd5703e58/6b20151f/video/tos/useast5/tos-useast5-v-0068c799-tx/0ed7a0a82df045588a6125a8c9140bc2/?a=1988&bti=ODszNWYuMDE6&&bt=1763&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=ank4O2s5cnk3ZDMzbzczNUBpank4O2s5cnk3ZDMzbzczNUBiXy9gMmQ0aTNhLS1kMTFzYSNiXy9gMmQ0aTNhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20260824134859-7677594763302046998-ron-RO.vtt?signature=vqaTnGdb0d0thcNvFlQm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8a8102aee1e6fd762d04b7b3da800024/6b20151f/video/tos/useast5/tos-useast5-v-0068c799-tx/9ecbab9acd954cc48193d3576931deca/?a=1988&bti=ODszNWYuMDE6&&bt=1763&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=ank4O2s5cnk3ZDMzbzczNUBpank4O2s5cnk3ZDMzbzczNUBiXy9gMmQ0aTNhLS1kMTFzYSNiXy9gMmQ0aTNhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8BIASfjTFqxxEEDIqEDi8fdIJ8ogriAFkM8rR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=4xUErJxwRRUfQ0Z5kI45xQfQj6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 17100,
+      "shareCount": 624,
+      "playCount": 181600,
+      "collectCount": 1069,
+      "commentCount": 316,
+      "repostCount": 0,
+      "mentions": [
+        "@NYX Professional Makeup"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6702510442546398214",
+          "name": "nyxcosmetics",
+          "nickName": "NYX Professional Makeup",
+          "profileUrl": "https://www.tiktok.com/@6702510442546398214"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "custompainting",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nyx",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7624509741171002646",
+      "text": "care sa fie urmatoarea culoare? 👀 #artist #sketchbook #artchallenge #fyp #artideas ",
+      "textLanguage": "ro",
+      "createTime": 1775219518,
+      "createTimeISO": "2026-04-03T12:31:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "audio originale",
+        "musicAuthor": "soulful  prod.",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2e773c39b3e71bfbe501bb8a50e29c26/6b1dc771/video/tos/no1a/tos-no1a-v-2370-no/oQI4JEEepIkAUAFqgBvF4FCEIYDAiMCdxgfMWT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=MzdqbG85cmY3OTMzbzU8NUBpMzdqbG85cmY3OTMzbzU8NUAucWE1MmRjLnJhLS1kMTFzYSMucWE1MmRjLnJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/93093244ee35f9525a997bf4cead0c3c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=76018858&x-expires=1797264000&x-signature=s8jOG6%2FHdaYwm%2FHvw4uU0oktLo4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/93093244ee35f9525a997bf4cead0c3c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=76018858&x-expires=1797264000&x-signature=s8jOG6%2FHdaYwm%2FHvw4uU0oktLo4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7619035796352551702"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7624509741171002646",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 54,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oo5AABiezpBAI5w9zqAAiwPCPwSAD0ICsIEPRG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Icapt93%2BqD9%2BQLpVSFBQrUjFWs0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20260403123158-7624509741171002646-eng-US.vtt?signature=bXtGSERgDiotyyL5mfz0",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6528f0f47d8ad81f93248b5ee2aac306/6b20152d/video/tos/useast5/tos-useast5-v-0068c799-tx/41233e61db634f0591f2d683a77a3a1a/?a=1988&bti=ODszNWYuMDE6&&bt=3248&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anc3O2w5cnd1OjMzbzczNUBpanc3O2w5cnd1OjMzbzczNUBnLmxhMmRzMjRhLS1kMTFzYSNnLmxhMmRzMjRhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20260403123158-7624509741171002646-ron-RO.vtt?signature=7yhZ6RDccXPmrpNVwrPt",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "8:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4043f9dc4f79323eebef93e93944e9b8/6b20152d/video/tos/useast5/tos-useast5-v-0068c799-tx/bea645e9cefa4b17adaff57d6a8c3a44/?a=1988&bti=ODszNWYuMDE6&&bt=3248&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anc3O2w5cnd1OjMzbzczNUBpanc3O2w5cnd1OjMzbzczNUBnLmxhMmRzMjRhLS1kMTFzYSNnLmxhMmRzMjRhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oo5AABiezpBAI5w9zqAAiwPCPwSAD0ICsIEPRG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Icapt93%2BqD9%2BQLpVSFBQrUjFWs0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 7212,
+      "shareCount": 126,
+      "playCount": 110000,
+      "collectCount": 666,
+      "commentCount": 215,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sketchbook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artchallenge",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artideas",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7394050987088022817",
+      "text": "Ca răspuns pentru @🩷 cine urmează? 🎨 IG: bartisimo #echipanationala #andreiratiu #sonic #euro2024 #bartisimo #fypシ゚ #art #foryou ",
+      "textLanguage": "ro",
+      "createTime": 1721561660,
+      "createTimeISO": "2024-07-21T11:34:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "fein",
+        "musicAuthor": "edit audios",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3610762dd174b160dec40843aaa7c2dc/6b1dc66c/video/tos/useast2a/tos-useast2a-v-2370-euttp/oMZAl4kBCMBJiCLEA8AXaw7GCCvEAvi0rTzLA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=M207bXU5cmVlczMzZjU8M0BpM207bXU5cmVlczMzZjU8M0AwMjBfMmRrbC1gLS1kMWNzYSMwMjBfMmRrbC1gLS1kMWNzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/44fb4a5bc15cba362afbb89a94d6442e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ab211564&x-expires=1797264000&x-signature=9cC8Tzxg%2F2GmAa0BlzWGdzie2QM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/44fb4a5bc15cba362afbb89a94d6442e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ab211564&x-expires=1797264000&x-signature=9cC8Tzxg%2F2GmAa0BlzWGdzie2QM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7368095890915363616"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7394050987088022817",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/f2645a9044ad4003bfd801973712c6ef_1721597789~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=UXrkOAyqvLENwNBL86zbrg1rr7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/f2645a9044ad4003bfd801973712c6ef_1721597789~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=UXrkOAyqvLENwNBL86zbrg1rr7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 9931,
+      "shareCount": 259,
+      "playCount": 111800,
+      "collectCount": 783,
+      "commentCount": 247,
+      "repostCount": 0,
+      "mentions": [
+        "@🩷"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7355122769413358625",
+          "name": "_nicoleta.st_",
+          "nickName": "🩷",
+          "profileUrl": "https://www.tiktok.com/@7355122769413358625"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "echipanationala",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "andreiratiu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sonic",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "euro2024",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bartisimo",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypシ゚",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718125063811255574",
+      "text": "Târg de Crăciun | 30x40 cm | Acrilice \n\nPână pe 11.01.2027, acrilicele Pebeo Origin de 240 ml sunt disponibile la prețul celor de 120 ml, oferta fiind valabilă exclusiv online, pe www.profiart.ro 🎨 @Profiart România \n\n#affiliate #acrylicpainting #art #artreelsofinstagram #acrylics ",
+      "textLanguage": "ro",
+      "createTime": 1797016033,
+      "createTimeISO": "2026-12-11T19:07:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Mysterious Christmas",
+        "musicAuthor": "AltairMakin",
+        "musicOriginal": false,
+        "musicAlbum": "Natal Misterioso (Instrumental)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oE5SfBBkmkQA0isK0Y5hmQoWwINlABcMCKysiR",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ossWxkAAFia4BAoAJ01hsHwAmiELfA1BElk0MG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ossWxkAAFia4BAoAJ01hsHwAmiELfA1BElk0MG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7576623437273450497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7718125063811255574",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 63,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAscApykQASeKcbRIfA4FWAbAGL7eQe7dARGdI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=gqxctnbuWWAcAJHLEwJ5apMmxnU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261211190713-7718125063811255574-ron-RO.vtt?signature=ySf253iv0AdTlC930S16",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0cca91c253c4bf157463bfce299f032c/6b201536/video/tos/useast5/tos-useast5-v-0068c799-tx/9855077b7f1a4a4392538ec215df1cf2/?a=1988&bti=ODszNWYuMDE6&&bt=8237&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M3duN3g5cjo3ZjMzbzczNUBpM3duN3g5cjo3ZjMzbzczNUA2a3E0MmRzZ2JhLS1kMTFzYSM2a3E0MmRzZ2JhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAscApykQASeKcbRIfA4FWAbAGL7eQe7dARGdI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=gqxctnbuWWAcAJHLEwJ5apMmxnU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 118,
+      "shareCount": 2,
+      "playCount": 727,
+      "collectCount": 10,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Profiart România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7243756489293710363",
+          "name": "profiart_romania",
+          "nickName": "Profiart România",
+          "profileUrl": "https://www.tiktok.com/@7243756489293710363"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "affiliate",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "acrylicpainting",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artreelsofinstagram",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "acrylics",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717633740763352323",
+      "text": "Reducerea se aplică doar online, cu codul meu de reducere BARTISIMO10 🎨 #creativetiktok #pictura #art #desen #calendaradvent ",
+      "textLanguage": "ro",
+      "createTime": 1796901640,
+      "createTimeISO": "2026-12-10T11:20:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sleigh Jivin'",
+        "musicAuthor": "Dominic Glover & Gary Crockett & Jason Glover",
+        "musicOriginal": false,
+        "musicAlbum": "Santa Got Soul",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oIw5AF8egLwhsDz0arADgnXQWfOTeLtCMuDQCI",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oM1dw2ADEiRDtLAANu0WRBDASE15ohAfwBHiCs~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oM1dw2ADEiRDtLAANu0WRBDASE15ohAfwBHiCs~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7169614618392791042"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7717633740763352323",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYZBYZaaAcxpww23BJiB9xYJIKGUiqSIEPig5~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=dsmYqb4qBESBXNymovEexp2wbjw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261210112040-7717633740763352323-ron-RO.vtt?signature=1Gw6SUH2YUF7RHbG1EQuO",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/729f849953e97930b21e63977f8fc571/6b201507/video/tos/useast5/tos-useast5-v-0068c799-tx/1114204debc34917afbfa6b2d8d51683/?a=1988&bti=ODszNWYuMDE6&&bt=7534&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M3I7dnA5cnM7ZjMzbzczNUBpM3I7dnA5cnM7ZjMzbzczNUBiaF5vMmQ0Z2FhLS1kMTFzYSNiaF5vMmQ0Z2FhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYZBYZaaAcxpww23BJiB9xYJIKGUiqSIEPig5~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=dsmYqb4qBESBXNymovEexp2wbjw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 73,
+      "shareCount": 1,
+      "playCount": 774,
+      "collectCount": 3,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "calendaradvent",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715459980475829526",
+      "text": "mulțumesc mult @Profiart România pentru invitație! 💛 #art #vlogmas #artevent #pictura #creativetiktok ",
+      "textLanguage": "ro",
+      "createTime": 1796395518,
+      "createTimeISO": "2026-12-04T14:45:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Afterhours Jazz",
+        "musicAuthor": "Gizmo Glen",
+        "musicOriginal": false,
+        "musicAlbum": "Morning Hues of the Glen",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ocrlHxgMfCQ5V7xcgDZqSsBsfEANFtr3mvCYyi",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oEhLvoFLIJFfKLODDAIQAACezlAyEkGA1Qfem5~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oEhLvoFLIJFfKLODDAIQAACezlAyEkGA1Qfem5~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7652458617781946394"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7715459980475829526",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 66,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQ2kFxfDkI1nRHrEJoEWAEYtlCfAUEHAFAA9Qg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=cneyex3lkcKHLYaszkcKYqn4GN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261204144518-7715459980475829526-ron-RO.vtt?signature=NxNzY7PwZPK8N4iaoMyL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/77ea7a23661af044118fcc75320fe668/6b201539/video/tos/useast5/tos-useast5-v-0068c799-tx/3e04e1c06b7d4b1bad2381b89b27acd2/?a=1988&bti=ODszNWYuMDE6&&bt=1919&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=am1mb245cjtnZjMzbzczNUBpam1mb245cjtnZjMzbzczNUA0XjRmMmRzLjZhLS1kMTFzYSM0XjRmMmRzLjZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQ2kFxfDkI1nRHrEJoEWAEYtlCfAUEHAFAA9Qg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=cneyex3lkcKHLYaszkcKYqn4GN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 116,
+      "shareCount": 0,
+      "playCount": 1068,
+      "collectCount": 5,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Profiart România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7243756489293710363",
+          "name": "profiart_romania",
+          "nickName": "Profiart România",
+          "profileUrl": "https://www.tiktok.com/@7243756489293710363"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vlogmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artevent",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715121946840796439",
+      "text": "ARTMAS ziua 2 🎨🩵 gata, acum colecția mea cu produse pictate de la NYX e, în sfârșit, completă!! #vlogmas #artsy #christmasdiy #artmas #artsandcraft ",
+      "textLanguage": "ro",
+      "createTime": 1796316814,
+      "createTimeISO": "2026-12-03T16:53:34.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Mysterious Christmas",
+        "musicAuthor": "AltairMakin",
+        "musicOriginal": false,
+        "musicAlbum": "Natal Misterioso (Instrumental)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oE5SfBBkmkQA0isK0Y5hmQoWwINlABcMCKysiR",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ossWxkAAFia4BAoAJ01hsHwAmiELfA1BElk0MG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ossWxkAAFia4BAoAJ01hsHwAmiELfA1BElk0MG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7576623437273450497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 41,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocfQAR6EZNE4EAorA4AIRnVFIfAE83EkFDrCgv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=OTGDBcx9SmRChlUAFgJ5EEWaTuU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261203165334-7715121946840796439-ron-RO.vtt?signature=cQsO2H56gScHMg2SxXNq",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0e8f487cc38208e65b4aefb9cce3bf0e/6b201520/video/tos/useast5/tos-useast5-v-0068c799-tx/8c8a1ee0e696462e88a7028ff2006050/?a=1988&bti=ODszNWYuMDE6&&bt=1454&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anB5dG05cjRzZjMzbzczNUBpanB5dG05cjRzZjMzbzczNUBtYXNwMmRrbzVhLS1kMTFzYSNtYXNwMmRrbzVhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocfQAR6EZNE4EAorA4AIRnVFIfAE83EkFDrCgv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=OTGDBcx9SmRChlUAFgJ5EEWaTuU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 165,
+      "shareCount": 0,
+      "playCount": 1446,
+      "collectCount": 11,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "vlogmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "christmasdiy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsandcraft",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714725867045358870",
+      "text": "Ziua 1 de ARTMAS 🎨🩵 O să încerc să postez câte un clip din această serie o dată la două zile, maxim trei. Abia aștept să vă arăt toate ideile pe care le am 🥹 #vlogmas #christmasdiy #artsy #pictura #artsandcraft ",
+      "textLanguage": "ro",
+      "createTime": 1796224598,
+      "createTimeISO": "2026-12-02T15:16:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Mysterious Christmas",
+        "musicAuthor": "AltairMakin",
+        "musicOriginal": false,
+        "musicAlbum": "Natal Misterioso (Instrumental)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oE5SfBBkmkQA0isK0Y5hmQoWwINlABcMCKysiR",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ossWxkAAFia4BAoAJ01hsHwAmiELfA1BElk0MG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ossWxkAAFia4BAoAJ01hsHwAmiELfA1BElk0MG~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7576623437273450497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7714725867045358870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 48,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMNCAjAAPBElAxESAQia3TUAiBxYBlVpIY2EY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=%2BVjy9Mf1R1DPBdn3JuV7qHbg3r4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261202151638-7714725867045358870-ron-RO.vtt?signature=1sBvhY9CGvJkn6QJYGgEd",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c5b77a5653ca59bfd1a4cd481a25fab4/6b201527/video/tos/useast5/tos-useast5-v-0068c799-tx/214d3e09e3994f7e86b17820ee681221/?a=1988&bti=ODszNWYuMDE6&&bt=1963&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=ajozNXM5cm82ZjMzbzczNUBpajozNXM5cm82ZjMzbzczNUBtNGRtMmRzNTVhLS1kMTFzYSNtNGRtMmRzNTVhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMNCAjAAPBElAxESAQia3TUAiBxYBlVpIY2EY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=%2BVjy9Mf1R1DPBdn3JuV7qHbg3r4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 243,
+      "shareCount": 11,
+      "playCount": 2355,
+      "collectCount": 33,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "vlogmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "christmasdiy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsandcraft",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713630264475356438",
+      "text": "choose your fighter 💥 toate ilustrațiile din această postare au fost realizate digital în procreate 🎨 #digitalart #desen #arta #elevator #creativetiktok ",
+      "textLanguage": "ro",
+      "createTime": 1795969505,
+      "createTimeISO": "2026-11-29T16:25:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "𝑮𝒂𝒃𝒓𝒊𝒆𝒍𝒍𝒆😾😮‍💨",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e072cb1a18658be124f11ef54c741882/6b1dc66e/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oUANQESEDb29pBnqgEf1CKAAeFqdAlBU19UJd2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=M2RxbXg5cm48bjMzODU8NEBpM2RxbXg5cm48bjMzODU8NEBecWluMmRrcm9gLS1kMS1zYSNecWluMmRrcm9gLS1kMS1zcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/eee7a0ebe2126469748fe89e52eef3f5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=45db40bc&x-expires=1797264000&x-signature=oNrtJjyYAGaOJJdHhX%2FzAPVdN7Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/eee7a0ebe2126469748fe89e52eef3f5~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=45db40bc&x-expires=1797264000&x-signature=oNrtJjyYAGaOJJdHhX%2FzAPVdN7Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7293191818522413826"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7713630264475356438",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/48f9236a8d334479bb9480b73d3c2e72~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vxZ%2BkFF3zIJ2iC41rA36W28e58s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/48f9236a8d334479bb9480b73d3c2e72~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vxZ%2BkFF3zIJ2iC41rA36W28e58s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 87,
+      "shareCount": 0,
+      "playCount": 874,
+      "collectCount": 1,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "digitalart",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "elevator",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/48f9236a8d334479bb9480b73d3c2e72~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vxZ%2BkFF3zIJ2iC41rA36W28e58s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/48f9236a8d334479bb9480b73d3c2e72~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vxZ%2BkFF3zIJ2iC41rA36W28e58s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2ab52360536e406989b038c8d2dc749a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=NoHocUf7Ww9Zgi%2F4MElJlDV6D9M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2ab52360536e406989b038c8d2dc749a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=NoHocUf7Ww9Zgi%2F4MElJlDV6D9M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/229e3bd0ff8f44fea8b8b0051398f889~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=jB166bw4zCZGaYa%2BdfsNVt%2FrPvU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/229e3bd0ff8f44fea8b8b0051398f889~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=jB166bw4zCZGaYa%2BdfsNVt%2FrPvU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/648ed2ca1cfe4be1b06b9040e7ea837d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=c0KGOoKXaqg4X%2F2PwnrizwbvOeU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/648ed2ca1cfe4be1b06b9040e7ea837d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=c0KGOoKXaqg4X%2F2PwnrizwbvOeU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b52895e159f8496790acf9aa23cd237f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=pcXZ5cy4lEGJAfu46nCEjACuMc4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b52895e159f8496790acf9aa23cd237f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=pcXZ5cy4lEGJAfu46nCEjACuMc4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b8d54c26f91147eaba1111e3783a4ea8~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=bFg%2BOolC8%2FQ65C5BWfjC7w4lX5Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b8d54c26f91147eaba1111e3783a4ea8~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=bFg%2BOolC8%2FQ65C5BWfjC7w4lX5Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/772657efc2984828ae365d485ce246fd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nEv2rCANR42yeCyuUM0p8NR%2FngA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/772657efc2984828ae365d485ce246fd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nEv2rCANR42yeCyuUM0p8NR%2FngA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f52dc925be504f35a04103cdfa324e22~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=96cf53DM2ycZ7bt%2B1NgEAoUTo6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f52dc925be504f35a04103cdfa324e22~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=96cf53DM2ycZ7bt%2B1NgEAoUTo6g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711810704386379011",
+      "text": "Ca răspuns pentru @angi 💤 de data asta, chiar am desenat cu creioane de buze :)) sper să vă placă 💛 #makeup #desen #arta #artchallenge #creativetiktok ",
+      "textLanguage": "ro",
+      "createTime": 1795545857,
+      "createTimeISO": "2026-11-24T18:44:17.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Doo Wop (That Thing) (Instrumental)",
+        "musicAuthor": "Lauryn Hill",
+        "musicOriginal": false,
+        "musicAlbum": "Doo Wop",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oYZBBiBgOoKfA4FOJngICxQXdkItM1BiBf4Iig",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/owAAAf1mBBAniAdtGXi4fcEIFBQELEbg82ZiBC~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/owAAAf1mBBAniAdtGXi4fcEIFBQELEbg82ZiBC~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7428648464592766992"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7711810704386379011",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4uvFAnNdkA8riIrABifFCg2x26ArnELRAB8Ef~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=RfZW30LHLovuL1JBN%2FlmgHFrjvU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261124184417-7711810704386379011-ron-RO.vtt?signature=Mx5cOEDeBE3AKs9mHC97",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6bb5bbcf0200ec6be6ebe13688019de9/6b20151f/video/tos/useast5/tos-useast5-v-0068c799-tx/8d72a85aea2043128cee263d42182f1f/?a=1988&bti=ODszNWYuMDE6&&bt=1556&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M2hrdWw5cjp3ZjMzbzczNUBpM2hrdWw5cjp3ZjMzbzczNUA0c2BeMmRrZy9hLS1kMTFzYSM0c2BeMmRrZy9hLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4uvFAnNdkA8riIrABifFCg2x26ArnELRAB8Ef~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=RfZW30LHLovuL1JBN%2FlmgHFrjvU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 181,
+      "shareCount": 1,
+      "playCount": 3312,
+      "collectCount": 11,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [
+        "@angi 💤"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6566937416006746118",
+          "name": "amgii_",
+          "nickName": "angi 💤",
+          "profileUrl": "https://www.tiktok.com/@6566937416006746118"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artchallenge",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711301048681434391",
+      "text": "mai e si cu materiale de desen 😩 #adventcalendar #giftidea #artist #artsupplies #unboxing ",
+      "textLanguage": "ro",
+      "createTime": 1795427198,
+      "createTimeISO": "2026-11-23T09:46:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Meme page",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a5f048e266758ad2e450a427ae18a290/6b1dc66b/video/tos/useast5/tos-useast5-v-27dcd7-tx/39946a6330414030bcd4f4e55ef92391/?a=1233&bti=ODszNWYuMDE6&&bt=123&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=video_mp4&rc=ajc8OW9kOG1xNDMzMzU8M0Bpajc8OW9kOG1xNDMzMzU8M0Bgcm1kZS0wbmBgLS0vMTZzYSNgcm1kZS0wbmBgLS0vMTZzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/7cda9c5dde3fb640de034d90f536c511~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=22e3ce53&x-expires=1797264000&x-signature=SdlvAVzXEJYoHr2U4NM6MbUVHW0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/7cda9c5dde3fb640de034d90f536c511~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=22e3ce53&x-expires=1797264000&x-signature=SdlvAVzXEJYoHr2U4NM6MbUVHW0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "6942717379948792582"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7711301048681434391",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooEEIAFARCHBAyDrfFAufw4ACt1E8EAgkHA3Ch~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=dIRUZ5cp7YUDitjCj%2BKoht2XeA8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooEEIAFARCHBAyDrfFAufw4ACt1E8EAgkHA3Ch~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=dIRUZ5cp7YUDitjCj%2BKoht2XeA8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 85,
+      "shareCount": 0,
+      "playCount": 1123,
+      "collectCount": 3,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "adventcalendar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "giftidea",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsupplies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "unboxing",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710276100747758870",
+      "text": "UNBOXING timeeeee!🎨✨ mă bucur atât de tare că în sfârșit există un calendar advent cu materiale de artă și că am ocazia să vă arăt și vouă câteva dintre produsele pe care le conține 💛 \n\nnu uitați că aveți codul BARTISIMO10 pentru orice comandă online de pe @Profiart România, inclusiv pentru calendarul advent 👀 \n\n#adventcalendar #arta #artsupplies #unboxing #giftidea ",
+      "textLanguage": "ro",
+      "createTime": 1795188553,
+      "createTimeISO": "2026-11-20T15:29:13.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Christmas songs",
+        "musicAuthor": "Elay Beats",
+        "musicOriginal": false,
+        "musicAlbum": "Christmas Holiday's",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/okDYAIVgzwlQOFXeUlEVxFAzXvRGaCLFgAeDJe",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocDqtlAEIDGFVgELF4CvAOLwfAZDzaAAE8geeu~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocDqtlAEIDGFVgELF4CvAOLwfAZDzaAAE8geeu~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7433804630160246801"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7710276100747758870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 80,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQ6QgAAILWAzFfr49FGHEhEAADjof4AWRACdAk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=SezrB5umSKX2fmoVbl1emFm1gvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261120152913-7710276100747758870-ron-RO.vtt?signature=dzrIsU7jUCl3af75MMVn",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e01406794375643fbe0545189e0e41ec/6b201547/video/tos/useast5/tos-useast5-v-0068c799-tx/3ff54b338210410b9172e6e56be7dc3c/?a=1988&bti=ODszNWYuMDE6&&bt=2139&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anFneWs5cnM5ZjMzbzczNUBpanFneWs5cnM5ZjMzbzczNUA1NDAwMmRzYC1hLS1kMTFzYSM1NDAwMmRzYC1hLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261120152913-7710276100747758870-eng-US.vtt?signature=QxpzeZmsb2TqQVlNbkgN",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a8021e250eb2aad23401053bd1aacaf8/6b201547/video/tos/useast5/tos-useast5-v-0068c799-tx/bcc84594e960452da795484f37fdf521/?a=1988&bti=ODszNWYuMDE6&&bt=2139&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anFneWs5cnM5ZjMzbzczNUBpanFneWs5cnM5ZjMzbzczNUA1NDAwMmRzYC1hLS1kMTFzYSM1NDAwMmRzYC1hLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQ6QgAAILWAzFfr49FGHEhEAADjof4AWRACdAk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=SezrB5umSKX2fmoVbl1emFm1gvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 256,
+      "shareCount": 26,
+      "playCount": 3789,
+      "collectCount": 26,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [
+        "@Profiart România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7243756489293710363",
+          "name": "profiart_romania",
+          "nickName": "Profiart România",
+          "profileUrl": "https://www.tiktok.com/@7243756489293710363"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "adventcalendar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsupplies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "unboxing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "giftidea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709517973060324610",
+      "text": "e pentru prima dată când încerc să pictez cu clor, dar chiar sunt mulțumită de rezultat ✨ aștept și părerile voastre în comentarii!!💛 #arta #artchallenge #creativetiktok #bleachpainting #custom ",
+      "textLanguage": "ro",
+      "createTime": 1795012040,
+      "createTimeISO": "2026-11-18T14:27:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "coconut",
+        "musicAuthor": "ggg.",
+        "musicOriginal": false,
+        "musicAlbum": "milk.",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ooZOXFefglYdQJzWapA2QLLIHfqCnTWmGQDiCd",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIIAWpntEBwAUgZX3hICGFEBTCDecyAqgfYVaQ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIIAWpntEBwAUgZX3hICGFEBTCDecyAqgfYVaQ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7623191054527744016"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7709517973060324610",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 53,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQAC9io3ofPcBtLxRftBtrE6gkirFXOICqQ1IJ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=IZyJj26izqBc2ETA91n55%2F9A7S4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261118142720-7709517973060324610-ron-RO.vtt?signature=zQvvRKYy80by290Drv5h",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e2b1d429ac8b387edb63c0acf9db25ba/6b20152c/video/tos/useast5/tos-useast5-v-0068c799-tx/30f278c8a8b0462ca252b57610acf898/?a=1988&bti=ODszNWYuMDE6&&bt=1459&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=ajVwdXQ5cnV1ZTMzbzczNUBpajVwdXQ5cnV1ZTMzbzczNUAxZGI0MmRzNXJhLS1kMTFzYSMxZGI0MmRzNXJhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQAC9io3ofPcBtLxRftBtrE6gkirFXOICqQ1IJ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=IZyJj26izqBc2ETA91n55%2F9A7S4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2026,
+      "shareCount": 70,
+      "playCount": 32400,
+      "collectCount": 126,
+      "commentCount": 27,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artchallenge",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bleachpainting",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "custom",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709156123080690966",
+      "text": "25 de zile, 25 de motive să creezi!🎨 @Profiart România tocmai ce a lansat un produs unic: calendarul advent cu materiale de artă! \n\nDacă îl comandați online beneficiați și de o reducere de 10% cu codul BARTISIMO10 👀 \n#arta #adventcalendar #artist #artsupplies #desen",
+      "textLanguage": "ro",
+      "createTime": 1794927789,
+      "createTimeISO": "2026-11-17T15:03:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Bartisimo",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2ac37a5de5e12b38e694086c4b806cf3/6b1dc683/video/tos/no1a/tos-no1a-v-2370-no/oAaLAyVI4HND4DS2AvIVGfEFFoETHAfge6poAI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=ajk4M2o5cmU5ZTMzbzU8NUBpajk4M2o5cmU5ZTMzbzU8NUByNnFeMmRzbXJhLS1kMTFzYSNyNnFeMmRzbXJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f4a996fcd32af393da000fb296a49ae8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6a592c75&x-expires=1797264000&x-signature=ByrY1stHcbxKHZATU7tKTxYok8k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f4a996fcd32af393da000fb296a49ae8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6a592c75&x-expires=1797264000&x-signature=ByrY1stHcbxKHZATU7tKTxYok8k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7709156142445906710"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7709156123080690966",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 44,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUfXlEAYQIdv4MAWNsrRxGqKegeIQwAeAAULPG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=dsBne2RuC7BMpFf4psS1ka9X1l0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261117150309-7709156123080690966-ron-RO.vtt?signature=1SMB9VbRpncHAp8cgmOQW",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/dda699380ace5e144a8f5a9db58fdace/6b201523/video/tos/useast5/tos-useast5-v-0068c799-tx/caff12b2be594e56af6d0a33a9bff901/?a=1988&bti=ODszNWYuMDE6&&bt=1819&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=amc1ZHI5cjk5ZTMzbzczNUBpamc1ZHI5cjk5ZTMzbzczNUBoZ2VgMmRraHJhLS1kMTFzYSNoZ2VgMmRraHJhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUfXlEAYQIdv4MAWNsrRxGqKegeIQwAeAAULPG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=dsBne2RuC7BMpFf4psS1ka9X1l0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 139,
+      "shareCount": 21,
+      "playCount": 1861,
+      "collectCount": 12,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [
+        "@Profiart România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7243756489293710363",
+          "name": "profiart_romania",
+          "nickName": "Profiart România",
+          "profileUrl": "https://www.tiktok.com/@7243756489293710363"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "adventcalendar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsupplies",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708507095997566211",
+      "text": "life lately #artsy #artist #photodump #artsygirl #creativetiktok ",
+      "textLanguage": "en",
+      "createTime": 1794776674,
+      "createTimeISO": "2026-11-15T21:04:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "vie",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a5b5da2ff28c6e68be246c99068d38b4/6b1dc675/video/tos/alisg/tos-alisg-v-27dcd7/oIBHJAD8hEvfmAe2NHHgQ8XEAAjFIUq1BIgCyZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=M2Zndms5cjhpZDMzODU8NEBpM2Zndms5cjhpZDMzODU8NEBkaTBlMmRzZzBhLS1kMS1zYSNkaTBlMmRzZzBhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/be8cf468c81f7290605ac1502c82ac86~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=12faf207&x-expires=1797264000&x-signature=Ri12ONn%2BVDTQIhG2mtu0Xxkgn8Y%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/be8cf468c81f7290605ac1502c82ac86~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=12faf207&x-expires=1797264000&x-signature=Ri12ONn%2BVDTQIhG2mtu0Xxkgn8Y%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7676097031270877968"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7708507095997566211",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/82a95abd074a4da783fb947054522efe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iHGRZdVlE5jp3abpC7EsfDyuOIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/82a95abd074a4da783fb947054522efe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iHGRZdVlE5jp3abpC7EsfDyuOIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 151,
+      "shareCount": 1,
+      "playCount": 1039,
+      "collectCount": 7,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "artsy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "photodump",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artsygirl",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/82a95abd074a4da783fb947054522efe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iHGRZdVlE5jp3abpC7EsfDyuOIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/82a95abd074a4da783fb947054522efe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iHGRZdVlE5jp3abpC7EsfDyuOIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/68905ffd47c447f79c4101194c2ad168~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=UIh37faXnM%2FbkUd2OsxA6q0qKJ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/68905ffd47c447f79c4101194c2ad168~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=UIh37faXnM%2FbkUd2OsxA6q0qKJ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/63b44ecad53540e28278837cdbc81658~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=oyBCF68Jwqhdla41Q90%2BE3W83sY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/63b44ecad53540e28278837cdbc81658~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=oyBCF68Jwqhdla41Q90%2BE3W83sY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b011564c19f24c089e961e5f2f368acf~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=Hg662INuXWIB9vNx7GwDy1PTgbM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b011564c19f24c089e961e5f2f368acf~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=Hg662INuXWIB9vNx7GwDy1PTgbM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/66e492fe7af6480bbbee02afb88e87b3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=lLkp7ncS5gchsiE2w4xdrdZqzxk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/66e492fe7af6480bbbee02afb88e87b3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=lLkp7ncS5gchsiE2w4xdrdZqzxk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0dd32ddb5aa347df9f44342bc7dcfaa0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nFJNfBugws0MRt9zn0gMZ3Kl%2FAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0dd32ddb5aa347df9f44342bc7dcfaa0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nFJNfBugws0MRt9zn0gMZ3Kl%2FAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/34f481f100854f739fbd9735ae6a0396~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0N7mTTNsEs5BB9yDTX3oLiFy%2BTo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/34f481f100854f739fbd9735ae6a0396~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0N7mTTNsEs5BB9yDTX3oLiFy%2BTo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0d6a98dd7f1041719b9eabfff6bbfc59~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ev44URNvnawh0%2B8oBPdwf%2FSZFFM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0d6a98dd7f1041719b9eabfff6bbfc59~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ev44URNvnawh0%2B8oBPdwf%2FSZFFM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dba74faf163a41d39fc48ffc9337300f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=Roqi%2FSXd1XFGEiQAzw2oaR%2BYuPQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dba74faf163a41d39fc48ffc9337300f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=Roqi%2FSXd1XFGEiQAzw2oaR%2BYuPQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1bcb09ac8edf43928dd57ccd8d0a09fe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vkD6DVeICgIvdON53nrx7vUSyYU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1bcb09ac8edf43928dd57ccd8d0a09fe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vkD6DVeICgIvdON53nrx7vUSyYU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707609531374767382",
+      "text": "acum am observat cât de mult seamănă pozele astea 🥹 #childhood #memories #artist ",
+      "textLanguage": "ro",
+      "createTime": 1794567699,
+      "createTimeISO": "2026-11-13T11:01:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Krissy’s PNW adventures",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fffea0b8e489c6e35cecb1b2897e2be8/6b1dc676/video/tos/useast5/tos-useast5-v-27dcd7-tx/oIBRJADA2DAfFAs1YQMnSwsEAmoFEUqeDEgCWZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=M3NlN245cnUzZTMzZzU8NEBpM3NlN245cnUzZTMzZzU8NEBncHMxMmQ0L2BhLS1kMS9zYSNncHMxMmQ0L2BhLS1kMS9zcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/f2d77db3c0f2225cac5d58631eb59e7e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bbd24daa&x-expires=1797264000&x-signature=dujwM3OeZPNr99niYuY5jH3gXEE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/f2d77db3c0f2225cac5d58631eb59e7e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bbd24daa&x-expires=1797264000&x-signature=dujwM3OeZPNr99niYuY5jH3gXEE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7698905099095673613"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7707609531374767382",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6c0f5f22ac814146b0cf899daed9d438~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=HO1LzdtvgSXBWqHTPBv9HtQnock%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6c0f5f22ac814146b0cf899daed9d438~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=HO1LzdtvgSXBWqHTPBv9HtQnock%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 165,
+      "shareCount": 1,
+      "playCount": 1671,
+      "collectCount": 3,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "childhood",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "memories",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6c0f5f22ac814146b0cf899daed9d438~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=HO1LzdtvgSXBWqHTPBv9HtQnock%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6c0f5f22ac814146b0cf899daed9d438~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=HO1LzdtvgSXBWqHTPBv9HtQnock%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/72a603ec35d8450b92f07496d7e80799~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=2mhVy%2B5BR7DoW90W4jNA6oKehsI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/72a603ec35d8450b92f07496d7e80799~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=2mhVy%2B5BR7DoW90W4jNA6oKehsI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707299914841132310",
+      "text": "NOT sponsored!! am văzut ideea asta și la @kyo și mi s-a părut interesantă, așa că am zis să testez și eu creioanele de la @IKEA România și cam asta mi-a ieșit ✨ aștept sugestiile voastre de ce alte produse să mai testez în următoarele clipuri 👀 #ikea #creion #pencil #drawing #desen ",
+      "textLanguage": "ro",
+      "createTime": 1794495605,
+      "createTimeISO": "2026-11-12T15:00:05.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Cool funky rock that gradually gets excited(1065336)",
+        "musicAuthor": "Cheng Lee",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oYqAPlxU4vmzPADkwlotEthCfWBsBQvGC808CI",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6997804802105149442"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7707299914841132310",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUTyfAD9W1zFHFRVqJpWQDkEgI81BVjIXHpdEe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jpq7PX3P%2FoFVaUygtjjhFMPNYKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261112150005-7707299914841132310-ron-RO.vtt?signature=9bKm3PnkKVrEmgdJfWhp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c20ec98bd863d12c126db682c6a44f16/6b201525/video/tos/useast5/tos-useast5-v-0068c799-tx/a0739f27521d40feadb0dfaf0d8da3b7/?a=1988&bti=ODszNWYuMDE6&&bt=1500&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=MzxlZG45cjh3ZTMzbzczNUBpMzxlZG45cjh3ZTMzbzczNUBfcWlmMmRrNW5hLS1kMTFzYSNfcWlmMmRrNW5hLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUTyfAD9W1zFHFRVqJpWQDkEgI81BVjIXHpdEe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jpq7PX3P%2FoFVaUygtjjhFMPNYKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 479,
+      "shareCount": 10,
+      "playCount": 9051,
+      "collectCount": 49,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [
+        "@kyo",
+        "@IKEA România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "206963643228327936",
+          "name": "kyoto.t",
+          "nickName": "kyo",
+          "profileUrl": "https://www.tiktok.com/@206963643228327936"
+        },
+        {
+          "id": "7120543260455650310",
+          "name": "ikea_romania",
+          "nickName": "IKEA România",
+          "profileUrl": "https://www.tiktok.com/@7120543260455650310"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ikea",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creion",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pencil",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "drawing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706991780641738006",
+      "text": "ador să descopăr astfel de cafenele, unde artiștii își pot promova lucrările 🤍 dacă mai știți astfel de locații, trebuie neapărat să le lăsați în comentarii 🎨 #coffee #art #paintwithme #desen #creativetiktok ",
+      "textLanguage": "ro",
+      "createTime": 1794423862,
+      "createTimeISO": "2026-11-11T19:04:22.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Coffe and Jazz",
+        "musicAuthor": "Baby thug",
+        "musicOriginal": false,
+        "musicAlbum": "Coffe and Jazz",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oQ3tIfzbqgwZDqDMQceEC1BQNB2FIod8mQd9Uj",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okgC0QOFHLeG6PxfAAAzCnega4DLQuIPAICIvY~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okgC0QOFHLeG6PxfAAAzCnega4DLQuIPAICIvY~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7411578567904331792"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7706991780641738006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 47,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okM01Hg9fAEWuwDrADRqhDCmvEFkFEAo8LAIRf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=lzv99hRYQv%2BvilodghdRDjjLetY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261111190422-7706991780641738006-ron-RO.vtt?signature=bGaKwRUmINVFYy9WEpmN",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2d4e4718f08809b8360481acf9e6e274/6b201526/video/tos/useast5/tos-useast5-v-0068c799-tx/7efb832ac8274283a839b7cce2c713f2/?a=1988&bti=ODszNWYuMDE6&&bt=1997&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M2pzank5cmtlZTMzbzczNUBpM2pzank5cmtlZTMzbzczNUBfcmhqMmRraG5hLS1kMTFzYSNfcmhqMmRraG5hLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okM01Hg9fAEWuwDrADRqhDCmvEFkFEAo8LAIRf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=lzv99hRYQv%2BvilodghdRDjjLetY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 167,
+      "shareCount": 3,
+      "playCount": 1432,
+      "collectCount": 13,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "coffee",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paintwithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704387034818891030",
+      "text": "am uitat să postez pozele astea si aici ✨ thx @Radu Teodor pentru edit 😘 #creativetiktok #photoshoot #artist #arta #painting ",
+      "textLanguage": "ro",
+      "createTime": 1793817400,
+      "createTimeISO": "2026-11-04T18:36:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Dc PAUL INDONG",
+        "musicAuthor": "Paul Indong🇵🇭",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/38a44567560c5e517bbf4d581c5b6051/6b1dc66c/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/f5627cd162a64f40adec3d15d5c355e0/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=video_mp4&rc=andpOTc6ZmZmOjMzZjU8M0BpandpOTc6ZmZmOjMzZjU8M0BvcTVzcjRvcGhgLS1kMWNzYSNvcTVzcjRvcGhgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/31a84058cd7cb083008465a44e50da80~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1a39053a&x-expires=1797264000&x-signature=txhFBMXIdVkm1Dzedub5vdbXWt4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/31a84058cd7cb083008465a44e50da80~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1a39053a&x-expires=1797264000&x-signature=txhFBMXIdVkm1Dzedub5vdbXWt4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7055115520386894618"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7704387034818891030",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2ddaa56dc0b54074aad1ecc8e7854871~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nCWQj6YlWp6O08SRnEghkhIvG64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2ddaa56dc0b54074aad1ecc8e7854871~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nCWQj6YlWp6O08SRnEghkhIvG64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 123,
+      "shareCount": 1,
+      "playCount": 1042,
+      "collectCount": 7,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [
+        "@Radu Teodor"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6774149773060736005",
+          "name": "raduteodorr",
+          "nickName": "Radu Teodor",
+          "profileUrl": "https://www.tiktok.com/@6774149773060736005"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "photoshoot",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "painting",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2ddaa56dc0b54074aad1ecc8e7854871~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nCWQj6YlWp6O08SRnEghkhIvG64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2ddaa56dc0b54074aad1ecc8e7854871~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nCWQj6YlWp6O08SRnEghkhIvG64%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/944d169f15e64b53b14efb77408a4353~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=wdJZWkhcpLgd56hAx6blcz6ZBQY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/944d169f15e64b53b14efb77408a4353~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=wdJZWkhcpLgd56hAx6blcz6ZBQY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0545454436ed4f31afbd4fec8da36769~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=lZ7db9T5S95Elx%2BdSO%2BnWYqk2yY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0545454436ed4f31afbd4fec8da36769~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=lZ7db9T5S95Elx%2BdSO%2BnWYqk2yY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/19823747b0de4b02bbbaee71ca3a5bbc~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vZ9X6EonhzOUT7ZZJzlHia7Jf48%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/19823747b0de4b02bbbaee71ca3a5bbc~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=vZ9X6EonhzOUT7ZZJzlHia7Jf48%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbf863a2aeed445996644ffba660a416~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=MqJEyTlpFr5lhTRKkvW5nQNj0aM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbf863a2aeed445996644ffba660a416~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=MqJEyTlpFr5lhTRKkvW5nQNj0aM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4535cab2f79741f4bfc48421673a16d4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0gpvRoCDzhONgTmKVvgeEyjtHAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4535cab2f79741f4bfc48421673a16d4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=0gpvRoCDzhONgTmKVvgeEyjtHAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/437e3fb77fbd40a4b310593473dd9eef~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=5kmvfxG%2BhK8Fp6ppIwO2hhbvjpI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/437e3fb77fbd40a4b310593473dd9eef~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=5kmvfxG%2BhK8Fp6ppIwO2hhbvjpI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e099d0001cf4e51b6ec39d141ecaa40~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=PA1iKj9dKi3YjUxaL26DzGKDy8o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e099d0001cf4e51b6ec39d141ecaa40~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=PA1iKj9dKi3YjUxaL26DzGKDy8o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7f2be53934b643b5b38a661e5b6f634d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=VaZ2ok1gxiDWSBFU4hV9FgWQCaY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7f2be53934b643b5b38a661e5b6f634d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=VaZ2ok1gxiDWSBFU4hV9FgWQCaY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cfb30ce2309642c6bb4d60b70f7cac9c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=laHTOMtVE7LL%2F%2FPg4AHfGu0I0%2FE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cfb30ce2309642c6bb4d60b70f7cac9c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=laHTOMtVE7LL%2F%2FPg4AHfGu0I0%2FE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": true,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704348515882994967",
+      "text": "astăzi am schimbat puțin tematica și am pictat un model inspirat din mitologia japoneză 🌸 chiar sunt curioasă ce părere aveți de cum a ieșit, aștept părerile voastre în comentarii 👀 #makeup #anastasiabeveryhills #pictura #arta #makeupproducts @Sephora Romania ",
+      "textLanguage": "ro",
+      "createTime": 1793808432,
+      "createTimeISO": "2026-11-04T16:07:12.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Nicole Kidman (Instrumental)",
+        "musicAuthor": "caucause",
+        "musicOriginal": false,
+        "musicAlbum": "Nicole Kidman (Instrumental)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ogN8YDUiaPwWnByB1smr3AMMM4sOIAxyrZiH1",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIJviCfWQzEA9YZDtkgdEfFEIRA2AqMmDRBGB7~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oIJviCfWQzEA9YZDtkgdEfFEIRA2AqMmDRBGB7~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7695627831099033652"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7704348515882994967",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osRqeagzAAAkARELgIF26skDvfBIvF1EFECHWQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=U9pItQXXHvQyb%2FgM87ivIS12Zs0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261104160712-7704348515882994967-eng-US.vtt?signature=14O0YO3F43rSl3FMiRDL4",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ae38fe6fc1b5cd244457740cd7f16097/6b201525/video/tos/useast5/tos-useast5-v-0068c799-tx/8014dfe59e8b4dc5bb0933c789c87edb/?a=1988&bti=ODszNWYuMDE6&&bt=1200&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M3A3N205cnVvZTMzbzczNUBpM3A3N205cnVvZTMzbzczNUBtNF8tMmRzYmlhLS1kMTFzYSNtNF8tMmRzYmlhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261104160712-7704348515882994967-ron-RO.vtt?signature=hV00vKMyGmeDwYKp57o7",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bd88d41afd7609a63c99db8146eaad55/6b201525/video/tos/useast5/tos-useast5-v-0068c799-tx/ea10524c39ca40fe9abb19b86c66fe3e/?a=1988&bti=ODszNWYuMDE6&&bt=1200&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M3A3N205cnVvZTMzbzczNUBpM3A3N205cnVvZTMzbzczNUBtNF8tMmRzYmlhLS1kMTFzYSNtNF8tMmRzYmlhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osRqeagzAAAkARELgIF26skDvfBIvF1EFECHWQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=U9pItQXXHvQyb%2FgM87ivIS12Zs0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 139,
+      "shareCount": 2,
+      "playCount": 1239,
+      "collectCount": 6,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [
+        "@Sephora Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6997039714625766406",
+          "name": "sephora.romania",
+          "nickName": "Sephora Romania",
+          "profileUrl": "https://www.tiktok.com/@6997039714625766406"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "anastasiabeveryhills",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeupproducts",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703605629125954838",
+      "text": "de data asta, nu pot să spun că vă recomand aceste creioane tempera, însă a fost un exercițiu fun 😚✌️ rămân la creioanele mele obișnuite #creioanecolorate #arta #creativeart #artideas #artchallenge ",
+      "textLanguage": "ro",
+      "createTime": 1793635467,
+      "createTimeISO": "2026-11-02T16:04:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Showa Summer Loop",
+        "musicAuthor": "Hoshikuzu Sora",
+        "musicOriginal": false,
+        "musicAlbum": "Showa Summer Loop",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0GCBFfMsgdPaIYTHgLeDCAybZyfgmQqzqGFa9",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oMDAqFlwEEWFXv0pwYairBBUB6ikAAcmHAZAk~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oMDAqFlwEEWFXv0pwYairBBUB6ikAAcmHAZAk~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7620481841461348353"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7703605629125954838",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okIEF6JkZIALPAmfFutSofAk9gE1qCDDqE9RAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=a2L1Yl3Tdn8MkSQxL7IOHR2N77c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261102160427-7703605629125954838-eng-US.vtt?signature=2oXxeYThmtqOmaauipus",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/25c14300bb5474da2524f79852664358/6b20151f/video/tos/useast5/tos-useast5-v-0068c799-tx/efb8b5f05dcd4c3596e91db01135a987/?a=1988&bti=ODszNWYuMDE6&&bt=1623&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anZ3OHc5cnVlZTMzbzczNUBpanZ3OHc5cnVlZTMzbzczNUBqNWZrMmRjNWhhLS1kMTFzYSNqNWZrMmRjNWhhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261102160427-7703605629125954838-ron-RO.vtt?signature=QDLqlEIbEuwsnTIphwXm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9b87aa3b3b92d969ae7b31d967375017/6b20151f/video/tos/useast5/tos-useast5-v-0068c799-tx/82bcb6a9766c461a8fa786679f846b49/?a=1988&bti=ODszNWYuMDE6&&bt=1623&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anZ3OHc5cnVlZTMzbzczNUBpanZ3OHc5cnVlZTMzbzczNUBqNWZrMmRjNWhhLS1kMTFzYSNqNWZrMmRjNWhhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okIEF6JkZIALPAmfFutSofAk9gE1qCDDqE9RAF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=a2L1Yl3Tdn8MkSQxL7IOHR2N77c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 881,
+      "shareCount": 18,
+      "playCount": 22800,
+      "collectCount": 86,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "creioanecolorate",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativeart",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artideas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artchallenge",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702462117101718806",
+      "text": "mulțumesc @Profiart România pentru produse!🎨👩🏻‍🎨 #affiliate #artist #tablou #pictura #acrilic ",
+      "textLanguage": "ro",
+      "createTime": 1793369218,
+      "createTimeISO": "2026-10-30T14:06:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Suddenly I See - Instrumental",
+        "musicAuthor": "Bella Nogueira",
+        "musicOriginal": false,
+        "musicAlbum": "Suddenly I See - Instrumental",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/okMuTgfxhCK9CBQqP8zealNDfj3J3A1p2tFsWP",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oUAA1AiEEAwzcBfPLvio7UD25H85MWBhBAusA7~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oUAA1AiEEAwzcBfPLvio7UD25H85MWBhBAusA7~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6914848018109859842"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7702462117101718806",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocEkIALAjptyAHGViLDRefFfok5IDIAAI1UIFg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=PK0hkD3RuJskJVHQrU%2F9JR0ydEo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261030140658-7702462117101718806-eng-US.vtt?signature=1O9rt5k4jCXKUBBO9c50s",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e029dc806587f8ea6d76c7d2a1caccb2/6b201532/video/tos/useast5/tos-useast5-v-0068c799-tx/331f4c300a9b4b2cb2e661f624625fb2/?a=1988&bti=ODszNWYuMDE6&&bt=2222&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anVmZnQ5cnRkZTMzbzczNUBpanVmZnQ5cnRkZTMzbzczNUAzMF8uMmRrNGZhLS1kMTFzYSMzMF8uMmRrNGZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261030140658-7702462117101718806-ron-RO.vtt?signature=TfVEFGJAWOkmAcszbXnG",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e6c78b7a5926bd36e0914f2c8d6dade9/6b201532/video/tos/useast5/tos-useast5-v-0068c799-tx/1ddfcfb6c8304d63bea899803193a448/?a=1988&bti=ODszNWYuMDE6&&bt=2222&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anVmZnQ5cnRkZTMzbzczNUBpanVmZnQ5cnRkZTMzbzczNUAzMF8uMmRrNGZhLS1kMTFzYSMzMF8uMmRrNGZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocEkIALAjptyAHGViLDRefFfok5IDIAAI1UIFg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=PK0hkD3RuJskJVHQrU%2F9JR0ydEo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 152,
+      "shareCount": 1,
+      "playCount": 1658,
+      "collectCount": 15,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Profiart România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7243756489293710363",
+          "name": "profiart_romania",
+          "nickName": "Profiart România",
+          "profileUrl": "https://www.tiktok.com/@7243756489293710363"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "affiliate",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "acrilic",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701366472391740675",
+      "text": "e pentru prima dată când fac acest tip de ilustrații & testez creioanele acuarelabile 🎨 #watercolors #artist #illustration #childrenbook #creioanecolorate ",
+      "textLanguage": "ro",
+      "createTime": 1793114121,
+      "createTimeISO": "2026-10-27T15:15:21.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Refreshing and light indie pop(1552207)",
+        "musicAuthor": "Cheng Lee",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ogykfmhifCBngtDFtUqJ1zYgHFZvPRKFdQEQBq",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7369293314431387649"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 33,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEDiswcAEu7CSQcBhgcBfCdIADAiAAGwAPV1IV~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=kfeR8TFyvUQWzNmPIWNCZrrYNBo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261027151521-7701366472391740675-eng-US.vtt?signature=1vuV3Ivcusx8rhRksdDVo",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c249ad5a984d53844162b9d6d022880e/6b201518/video/tos/useast5/tos-useast5-v-0068c799-tx/678d19ba017f4b9592ad5ef3a4a6fd9d/?a=1988&bti=ODszNWYuMDE6&&bt=1382&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=ajxodHU5cnJlZTMzbzczNUBpajxodHU5cnJlZTMzbzczNUBgX3I2MmRrcmRhLS1kMTFzYSNgX3I2MmRrcmRhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261027151521-7701366472391740675-ron-RO.vtt?signature=3MmIOlv2ZNEi1aOrr2Ca",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/20555c71d1d183fc9afb05e62212d944/6b201518/video/tos/useast5/tos-useast5-v-0068c799-tx/e4075d6f18cf43a3b197acd2dc7efca4/?a=1988&bti=ODszNWYuMDE6&&bt=1382&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=ajxodHU5cnJlZTMzbzczNUBpajxodHU5cnJlZTMzbzczNUBgX3I2MmRrcmRhLS1kMTFzYSNgX3I2MmRrcmRhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEDiswcAEu7CSQcBhgcBfCdIADAiAAGwAPV1IV~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=kfeR8TFyvUQWzNmPIWNCZrrYNBo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2814,
+      "shareCount": 193,
+      "playCount": 38700,
+      "collectCount": 397,
+      "commentCount": 31,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "watercolors",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "illustration",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "childrenbook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creioanecolorate",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7700158269259599126",
+      "text": "kituri cu materiale de artă gratis pentru studenții la arte & arhitectură 👀 mai multe detalii în clip #arte #arhitectura #student #promotie #gratis ",
+      "textLanguage": "ro",
+      "createTime": 1792832815,
+      "createTimeISO": "2026-10-24T09:06:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Lantern Loop",
+        "musicAuthor": "Mild Bill's Static",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oYVgHABNirkfOB1yXsmoBA9Waz1IMmNPQ1ov0i",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocDM0wfsAZcNqFAttQ4BCNNgEdEA2EggZeBA2q~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocDM0wfsAZcNqFAttQ4BCNNgEdEA2EggZeBA2q~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7671041752966662153"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7700158269259599126",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/og3YxEDBvAdBjv6bAaDALEmpXAc1iit7IDBS0~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=vBrN8MxXH%2FRyu7W1l5ENXtW5HqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261024090655-7700158269259599126-eng-US.vtt?signature=v7DWvc9DN7owqZq3ln5H",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/764fda09f5d50f16a48a401a5d4095cb/6b20151d/video/tos/useast5/tos-useast5-v-0068c799-tx/fb14407b633a466491d727913c736b5d/?a=1988&bti=ODszNWYuMDE6&&bt=6000&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M29tcng5cmQ6ZTMzbzczNUBpM29tcng5cmQ6ZTMzbzczNUBvMzQvMmQ0NWJhLS1kMTFzYSNvMzQvMmQ0NWJhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261024090655-7700158269259599126-ron-RO.vtt?signature=1JtEwRlf92CcUusG36kuC",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/77769020da7aa71ebe82d402323004bc/6b20151d/video/tos/useast5/tos-useast5-v-0068c799-tx/a0e2646930524119953290c3e06e1923/?a=1988&bti=ODszNWYuMDE6&&bt=6000&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=M29tcng5cmQ6ZTMzbzczNUBpM29tcng5cmQ6ZTMzbzczNUBvMzQvMmQ0NWJhLS1kMTFzYSNvMzQvMmQ0NWJhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/og3YxEDBvAdBjv6bAaDALEmpXAc1iit7IDBS0~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=vBrN8MxXH%2FRyu7W1l5ENXtW5HqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 225,
+      "shareCount": 83,
+      "playCount": 3981,
+      "collectCount": 38,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "arte",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arhitectura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "student",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "promotie",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gratis",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698780392417004822",
+      "text": "shooting day 📸 #art #photoshoot #artist #creativetiktok #studio ",
+      "textLanguage": "en",
+      "createTime": 1792512002,
+      "createTimeISO": "2026-10-20T16:00:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "What You Waiting For?",
+        "musicAuthor": "Gwen Stefani",
+        "musicOriginal": false,
+        "musicAlbum": "Love. Angel. Music. Baby. - Deluxe Version",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o86E2XUE62Z4dYOQqBFmCSvDgIQeqBQnfi4tZ6",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/owjWQFDlZtBmaEApXiEECMBCMAWgy8AF4mfpfD~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/owjWQFDlZtBmaEApXiEECMBCMAWgy8AF4mfpfD~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6755976969352906753"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7698780392417004822",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 17,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8XGjAkCIIoAASBPzDEAYAB1A9JiiCAeBwRQka~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=q9M2tw9%2FMdP8px6VK7IiFKFxecw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8XGjAkCIIoAASBPzDEAYAB1A9JiiCAeBwRQka~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=q9M2tw9%2FMdP8px6VK7IiFKFxecw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 264,
+      "shareCount": 2,
+      "playCount": 1889,
+      "collectCount": 8,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "photoshoot",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "studio",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698070898192026902",
+      "text": "din seria paginilor de jurnal de la 15 ani #journal #quote #art #creativetiktok #autumn ",
+      "textLanguage": "ro",
+      "createTime": 1792346807,
+      "createTimeISO": "2026-10-18T18:06:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original",
+        "musicAuthor": "𝒋𝒉𝒏𝒗𝒚",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/602772a11a7bcb114d2d4485205cc667/6b1dc661/video/tos/alisg/tos-alisg-v-27dcd7/o8gewKDETbsGEeGVhLYNetlZ04kodIFAgZTDCg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mpeg&rc=MzM4Ozs2ZTs7ZTg3OmQ4O0BpanVmOHM5cjY8ZDMzODU8NEAxLjFhLmBeNjExNGAtNV5eYSNiYGcxMmRrcjNhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e000b0000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bb92cc67e524064863cbffbcdd6a8548~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b5e9dc87&x-expires=1797264000&x-signature=0RUOZDGjX03ppwYsmXMqX3tw%2BQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bb92cc67e524064863cbffbcdd6a8548~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b5e9dc87&x-expires=1797264000&x-signature=0RUOZDGjX03ppwYsmXMqX3tw%2BQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7677686349269945109"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7698070898192026902",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a8890446eb0e440cbf49890cdc663bfe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FwmwsirWm0pOgpGm8Hv%2FcapvAd4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a8890446eb0e440cbf49890cdc663bfe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FwmwsirWm0pOgpGm8Hv%2FcapvAd4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 70,
+      "shareCount": 1,
+      "playCount": 1101,
+      "collectCount": 8,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "journal",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "quote",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "art",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "autumn",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a8890446eb0e440cbf49890cdc663bfe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FwmwsirWm0pOgpGm8Hv%2FcapvAd4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a8890446eb0e440cbf49890cdc663bfe~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FwmwsirWm0pOgpGm8Hv%2FcapvAd4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697659813484039446",
+      "text": "💌 ig: bartisimo pentru comenzi #tablouripersonalizate #arta #pictura #fyp #proces ",
+      "textLanguage": "ro",
+      "createTime": 1792251098,
+      "createTimeISO": "2026-10-17T15:31:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Refreshing and light indie pop(1552207)",
+        "musicAuthor": "Cheng Lee",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ogykfmhifCBngtDFtUqJ1zYgHFZvPRKFdQEQBq",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/21ebc5fa64514d34b1af12efb1dcd385~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7369293314431387649"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7697659813484039446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 54,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okNTjV0TpzbIIl9qLAIjSeJe5u4AFLIGIeIDxy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=2%2FrYvUnIy%2BFb1E0K4LBbhWicCXw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261017153138-7697659813484039446-eng-US.vtt?signature=6zbcpc8Kur9adhty7DGB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/11ee4e33fb907d3d662633d733a878ad/6b20152d/video/tos/useast5/tos-useast5-v-0068c799-tx/5877921cde564fb7a87852d86aabfed7/?a=1988&bti=ODszNWYuMDE6&&bt=3777&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=amx3dXk5cmlzZTMzbzczNUBpamx3dXk5cmlzZTMzbzczNUBscGIxMmQ0LzZhLS1kMTFzYSNscGIxMmQ0LzZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261017153138-7697659813484039446-ron-RO.vtt?signature=lg1ZBPGu2X5WIlgmVocL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/756d0169fa3f051977a0836f003f2806/6b20152d/video/tos/useast5/tos-useast5-v-0068c799-tx/7f2e16783d7f4160bf3245436833d785/?a=1988&bti=ODszNWYuMDE6&&bt=3777&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=amx3dXk5cmlzZTMzbzczNUBpamx3dXk5cmlzZTMzbzczNUBscGIxMmQ0LzZhLS1kMTFzYSNscGIxMmQ0LzZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okNTjV0TpzbIIl9qLAIjSeJe5u4AFLIGIeIDxy~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=2%2FrYvUnIy%2BFb1E0K4LBbhWicCXw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 382,
+      "shareCount": 4,
+      "playCount": 2877,
+      "collectCount": 37,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "tablouripersonalizate",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "proces",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697589936567930134",
+      "text": "swipe swipe #desen #arta #comenzi #pictura #tablouripersonalizate ",
+      "textLanguage": "en",
+      "createTime": 1792234826,
+      "createTimeISO": "2026-10-17T11:00:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "🇷🇴👑MANELE👑🇷🇴",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6bbe7fb4850350e78223b9d180d4d80f/6b1dc66a/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/11cad3e7af54455e955813ecc615d6e4/?a=1233&bti=ODszNWYuMDE6&&bt=107&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=audio_mp4&rc=MzdwdmQ6ZnNvOjMzNzU8M0BpMzdwdmQ6ZnNvOjMzNzU8M0BwbF8tcjRfLWlgLS1kMTZzYSNwbF8tcjRfLWlgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/96fdea22643a3e179cc0a8d4685c7803~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=76474673&x-expires=1797264000&x-signature=%2F%2BP7LSuqE6vt6OO8vw75qQQemrA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/96fdea22643a3e179cc0a8d4685c7803~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=76474673&x-expires=1797264000&x-signature=%2F%2BP7LSuqE6vt6OO8vw75qQQemrA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7055821566059318022"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7697589936567930134",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9e24f09bb8f64a8caed2f52b38c1307f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=EQo%2BWrFb4rR9lZ0Lu0cJ75Lldd8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9e24f09bb8f64a8caed2f52b38c1307f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=EQo%2BWrFb4rR9lZ0Lu0cJ75Lldd8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 511,
+      "shareCount": 5,
+      "playCount": 6753,
+      "collectCount": 25,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "arta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "comenzi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablouripersonalizate",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9e24f09bb8f64a8caed2f52b38c1307f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=EQo%2BWrFb4rR9lZ0Lu0cJ75Lldd8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/9e24f09bb8f64a8caed2f52b38c1307f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=EQo%2BWrFb4rR9lZ0Lu0cJ75Lldd8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ce358a03937e48b2acfefcaa74f19006~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=v7VO%2BAvq4%2Fl%2F7%2BaK2XYRIz9bN90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ce358a03937e48b2acfefcaa74f19006~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=v7VO%2BAvq4%2Fl%2F7%2BaK2XYRIz9bN90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e678cc493f744b31869cad17e7f10e2b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nlS%2BvCMzLLs5u5iIjD6%2BXtA7RgU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e678cc493f744b31869cad17e7f10e2b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=nlS%2BvCMzLLs5u5iIjD6%2BXtA7RgU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2189f3e5de984f73b7b44b54ac63430e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FZ6dC%2BG%2F%2BIzlsFsnPRQhGGsSpSY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2189f3e5de984f73b7b44b54ac63430e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FZ6dC%2BG%2F%2BIzlsFsnPRQhGGsSpSY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/025872b2d86340c09c90dbd1c56e2dac~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2Fi3cEjoqLtMvmQhv5KVkRst3Ylw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/025872b2d86340c09c90dbd1c56e2dac~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=%2Fi3cEjoqLtMvmQhv5KVkRst3Ylw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c00f90c229b941a49a147f04a9b4635b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iSEJr9I0NwPHeDYpsMFu%2B0IyQ1M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c00f90c229b941a49a147f04a9b4635b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iSEJr9I0NwPHeDYpsMFu%2B0IyQ1M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bb56959b7c014f2d8d5c3bc5f1368316~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ulYeTju2lKGeZO1dMTbrc4VPrvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/bb56959b7c014f2d8d5c3bc5f1368316~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ulYeTju2lKGeZO1dMTbrc4VPrvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a70636942f2e424bab4dbd75578cc033~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=K8P8%2B3MSTnftCIFzrBFM7XkDRus%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a70636942f2e424bab4dbd75578cc033~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=K8P8%2B3MSTnftCIFzrBFM7XkDRus%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697269923453734166",
+      "text": "haz de necaz csf #artist #desen #pictura #draw #creativetiktok ",
+      "textLanguage": "es",
+      "createTime": 1792160320,
+      "createTimeISO": "2026-10-16T14:18:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "𝐕𝐚𝐥𝐞𝐧𝐭𝐢𝐧𝐚",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7f247dc7cf1b4793c70daab7bad8a739/6b1dc670/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/4d00c539a8cd4e8c9243548577b1f9da/?a=1233&bti=ODszNWYuMDE6&&bt=105&ft=GSDrKInz7ThfYPcVXq8Zmo&mime_type=video_mp4&rc=ajs1aWU6ZmQ6ODMzNzU8M0Bpajs1aWU6ZmQ6ODMzNzU8M0AxZ2kvcjRvZWZgLS1kMTZzYSMxZ2kvcjRvZWZgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212161031B9F130E3B49D36753B01&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/000132b2e260c469081b77ec564d002c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=65f94176&x-expires=1797264000&x-signature=OTlDMdBt%2FO%2FvRXo5p7%2BFK4b2LXQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/000132b2e260c469081b77ec564d002c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=65f94176&x-expires=1797264000&x-signature=OTlDMdBt%2FO%2FvRXo5p7%2BFK4b2LXQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7017866664947501830"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7697269923453734166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A5zCITIvEBYBkrMvZaxIrKjtS0Mii65BbG1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=owWLqxkmKUKPkTlgxvGm%2BikhepY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261016141840-7697269923453734166-eng-US.vtt?signature=1rdkCTBg0Q0pfDfQiSDQx",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3d99e7bfee85836065f251e6dd289e46/6b201503/video/tos/useast5/tos-useast5-v-0068c799-tx/5f768050ec9b40c2b9b3fed73778e78f/?a=1988&bti=ODszNWYuMDE6&&bt=3749&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anU4bHQ5cmk2ZTMzbzczNUBpanU4bHQ5cmk2ZTMzbzczNUBlM2tuMmRrMDZhLS1kMTFzYSNlM2tuMmRrMDZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261016141840-7697269923453734166-ron-RO.vtt?signature=1lozNEc84q3OYpMNwxDSj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fc9086a776b58bb3bbfab89cc0eb7ab6/6b201503/video/tos/useast5/tos-useast5-v-0068c799-tx/148846b325964697a87dc23e5334c56b/?a=1988&bti=ODszNWYuMDE6&&bt=3749&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anU4bHQ5cmk2ZTMzbzczNUBpanU4bHQ5cmk2ZTMzbzczNUBlM2tuMmRrMDZhLS1kMTFzYSNlM2tuMmRrMDZhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A5zCITIvEBYBkrMvZaxIrKjtS0Mii65BbG1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=owWLqxkmKUKPkTlgxvGm%2BikhepY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 141,
+      "shareCount": 1,
+      "playCount": 1313,
+      "collectCount": 9,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desen",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "draw",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativetiktok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697174297781095702",
+      "text": "nu aș putea să stau într-o casă fară desene/tablouri pe pereți #decor #tablouri #desene #artist #pictura",
+      "textLanguage": "ro",
+      "createTime": 1792138062,
+      "createTimeISO": "2026-10-16T08:07:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "66386129611935744",
+        "name": "bartisimo",
+        "profileUrl": "https://www.tiktok.com/@bartisimo",
+        "nickName": "Bartisimo",
+        "verified": false,
+        "signature": "Bianca Militaru \nwelcome to my virtual coloring book 🎨\nCod ProfiArt: BARTISIMO10 \n💌 contact: ingrid@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1456170402,
+        "hasActiveStory": false,
+        "following": 604,
+        "friends": 244,
+        "fans": 19000,
+        "heart": 1000000,
+        "video": 488,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Dancing With Myself - 7\" Version",
+        "musicAuthor": "Generation X & Billy Idol",
+        "musicOriginal": false,
+        "musicAlbum": "Dancing With Myself",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oorYAQfdmvnQaKS86JQelkeMpfmM1FWHAT3GYm",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okZghTpGCvWt6fQpZMdBBXobYEEdEAFDACAgfD~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okZghTpGCvWt6fQpZMdBBXobYEEdEAFDACAgfD~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7403113824579143697"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bartisimo/video/7697174297781095702",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 44,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMA0IiqrwtYXB2BBbZEaRlEDGTzH7I124IiP1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=WLIXDjaLEG8Ll6P1Wqo6FNSzEWo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261016080742-7697174297781095702-eng-US.vtt?signature=1dDCql7Uog2YSU6NWTulm",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/388c9ace4dcfe219f61a29ad8843feda/6b201523/video/tos/useast5/tos-useast5-v-0068c799-tx/ff680067d1854e75839b05ff27880c8b/?a=1988&bti=ODszNWYuMDE6&&bt=2926&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anB5dG45cjt3ZTMzbzczNUBpanB5dG45cjt3ZTMzbzczNUBuLmZmMmQ0ajVhLS1kMTFzYSNuLmZmMmQ0ajVhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XJdcXep1oXvYecfRc/records/subtitle-bartisimo-20261016080742-7697174297781095702-ron-RO.vtt?signature=1yzwfS5D5Cn2kZfLta75w",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ba52fea07f9edb75b154afdc1b92817b/6b201523/video/tos/useast5/tos-useast5-v-0068c799-tx/1dc2d11cffef4137bd99a5a6c6d5404c/?a=1988&bti=ODszNWYuMDE6&&bt=2926&ft=aEKq_qT0mIoPD12XFs4S3wUUByAbMeF~O5&mime_type=video_mp4&rc=anB5dG45cjt3ZTMzbzczNUBpanB5dG45cjt3ZTMzbzczNUBuLmZmMmQ0ajVhLS1kMTFzYSNuLmZmMmQ0ajVhLS1kMTFzcw%3D%3D&l=20261212161031B9F130E3B49D36753B01&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMA0IiqrwtYXB2BBbZEaRlEDGTzH7I124IiP1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=WLIXDjaLEG8Ll6P1Wqo6FNSzEWo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 151,
+      "shareCount": 0,
+      "playCount": 1233,
+      "collectCount": 6,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "decor",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tablouri",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "desene",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "artist",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pictura",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bartisimo",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

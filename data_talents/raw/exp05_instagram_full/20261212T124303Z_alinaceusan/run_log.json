@@ -1,0 +1,27 @@
+{
+  "handle": "alinaceusan",
+  "started_at": "2026-12-12T12:43:03.695891+00:00",
+  "since": "2025-12-12",
+  "budget": 0.57,
+  "monthly_usage_before": 1.5050172805786133e-06,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "z7ORkMfLtUIhNPE5r",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0
+    },
+    {
+      "step": "posts",
+      "run_id": "W0se0TYpISefC5wiT",
+      "status": "SUCCEEDED",
+      "items": 160,
+      "errors": 0,
+      "spent_so_far_usd": 0.4356
+    }
+  ],
+  "monthly_usage_after": 0.43563427187862397,
+  "spent_usd": 0.4356
+}

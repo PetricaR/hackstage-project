@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DdwWZKxKwEK/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "el7z8NMQjJT5zJ7fK",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18009281180972003",
+      "text": "@dianabart.ro Va multumesc pentru raspuns! 🤗 O zi frumoasa!",
+      "timestamp": "2026-10-02T07:50:19.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18122826170488528",
+      "text": "Buna ziua! Cine a castigat? :) @dianabart.ro",
+      "timestamp": "2026-10-02T07:42:29.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18107557280350859",
+      "text": "@ralu3888",
+      "timestamp": "2026-10-01T18:36:20.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18117073319062851",
+      "text": "@madalina_furdui",
+      "timestamp": "2026-10-01T18:36:16.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "17909516052306492",
+      "text": "Cine a câștigat?",
+      "timestamp": "2026-10-01T16:40:31.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18095788925115457",
+      "text": "@s.cristina195",
+      "timestamp": "2026-10-01T05:35:38.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18097437470435044",
+      "text": "@luisa_mintari",
+      "timestamp": "2026-10-01T04:45:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18103968608118526",
+      "text": "@_lola_lola_lola_10",
+      "timestamp": "2026-10-01T04:45:44.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "17933248638402403",
+      "text": "@iulia.2110",
+      "timestamp": "2026-10-01T02:56:21.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DdwWZKxKwEK/",
+      "comment_id": "18116114392803382",
+      "text": "@giulyano2609",
+      "timestamp": "2026-10-01T02:56:17.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

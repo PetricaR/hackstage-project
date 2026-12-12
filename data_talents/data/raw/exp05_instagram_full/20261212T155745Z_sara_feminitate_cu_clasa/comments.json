@@ -1,0 +1,98 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgvKs9txfB_/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "wsJxk22FcwtQM31iJ",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "18107967554040928",
+      "text": "Buna! Ce ruj folosești? Este superb.",
+      "timestamp": "2026-12-11T20:15:55.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "17919198378603230",
+      "text": "La sine say",
+      "timestamp": "2026-12-10T17:22:44.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "17875375680648397",
+      "text": "Du-te la sine sau",
+      "timestamp": "2026-12-10T17:22:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "17922381183541506",
+      "text": "Mai nevoie de astea",
+      "timestamp": "2026-12-10T17:22:28.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "18086566007358313",
+      "text": "Nu chiar",
+      "timestamp": "2026-12-10T17:22:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "17998876071101216",
+      "text": "Faci editia si pentru gravidute?😂❤️",
+      "timestamp": "2026-12-10T10:29:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "17995666056097615",
+      "text": "A doua tinuta e wuaw si coafura iti stā atat de bine, adorrr 😍❤️",
+      "timestamp": "2026-12-09T22:15:16.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "18122552372018685",
+      "text": "Sunt băiat, am 14 ani, eu cum m-aș putea îmbrăca de Crăciun și revelion?",
+      "timestamp": "2026-12-09T19:25:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgvKs9txfB_/",
+      "comment_id": "18118396733125784",
+      "text": "A doua ținută este wow😍",
+      "timestamp": "2026-12-09T18:58:53.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

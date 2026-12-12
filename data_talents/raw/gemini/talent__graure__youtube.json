@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:graure",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Graure\nInternal id: talent:graure\nNote: same person as talent:octavian-graure\nAgency (Global Talent United) profile: art. Graure is a great artist and there are few like him. He is a sneaker artist, his drawings and paintings on sports shoes have stormed the online world. His passion has transformed into a successful business and into one of the most watched online accounts.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/graure/\n- facebook: https://www.facebook.com/graureoctavian/\n- tiktok: https://www.tiktok.com/@graure (GRAURE), followers 436200\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@graure\", \"url\": \"https://www.youtube.com/@graure\", \"display_name\": \"GRAURE\", \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Official YouTube channel GRAURE (@graure) featuring his custom sneaker painting videos and Shorts (including uploads up to February 2026). Video descriptions explicitly cross-link to his confirmed Instagram account www.instagram.com/graure (e.g., PICTEZ SNEAKERSI AIR FORCE 1 CARTOON - primul vlog and [ASMR] CUSTOM OFF WHITE SNEAKERS + RESTORATION).\", \"sources\": [\"https://www.youtube.com/@graure\", \"https://www.youtube.com/watch?v=X-zJPdKnrRc\", \"https://www.youtube.com/watch?v=zVMwITo569Y\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 24,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1356
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1265
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1356,
+  "total_output_tokens": 1265,
+  "total_thought_tokens": 1984,
+  "total_tokens": 4605,
+  "total_tool_use_tokens": 0
+ }
+}

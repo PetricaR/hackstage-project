@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:the-medical-podcast",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: The Medical Podcast\nInternal id: talent:the-medical-podcast\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCEWns1OQjY56MDDHhJSd5jQ [review; followers=31800; name on profile=Podcastul Medical; Podcastul Medical, Timișoara]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- facebook: https://www.facebook.com/podcastul.medical/ [review; followers=?; name on profile=?; same handle as IG]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@Podcastulmedical\",\"url\":\"https://www.youtube.com/@Podcastulmedical\",\"display_name\":\"Podcastul Medical\",\"followers\":31800,\"verified_badge\":false,\"confidence\":\"high\",\"evidence\":\"Official YouTube channel of Podcastul Medical (The Medical Podcast), a Romanian medical education podcast from Timisoara hosted by Cristian Badescu. Channel ID UCEWns1OQjY56MDDHhJSd5jQ resolves to @Podcastulmedical with 31.8K subscribers, links to the official website podcastulmedical.ro, Instagram (@podcastul.medical), and TikTok (@podcastul.medical), and uses 'The Medical Podcast' in English episode titles.\",\"sources\":[\"https://www.youtube.com/@Podcastulmedical\",\"https://www.youtube.com/channel/UCEWns1OQjY56MDDHhJSd5jQ\",\"https://podcastulmedical.ro/\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"podcastul.medical\",\"url\":\"https://www.facebook.com/podcastul.medical/\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Directly cross-linked as https://www.facebook.com/podcastul.medical/ in numerous official video descriptions on Podcastul Medical's YouTube channel (@Podcastulmedical) and podcast episode descriptions; matches their official Instagram and TikTok handle (podcastul.medical), and their official site podcastulmedical.ro also lists a Facebook social link.\",\"sources\":[\"https://www.facebook.com/podcastul.medical/\",\"https://www.youtube.com/@Podcastulmedical\",\"https://podcastulmedical.ro/\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 28,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1359
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1027
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1359,
+  "total_output_tokens": 1027,
+  "total_thought_tokens": 3950,
+  "total_tokens": 6336,
+  "total_tool_use_tokens": 0
+ }
+}

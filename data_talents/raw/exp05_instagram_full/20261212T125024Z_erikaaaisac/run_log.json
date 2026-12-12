@@ -1,0 +1,35 @@
+{
+  "handle": "erikaaaisac",
+  "started_at": "2026-12-12T12:50:24.793657+00:00",
+  "since": "2025-12-12",
+  "budget": 0.3,
+  "monthly_usage_before": 1.551648740125513,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "waPifljMW9Ms3iGbZ",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0567
+    },
+    {
+      "step": "posts",
+      "run_id": "hx2MOqvIpgGWwmYBI",
+      "status": "SUCCEEDED",
+      "items": 17,
+      "errors": 0,
+      "spent_so_far_usd": 0.0604
+    },
+    {
+      "step": "tagged",
+      "run_id": "NRAxHKg8q1p7V1cNf",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.1063
+    }
+  ],
+  "monthly_usage_after": 1.657964889185989,
+  "spent_usd": 0.1063
+}

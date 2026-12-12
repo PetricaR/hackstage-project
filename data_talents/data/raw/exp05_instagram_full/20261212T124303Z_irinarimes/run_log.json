@@ -1,0 +1,35 @@
+{
+  "handle": "irinarimes",
+  "started_at": "2026-12-12T12:43:03.716625+00:00",
+  "since": "2025-12-12",
+  "budget": 1.1,
+  "monthly_usage_before": 0.27022636457294225,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "t9ZH0ynrpFZxWpu5U",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0
+    },
+    {
+      "step": "posts",
+      "run_id": "P7NijZRxri09aFFel",
+      "status": "SUCCEEDED",
+      "items": 240,
+      "errors": 0,
+      "spent_so_far_usd": 0.6507
+    },
+    {
+      "step": "tagged",
+      "run_id": "jlXtdTedKqysYbe3T",
+      "status": "SUCCEEDED",
+      "items": 21,
+      "errors": 0,
+      "spent_so_far_usd": 0.6522
+    }
+  ],
+  "monthly_usage_after": 0.9224763065536259,
+  "spent_usd": 0.6522
+}

@@ -1,0 +1,605 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "https://www.tiktok.com/@victoriaxgheorghe/video/7717657970590518550"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "pW0bYJ251ggquJbcd",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 7,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 56,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "KimKaqdwBSWdHZeAd"
+  ],
+  "posts_rescraped": 7,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7717657970590518550",
+      "comment_id": "7717658500931126038",
+      "text": "primaaaaaaa",
+      "created": "2026-12-10T12:57:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7717657970590518550",
+      "comment_id": "7717671852676727574",
+      "text": "🥰🥰🥰",
+      "created": "2026-12-10T13:49:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7717657970590518550",
+      "comment_id": "7717732224209011478",
+      "text": "🥰🥰🥰🥰🥰🥰🥰",
+      "created": "2026-12-10T17:43:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712903947422532374",
+      "text": "mda,testează pe animale…🤦🏼‍♀️🤦🏼‍♀️🤦🏼‍♀️",
+      "created": "2026-11-27T17:27:02.000Z",
+      "likes": 9,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712852638925587222",
+      "text": "am încercat de 3 ori să comand în aplicație și indiferent de câte ori aprob plata, nu funcționează 🫠🥲",
+      "created": "2026-11-27T14:08:21.000Z",
+      "likes": 8,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712873682691457814",
+      "text": "este și pe 29 noiembrie nu?",
+      "created": "2026-11-27T15:29:40.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712813164459934467",
+      "text": "Oferta se aplică și la setul mini?",
+      "created": "2026-11-27T11:35:19.000Z",
+      "likes": 31,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712881307857158934",
+      "text": "Chiar asteptam oferta asta pentru secret santa🤣🤣",
+      "created": "2026-11-27T15:59:31.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712939237759222550",
+      "text": "plus un plus roz si dulciuri",
+      "created": "2026-11-27T19:44:03.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712801055700960022",
+      "text": "oh da🤍🤍🤍",
+      "created": "2026-11-27T10:47:54.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7712949483932091158",
+      "text": "Primul set ce preț are?🙉",
+      "created": "2026-11-27T20:23:40.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7715050208454771478",
+      "text": "In categoria Cadouri, seturi cadou, nu apare niciun produs :))) am i doing something wrong sau daca nu mai sunt in stock dispar de tot de pe site?😅😅😅",
+      "created": "2026-12-03T12:15:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712781054238543126",
+      "comment_id": "7713020953886802710",
+      "text": "",
+      "created": "2026-11-28T01:02:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716549530783073046",
+      "text": "Ok,mai vrem video-uri cu “Facem un machiaj dar dacă zic ăăă….”",
+      "created": "2026-12-07T13:13:47.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716612771383771926",
+      "text": "eu încă aștept machiajul cu produsele de Crăciun de la kikoooo. mi am luat și eu și nu știu cum să le combin, fardul",
+      "created": "2026-12-07T17:19:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716519673818530582",
+      "text": "Te iubesc din tot sufletul meu!❤️",
+      "created": "2026-12-07T11:18:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716508684297372438",
+      "text": "",
+      "created": "2026-12-07T10:35:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716609444494459670",
+      "text": "",
+      "created": "2026-12-07T17:06:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716507090335941398",
+      "text": "🫶🏻",
+      "created": "2026-12-07T10:29:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7716506194629676310",
+      "comment_id": "7716876355132850946",
+      "text": "Esti superba Victoriaaa❤️😭",
+      "created": "2026-12-08T10:22:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709435192678581014",
+      "text": "here we go again. unde eee Adina oantaaa? nu am mai văzut o pe la tine",
+      "created": "2026-11-18T09:06:25.000Z",
+      "likes": 9,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709240116884046594",
+      "text": "E butter yellow sau a fost ceva ediție specială?",
+      "created": "2026-11-17T20:29:16.000Z",
+      "likes": 6,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709462066007933719",
+      "text": "Unde locuiești?",
+      "created": "2026-11-18T10:51:07.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709798649983009538",
+      "text": "Eu beau apa de la chiuvetă și sunt de la bloc și nu am nici un filtru și nu am pățit nimic",
+      "created": "2026-11-19T08:37:39.000Z",
+      "likes": 13,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709868658550211350",
+      "text": "",
+      "created": "2026-11-19T13:09:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709106161719018262",
+      "text": "prima",
+      "created": "2026-11-17T11:49:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709122629899420418",
+      "text": "Am auzit doar lucruri bune despre el, dar să dea naiba ca e prea scump 😭😭",
+      "created": "2026-11-17T12:53:32.000Z",
+      "likes": 57,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709174404492002070",
+      "text": "🥰🥰🥰🥰🥰🥰",
+      "created": "2026-11-17T16:14:22.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7710570097089905415",
+      "text": "Poți să-mi spui te rog de unde l-ai luat plssss",
+      "created": "2026-11-21T10:30:10.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7709105668115991830",
+      "comment_id": "7709610276043227926",
+      "text": "[Înduioșător][Înduioșător][Înduioșător]",
+      "created": "2026-11-18T20:25:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7716977989364499222",
+      "text": "consumerism:",
+      "created": "2026-12-08T16:56:30.000Z",
+      "likes": 79,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7717010293226799874",
+      "text": "de ce a luat tester??",
+      "created": "2026-12-08T19:01:53.000Z",
+      "likes": 9,
+      "replies": 5,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7716897914665190166",
+      "text": "Tester ul între timp ..",
+      "created": "2026-12-08T11:46:06.000Z",
+      "likes": 15,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7718065540821025558",
+      "text": "Yes, cumpara ti produse care testeaza pe animale ca oricum nu exista produse vegane 😀 si sunt mai ieftine decat cele de la loreal",
+      "created": "2026-12-11T15:17:04.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7716294707358171926",
+      "text": "This would be my dream collab, cu Loreal. Ador produsele lor de make-up❤️",
+      "created": "2026-12-06T20:44:49.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7717665618011898646",
+      "text": "zice eye liner la ala de buze....",
+      "created": "2026-12-10T13:25:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7717286392452121366",
+      "text": "Mă duc să mi le iaaaaaaaaau!!!!!!!",
+      "created": "2026-12-09T12:54:03.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7718360819193103126",
+      "text": "1",
+      "created": "2026-12-12T10:22:43.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7718320713744237334",
+      "text": "Puneți gene ,o să îți stea foarte bine ! 💕",
+      "created": "2026-12-12T07:46:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715466909335948566",
+      "comment_id": "7715510351609185046",
+      "text": "lipsssss",
+      "created": "2026-12-04T18:01:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7712571742833181442",
+      "text": "Si uleiul de ricin ajuta foarte mult pentru cresterea firelor de par si a celor baby hair.",
+      "created": "2026-11-26T19:57:48.000Z",
+      "likes": 7,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7713104624937354006",
+      "text": "până plouă",
+      "created": "2026-11-28T06:26:52.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7713141812256572183",
+      "text": "Am avut și eu blond și îmi ieșea spre verde.",
+      "created": "2026-11-28T08:50:03.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7713238941004612374",
+      "text": "Încearcă Toppik 😊",
+      "created": "2026-11-28T15:06:55.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7712497282120155926",
+      "text": "primaaaaa",
+      "created": "2026-11-26T15:09:09.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7712506713966543638",
+      "text": "Wow. Ce diferență 😳",
+      "created": "2026-11-26T15:45:34.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7713679583623709462",
+      "text": "si umple si pernele de culoare😂😂😂",
+      "created": "2026-11-29T19:36:52.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7713548774929744662",
+      "text": "Să nu te prindă ploaia fără umbrelă ☔😂😂😂",
+      "created": "2026-11-29T11:09:30.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7714048680173503254",
+      "text": "se ,,ia,, pe perna,pe față,colorează sub unghii...ce sa mai vorbim,apa de ploaie",
+      "created": "2026-11-30T19:29:09.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7712496261521313046",
+      "comment_id": "7713385491232162582",
+      "text": "Proof that social media is fake ✨️",
+      "created": "2026-11-29T00:35:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "comment_id": "7717017785382355734",
+      "text": "ce se întâmplă dacă te o ții pe față peste de noapte",
+      "created": "2026-12-08T19:30:40.000Z",
+      "likes": 21,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "comment_id": "7716638719747654422",
+      "text": "accene?!",
+      "created": "2026-12-07T19:00:20.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "comment_id": "7716672897088324374",
+      "text": "de unde o iau?",
+      "created": "2026-12-07T21:12:40.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "comment_id": "7716640897048134403",
+      "text": "tocmai ce mi-am dat aceeași masca jos aceeași la fel la fel",
+      "created": "2026-12-07T19:08:17.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "comment_id": "7715096716227953430",
+      "text": "te adorrr",
+      "created": "2026-12-03T15:16:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@victoriaxgheorghe/video/7715096559821655318",
+      "comment_id": "7715097158390940438",
+      "text": "poti in urmatorul videoclip sa faci un full face cu un singur brand??(tu il alegi) te rog mentioneazamaaa",
+      "created": "2026-12-03T15:17:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}
