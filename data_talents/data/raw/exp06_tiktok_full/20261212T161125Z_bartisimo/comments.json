@@ -1,0 +1,476 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "https://www.tiktok.com/@bartisimo/video/7707299914841132310",
+      "https://www.tiktok.com/@bartisimo/video/7704348515882994967",
+      "https://www.tiktok.com/@bartisimo/video/7710276100747758870",
+      "https://www.tiktok.com/@bartisimo/video/7711810704386379011",
+      "https://www.tiktok.com/@bartisimo/video/7702462117101718806"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "BdEuhWVthkEpeJIdZ",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 8,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 43,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "Um5sS9sGR8rhUMgYN"
+  ],
+  "posts_rescraped": 8,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7710276100747758870",
+      "comment_id": "7710280828106474262",
+      "text": "@Florina Udrea | Artist 🖌 unboxing 🥺🥺🥺",
+      "created": "2026-11-20T15:48:03.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7710276100747758870",
+      "comment_id": "7710322158966637334",
+      "text": "[Înduioșător][Înduioșător][Înduioșător]",
+      "created": "2026-11-20T18:28:28.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7710276100747758870",
+      "comment_id": "7710317210367148803",
+      "text": "mi se pare suuuper tare[Red heart] le-am vazut si ieri in profi art in park lake. ma tenteaza foarte tare dar am multe cadouri de cumparat pentru alte persoane 😆",
+      "created": "2026-11-20T18:08:57.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715131597801079574",
+      "text": "Mai vremmmm 🥰",
+      "created": "2026-12-03T17:31:26.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715122306947924758",
+      "text": "Foarte frumos 😻",
+      "created": "2026-12-03T16:55:29.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715124021880718102",
+      "text": "Foarte fain 🤩🤩🤩",
+      "created": "2026-12-03T17:02:00.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715506087110148886",
+      "text": "ce draguuut 🥹",
+      "created": "2026-12-04T17:44:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715420175365620502",
+      "text": "mai fa",
+      "created": "2026-12-04T12:11:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715124312651694870",
+      "text": "💕💕💕",
+      "created": "2026-12-03T17:03:30.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715126903140614935",
+      "text": "@NYX Cosmetics MX ❤️❤️",
+      "created": "2026-12-03T17:13:02.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7715121946840796439",
+      "comment_id": "7715122189124567830",
+      "text": "🥰🥰🥰",
+      "created": "2026-12-03T16:54:53.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7704348515882994967",
+      "comment_id": "7704350687581209366",
+      "text": "Supeeerb👏🏼👏🏼",
+      "created": "2026-11-04T16:15:59.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7704348515882994967",
+      "comment_id": "7704352755876676374",
+      "text": "looooove this🤍✨",
+      "created": "2026-11-04T16:23:53.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7704348515882994967",
+      "comment_id": "7704778452968293142",
+      "text": "ce concept frumos și plin de istorie! 💯🥰",
+      "created": "2026-11-05T19:55:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7704348515882994967",
+      "comment_id": "7704381048147428118",
+      "text": "[Înduioșător][Înduioșător][Înduioșător]",
+      "created": "2026-11-04T18:13:45.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7702462117101718806",
+      "comment_id": "7703565803014193942",
+      "text": "you go girl! Mi se pare f fain că explorezi și tehnici noi 🥰🥰🥰",
+      "created": "2026-11-02T13:30:11.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701591554196718358",
+      "text": "Felicitări 💖🥰un rezultat minunat 🖌️",
+      "created": "2026-10-28T05:49:57.000Z",
+      "likes": 23,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7708116048884990742",
+      "text": "Ce frumos. Am primit pentru copiii mei o carte realizata cu inteligență artificială. Efectiv nu le-o pot citi, mi-e greata de ilustratiile care arata groaznic",
+      "created": "2026-11-14T19:47:30.000Z",
+      "likes": 5,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701820381644096279",
+      "text": "Doamne cat talent🥰",
+      "created": "2026-10-28T20:36:59.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7707772163001189142",
+      "text": "Absolut superb!",
+      "created": "2026-11-13T21:33:06.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701622140963046147",
+      "text": "Vaaaai!SUPERBBBBB❤️❤️❤️❤️❤️",
+      "created": "2026-10-28T07:48:30.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7708007424951763734",
+      "text": "Suuuperbe",
+      "created": "2026-11-14T12:46:06.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701770956632572694",
+      "text": "fruuuuuuumos♡",
+      "created": "2026-10-28T17:25:12.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701796007058752278",
+      "text": "Minunate desenele!!! felicitari! 👍",
+      "created": "2026-10-28T19:02:22.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701370066210554646",
+      "text": "Cat de frumos 🥰",
+      "created": "2026-10-27T15:29:50.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7701366472391740675",
+      "comment_id": "7701456902127026967",
+      "text": "Foarte frumos ,felicitări ❤️",
+      "created": "2026-10-27T21:06:26.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677838450666357526",
+      "text": "𝐚𝐦 𝐜𝐫𝐞𝐳𝐮𝐭 𝐜𝐚 𝐞 𝐬𝐭𝐢𝐤𝐞𝐫",
+      "created": "2026-08-25T05:35:41.000Z",
+      "likes": 391,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677856986840711939",
+      "text": "prima data am crezut că ai lipit un sticar",
+      "created": "2026-08-25T06:47:27.000Z",
+      "likes": 522,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677964233641345814",
+      "text": "ABSOLUT WOWWW",
+      "created": "2026-08-25T13:43:16.000Z",
+      "likes": 2,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677616646617973526",
+      "text": "Prima dată am crezut ca așa e bronzer ul😻",
+      "created": "2026-08-24T15:14:15.000Z",
+      "likes": 77,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677934487577363222",
+      "text": "de unde ai luat pixul cu gel alb?",
+      "created": "2026-08-25T11:47:33.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677864705566081794",
+      "text": "@NYX Professional Makeup",
+      "created": "2026-08-25T07:17:04.000Z",
+      "likes": 5,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7679894671436579607",
+      "text": "Girllll thank you so much for this idea🫶🏻🫶🏻🫶🏻🫶🏻",
+      "created": "2026-08-30T18:34:08.000Z",
+      "likes": 8,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7692717752519508758",
+      "text": "păi și când se termină produsul ?💕😁",
+      "created": "2026-10-04T07:54:17.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677965115967357718",
+      "text": "Inchide-l cu base rubber de unghii si finish flexibil dupa, uscate la uv, sa reziste.",
+      "created": "2026-08-25T13:46:31.000Z",
+      "likes": 4,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7677594763302046998",
+      "comment_id": "7677972616434418454",
+      "text": "Eu credeam ca este lipit🥰🥰🥰",
+      "created": "2026-08-25T14:15:23.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7707299914841132310",
+      "comment_id": "7707379444931314454",
+      "text": "Cu creioane de la mc",
+      "created": "2026-11-12T20:08:59.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7707299914841132310",
+      "comment_id": "7707627926464299796",
+      "text": "dovada ca problema e in mine😭",
+      "created": "2026-11-13T12:13:05.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7707299914841132310",
+      "comment_id": "7707536504478171926",
+      "text": "Dovada că poți face opere de artă și cu creioanele noastre 😌💛 Well done!",
+      "created": "2026-11-13T06:19:00.000Z",
+      "likes": 10,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7707299914841132310",
+      "comment_id": "7707581260957188886",
+      "text": "[Înduioșător][Înduioșător][Înduioșător]",
+      "created": "2026-11-13T09:12:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7711810704386379011",
+      "comment_id": "7711818287708979990",
+      "text": "Ador desenele tale!😱❤️",
+      "created": "2026-11-24T19:13:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7711810704386379011",
+      "comment_id": "7711818370765259542",
+      "text": "Mereu mă inspiri!!!!❤️❤️❤️",
+      "created": "2026-11-24T19:14:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@bartisimo/video/7711810704386379011",
+      "comment_id": "7712601736096842519",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-26T21:54:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

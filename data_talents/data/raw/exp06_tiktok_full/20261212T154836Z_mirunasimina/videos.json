@@ -1,0 +1,3384 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "mirunasimina"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "bsHOvEJTmwkfJfykO",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7457581223028870422",
+      "text": "Squid game inspired🦑😻 ig:makeup_miru #squidgame #makeuplook #squidgame2 #creativemakeup #netflixseries ib: @Catarina Frazão ",
+      "textLanguage": "en",
+      "createTime": 1736353440,
+      "createTimeISO": "2025-01-08T16:24:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "som original",
+        "musicAuthor": "Catarina Frazão",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2ec61e8703495f466390f68da302e35b/6b1dc166/video/tos/no1a/tos-no1a-v-2370-no/ooBwtHv4AnpsziAK9LwABfyDitECnEnwE2BA5u/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajx5PGo5cnlzdzMzbzU8NUBpajx5PGo5cnlzdzMzbzU8NUAuYXBsMmRrbGpgLS1kMTFzYSMuYXBsMmRrbGpgLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bc5aa7533923def0f3c901bfd6cb7eb4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f94749c1&x-expires=1797260400&x-signature=mgm2n2PrOmnncW8O0Xz6tGHTM%2BI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bc5aa7533923def0f3c901bfd6cb7eb4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f94749c1&x-expires=1797260400&x-signature=mgm2n2PrOmnncW8O0Xz6tGHTM%2BI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7452784998530222870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7457581223028870422",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4f5e8fAWAKEACA57tDXQdQpfIA0SpG4UFCRDH~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oocGafIDiAwI5eQpRa09psAIGeA4LWAkfKAdUQ.image?dr=9634&x-expires=1797260400&x-signature=fPrdhhm1Qzs6yljyIf6yHl1m2qY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20250108162400-7457581223028870422-eng-US.vtt?signature=2xHtbVvK9a7TmyXjB4C2",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4d83041cfd82ccc90fbad238b5c0cf0d/6b201006/video/tos/useast5/tos-useast5-v-0068c799-tx/a4b378673ed44c8ab9e3caa71b596bb5/?a=1988&bti=ODszNWYuMDE6&&bt=2680&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=anE4bmw5cndkdzMzbzczNUBpanE4bmw5cndkdzMzbzczNUBfZS0zMmRjX3NgLS1kMTFzYSNfZS0zMmRjX3NgLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4f5e8fAWAKEACA57tDXQdQpfIA0SpG4UFCRDH~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oocGafIDiAwI5eQpRa09psAIGeA4LWAkfKAdUQ.image?dr=9634&x-expires=1797260400&x-signature=fPrdhhm1Qzs6yljyIf6yHl1m2qY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 101200,
+      "shareCount": 2241,
+      "playCount": 1600000,
+      "collectCount": 8782,
+      "commentCount": 540,
+      "repostCount": 0,
+      "mentions": [
+        "@Catarina Frazão"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6772980705079559174",
+          "name": "whatevercatarina",
+          "nickName": "Catarina Frazão",
+          "profileUrl": "https://www.tiktok.com/@6772980705079559174"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "squidgame",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "squidgame2",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "netflixseries",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7501369474914864406",
+      "text": "Am innebunit de atatea tranzitii dar adooor cum a iesit❤️❤️ ib: @Ioana Geosanu | ig: makeup_miru #makeup #trend #makeuplook #romania ",
+      "textLanguage": "ro",
+      "createTime": 1746548689,
+      "createTimeISO": "2025-05-06T16:24:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "F.CHARM",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d55841409085bef6aa71fea9922df87c/6b1dc155/video/tos/no1a/tos-no1a-v-2370-no/oIvCy3wEZAaiABBOKtAAUs5OpYmlTv8iAAEBb/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ampzdXM5cmRzMzMzbzU8NUBpampzdXM5cmRzMzMzbzU8NUBqNi5vMmRrajZhLS1kMTFzYSNqNi5vMmRrajZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/ffb8c2f9fb037d80f2c9bc2d6b372c81~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ebdf69b4&x-expires=1797260400&x-signature=ayfV5qIykwpAFp5SVNjkmghj3EE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/ffb8c2f9fb037d80f2c9bc2d6b372c81~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ebdf69b4&x-expires=1797260400&x-signature=ayfV5qIykwpAFp5SVNjkmghj3EE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7499508381158902550"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7501369474914864406",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 29,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAaEIYBB0ADBI3liJNsadpAwA9sABoiyPAEAt~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=rLbKXRvFrldMjrnhJVGXZyWKbV4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAaEIYBB0ADBI3liJNsadpAwA9sABoiyPAEAt~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=rLbKXRvFrldMjrnhJVGXZyWKbV4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 185400,
+      "shareCount": 3472,
+      "playCount": 3000000,
+      "collectCount": 9103,
+      "commentCount": 1210,
+      "repostCount": 0,
+      "mentions": [
+        "@Ioana Geosanu"
+      ],
+      "detailedMentions": [
+        {
+          "id": "17609344",
+          "name": "ioanageosanu",
+          "nickName": "Ioana Geosanu",
+          "profileUrl": "https://www.tiktok.com/@17609344"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "trend",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7282323900921433377",
+      "text": "Voi sunteti acasa! Multumesc enorm!!✨❤️ instagram:makeup_miru #fy #makeuplook #1M #creativemakeup #makethisviral ",
+      "textLanguage": "ro",
+      "createTime": 1695548168,
+      "createTimeISO": "2023-09-24T09:36:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "❦",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3727a20cce738c2b4847bf8abcbb3791/6b1dc18d/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/b6c335c461ea43c18c76875c8a31a259/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=video_mp4&rc=amdqZjM6Zjt4ZzMzNzU8M0BpamdqZjM6Zjt4ZzMzNzU8M0A2ZW1gcjRnLWdgLS1kMTZzYSM2ZW1gcjRnLWdgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/233679602e528e21482864316780597f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d9b148f7&x-expires=1797260400&x-signature=bJzYPW9vKOeg2E3nvNHFeKVa4oc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/233679602e528e21482864316780597f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d9b148f7&x-expires=1797260400&x-signature=bJzYPW9vKOeg2E3nvNHFeKVa4oc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7162940171574954757"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7282323900921433377",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 33,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/181a6e59b2714480b7db50415b0ab905_1695548170~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Irq4CvhnUZf4Yb9Og2bgKsJLQN8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/181a6e59b2714480b7db50415b0ab905_1695548170~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Irq4CvhnUZf4Yb9Og2bgKsJLQN8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 111900,
+      "shareCount": 991,
+      "playCount": 1700000,
+      "collectCount": 8892,
+      "commentCount": 694,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "1m",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makethisviral",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717701546829450518",
+      "text": "I love this trend🫣🐻 #makeuplook #creativemakeup #foryou ",
+      "textLanguage": "en",
+      "createTime": 1796917424,
+      "createTimeISO": "2026-12-10T15:43:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Jenu.0fficial",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/74738f2488a6fd55300ab253613a5f03/6b1dc181/video/tos/alisg/tos-alisg-v-27dcd7/ogEDrAAfxsYIUBDcViHBYaACEAQdAAAEBgfFJg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajNrM3k5cnA7ZjMzODU8NEBpajNrM3k5cnA7ZjMzODU8NEAuaGFiMmQ0MC1hLS1kMS1zYSMuaGFiMmQ0MC1hLS1kMS1zcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9693e56f0f9e1cfc321d8461d5698a56~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=98282ae2&x-expires=1797260400&x-signature=gYNSQxczfa6u%2Bl1vu0qM5qrZzPw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9693e56f0f9e1cfc321d8461d5698a56~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=98282ae2&x-expires=1797260400&x-signature=gYNSQxczfa6u%2Bl1vu0qM5qrZzPw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7710305322985376530"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7717701546829450518",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 18,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooeWr3jAIsGNu1eITzLClQvVLyzVQADfZNFIDA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Ya70pDZDT6OQcnPBzExgbe37bSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooeWr3jAIsGNu1eITzLClQvVLyzVQADfZNFIDA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Ya70pDZDT6OQcnPBzExgbe37bSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2819,
+      "shareCount": 14,
+      "playCount": 23500,
+      "collectCount": 144,
+      "commentCount": 60,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716982779858177302",
+      "text": "Era si pacat sa nu incerc🤣🥹 #makeuplook #creativemakeup #latinamakeup ",
+      "textLanguage": "ro",
+      "createTime": 1796750074,
+      "createTimeISO": "2026-12-08T17:14:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Monkeys Spinning Monkeys",
+        "musicAuthor": "Kevin MacLeod & Kevin The Monkey",
+        "musicOriginal": false,
+        "musicAlbum": "Monkeys Spinning Monkeys",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oUqYgE8dZUoQqCKfquYNBRhWF0fDtBFCQPABrY",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oE3zXXiJABA2AsHywEi19UoBqfhvgVyiAWADuE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oE3zXXiJABA2AsHywEi19UoBqfhvgVyiAWADuE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6746993352891189249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7716982779858177302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 91,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEBCAO6jwiAAVCBAE1iByvfiIAc3w1VtCSY7GI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=4UtzPx9VrfwhQ2jGsPwWTnUbqu4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261208171434-7716982779858177302-ron-RO.vtt?signature=sVtrUisM1n6gF5q1HQiR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8d20e57ffb446b453d0630319ceb3ee4/6b201037/video/tos/useast5/tos-useast5-v-0068c799-tx/82dc73e48cef4f6c96e059ecdb70fd07/?a=1988&bti=ODszNWYuMDE6&&bt=1667&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=Mzt1aWo5cjo2ZjMzbzczNUBpMzt1aWo5cjo2ZjMzbzczNUBxMHBuMmRzZ2BhLS1kMTFzYSNxMHBuMmRzZ2BhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEBCAO6jwiAAVCBAE1iByvfiIAc3w1VtCSY7GI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=4UtzPx9VrfwhQ2jGsPwWTnUbqu4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2340,
+      "shareCount": 14,
+      "playCount": 33400,
+      "collectCount": 187,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "latinamakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715824374317583638",
+      "text": "Am profitat si eu daca tot sunt satena acum❤️😅 #makeuplook #latinamakeup #creativemakeup ",
+      "textLanguage": "ro",
+      "createTime": 1796480362,
+      "createTimeISO": "2026-12-05T14:19:22.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d7adf412e0a25ec311bc6e69d1eba259/6b1dc14f/video/tos/no1a/tos-no1a-v-2370-no/okabHAy8dE7Cz7EAxYWiZB6QBPyvAAiUlhrAd/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=M21keXU5cnU0ZjMzbzU8NUBpM21keXU5cnU0ZjMzbzU8NUBtczRxMmQ0bl5hLS1kMTFzYSNtczRxMmQ0bl5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715824407213525782"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7715824374317583638",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8BBoAEipxQiaWaBdYHAO7JRIPAEUAUYxyAQi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Y%2FYA%2Fy1rhbjXEeiPlcbHS0pIwBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8BBoAEipxQiaWaBdYHAO7JRIPAEUAUYxyAQi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Y%2FYA%2Fy1rhbjXEeiPlcbHS0pIwBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2686,
+      "shareCount": 11,
+      "playCount": 29000,
+      "collectCount": 133,
+      "commentCount": 41,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "latinamakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715476858610912534",
+      "text": "Acum e momentul sa pui mana pe noile nuante Vinyl Ink de la Maybelline, inainte sa se epuizeze stocul! 😻 Sunt in editie limitata, absolut iconice si, impreuna cu mascara Sky High Silver Chrome, formeaza combinatia perfecta pentru un machiaj de sarbatori cu extra stralucire! Pentru ca, pana la urma, cu rujul rosu si putin glitter nu dai niciodata gres! ❤️✨\n\n#paidprojectbymaybelline #maybelline #maybellinexmass",
+      "textLanguage": "ro",
+      "createTime": 1796399449,
+      "createTimeISO": "2026-12-04T15:50:49.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/82b08c45a64be8e979b0990545bbe22b/6b1dc170/video/tos/no1a/tos-no1a-v-2370-no/oEIAQIfecWzQM7oT3hJWNALKoAQGJBALEASfLD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=M2Zmbm45cnBoZjMzbzU8NUBpM2Zmbm45cnBoZjMzbzU8NUBxLWZlMmRzLzZhLS1kMTFzYSNxLWZlMmRzLzZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715476863870618390"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7715476858610912534",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogGzlqeKAeXcWLAIvLFFAvIKIJQLwIoAjiAAfW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OgDmWfo%2F7jHe%2FOQtmRAP9hrDnD4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261204155049-7715476858610912534-eng-US.vtt?signature=VoLXv4SfjzmpqshpHc8s",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8c2e08d44f463bc6e534bae49184c9b8/6b201010/video/tos/useast5/tos-useast5-v-0068c799-tx/438f63c4f9b34aa2aeb27a65e19dfb40/?a=1988&bti=ODszNWYuMDE6&&bt=1980&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M2x3aGs5cjhoZjMzbzczNUBpM2x3aGs5cjhoZjMzbzczNUBoLWViMmQ0LzZhLS1kMTFzYSNoLWViMmQ0LzZhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261204155049-7715476858610912534-ron-RO.vtt?signature=y10gmevZEgGRqEFX7B7v",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8693cb84417fb6074e1ea1158545982c/6b201010/video/tos/useast5/tos-useast5-v-0068c799-tx/3900e4bbee224bcb8114101c8e2d6d82/?a=1988&bti=ODszNWYuMDE6&&bt=1980&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M2x3aGs5cjhoZjMzbzczNUBpM2x3aGs5cjhoZjMzbzczNUBoLWViMmQ0LzZhLS1kMTFzYSNoLWViMmQ0LzZhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogGzlqeKAeXcWLAIvLFFAvIKIJQLwIoAjiAAfW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OgDmWfo%2F7jHe%2FOQtmRAP9hrDnD4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 803,
+      "shareCount": 26,
+      "playCount": 224400,
+      "collectCount": 121,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectbymaybelline",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "maybelline",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "maybellinexmass",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715421682239884566",
+      "text": "Sunt Mos Craciun anul asta siii poti sa fii si tu❤️ Cumpara acest gloss delicios de la @Cupio si hai sa contribuim impreuna la construirea a 2 case🥰 @Asociatia Speranta pt Romania #christmas #moscraciun ",
+      "textLanguage": "ro",
+      "createTime": 1796386604,
+      "createTimeISO": "2026-12-04T12:16:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "𝐼",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ca10ac5a8df7822c06f528508cd89232/6b1dc14b/video/tos/no1a/tos-no1a-v-2370-no/oowWDBzAIFALeAhEvAJEAIQATgXfGLAdoeLEvI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=M2l5NHE5cjNyZjMzbzU8NUBpM2l5NHE5cjNyZjMzbzU8NUAxcWNeMmRrNS1hLS1kMTFzYSMxcWNeMmRrNS1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cb8c8eb7ee66e7ab8d967e1c18326305~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=70cb9d67&x-expires=1797260400&x-signature=Eg0MlKAEcdtD8Lf%2BkWIebXtUfvM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cb8c8eb7ee66e7ab8d967e1c18326305~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=70cb9d67&x-expires=1797260400&x-signature=Eg0MlKAEcdtD8Lf%2BkWIebXtUfvM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7710589159555418902"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7715421682239884566",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 83,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEmJGefvIIkIQlXYDIWALDVlQjjVANtioLw4be~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=EpxyWK%2B2dG0JfMdiwbcHuUu2XLc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261204121644-7715421682239884566-ron-RO.vtt?signature=1gTJw1tVIRh08xSGFnMsd",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7b165ab6182ac2477961ddf115e2e003/6b20102f/video/tos/useast5/tos-useast5-v-0068c799-tx/c548aa3c22df4e019482fafdddcdd39b/?a=1988&bti=ODszNWYuMDE6&&bt=3417&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=amZxdHk5cm9kZjMzbzczNUBpamZxdHk5cm9kZjMzbzczNUA1YWlkMmRzbTZhLS1kMTFzYSM1YWlkMmRzbTZhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEmJGefvIIkIQlXYDIWALDVlQjjVANtioLw4be~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=EpxyWK%2B2dG0JfMdiwbcHuUu2XLc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5087,
+      "shareCount": 28,
+      "playCount": 57200,
+      "collectCount": 190,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [
+        "@Cupio",
+        "@Asociatia Speranta pt Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6805089921385956358",
+          "name": "cupio.ro",
+          "nickName": "Cupio",
+          "profileUrl": "https://www.tiktok.com/@6805089921385956358"
+        },
+        {
+          "id": "7496524777974187030",
+          "name": "asociatiaspro",
+          "nickName": "Asociatia Speranta pt Romania",
+          "profileUrl": "https://www.tiktok.com/@7496524777974187030"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "christmas",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "moscraciun",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715124672492244246",
+      "text": "Sunt nebunaaa🤣 ce sa urmeze data viitoare?👀🐻 #makeuplook #creativemakeup #gta #lucia ",
+      "textLanguage": "ro",
+      "createTime": 1796317449,
+      "createTimeISO": "2026-12-03T17:04:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Monkeys Spinning Monkeys",
+        "musicAuthor": "Kevin MacLeod & Kevin The Monkey",
+        "musicOriginal": false,
+        "musicAlbum": "Monkeys Spinning Monkeys",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oUqYgE8dZUoQqCKfquYNBRhWF0fDtBFCQPABrY",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oE3zXXiJABA2AsHywEi19UoBqfhvgVyiAWADuE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oE3zXXiJABA2AsHywEi19UoBqfhvgVyiAWADuE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6746993352891189249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7715124672492244246",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oErEAxzoI1ZvBRGEIYYRWFARERiQtkfopgCBei~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=i5F0eMSY6aMWoLu%2B7RVgCdNBkqY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261203170409-7715124672492244246-ron-RO.vtt?signature=9C95IPgsdwCy1HkGEtZp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/475ede0c3bd4a159ca2f45f35c0a91f0/6b201020/video/tos/useast5/tos-useast5-v-0068c799-tx/e050e8f7776d4830b0e40d6cf7598932/?a=1988&bti=ODszNWYuMDE6&&bt=2144&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=am08ZGs5cmZzZjMzbzczNUBpam08ZGs5cmZzZjMzbzczNUBrMC0wMmRjcjVhLS1kMTFzYSNrMC0wMmRjcjVhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261203170409-7715124672492244246-eng-US.vtt?signature=1DCOrykt2ezLxxtw4i8qx",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0104517b9606ada4d64ad441691b724f/6b201020/video/tos/useast5/tos-useast5-v-0068c799-tx/09388462a53846e4806d3c4129d13183/?a=1988&bti=ODszNWYuMDE6&&bt=2144&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=am08ZGs5cmZzZjMzbzczNUBpam08ZGs5cmZzZjMzbzczNUBrMC0wMmRjcjVhLS1kMTFzYSNrMC0wMmRjcjVhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oErEAxzoI1ZvBRGEIYYRWFARERiQtkfopgCBei~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=i5F0eMSY6aMWoLu%2B7RVgCdNBkqY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3909,
+      "shareCount": 69,
+      "playCount": 82000,
+      "collectCount": 199,
+      "commentCount": 49,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lucia",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714724198379179286",
+      "text": "Cum a fost anul vostru?🥹👀 Ingrediente\nPentru blat:\n180 g fulgi de ovăz\n60 g nuci\n1 lămâie\n60 ml sirop de arțar (aproximativ 80 g)\n60 ml ulei de cocos (aproximativ 55 g)\n1 ou\n5 ml extract de vanilie\nPentru cremă:\n500 g iaurt grecesc\n200 g cremă de brânză light\n2 ouă\n45–60 ml sirop de arțar (60–80 g)\n10 ml extract de vanilie\n\n#kaufland #cake #tort #cooking | Paid Partneship @Kaufland România ",
+      "textLanguage": "ro",
+      "createTime": 1796224207,
+      "createTimeISO": "2026-12-02T15:10:07.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Monkeys Spinning Monkeys",
+        "musicAuthor": "Kevin MacLeod & Kevin The Monkey",
+        "musicOriginal": false,
+        "musicAlbum": "Monkeys Spinning Monkeys",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oUqYgE8dZUoQqCKfquYNBRhWF0fDtBFCQPABrY",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oE3zXXiJABA2AsHywEi19UoBqfhvgVyiAWADuE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oE3zXXiJABA2AsHywEi19UoBqfhvgVyiAWADuE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6746993352891189249"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7714724198379179286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMDEKEAAeFaXACkAQr2NRrgATEEsfFoDIQNM20~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocSBirUAABkBrI7BAAAIMlfpCrCiQNi1wEaI5u.image?dr=9634&x-expires=1797260400&x-signature=ZxVXja6vWhA%2BRYp9T2UbQAAMHyE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261202151007-7714724198379179286-ron-RO.vtt?signature=7xjexZFaPq5VVbEBtzvS",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c072678305c434aec3c73edc955d2a50/6b201014/video/tos/useast5/tos-useast5-v-0068c799-tx/77cdd34d86f74442809e0f7c10e407af/?a=1988&bti=ODszNWYuMDE6&&bt=1957&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=Mzw0b3Q5cmg2ZjMzbzczNUBpMzw0b3Q5cmg2ZjMzbzczNUBtbTFwMmQ0NDVhLS1kMTFzYSNtbTFwMmQ0NDVhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMDEKEAAeFaXACkAQr2NRrgATEEsfFoDIQNM20~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocSBirUAABkBrI7BAAAIMlfpCrCiQNi1wEaI5u.image?dr=9634&x-expires=1797260400&x-signature=ZxVXja6vWhA%2BRYp9T2UbQAAMHyE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 624,
+      "shareCount": 12,
+      "playCount": 10100,
+      "collectCount": 56,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [
+        "@Kaufland România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6893793281471480833",
+          "name": "kauflandromania",
+          "nickName": "Kaufland România",
+          "profileUrl": "https://www.tiktok.com/@6893793281471480833"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "kaufland",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cake",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tort",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cooking",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714247365934353687",
+      "text": "La multi ani, Romania!✨ Mandre ca suntem romance!🇷🇴❤️ #makeup #1dec #romania #romaniangirl ",
+      "textLanguage": "ro",
+      "createTime": 1796113193,
+      "createTimeISO": "2026-12-01T08:19:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/48a75c508d26ffa65ac01702e35e82c4/6b1dc159/video/tos/no1a/tos-no1a-v-2370-no/oAQfXAToQLE8KQA6AWAAG4fzIDWZZDHMQWkXe2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=M3BxdnA5cmQ7ZjMzbzU8NUBpM3BxdnA5cmQ7ZjMzbzU8NUBjbWBvMmRzMzRhLS1kMTFzYSNjbWBvMmRzMzRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714247415930653462"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7714247365934353687",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 29,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMAIEAvIEFAyGDAgQReDkoB3otBAMxrdcFGfCl~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/owIj0fg6lA42ARGQFAecL3AIAZQNJAePLQHWDI.image?dr=9634&x-expires=1797260400&x-signature=gPYFpO60LCJQ7JdT7Mf5IUc76Y8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMAIEAvIEFAyGDAgQReDkoB3otBAMxrdcFGfCl~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/owIj0fg6lA42ARGQFAecL3AIAZQNJAePLQHWDI.image?dr=9634&x-expires=1797260400&x-signature=gPYFpO60LCJQ7JdT7Mf5IUc76Y8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 29700,
+      "shareCount": 579,
+      "playCount": 202400,
+      "collectCount": 1448,
+      "commentCount": 96,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "1dec",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romaniangirl",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713977541073194262",
+      "text": "Sa incep anul fresh daca tot🤣 thank uuu  @Alexandru_Gociu_Hairstylist @Gabriela.Balaban.hairstylist ❤️ #newhair #saten #brunette #hair ",
+      "textLanguage": "ro",
+      "createTime": 1796050364,
+      "createTimeISO": "2026-11-30T14:52:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "tiava9",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/216223bf6a84f2f9309e3cbff8982527/6b1dc149/video/tos/useast2a/tos-useast2a-v-2370-euttp/o0AEcD6iEf3UmqBByGsDfDBJ4rCFAAgQAKQrET/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=amxtbnU5cmQzZjMzZjU8NUBpamxtbnU5cmQzZjMzZjU8NUAtaW9zMmRzcDBhLS1kMTNzYSMtaW9zMmRzcDBhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/944358d5adab477c2b7946a33e2425b6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=077f323d&x-expires=1797260400&x-signature=irStRMrsipRY3opXOTBNjWaCCS4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/944358d5adab477c2b7946a33e2425b6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=077f323d&x-expires=1797260400&x-signature=irStRMrsipRY3opXOTBNjWaCCS4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7711866975789632295"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7713977541073194262",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oED4aEiDRIjGfFQINIAfcfdc398iDjAPNWIxAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=38Rsxs7MEyG8pmybSD%2BldVGcOsI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261130145244-7713977541073194262-ron-RO.vtt?signature=3dioDxTdxwb6Ga1nsPQn",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8453ebeab56b2da3ffaed8fa87c0dfe1/6b200fe9/video/tos/useast5/tos-useast5-v-0068c799-tx/84e8405ca5934f04831e0262ae5335c5/?a=1988&bti=ODszNWYuMDE6&&bt=6408&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M2d5eWs5cmlyZjMzbzczNUBpM2d5eWs5cmlyZjMzbzczNUBlbjAwMmRzaDNhLS1kMTFzYSNlbjAwMmRzaDNhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oED4aEiDRIjGfFQINIAfcfdc398iDjAPNWIxAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=38Rsxs7MEyG8pmybSD%2BldVGcOsI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 29300,
+      "shareCount": 428,
+      "playCount": 277800,
+      "collectCount": 636,
+      "commentCount": 249,
+      "repostCount": 0,
+      "mentions": [
+        "@Alexandru_Gociu_Hairstylist",
+        "@Gabriela.Balaban.hairstylist"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7644256290550514710",
+          "name": "alexandru_gociu_h",
+          "nickName": "Alexandru_Gociu_Hairstylist",
+          "profileUrl": "https://www.tiktok.com/@7644256290550514710"
+        },
+        {
+          "id": "7460098764570412054",
+          "name": "gabriela.balaban.hair",
+          "nickName": "Gabriela.Balaban.hairstylist",
+          "profileUrl": "https://www.tiktok.com/@7460098764570412054"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "newhair",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "saten",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "brunette",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "hair",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712953900264951062",
+      "text": "O iubesc😻 baby Mika😭\n #babyMika #mykitty #catlover ",
+      "textLanguage": "ro",
+      "createTime": 1795812028,
+      "createTimeISO": "2026-11-27T20:40:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "florinel",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6a311d1b14c91f41ebd6290d3d4db2f2/6b1dc168/video/tos/no1a/tos-no1a-v-2370-no/okEALotRIEUAATvI76HfDFfxHD9RJfIzPt90ZA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajo8ZXM5cm95NjMzbzU8NUBpajo8ZXM5cm95NjMzbzU8NUBycTRmMmQ0cWVhLS1kMTFzYSNycTRmMmQ0cWVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e23d451d3417e06c95cfc98a8f6dfe5e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bbee45f5&x-expires=1797260400&x-signature=v5SIQZ%2F%2BwsU%2FsK6ykv37MrJ181Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/e23d451d3417e06c95cfc98a8f6dfe5e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bbee45f5&x-expires=1797260400&x-signature=v5SIQZ%2F%2BwsU%2FsK6ykv37MrJ181Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7558164754442898198"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7712953900264951062",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 32,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYaK6DH4rIPE7zI3wYsiZBEnBPxwITiJBVKAp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=epe59UOHKwXEc%2FjBAD%2F0Un1jyCQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYaK6DH4rIPE7zI3wYsiZBEnBPxwITiJBVKAp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=epe59UOHKwXEc%2FjBAD%2F0Un1jyCQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1651,
+      "shareCount": 31,
+      "playCount": 15400,
+      "collectCount": 46,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "babymika",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mykitty",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "catlover",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712878452424133910",
+      "text": "Replying to @Miky 😈🔪🔪 am ales sa fac ceva mai creativ tocmai pt ca imi plac provocarile, asta nu inseamna ca nu o sa postez daca nu mi-a iesit 1 la 1❤️  #makeup #gta6 #lucia #creativemakeup #makeuplook ",
+      "textLanguage": "ro",
+      "createTime": 1795794461,
+      "createTimeISO": "2026-11-27T15:47:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/bb77f945db92531093c628a929454a99/6b1dc178/video/tos/no1a/tos-no1a-v-2370-no/oEEJYkrCa40gDgNJDFEfiCFAZAABtgfgEpUAri/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajV1OGo5cjt0ZjMzbzU8NUBpajV1OGo5cjt0ZjMzbzU8NUAzc2I1MmQ0YDFhLS1kMTFzYSMzc2I1MmQ0YDFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712878476436441878"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7712878452424133910",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ociPIWiHEMyIqwPJCCBAIKh2I91wpAQCrNilfA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=4rQrMK2tamZpadzmDk7L0IAobe4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261127154741-7712878452424133910-ron-RO.vtt?signature=1DCyUzXE6Rvo1xCxxZuyd",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/561e8da58f5e37fc34eb3e60f56afc9d/6b201018/video/tos/useast5/tos-useast5-v-0068c799-tx/8d7ee2ba4d9b4b88a3ef2e4ed4ea33d1/?a=1988&bti=ODszNWYuMDE6&&bt=1359&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M2pubXA5cjd0ZjMzbzczNUBpM2pubXA5cjd0ZjMzbzczNUBfczFyMmRjXjFhLS1kMTFzYSNfczFyMmRjXjFhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ociPIWiHEMyIqwPJCCBAIKh2I91wpAQCrNilfA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=4rQrMK2tamZpadzmDk7L0IAobe4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 15000,
+      "shareCount": 171,
+      "playCount": 326000,
+      "collectCount": 507,
+      "commentCount": 78,
+      "repostCount": 0,
+      "mentions": [
+        "@Miky 😈🔪🔪"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6722142865915806726",
+          "name": "mikylife8",
+          "nickName": "Miky 😈🔪🔪",
+          "profileUrl": "https://www.tiktok.com/@6722142865915806726"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gta6",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lucia",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712487517601172758",
+      "text": "My baby princess: Mika🤍  o iubesc deja de nu mai pot!😭😻 #mybaby #mykitty #mika ",
+      "textLanguage": "ro",
+      "createTime": 1795703439,
+      "createTimeISO": "2026-11-26T14:30:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Funny",
+        "musicAuthor": "Gold-Tiger",
+        "musicOriginal": false,
+        "musicAlbum": "Funny",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0vWydwMiBBBaolizKAkD1ZI21nAsWOkImAjfo",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oICAsFZ5P1qfDxZAZfuBmkt3gQECBGAInqK3IW~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oICAsFZ5P1qfDxZAZfuBmkt3gQECBGAInqK3IW~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6927016038370428930"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7712487517601172758",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 79,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIaIeYDEovjnDIEIMDFWAQsDA9IAALUpfIEIre~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ArfE%2FoxJGMr1TZF%2Ba7nS3E2tTy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261126143039-7712487517601172758-ron-RO.vtt?signature=SegGMteJMQbmygwgBDCg",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/11a3080713aa848d51b304a247436bd5/6b20102b/video/tos/useast5/tos-useast5-v-0068c799-tx/7b38336642ea440ca9822716d559210d/?a=1988&bti=ODszNWYuMDE6&&bt=1360&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=anR4ZXg5cnk3ZjMzbzczNUBpanR4ZXg5cnk3ZjMzbzczNUByanBgMmRrLTFhLS1kMTFzYSNyanBgMmRrLTFhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIaIeYDEovjnDIEIMDFWAQsDA9IAALUpfIEIre~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ArfE%2FoxJGMr1TZF%2Ba7nS3E2tTy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3337,
+      "shareCount": 61,
+      "playCount": 32200,
+      "collectCount": 160,
+      "commentCount": 70,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "mybaby",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mykitty",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mika",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712116237442026775",
+      "text": "Replying to @Kaufland România cum sa va refuz pe voi!?😍❤️ #kauflandromania #makeuplook #creativemakeup #makeuptransformation | Paid Partnership ",
+      "textLanguage": "ro",
+      "createTime": 1795616993,
+      "createTimeISO": "2026-11-25T14:29:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "JADOR PIELE",
+        "musicAuthor": "Jador",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0de8ea88dd06d1ede45fdf6779851316/6b1dc150/video/tos/no1a/tos-no1a-v-2370-no/o06KtdAD4iXTBAyAQ15GEqwA5iEcfCDBEvXI1t/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajY0ZXM5cjZvZTMzbzU8NUBpajY0ZXM5cjZvZTMzbzU8NUA2Yl5wMmRjbWthLS1kMTFzYSM2Yl5wMmRjbWthLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/eb41ae8b38b7da0ef116164bbe048dc6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b016f937&x-expires=1797260400&x-signature=0bbPkpFhkQTto0BSxTuS5XRoAmM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/eb41ae8b38b7da0ef116164bbe048dc6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b016f937&x-expires=1797260400&x-signature=0bbPkpFhkQTto0BSxTuS5XRoAmM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7705479214778665750"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7712116237442026775",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 64,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEbRyfeNbAfGDVAQAA7EAfKQ4WGFINtQsEGRAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HnWDa%2BtdEyKtJUsCczeX291%2FY40%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261125142953-7712116237442026775-ron-RO.vtt?signature=1OnxwaHXAStaATSIRxiy7",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6398af65a26719fd267cf32da79a2604/6b20101c/video/tos/useast5/tos-useast5-v-0068c799-tx/601afa4dfc244f7696a26d4c381b28ff/?a=1988&bti=ODszNWYuMDE6&&bt=1564&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=amU7bXA5cm5pZjMzbzczNUBpamU7bXA5cm5pZjMzbzczNUAwbS5yMmRjLjBhLS1kMTFzYSMwbS5yMmRjLjBhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEbRyfeNbAfGDVAQAA7EAfKQ4WGFINtQsEGRAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HnWDa%2BtdEyKtJUsCczeX291%2FY40%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 7492,
+      "shareCount": 69,
+      "playCount": 182500,
+      "collectCount": 204,
+      "commentCount": 63,
+      "repostCount": 0,
+      "mentions": [
+        "@Kaufland România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6893793281471480833",
+          "name": "kauflandromania",
+          "nickName": "Kaufland România",
+          "profileUrl": "https://www.tiktok.com/@6893793281471480833"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "kauflandromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuptransformation",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711407585806650646",
+      "text": "Replying to @Enache Nicol e binee?💜🩷 #gta6 #makeuptransformation #luciamakreup #gta #vicecity ib: @bynatalija 🇵🇱 ",
+      "textLanguage": "it",
+      "createTime": 1795451997,
+      "createTimeISO": "2026-11-23T16:39:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ae1ed2530c46400897e7287017f96cf9/6b1dc14c/video/tos/no1a/tos-no1a-v-2370-no/ocAYAmA6jQwxbEF6lsECaEiABRAMCHjZiXvBF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajY1ams5cnE5ZjMzbzU8NUBpajY1ams5cnE5ZjMzbzU8NUAwNGYvMmRrbC9hLS1kMTFzYSMwNGYvMmRrbC9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7711407589208181526"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7711407585806650646",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8LRwebIqAeGGPKQIeJIAfGQ2WELQLqysBE9rQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Td6N31kGfubZ1FCLa3iMKRMDzXE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261123163957-7711407585806650646-eng-US.vtt?signature=1lJBUtRu7xLopRpyRamb4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a2e1b84acd66451374e3ad01f9d4e3d5/6b200fec/video/tos/useast5/tos-useast5-v-0068c799-tx/124ddf6155b945ccbc88be1e69adc755/?a=1988&bti=ODszNWYuMDE6&&bt=2291&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=MzN3cWw5cm05ZjMzbzczNUBpMzN3cWw5cm05ZjMzbzczNUBwXjJjMmRzbC9hLS1kMTFzYSNwXjJjMmRzbC9hLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8LRwebIqAeGGPKQIeJIAfGQ2WELQLqysBE9rQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Td6N31kGfubZ1FCLa3iMKRMDzXE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 28800,
+      "shareCount": 3232,
+      "playCount": 797700,
+      "collectCount": 1299,
+      "commentCount": 224,
+      "repostCount": 0,
+      "mentions": [
+        "@Enache Nicol",
+        "@bynatalija 🇵🇱"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7700849781786526753",
+          "name": "enache.nicol6",
+          "nickName": "Enache Nicol",
+          "profileUrl": "https://www.tiktok.com/@7700849781786526753"
+        },
+        {
+          "id": "6819160483968664582",
+          "name": "bynatalija",
+          "nickName": "bynatalija 🇵🇱",
+          "profileUrl": "https://www.tiktok.com/@6819160483968664582"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gta6",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeuptransformation",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "luciamakreup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vicecity",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710629586823957782",
+      "text": "Replying to @𝓘𝓾𝓵𝓲⚡️ in ce ma transform data viitoare?💜👀 #makeup #sfxmakeup #creativemakeup #makethisviral ",
+      "textLanguage": "ro",
+      "createTime": 1795270859,
+      "createTimeISO": "2026-11-21T14:20:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "JADOR PIELE",
+        "musicAuthor": "Jador",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0de8ea88dd06d1ede45fdf6779851316/6b1dc150/video/tos/no1a/tos-no1a-v-2370-no/o06KtdAD4iXTBAyAQ15GEqwA5iEcfCDBEvXI1t/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajY0ZXM5cjZvZTMzbzU8NUBpajY0ZXM5cjZvZTMzbzU8NUA2Yl5wMmRjbWthLS1kMTFzYSM2Yl5wMmRjbWthLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/eb41ae8b38b7da0ef116164bbe048dc6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b016f937&x-expires=1797260400&x-signature=0bbPkpFhkQTto0BSxTuS5XRoAmM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/eb41ae8b38b7da0ef116164bbe048dc6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b016f937&x-expires=1797260400&x-signature=0bbPkpFhkQTto0BSxTuS5XRoAmM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7705479214778665750"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7710629586823957782",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYhBMagIEJDAAknFa5CmArqjeADFREAAEVM9fZ~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogyMBAH3NSAmhiI1AgifCBwTkq0AROEUIABxCk.image?dr=9634&x-expires=1797260400&x-signature=2tngUQ5Gx%2FjiU4g6wbPv2RdhtnM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261121142059-7710629586823957782-ron-RO.vtt?signature=153yqwdC3WWHncEgLWiks",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e2ea0e7c598094c1da3cb75b48847495/6b201014/video/tos/useast5/tos-useast5-v-0068c799-tx/db352ebb0e034f18947f2ece01194901/?a=1988&bti=ODszNWYuMDE6&&bt=1685&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M3ZrN3A5cnJ0ZjMzbzczNUBpM3ZrN3A5cnJ0ZjMzbzczNUBmNWMwMmRzYy1hLS1kMTFzYSNmNWMwMmRzYy1hLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYhBMagIEJDAAknFa5CmArqjeADFREAAEVM9fZ~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogyMBAH3NSAmhiI1AgifCBwTkq0AROEUIABxCk.image?dr=9634&x-expires=1797260400&x-signature=2tngUQ5Gx%2FjiU4g6wbPv2RdhtnM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 9174,
+      "shareCount": 68,
+      "playCount": 190500,
+      "collectCount": 385,
+      "commentCount": 209,
+      "repostCount": 0,
+      "mentions": [
+        "@𝓘𝓾𝓵𝓲⚡️"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7497568843323163670",
+          "name": "iuliii_f2",
+          "nickName": "𝓘𝓾𝓵𝓲⚡️",
+          "profileUrl": "https://www.tiktok.com/@7497568843323163670"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sfxmakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makethisviral",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709927552005000470",
+      "text": "Femeia e divina💜💜💜 @Delia #makeuplook #sfxmakeup #creativemakeup #fyp #makethisviral ",
+      "textLanguage": "ro",
+      "createTime": 1795107399,
+      "createTimeISO": "2026-11-19T16:56:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Radio ZU",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fd2f4ba3f721dde965863ad003be983e/6b1dc169/video/tos/no1a/tos-no1a-v-2370-no/oQi2JqBoeXPiUMnrFCMWp5rfvDDgKiIBLRkBuk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=OTZkODw7NTQ1Nzs7ZmQ1ZEBpMzxnNnM5cnE8ZTMzbzU8NUAuX2EwMF8zNS4xLjZiMV4xYSNrMGxoMmRzX25hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/24951949dd3d4bdb32fb550d00f8192a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1f63a522&x-expires=1797260400&x-signature=ja8SgDLNwIBYytkrsoPTvuB0g4E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/24951949dd3d4bdb32fb550d00f8192a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1f63a522&x-expires=1797260400&x-signature=ja8SgDLNwIBYytkrsoPTvuB0g4E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706949655112452886"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7709927552005000470",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 36,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUofDfo6IEYIQkK9pFVAFDVfQljyAqoKXLrH7V~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=45e%2FBd6Szqqtpxg4VASMlizSpXI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUofDfo6IEYIQkK9pFVAFDVfQljyAqoKXLrH7V~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=45e%2FBd6Szqqtpxg4VASMlizSpXI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1946,
+      "shareCount": 21,
+      "playCount": 27400,
+      "collectCount": 83,
+      "commentCount": 35,
+      "repostCount": 0,
+      "mentions": [
+        "@Delia"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6745035292183462918",
+          "name": "delia",
+          "nickName": "Delia",
+          "profileUrl": "https://www.tiktok.com/@6745035292183462918"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sfxmakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makethisviral",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709545622730247446",
+      "text": "Replying to @gabyst4n este o prima data pt orice🤣 lasati-mi idei trasnite🫶😍 #makeup #sfxmakeup #creativemakeup ",
+      "textLanguage": "ro",
+      "createTime": 1795018476,
+      "createTimeISO": "2026-11-18T16:14:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "𝓕𝓪𝓷 𝓟𝓪𝓰𝓮 𝓙𝓪𝓭𝓸𝓻!👑❤",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8115271a7fd86bfeb3ea6a68eb7f27c5/6b1dc150/video/tos/no1a/tos-no1a-v-2370-no/ogDETvPsIAmUk89Bk4bDfFfJl8CFEVmg63jqMj/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzc6aTdpMzw4Ozs8Ozs1ZkBpamw5N205cnk5ZTMzbzU8NUBfMzAzY15hNWIxNmI1YzYtYSNjY2EtMmQ0Zm9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e000b8000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/efcbe3a8a2a2e526da192ab0a7fa615d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=de5ab510&x-expires=1797260400&x-signature=btf%2BsZsk7uBLz0k2zLeSrRKWJao%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/efcbe3a8a2a2e526da192ab0a7fa615d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=de5ab510&x-expires=1797260400&x-signature=btf%2BsZsk7uBLz0k2zLeSrRKWJao%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7707463761733913366"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7709545622730247446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 45,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQPOdaVIv3lviAPisBB3OBYBdBZPBQq2EGL1I~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oo1FAFdeABKWLLAmEKUAjqfGAIJII4AfgJAZIA.image?dr=9634&x-expires=1797260400&x-signature=79LfAQ0pB5n5bRPbgCuwrT%2FPXok%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261118161436-7709545622730247446-ron-RO.vtt?signature=1nRjvXo8oi3JfArtO5epg",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bc94d1219ba61f79ccd81203ca2b7e48/6b201009/video/tos/useast5/tos-useast5-v-0068c799-tx/d6ae74a327914a36a3075c4318824922/?a=1988&bti=ODszNWYuMDE6&&bt=1476&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=am9zOnE5cjR2ZTMzbzczNUBpam9zOnE5cjR2ZTMzbzczNUBmbzU0MmRrcHJhLS1kMTFzYSNmbzU0MmRrcHJhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQPOdaVIv3lviAPisBB3OBYBdBZPBQq2EGL1I~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oo1FAFdeABKWLLAmEKUAjqfGAIJII4AfgJAZIA.image?dr=9634&x-expires=1797260400&x-signature=79LfAQ0pB5n5bRPbgCuwrT%2FPXok%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 18100,
+      "shareCount": 93,
+      "playCount": 363300,
+      "collectCount": 726,
+      "commentCount": 149,
+      "repostCount": 0,
+      "mentions": [
+        "@gabyst4n"
+      ],
+      "detailedMentions": [
+        {
+          "id": "28290160",
+          "name": "gabyst4n",
+          "nickName": "gabyst4n",
+          "profileUrl": "https://www.tiktok.com/@28290160"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sfxmakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709197965822397718",
+      "text": "Replying to @𝓘𝓾𝓵𝓲⚡️ am vorbit de toate pt toti🤣 #makeup #bts #behindthescenes #creativemakeup ",
+      "textLanguage": "ro",
+      "createTime": 1794937531,
+      "createTimeISO": "2026-11-17T17:45:31.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c1d43030de079655649a113385bdb1ad/6b1dc1ef/video/tos/no1a/tos-no1a-v-2370-no/osfs8EcsJIAOEEEVDfFfLDA5WkGAL2E2TAD6oD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=M3BrcXc5cmo8ZTMzbzU8NUBpM3BrcXc5cmo8ZTMzbzU8NUBvbGxhMmRzMnJhLS1kMTFzYSNvbGxhMmRzMnJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7709198005148846870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7709197965822397718",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 179,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQgCkIOo8yqAE5AkgSiiBifERFsBIghk2IfroT~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oI2eA8KEJ5EwfArVAvAIjkuFIfD03nIILDoFAy.image?dr=9634&x-expires=1797260400&x-signature=Twz0QY0NYZc91G5rZWYRvpJAcrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261117174531-7709197965822397718-ron-RO.vtt?signature=CMxxqAv3GqxPjD6P3FUl",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5cd2a8ed09743947981892199e6ed6c9/6b20108f/video/tos/useast5/tos-useast5-v-0068c799-tx/0b74983b7050493eae94210615be8ed8/?a=1988&bti=ODszNWYuMDE6&&bt=2015&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M210O2w5cm48ZTMzbzczNUBpM210O2w5cm48ZTMzbzczNUAvZDMxMmRjLnJhLS1kMTFzYSMvZDMxMmRjLnJhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQgCkIOo8yqAE5AkgSiiBifERFsBIghk2IfroT~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oI2eA8KEJ5EwfArVAvAIjkuFIfD03nIILDoFAy.image?dr=9634&x-expires=1797260400&x-signature=Twz0QY0NYZc91G5rZWYRvpJAcrk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2592,
+      "shareCount": 6,
+      "playCount": 37000,
+      "collectCount": 123,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [
+        "@𝓘𝓾𝓵𝓲⚡️"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7497568843323163670",
+          "name": "iuliii_f2",
+          "nickName": "𝓘𝓾𝓵𝓲⚡️",
+          "profileUrl": "https://www.tiktok.com/@7497568843323163670"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bts",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "behindthescenes",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708807109927882006",
+      "text": "Cine mai crede in manifestare?👀❤️ #corner #kaufland #christmas @Kaufland România | Paid Partneship",
+      "textLanguage": "ro",
+      "createTime": 1794846527,
+      "createTimeISO": "2026-11-16T16:28:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Carol of the Bells - Instrumental",
+        "musicAuthor": "Russell Davis & Roy Vogt & Michael Green & Marty Crum & Jeff Kirk & David Angell & Carrie Bailey & Steve Patrick & Nancy Allen & Ginger Newman & Sarah Valley",
+        "musicOriginal": false,
+        "musicAlbum": "The Complete Christmas Collection",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/owzeIgEDlGfDceFOhPQAaaXM51Fc1zFg8PC9IA",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocAYcAfAgM8AQQvAexqr0ef4OIfZUbWABQYmif~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocAYcAfAgM8AQQvAexqr0ef4OIfZUbWABQYmif~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6725338995594627074"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7708807109927882006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0GeLUeGIQ8gjpVINLxmf9Dl7D0AtI1iLLHRQA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=0m9G0i3ztremGT9tOcVz%2FpE8HEE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261116162847-7708807109927882006-ron-RO.vtt?signature=Vhns0ZawtiOBSdXNEIvr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/15b5cfd6cd85e0a9f21e52910bd6e2cf/6b201014/video/tos/useast5/tos-useast5-v-0068c799-tx/e94c356b6d9b46c1b961be5f18115901/?a=1988&bti=ODszNWYuMDE6&&bt=4101&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=ajQ8cXk5cmRsZTMzbzczNUBpajQ8cXk5cmRsZTMzbzczNUBtNm0uMmQ0cXFhLS1kMTFzYSNtNm0uMmQ0cXFhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0GeLUeGIQ8gjpVINLxmf9Dl7D0AtI1iLLHRQA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=0m9G0i3ztremGT9tOcVz%2FpE8HEE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1075,
+      "shareCount": 49,
+      "playCount": 22400,
+      "collectCount": 122,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [
+        "@Kaufland România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6893793281471480833",
+          "name": "kauflandromania",
+          "nickName": "Kaufland România",
+          "profileUrl": "https://www.tiktok.com/@6893793281471480833"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "corner",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "kaufland",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "christmas",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708422392783310102",
+      "text": "Shini tini✨✨ #makeuplook #creativemakeup #glittermakeup #rhinestonesmakeup ",
+      "textLanguage": "en",
+      "createTime": 1794756956,
+      "createTimeISO": "2026-11-15T15:35:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Andrei Banuta",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/111f7b89f59b4fefdb45a1d1ee006f17/6b1dc160/video/tos/no1a/tos-no1a-v-2370-no/owDrEkEDA9fFR9rAuoriUf7EsAFGSJC42KB57g/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=anlmZHg5cmxlNjMzbzU8NUBpanlmZHg5cmxlNjMzbzU8NUBxZV9zMmRraWVhLS1kMTFzYSNxZV9zMmRraWVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/df57c04121a2e0463df72a2c01e0f225~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=30ba9719&x-expires=1797260400&x-signature=egKohxs1zULkSTQIlJGTuOkWg6s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/df57c04121a2e0463df72a2c01e0f225~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=30ba9719&x-expires=1797260400&x-signature=egKohxs1zULkSTQIlJGTuOkWg6s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7557808476049246998"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7708422392783310102",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0MV5Ah7dIArZEIVDeFfLFALn0zAFEEbjADfIa~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Ij3pEwGyFYu6O3Wp%2FTy6c3iwOXw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0MV5Ah7dIArZEIVDeFfLFALn0zAFEEbjADfIa~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Ij3pEwGyFYu6O3Wp%2FTy6c3iwOXw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3699,
+      "shareCount": 18,
+      "playCount": 50600,
+      "collectCount": 132,
+      "commentCount": 31,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeuplook",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "glittermakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rhinestonesmakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708036715818044694",
+      "text": "Replying to @……👀 jaguaruu mami, in ce animal sa ma mai transform?👀😍 #makeup #jaguarmakeup #lionmakeup #sfxmakeup ",
+      "textLanguage": "ro",
+      "createTime": 1794667159,
+      "createTimeISO": "2026-11-14T14:39:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e312a950186ee099be7638c7b5013731/6b1dc16a/video/tos/no1a/tos-no1a-v-2370-no/okpUIrDVLAAIQHTYAEeTfAdEwa0DeFoKHID5ro/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=M2hwZG45cjk6ZTMzbzU8NUBpM2hwZG45cjk6ZTMzbzU8NUBqMGZeMmRrMnBhLS1kMTFzYSNqMGZeMmRrMnBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7708036754548935446"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7708036715818044694",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogYDFFGpHIhAFDK4EAApEfUWIceVVIAfbL8jAY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SaiDEXx5bWGthCupGyzN%2FbprrtU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261114143919-7708036715818044694-ron-RO.vtt?signature=1ze7MHbkVnTcUQCh6ejLA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5ae766d10bbf3a78bd14792071bf0b1d/6b20100a/video/tos/useast5/tos-useast5-v-0068c799-tx/f6329bb7eb3a446fb6dbd6d7c329a41c/?a=1988&bti=ODszNWYuMDE6&&bt=1720&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=andvPHQ5cjk6ZTMzbzczNUBpandvPHQ5cjk6ZTMzbzczNUByL2hzMmRjLnBhLS1kMTFzYSNyL2hzMmRjLnBhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogYDFFGpHIhAFDK4EAApEfUWIceVVIAfbL8jAY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SaiDEXx5bWGthCupGyzN%2FbprrtU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3801,
+      "shareCount": 19,
+      "playCount": 56000,
+      "collectCount": 141,
+      "commentCount": 40,
+      "repostCount": 0,
+      "mentions": [
+        "@……👀"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7665633966422656033",
+          "name": "maya.mihalache6",
+          "nickName": "……👀",
+          "profileUrl": "https://www.tiktok.com/@7665633966422656033"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "jaguarmakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lionmakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sfxmakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707980800683232515",
+      "text": "Surorile mai mari inteleg🤣🤣 @gabyst4n #sisters #pamflet #sketch ",
+      "textLanguage": "ro",
+      "createTime": 1794654137,
+      "createTimeISO": "2026-11-14T11:02:17.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original - A1.ro",
+        "musicAuthor": "A1.ro",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/88956c2061d295af9a45c263d1f55b3e/6b1dc175/video/tos/no1a/tos-no1a-v-2370-no/ow3HqPZar1VAioa8ZIBNalXCZtSMYWFBi4b2R/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=MzdpNjRpNmg4ODs7PDNoO0BpanU3dXE5cnA4ZDMzbzU8NUAyM2I2YWEtNTMxYS0vMGE0YSNpYl9eMmQ0ZmZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/df61a965a50532851a65c4827476789c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d6edc615&x-expires=1797260400&x-signature=nHWm5a65ceZDzmipAp3DoFr1%2BOM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/df61a965a50532851a65c4827476789c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d6edc615&x-expires=1797260400&x-signature=nHWm5a65ceZDzmipAp3DoFr1%2BOM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7684365089939507990"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7707980800683232515",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeAZDiD7ZBUj5APe63riw4Lf6IDXVIIPQIaRb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ViOn7Tqy1uJSjRelZZ0K8Ecs%2FU8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261114110217-7707980800683232515-ron-RO.vtt?signature=1RnEFT3BYLCjvvuohK27E",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/03e13c123d20ec1e7eb5e375e70dd921/6b200fe6/video/tos/useast5/tos-useast5-v-0068c799-tx/2e955bc7946c4507a7db154586a6678f/?a=1988&bti=ODszNWYuMDE6&&bt=3188&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=amk1N3Q5cmc2ZTMzbzczNUBpamk1N3Q5cmc2ZTMzbzczNUBgal5xMmRjcnBhLS1kMTFzYSNgal5xMmRjcnBhLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEeAZDiD7ZBUj5APe63riw4Lf6IDXVIIPQIaRb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ViOn7Tqy1uJSjRelZZ0K8Ecs%2FU8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1587,
+      "shareCount": 102,
+      "playCount": 21100,
+      "collectCount": 44,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [
+        "@gabyst4n"
+      ],
+      "detailedMentions": [
+        {
+          "id": "28290160",
+          "name": "gabyst4n",
+          "nickName": "gabyst4n",
+          "profileUrl": "https://www.tiktok.com/@28290160"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "sisters",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pamflet",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sketch",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707694173113126166",
+      "text": "Vineri 13 din 2023😂 cat m-am schimbat, omg😂🫠 #makeup #vineri13 #makethisviral ",
+      "textLanguage": "ro",
+      "createTime": 1794587403,
+      "createTimeISO": "2026-11-13T16:30:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Majii",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/85bc17db7b019f207c1b2a5e09ba5fe2/6b1dc168/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/56bbbdec697845abb88e83aaee5262b7/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=amhlbjo6ZnF5bDMzZjU8M0Bpamhlbjo6ZnF5bDMzZjU8M0AzNm5fcjRnMV5gLS1kMWNzYSMzNm5fcjRnMV5gLS1kMWNzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/628b20a5c8fbf54212624c349d3181ea~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ccf741ae&x-expires=1797260400&x-signature=nXDyw8F4bqeus08tAP79S%2BgLaCw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/628b20a5c8fbf54212624c349d3181ea~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ccf741ae&x-expires=1797260400&x-signature=nXDyw8F4bqeus08tAP79S%2BgLaCw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7247965594438404891"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7707694173113126166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 21,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4w5NBeyIAkEhdAE2FOiWk2AmEDRgAilq3ChXf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=294gqhGnChTy2FboKGGHgH8E3M4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4w5NBeyIAkEhdAE2FOiWk2AmEDRgAilq3ChXf~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=294gqhGnChTy2FboKGGHgH8E3M4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5861,
+      "shareCount": 63,
+      "playCount": 85100,
+      "collectCount": 315,
+      "commentCount": 35,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vineri13",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makethisviral",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707378026153037078",
+      "text": "Ameen😂\n\n #trend #flowers #romania ",
+      "textLanguage": "hi",
+      "createTime": 1794513792,
+      "createTimeISO": "2026-11-12T20:03:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "T.",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3848ff9cd44e5fecb87dc610429efdeb/6b1dc142/video/tos/no1a/tos-no1a-v-2370-no/osnJmGIa7fGAm2ALeCAfLROWenQAHrIQ1iI1tb/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=ajg1ZHM5cnBwZTMzbzU8NUBpajg1ZHM5cnBwZTMzbzU8NUBtc29sMmRra2dhLS1kMTFzYSNtc29sMmRra2dhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a68dbfa570ed0b5b7583c57ceadd84e8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=181ad2ea&x-expires=1797260400&x-signature=K3QjQpiDBItguwCdPxmogVuHDNo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/a68dbfa570ed0b5b7583c57ceadd84e8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=181ad2ea&x-expires=1797260400&x-signature=K3QjQpiDBItguwCdPxmogVuHDNo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7703244244903168790"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7707378026153037078",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0bekIcIBJW0wBGLgif4AVDUHigJsqFEgzYRu2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=M7s0hChnpOsQMFxyvRda2KXtnVM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261112200312-7707378026153037078-ron-RO.vtt?signature=13Hb4lfTKNdZGzwRqh1sO",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b1ff4660fdb197bfe8b71689fa1fb173/6b200fe2/video/tos/useast5/tos-useast5-v-0068c799-tx/87b29cade5d94c418e8393afbbfc9419/?a=1988&bti=ODszNWYuMDE6&&bt=3146&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M2U3NW05cmg0ZTMzbzczNUBpM2U3NW05cmg0ZTMzbzczNUBgYjZkMmRjaG9hLS1kMTFzYSNgYjZkMmRjaG9hLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0bekIcIBJW0wBGLgif4AVDUHigJsqFEgzYRu2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=M7s0hChnpOsQMFxyvRda2KXtnVM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1458,
+      "shareCount": 18,
+      "playCount": 18800,
+      "collectCount": 41,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "trend",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "flowers",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707291896673996054",
+      "text": "Sa suferim toti impreuna😭🥹 @Erika Isac ❤️ #makeup #creativemakeup #romania ",
+      "textLanguage": "ro",
+      "createTime": 1794493738,
+      "createTimeISO": "2026-11-12T14:28:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Erika Isac",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5aabdf267aeda320b6460dc2b9cc4ba9/6b1dc168/video/tos/no1a/tos-no1a-v-2370-no/oktof5ADgL0eEDIA3VmjTPAAKIEveLCGEzaVGx/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=MzRpNnM5cm5wZTMzbzU8NUBpMzRpNnM5cm5wZTMzbzU8NUBjaHNoMmRjZm1hLS1kMTFzYSNjaHNoMmRjZm1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c043379f6beb0d1d05b9d031055fba88~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c2a14a48&x-expires=1797260400&x-signature=krJiX6zWUIIXmrDWXV2tJ%2BsNWKQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c043379f6beb0d1d05b9d031055fba88~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c2a14a48&x-expires=1797260400&x-signature=krJiX6zWUIIXmrDWXV2tJ%2BsNWKQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706619160759143190"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7707291896673996054",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 25,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUeyz5dI6DLLehjICI7mfTA2V0jASV5CGIj1In~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=XOmlGurgkMbBB%2BjrcYiVBhJcELY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUeyz5dI6DLLehjICI7mfTA2V0jASV5CGIj1In~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=XOmlGurgkMbBB%2BjrcYiVBhJcELY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 14500,
+      "shareCount": 146,
+      "playCount": 107800,
+      "collectCount": 504,
+      "commentCount": 52,
+      "repostCount": 0,
+      "mentions": [
+        "@Erika Isac"
+      ],
+      "detailedMentions": [
+        {
+          "id": "16191444",
+          "name": "erikaisac",
+          "nickName": "Erika Isac",
+          "profileUrl": "https://www.tiktok.com/@16191444"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creativemakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706910941258059030",
+      "text": "O nebuna de mica😂 nu exista poza in care sa nu ma stramb🤣",
+      "textLanguage": "ro",
+      "createTime": 1794405040,
+      "createTimeISO": "2026-11-11T13:50:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "-",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/33a324d3ecffadf02fcf72de73725bf2/6b1dc157/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oQltCjaBi62QZRAdAAoANdREaFDvDuiAVAE0s/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzs4OnQ5cmtuZTMzaTU8NEBpMzs4OnQ5cmtuZTMzaTU8NEAtb19vMmRrM2VhLS1kMTJzYSMtb19vMmRrM2VhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3d24f2bf&x-expires=1797260400&x-signature=22tzwDvFAAq7BjxbSTACfG0qvOI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3d24f2bf&x-expires=1797260400&x-signature=22tzwDvFAAq7BjxbSTACfG0qvOI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702073721468635934"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7706910941258059030",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e3aef632bd24352a41b7369f94200af~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BCG3Oguv4Y5jsSnXMLjZhX6Hp9k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e3aef632bd24352a41b7369f94200af~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BCG3Oguv4Y5jsSnXMLjZhX6Hp9k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 2446,
+      "shareCount": 11,
+      "playCount": 31200,
+      "collectCount": 85,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e3aef632bd24352a41b7369f94200af~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BCG3Oguv4Y5jsSnXMLjZhX6Hp9k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e3aef632bd24352a41b7369f94200af~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BCG3Oguv4Y5jsSnXMLjZhX6Hp9k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/11f5e01af23740ab84a0a615ff102405~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6EdxywCZPfOblrCp3G%2B8iw8dywE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/11f5e01af23740ab84a0a615ff102405~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6EdxywCZPfOblrCp3G%2B8iw8dywE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a410f51ca7944a118eba3ffe63e01aad~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=sEKUJqKk7Jkd7ByvPp%2BqPWrnDgM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a410f51ca7944a118eba3ffe63e01aad~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=sEKUJqKk7Jkd7ByvPp%2BqPWrnDgM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706601336011279638",
+      "text": "Pt toate leoaicele mele, trebuie sa incercati neaparat👀❤️ va multuu taree @Gabriela.Balaban.hairstylist @Alexandru_Gociu_Hairstylist 🥰 #hair #termobotox #newhair #blonde ",
+      "textLanguage": "ro",
+      "createTime": 1794332955,
+      "createTimeISO": "2026-11-10T17:49:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "17672008",
+        "name": "mirunasimina",
+        "profileUrl": "https://www.tiktok.com/@mirunasimina",
+        "nickName": "Makeup_Miru",
+        "verified": false,
+        "signature": "i love all my 1M bunnies🐰  \nSales: maria@mastdigitalagency.com\nYoutube:",
+        "bioLink": "https://youtube.com/@makeupmiru?si=0v0K5IpiocujX6nF",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1448511922,
+        "hasActiveStory": false,
+        "following": 1651,
+        "friends": 456,
+        "fans": 1200000,
+        "heart": 63700000,
+        "video": 1218,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Makeup_Miru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6807b8a35ea3e0552a5f519ec59de0ea/6b1dc162/video/tos/no1a/tos-no1a-v-2370-no/oIWaqFE5yABagECOE1DUBFKzWkiRJejiFAsyfA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThqCYcVXq8Zmo&mime_type=audio_mpeg&rc=MzZrNXM5cjpvZTMzbzU8NUBpMzZrNXM5cjpvZTMzbzU8NUBfaWRtMmRjZm1hLS1kMTFzYSNfaWRtMmRjZm1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3eb61dbdab284633e2b14c2d9eafa7e6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=0a424f42&x-expires=1797260400&x-signature=JoQEYh9Tg5y8RV8WhmcFTNx1nRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706601350410275606"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@mirunasimina/video/7706601336011279638",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUfqUPRDE3D8xziEqWFkaEARF0AtIgCt1eAkIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=yKeqEPMfitanlK6Cc%2FgEL%2FZJwhk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261110174915-7706601336011279638-eng-US.vtt?signature=18UKKag1NfrrZZZuTZLxH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/752d0d7a6d0475d016d51a8e0e977762/6b201002/video/tos/useast5/tos-useast5-v-0068c799-tx/e0029a1a4a414ba99e17d329b8579b75/?a=1988&bti=ODszNWYuMDE6&&bt=4211&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M3E5ZnQ5cjhvZTMzbzczNUBpM3E5ZnQ5cjhvZTMzbzczNUBeXl4uMmQ0Zm1hLS1kMTFzYSNeXl4uMmQ0Zm1hLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/XBp29yRbT5Nbx6Ry5/records/subtitle-mirunasimi-20261110174915-7706601336011279638-ron-RO.vtt?signature=yktqXDquKZdlqLteit9M",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ac0185f8d463d8ddb2761e3b184b434a/6b201002/video/tos/useast5/tos-useast5-v-0068c799-tx/111ed3908bcd430392f64f27cdafb8d2/?a=1988&bti=ODszNWYuMDE6&&bt=4211&ft=aEKq_qT0mIoPD12wrF4S3wUpooAbMeF~O5&mime_type=video_mp4&rc=M3E5ZnQ5cjhvZTMzbzczNUBpM3E5ZnQ5cjhvZTMzbzczNUBeXl4uMmQ0Zm1hLS1kMTFzYSNeXl4uMmQ0Zm1hLS1kMTFzcw%3D%3D&l=20261212154844ECA8ADBC64EDB167D01F&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUfqUPRDE3D8xziEqWFkaEARF0AtIgCt1eAkIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=yKeqEPMfitanlK6Cc%2FgEL%2FZJwhk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1489,
+      "shareCount": 9,
+      "playCount": 26700,
+      "collectCount": 70,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [
+        "@Gabriela.Balaban.hairstylist",
+        "@Alexandru_Gociu_Hairstylist"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7460098764570412054",
+          "name": "gabriela.balaban.hair",
+          "nickName": "Gabriela.Balaban.hairstylist",
+          "profileUrl": "https://www.tiktok.com/@7460098764570412054"
+        },
+        {
+          "id": "7644256290550514710",
+          "name": "alexandru_gociu_h",
+          "nickName": "Alexandru_Gociu_Hairstylist",
+          "profileUrl": "https://www.tiktok.com/@7644256290550514710"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "hair",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "termobotox",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "newhair",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "blonde",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "mirunasimina",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

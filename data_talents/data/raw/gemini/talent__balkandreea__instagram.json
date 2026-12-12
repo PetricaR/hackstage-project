@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:balkandreea",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Balkandreea\nInternal id: talent:balkandreea\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- youtube: https://www.youtube.com/@balkandreea (Balkandreea), followers 19100\n- tiktok: https://www.tiktok.com/@balkandreea (Balkandreea), followers 567900\n\nFind this person's OWN official account on each of these platforms: instagram\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/balkandreea/ [review; followers=?; name on profile=?; bio lists management at upset.agency]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"instagram\",\"status\":\"found\",\"handle\":\"balkandreea\",\"url\":\"https://www.instagram.com/balkandreea/\",\"display_name\":\"Gheorghita Andreea\",\"followers\":198000,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Confirmed official Instagram account for Balkandreea (real name Andreea Gheorghita, Romanian accordionist and content creator). Profile display name is Gheorghita Andreea with handle @balkandreea and bio listing stefan@upset.agency, matching her confirmed management by Upset Agency and CEO Stefan Derscariu. Embedded directly in her July 2026 KAFA+ interview as Gheorghita Andreea (@balkandreea), with 198K followers reported on influData in December 2026, consistent with Adevarul reporting over 150K Instagram followers in December 2025.\",\"sources\":[\"https://www.instagram.com/balkandreea/\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEao56H_EKmcEh7cR-w-AA3s8Ec02yD0qEiLDKvtihvgRj15cU6BmkVV0RfKG0uYiOcGvruvA8V4sG479__d3pIjbid-hHzY9wFB1jiZ6JhBWXFUt4do3pERWRf1zh5TJpcEaFVj8AjL2DzdfLR1pPPKHuXBxfB1g_irRRA8hD2\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjhrXOKlyFzsspkrHpqN10w3nmnZbQaW57NlMRNYUC38RRV6M3z1IRUkBiDP1vo2YgsJ4UgQW_ed9M4_Yj0a7Xr8_ThFhkEwdrkDSJMveP_u7Sn9q4lb5rYI_Ap8wYaISI6IpuFtItC5KaIlzDgmJiSojXxte0SwowrIySP_E%3D\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ9-yWdgb7jkNEOWgJ21syGRjMXufnRmSQo9bQkI_NRRnmPgOQsRbJ8Lany6hXrEMZsEtZ6dIFRy0EBJakb45wBJaHI9ogAPR4Fyj76bwA8F8ugKYkkVoUEPECYd5TCESyS4qSk7CJA5Thyf6J73j1OddUzUGLBj4-_-rxQbqcLmJbisEbnf3a3cQ4WjSc8Howisy8b90cT1wsbANTFF9Zap4G\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyy0YSiVjllxbgU1G-lk1zKZkDPTEi0gLEST2fuvmehHI2UoC4qDBqaPUt6jfmzxb3AymjR9wtIhUQJkSLNjkpc6gWay_WzvSnJD6zkFPcbSDZrdtiPZqhJ0wttlagQWhOnx7lnn5Ipdu3ocerLohcTMFlFq5Ol2MVaY0aFVz-HDnTsKGJAIS4KMZm9CJZTdNl2l_finqw\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 24,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1337
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1584
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1337,
+  "total_output_tokens": 1584,
+  "total_thought_tokens": 3846,
+  "total_tokens": 6767,
+  "total_tool_use_tokens": 0
+ }
+}

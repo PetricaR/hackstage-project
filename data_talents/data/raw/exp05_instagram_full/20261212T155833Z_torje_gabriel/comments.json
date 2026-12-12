@@ -1,0 +1,117 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "https://www.instagram.com/p/DgKCbMNR81g/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "zKiEnQyLdqO4mSo1F",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgKCbMNR81g/",
+      "comment_id": "18102311561407848",
+      "text": "Am o intrebare mai joci fotbal?",
+      "timestamp": "2026-11-29T21:54:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKCbMNR81g/",
+      "comment_id": "17934719517165581",
+      "text": "❤🙌",
+      "timestamp": "2026-11-28T08:17:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKCbMNR81g/",
+      "comment_id": "18136112758761410",
+      "text": "❤️",
+      "timestamp": "2026-11-25T10:36:48.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKCbMNR81g/",
+      "comment_id": "18155490763501619",
+      "text": "❤️",
+      "timestamp": "2026-11-25T10:16:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgKCbMNR81g/",
+      "comment_id": "18105007361436836",
+      "text": "Adevăr pur",
+      "timestamp": "2026-11-25T10:00:38.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "comment_id": "18139267919494947",
+      "text": "👏👏👏",
+      "timestamp": "2026-12-09T11:29:24.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "comment_id": "17981541195178957",
+      "text": "Lasa vrajeala  Torje.  Când am vazut inceputul de reclama, am crezut că urmează un discurs motivațional de Oscar:) )))))))… dar la final mi-am dat seama că lipsea doar: „Folosiți codul GABI10 pentru reducere la OstroVit!” 😂😂 Performanța e una, marketingul e altă disciplină sportivă!",
+      "timestamp": "2026-12-08T20:27:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "comment_id": "17916955833484854",
+      "text": "🙌😍",
+      "timestamp": "2026-12-08T16:32:25.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "comment_id": "18099224402150080",
+      "text": "😍",
+      "timestamp": "2026-12-08T13:51:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "comment_id": "18117934588860918",
+      "text": "True story. Bine, poate o incerc si eu 🤔",
+      "timestamp": "2026-12-08T13:19:34.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgsFEnAOtMR/",
+      "comment_id": "18104429081386319",
+      "text": "Cât costă totul șefu!!!💪🫡🫡🫡",
+      "timestamp": "2026-12-08T13:14:35.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

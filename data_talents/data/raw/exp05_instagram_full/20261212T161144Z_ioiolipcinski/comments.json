@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DfNe-UdDA7s/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "pOmshX2oejGWnPa2d",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18441570319178295",
+      "text": "CHERRY VIBESSSS❤️❤️❤️",
+      "timestamp": "2026-11-04T15:48:05.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "17998909311114910",
+      "text": "😻😻😻",
+      "timestamp": "2026-11-04T15:26:36.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18122519222318986",
+      "text": "the nails😍",
+      "timestamp": "2026-11-04T15:20:18.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18052514792818101",
+      "text": "That dark red energy 🍒🔥😍",
+      "timestamp": "2026-11-04T15:20:12.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "17868071946676732",
+      "text": "Ce culoare frumoasa😫",
+      "timestamp": "2026-11-04T15:16:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18045665681839471",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-11-03T11:08:18.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18132356371851704",
+      "text": "😍😍😍😍",
+      "timestamp": "2026-11-02T09:21:31.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "17910003540334554",
+      "text": "I would def let u look into my eyes🫠🫪♥️",
+      "timestamp": "2026-11-02T06:10:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18080815052402628",
+      "text": "🔥🔥🔥🔥",
+      "timestamp": "2026-11-01T23:12:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfNe-UdDA7s/",
+      "comment_id": "18114433589153137",
+      "text": "Absolute perfection 🤌🏼🤌🏼",
+      "timestamp": "2026-11-01T21:10:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

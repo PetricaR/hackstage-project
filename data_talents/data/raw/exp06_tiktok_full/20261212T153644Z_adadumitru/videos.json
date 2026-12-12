@@ -1,0 +1,2995 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "adadumitru"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "bbabRbj78DiKf94c8",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7519227649382681878",
+      "text": "carolina jambala",
+      "textLanguage": "ny",
+      "createTime": 1750706617,
+      "createTimeISO": "2025-06-23T19:23:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/b752ecb5348b375776d849761e1f6bdf/6b1ebba1/video/tos/no1a/tos-no1a-v-2370-no/ocPZSpaR7vB7CYZAXmBrVYqlxiAAFBbiEEwAr/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M2tnb3U5cml0NDMzbzU8NUBpM2tnb3U5cml0NDMzbzU8NUBsMWFpMmQ0Z2BhLS1kMTFzYSNsMWFpMmQ0Z2BhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7519227648624511766"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7519227649382681878",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oEWAnBEab7DkRbg5kfuLFxZFfnkFxoIEqTIX70~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=0cVLy6drWEo74qO5LNBSUJJ1TaE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oEWAnBEab7DkRbg5kfuLFxZFfnkFxoIEqTIX70~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=0cVLy6drWEo74qO5LNBSUJJ1TaE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 206800,
+      "shareCount": 21000,
+      "playCount": 3000000,
+      "collectCount": 12797,
+      "commentCount": 1517,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7333313148692237600",
+      "text": "Am deschis oficial porțile Academiei Române de Reeducare. Așteptăm înscrierile. ",
+      "textLanguage": "ro",
+      "createTime": 1707420026,
+      "createTimeISO": "2024-02-08T19:20:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/2a5660e144c7b690a3e426fd84a091d9/6b1ebbbd/video/tos/no1a/tos-no1a-v-2370c710-no/oQM8lxAsIEqDkJADSUlUKDvBxIfUPzAfQCHFGJ/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M286dHI5cnlscTMzZjU8M0BpM286dHI5cnlscTMzZjU8M0BfZ2RlMmQ0Zi9gLS1kMWNzYSNfZ2RlMmQ0Zi9gLS1kMWNzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7333313174412446497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7333313148692237600",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 43,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/fb6718c4fed648908e1af90121561b82_1707420028~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=UFsoEvj2qIwdlTTiycvRTAi18cQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/fb6718c4fed648908e1af90121561b82_1707420028~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=UFsoEvj2qIwdlTTiycvRTAi18cQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 234300,
+      "shareCount": 37700,
+      "playCount": 3500000,
+      "collectCount": 26288,
+      "commentCount": 1698,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7275383072789482784",
+      "text": "bentley vs horse carriage \n#bentley #bentleymotors #horsecarriage #bentleyhammington #romania #horse #hourse #comedyindia #fyp #fypシ ",
+      "textLanguage": "en",
+      "createTime": 1693932129,
+      "createTimeISO": "2023-09-05T16:42:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/8d86c29f787e50f7cee50dc942de4ae4/6b1ebbb4/video/tos/no1a/tos-no1a-v-2370c710-no/oUzpxAPnkBWbtHzeDAA1bCEFUDm3b9WQfJEmDl/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=amd1aWc6ZnNvbTMzZjU8M0Bpamd1aWc6ZnNvbTMzZjU8M0BtNHBlcjRfaG9gLS1kMWNzYSNtNHBlcjRfaG9gLS1kMWNzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7275383091141167905"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7275383072789482784",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 34,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/86a20a51c6a64a55b2454604b5fcc78b_1693932375~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=br9cUOP0VaYy%2F4iy%2FwkeG%2B4H3Do%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-p-0037-euttp/86a20a51c6a64a55b2454604b5fcc78b_1693932375~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=br9cUOP0VaYy%2F4iy%2FwkeG%2B4H3Do%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 250800,
+      "shareCount": 52200,
+      "playCount": 3000000,
+      "collectCount": 24535,
+      "commentCount": 1399,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "bentley",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bentleymotors",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horsecarriage",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bentleyhammington",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horse",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "hourse",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "comedyindia",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypシ",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715135948060757270",
+      "text": "Gina, vecina mea care muncește în fiecare noapte să țină Bucureștiul curat și îngrijit!\n Mulțumim @sun_plaza pentru ziua de shopping! Ei tocmai au deschis o aripă remodelată cu 23 de magazine noi printre care Primark, Auchan, Bebe Tei, Kodano, Tezaur, Animax și nu numai!",
+      "textLanguage": "ro",
+      "createTime": 1796320074,
+      "createTimeISO": "2026-12-03T17:47:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/28d37c15d39c7ac65ede171f585e3ec9/6b1ebbc6/video/tos/no1a/tos-no1a-v-2370-no/ooJWEygkmBB0qyA0ANi6CE1AAKPwVAqiEOfCRi/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M29yZnQ5cm10ZjMzbzU8NUBpM29yZnQ5cm10ZjMzbzU8NUBkcmVmMmRjajVhLS1kMTFzYSNkcmVmMmRjajVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7715135958316665622"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7715135948060757270",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ok8tWrE2QIeYwIeL1qWIRG0DIQg9It3eAAVLMj~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=uM3g%2B5j5qbjoERoHpizicyDZWSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261203174754-7715135948060757270-ron-RO.vtt?signature=18X3DsMRKQ2kpcgP9FJNc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/46639a1fa0a1ca5c79de3d6207d01a10/6b200d46/video/tos/no1a/tos-no1a-v-0037-no/61e8732424d94201993d3281587b75e9/?a=1988&bti=ODszNWYuMDE6&&bt=4919&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=anlycXQ5cm90ZjMzbzczNUBpanlycXQ5cm90ZjMzbzczNUBham5uMmRraTVhLS1kMTFzYSNham5uMmRraTVhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ok8tWrE2QIeYwIeL1qWIRG0DIQg9It3eAAVLMj~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=uM3g%2B5j5qbjoERoHpizicyDZWSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 47400,
+      "shareCount": 2088,
+      "playCount": 270800,
+      "collectCount": 2494,
+      "commentCount": 509,
+      "repostCount": 0,
+      "mentions": [
+        "@sun_plaza"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7387010416512599072",
+          "name": "sunplaza_romania",
+          "nickName": "sun_plaza",
+          "profileUrl": "https://www.tiktok.com/@7387010416512599072"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714768877959400726",
+      "text": "tăticu meu",
+      "textLanguage": "ro",
+      "createTime": 1796234611,
+      "createTimeISO": "2026-12-02T18:03:31.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/e7ac8b094e92846b7cac569044fb7cba/6b1ebbdb/video/tos/no1a/tos-no1a-v-2370-no/oM0mqQgAeAfgGQQYQqYHXXAEY4JKtWAfeGAsXE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M3l4eXA5cjM4ZjMzbzU8NUBpM3l4eXA5cjM4ZjMzbzU8NUBucl5pMmRjbzVhLS1kMTFzYSNucl5pMmRjbzVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7714768956242561814"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7714768877959400726",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 73,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okog8OyEAnRPEQmQeBFrAugDgCkZWFiwfFEEV2~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=VYiS3tDlCznwP3dWZ%2FyXYSKAJMU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261202180331-7714768877959400726-ron-RO.vtt?signature=1iDNAXKkCZElwjzueYG9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/6c2e0b6f91a25e905d312aa142da945f/6b200d5b/video/tos/no1a/tos-no1a-v-0037-no/4d971aabbc1b408baf1ee87e5bec8368/?a=1988&bti=ODszNWYuMDE6&&bt=4169&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=am54bnU5cmk4ZjMzbzczNUBpam54bnU5cmk4ZjMzbzczNUAtaXAwMmQ0bTVhLS1kMTFzYSMtaXAwMmQ0bTVhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okog8OyEAnRPEQmQeBFrAugDgCkZWFiwfFEEV2~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=VYiS3tDlCznwP3dWZ%2FyXYSKAJMU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 22700,
+      "shareCount": 1421,
+      "playCount": 158800,
+      "collectCount": 1095,
+      "commentCount": 247,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714015188747439382",
+      "text": "F BUNE bravo @tart.sweet.gallery \nAD pentru @Wolt Romania ",
+      "textLanguage": "ro",
+      "createTime": 1796059132,
+      "createTimeISO": "2026-11-30T17:18:52.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/d758d7fdab39e6a1444010042bd64167/6b1ebbb0/video/tos/no1a/tos-no1a-v-2370-no/o8GAmADXNArffAETbJJlQ5eEAY1FIQs9WIAJft/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M3A6ZnQ5cnl0ZjMzbzU8NUBpM3A6ZnQ5cnl0ZjMzbzU8NUBqcWlmMmRrczNhLS1kMTFzYSNqcWlmMmRrczNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7714015231407639318"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7714015188747439382",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o4fW9JjYIPDGkbFE6XFfyQMfLSd9QADj1WGILA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=PkBObefaSxwI%2BYpXd1KxGfVmMTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261130171852-7714015188747439382-eng-US.vtt?signature=1xeMoUVmJlGzmfa4DOGJY",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/ece75cf15c04ac249fc2783d9c0502f6/6b200d30/video/tos/no1a/tos-no1a-v-0037-no/5019844df8ee4a848f9e58cefeade585/?a=1988&bti=ODszNWYuMDE6&&bt=3055&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=amU7eWs5cnZ0ZjMzbzczNUBpamU7eWs5cnZ0ZjMzbzczNUAxNmpmMmRrczNhLS1kMTFzYSMxNmpmMmRrczNhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261130171852-7714015188747439382-ron-RO.vtt?signature=13NUZJ6vY7mzlujVa2BTp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/64cf16af469ec09d854bb8eaf0c6a8d1/6b200d30/video/tos/no1a/tos-no1a-v-0037-no/e4badbe17bf04c308697e7f26d72f895/?a=1988&bti=ODszNWYuMDE6&&bt=3055&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=amU7eWs5cnZ0ZjMzbzczNUBpamU7eWs5cnZ0ZjMzbzczNUAxNmpmMmRrczNhLS1kMTFzYSMxNmpmMmRrczNhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/o4fW9JjYIPDGkbFE6XFfyQMfLSd9QADj1WGILA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=PkBObefaSxwI%2BYpXd1KxGfVmMTQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 1990,
+      "shareCount": 52,
+      "playCount": 34500,
+      "collectCount": 201,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [
+        "@tart.sweet.gallery",
+        "@Wolt Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7523157578294314006",
+          "name": "tart.sweet.gallery",
+          "nickName": "tart.sweet.gallery",
+          "profileUrl": "https://www.tiktok.com/@7523157578294314006"
+        },
+        {
+          "id": "7490829928331101206",
+          "name": "wolt.romania",
+          "nickName": "Wolt Romania",
+          "profileUrl": "https://www.tiktok.com/@7490829928331101206"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711713543288032534",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795523238,
+      "createTimeISO": "2026-11-24T12:27:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/6470830d3ffb76ac5b641d1d27ed0c76/6b1ebb98/video/tos/no1a/tos-no1a-v-2370-no/oskqEMA1CwAEdAECAiYqfAmBFTLBgi0FsyugpK/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzk5ZG45cjxyZjMzbzU8NUBpMzk5ZG45cjxyZjMzbzU8NUAucWlmMmRzMi9hLS1kMTFzYSMucWlmMmRzMi9hLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7711713569645021974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7711713543288032534",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okwUxisL1CDYgOH2ABADoPSgiBEEyIfIqCrGFx~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=UoEy8FuvtlCO6B9VjZfq5dOBQvI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "kor-KR",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261124122718-7711713543288032534-kor-KR.vtt?signature=11dN8eAVjHm4yfWUjCuk5",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/6f69be76779da05a00bacd8d0da0a0f2/6b200d18/video/tos/no1a/tos-no1a-v-0037-no/7439cfcd409b476a8fc1b80452d0bc91/?a=1988&bti=ODszNWYuMDE6&&bt=3063&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=amhpZHA5cjZyZjMzbzczNUBpamhpZHA5cjZyZjMzbzczNUBsL20wMmRzMS9hLS1kMTFzYSNsL20wMmRzMS9hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okwUxisL1CDYgOH2ABADoPSgiBEEyIfIqCrGFx~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=UoEy8FuvtlCO6B9VjZfq5dOBQvI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 5780,
+      "shareCount": 182,
+      "playCount": 71700,
+      "collectCount": 110,
+      "commentCount": 103,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709560344900799766",
+      "text": "Doar la mine? 🤣\nE oficial, regele Pitbull vine la @UNTOLD Festival 🕺🏼🧑🏼‍🩰",
+      "textLanguage": "ro",
+      "createTime": 1795021902,
+      "createTimeISO": "2026-11-18T17:11:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/c9bfd8e78c6e1925ce6f6691ac00d288/6b1ebbb8/video/tos/no1a/tos-no1a-v-2370-no/o0UPZD0FslZv9acNiEYAs6a3BCEAbBmtAiAA3/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M3Q5OXQ5cm53ZTMzbzU8NUBpM3Q5OXQ5cm53ZTMzbzU8NUBubm9nMmQ0bHJhLS1kMTFzYSNubm9nMmQ0bHJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7709560357593500438"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7709560344900799766",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocBBvAE4ZvUiaE4BbY3voxaZIP2E9BQZvHy3i~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=jTWo3GIwpoBs7Ho5Um8foukPNkU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261118171142-7709560344900799766-ron-RO.vtt?signature=1FbBXgWOmRRjWmBHImaFx",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/dbdc25d6b5b2a16e9fcb86ab20cafa07/6b200d38/video/tos/no1a/tos-no1a-v-0037-no/b81d79d567af4cb2abc74be77d324fd7/?a=1988&bti=ODszNWYuMDE6&&bt=3550&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2k0NGs5cnJ3ZTMzbzczNUBpM2k0NGs5cnJ3ZTMzbzczNUBhLnFeMmQ0a3JhLS1kMTFzYSNhLnFeMmQ0a3JhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ocBBvAE4ZvUiaE4BbY3voxaZIP2E9BQZvHy3i~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=jTWo3GIwpoBs7Ho5Um8foukPNkU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 4424,
+      "shareCount": 1199,
+      "playCount": 37700,
+      "collectCount": 287,
+      "commentCount": 49,
+      "repostCount": 0,
+      "mentions": [
+        "@UNTOLD Festival"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6619609971385303045",
+          "name": "untold.festival",
+          "nickName": "UNTOLD Festival",
+          "profileUrl": "https://www.tiktok.com/@6619609971385303045"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708829122172079382",
+      "text": "Recomand enduro \nMulțumesc @Wolt Romania că ma hrăniți mereu.\nIar pe fete le găsiți pe @together.weride 🏍️💪🏼❤️",
+      "textLanguage": "ro",
+      "createTime": 1794851651,
+      "createTimeISO": "2026-11-16T17:54:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/84dd7b3388665f6e4601516bd50ad746/6b1ebbc4/video/tos/no1a/tos-no1a-v-2370-no/oUZBYAa7AGMy0S29BAilBvJDEKADQtnECPilR/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzx2bXA5cmtuZTMzbzU8NUBpMzx2bXA5cmtuZTMzbzU8NUAwaDFyMmQ0M3FhLS1kMTFzYSMwaDFyMmQ0M3FhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7708829111891921686"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7708829122172079382",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 50,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ooBBAAIiZvXia0xBCYQXT2VDIvwE7JGK8sBti~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=SU3EFrXKXUdfFrJGHyQdeK4hP%2Fk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261116175411-7708829122172079382-ron-RO.vtt?signature=1dJafNUYNGmQu8z9EFzq5",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/7c184897ac6b850c30a4b959722b272b/6b200d44/video/tos/no1a/tos-no1a-v-0037-no/b332a46f2d444c0896d10e760132c1ec/?a=1988&bti=ODszNWYuMDE6&&bt=7427&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=anZmdXA5cmtuZTMzbzczNUBpanZmdXA5cmtuZTMzbzczNUBeYS9fMmRrMnFhLS1kMTFzYSNeYS9fMmRrMnFhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ooBBAAIiZvXia0xBCYQXT2VDIvwE7JGK8sBti~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=SU3EFrXKXUdfFrJGHyQdeK4hP%2Fk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 13500,
+      "shareCount": 1206,
+      "playCount": 158900,
+      "collectCount": 1070,
+      "commentCount": 136,
+      "repostCount": 0,
+      "mentions": [
+        "@Wolt Romania",
+        "@together.weride"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7490829928331101206",
+          "name": "wolt.romania",
+          "nickName": "Wolt Romania",
+          "profileUrl": "https://www.tiktok.com/@7490829928331101206"
+        },
+        {
+          "id": "7298795746227979297",
+          "name": "together.weride",
+          "nickName": "together.weride",
+          "profileUrl": "https://www.tiktok.com/@7298795746227979297"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706989809989913878",
+      "text": "Ce ziceți, o să aibă carieră? @CeraVe #cerave ",
+      "textLanguage": "ro",
+      "createTime": 1794423404,
+      "createTimeISO": "2026-11-11T18:56:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/008ae4352200429a36a8e869b39e221a/6b1ebbb9/video/tos/no1a/tos-no1a-v-2370-no/oAYZv2AEBmziD6SzCuQbvAaziAv80RA5BEdAl/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=anBxN205cnVlZTMzbzU8NUBpanBxN205cnVlZTMzbzU8NUBtbV8tMmRraG5hLS1kMTFzYSNtbV8tMmRraG5hLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7706989820609907478"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7706989809989913878",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYexuPNvXVMeQAI0dQeL1IDGDLFI6QjpNqIAJL~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=tLDtsTP9aw6meA6mHcMZhyQ3E5g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261111185644-7706989809989913878-ron-RO.vtt?signature=Pp4F03M7O4fa6kB4sbOm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/9a429e9136e54f89ea6267cb1dbcfa07/6b200d39/video/tos/no1a/tos-no1a-v-0037-no/84ef991ab60f49b692f8a45c19f5b5d6/?a=1988&bti=ODszNWYuMDE6&&bt=4299&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzpqbnQ5cmhlZTMzbzczNUBpMzpqbnQ5cmhlZTMzbzczNUBmcmxqMmQ0Z25hLS1kMTFzYSNmcmxqMmQ0Z25hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYexuPNvXVMeQAI0dQeL1IDGDLFI6QjpNqIAJL~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=tLDtsTP9aw6meA6mHcMZhyQ3E5g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 8087,
+      "shareCount": 472,
+      "playCount": 86900,
+      "collectCount": 285,
+      "commentCount": 156,
+      "repostCount": 0,
+      "mentions": [
+        "@CeraVe"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6826337401657885701",
+          "name": "cerave",
+          "nickName": "CeraVe",
+          "profileUrl": "https://www.tiktok.com/@6826337401657885701"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "cerave",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705854216174210306",
+      "text": "Aveți așa prietene? \ncod REGINAMEA pe @Estée Lauder pentru 35% off, durata valabilitate cod până pe 15 noiembrie 2026.\n*NU se aplică codul la produsele mini, AERIN, Re-Nutriv și NPL.",
+      "textLanguage": "ro",
+      "createTime": 1794159004,
+      "createTimeISO": "2026-11-08T17:30:04.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/5d5dc596d323bf52424a32030faccd7a/6b1ebbb3/video/tos/no1a/tos-no1a-v-2370-no/oEaAl4vDCTBXiZQEAxwtoB6qCvsEAviY8Z4nA/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M3I1bnQ5cjplZTMzbzU8NUBpM3I1bnQ5cjplZTMzbzU8NUBpc3FqMmRrMGxhLS1kMTFzYSNpc3FqMmRrMGxhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7705854241403439894"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7705854216174210306",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 33,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogjYzGQUVfLdUNzhDOLIAMGpI4AjfhlgQyeSIW~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=vlD7%2FBGhvoWhfV09dOL3BT7L3Hw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261108173004-7705854216174210306-ron-RO.vtt?signature=LJAdbsugxwv0d9VyxKhT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/cc29421c07070cc1fa7ad33980520ef3/6b200d33/video/tos/no1a/tos-no1a-v-0037-no/e88010a8d039411a91c426177af819a6/?a=1988&bti=ODszNWYuMDE6&&bt=3581&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=ajZtZG05cjhlZTMzbzczNUBpajZtZG05cjhlZTMzbzczNUBeNjRqMmQ0MGxhLS1kMTFzYSNeNjRqMmQ0MGxhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261108173004-7705854216174210306-eng-US.vtt?signature=d5MEnE0KLhdu6RwQTSL",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/7c5f82154963e6129e12d0f3220326b1/6b200d33/video/tos/no1a/tos-no1a-v-0037-no/563921867fda480b950d2d6c73964b37/?a=1988&bti=ODszNWYuMDE6&&bt=3581&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=ajZtZG05cjhlZTMzbzczNUBpajZtZG05cjhlZTMzbzczNUBeNjRqMmQ0MGxhLS1kMTFzYSNeNjRqMmQ0MGxhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ogjYzGQUVfLdUNzhDOLIAMGpI4AjfhlgQyeSIW~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=vlD7%2FBGhvoWhfV09dOL3BT7L3Hw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 37800,
+      "shareCount": 15500,
+      "playCount": 334400,
+      "collectCount": 2652,
+      "commentCount": 296,
+      "repostCount": 0,
+      "mentions": [
+        "@Estée Lauder"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6756230472197506054",
+          "name": "esteelauder",
+          "nickName": "Estée Lauder",
+          "profileUrl": "https://www.tiktok.com/@6756230472197506054"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704381476317515030",
+      "text": "Ce credeti, am rămas prietene? \n\nHai să vă zic ofertele pe GUSTU MEU de la eMAG de Black Friday (pe lângă electronice și alte vedete): zbor cu balonul (până la 30% reducere), prima lecție de aviație (până la 36%) , bilete la Teatrul Radu Stanca din Sibiu (până la 50%) și multe altele. \n6 noiembrie, doar o zi, Black Friday la eMAG. \n\nxoxo",
+      "textLanguage": "ro",
+      "createTime": 1793816105,
+      "createTimeISO": "2026-11-04T18:15:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/96be24b4c0aed8e09d29935a8578e4b0/6b1ebbca/video/tos/no1a/tos-no1a-v-2370-no/oYN6YDZiav5CABj0AL2iIAEmrwuAEBtHldiNm/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=ajllcmo5cmVxZTMzbzU8NUBpajllcmo5cmVxZTMzbzU8NUAzNnMzMmRrYGlhLS1kMTFzYSMzNnMzMmRrYGlhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7704381509616028438"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7704381476317515030",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osiEIsLuveInZlwrLCGAIw1fjqVAdDTIAuIDeG~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=rUP5KaOh0SlsuIarrZ%2F2MpWpKkU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261104181505-7704381476317515030-eng-US.vtt?signature=tAgCHw4azxHieRMY0W46",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/c6f85183c52503f889568fafc9ff9ca3/6b200d4a/video/tos/no1a/tos-no1a-v-0037-no/0dc9b19e4e664b968d72522db2b97441/?a=1988&bti=ODszNWYuMDE6&&bt=2188&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzhmcXk5cjdxZTMzbzczNUBpMzhmcXk5cjdxZTMzbzczNUBqNmRuMmRzYGlhLS1kMTFzYSNqNmRuMmRzYGlhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261104181505-7704381476317515030-ron-RO.vtt?signature=CYK0cCGlsqDWnBGERMRp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/08718755708ec0c670162723b59adc5a/6b200d4a/video/tos/no1a/tos-no1a-v-0037-no/eccab0bde0ec4a77861ae4a30ec45d11/?a=1988&bti=ODszNWYuMDE6&&bt=2188&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzhmcXk5cjdxZTMzbzczNUBpMzhmcXk5cjdxZTMzbzczNUBqNmRuMmRzYGlhLS1kMTFzYSNqNmRuMmRzYGlhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osiEIsLuveInZlwrLCGAIw1fjqVAdDTIAuIDeG~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=rUP5KaOh0SlsuIarrZ%2F2MpWpKkU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 113600,
+      "shareCount": 18800,
+      "playCount": 1000000,
+      "collectCount": 11117,
+      "commentCount": 538,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703259991297379606",
+      "text": "Orice pentru un outfit check 😅\nConcluzia? S-a dat start la Black Friday pe FASHION DAYS. Reduceri până la 90%. Scurt și la obiect. @Fashion Days ",
+      "textLanguage": "ro",
+      "createTime": 1793554991,
+      "createTimeISO": "2026-11-01T17:43:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/9a1cedbe33e529d4ea43a631e95b8be7/6b1ebbb8/video/tos/no1a/tos-no1a-v-2370-no/oEEGLDf1voqAmHROIAAjIeWjIezgVIENxL0TAF/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=am15bnQ5cmZxZTMzbzU8NUBpam15bnQ5cmZxZTMzbzU8NUAyaG9qMmRjaGdhLS1kMTFzYSMyaG9qMmRjaGdhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7703260016639904534"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7703259991297379606",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMXfBOfiAYgIIAeUheZM4vjgcsg0TAl5NeOmOO~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5P3Z098%2FkAS4RvwiMTVnp9LLd7w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261101174311-7703259991297379606-eng-US.vtt?signature=bC8JCVcOOnBIG59RaUDv",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/fe0a083fdd209c6b3aae6c90ea5f5cc9/6b200d38/video/tos/no1a/tos-no1a-v-0037-no/bce889320bd44397aecde9d1c6f83962/?a=1988&bti=ODszNWYuMDE6&&bt=6058&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzZzc3g5cmtxZTMzbzczNUBpMzZzc3g5cmtxZTMzbzczNUByZWYuMmQ0Z2dhLS1kMTFzYSNyZWYuMmQ0Z2dhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261101174311-7703259991297379606-ron-RO.vtt?signature=1OSorM2ANK1W0NrzKx1EE",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/5c4c95110725d3b41e0b3212bd9437bd/6b200d38/video/tos/no1a/tos-no1a-v-0037-no/810d404f0ab24e409a0976fa6a4af8d6/?a=1988&bti=ODszNWYuMDE6&&bt=6058&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzZzc3g5cmtxZTMzbzczNUBpMzZzc3g5cmtxZTMzbzczNUByZWYuMmQ0Z2dhLS1kMTFzYSNyZWYuMmQ0Z2dhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMXfBOfiAYgIIAeUheZM4vjgcsg0TAl5NeOmOO~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5P3Z098%2FkAS4RvwiMTVnp9LLd7w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 56200,
+      "shareCount": 5554,
+      "playCount": 638400,
+      "collectCount": 3120,
+      "commentCount": 333,
+      "repostCount": 0,
+      "mentions": [
+        "@Fashion Days"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6838838484121633797",
+          "name": "fashiondaysromania",
+          "nickName": "Fashion Days",
+          "profileUrl": "https://www.tiktok.com/@6838838484121633797"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702891360143117590",
+      "text": "halloween fericit de la familia Dumitru \n@Wolt Romania ",
+      "textLanguage": "ro",
+      "createTime": 1793469158,
+      "createTimeISO": "2026-10-31T17:52:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/7855c9a79ae5ec9523e16f918efd0a50/6b1ebbb3/video/tos/no1a/tos-no1a-v-2370-no/o0U1lZV3ABA7AEs0wEi3cKyB0fyh4uxiCKADmE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=ajR5ZnU5cnQ1ZTMzbzU8NUBpajR5ZnU5cnQ1ZTMzbzU8NUBvZWpeMmRjaWdhLS1kMTFzYSNvZWpeMmRjaWdhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7702891378137385750"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7702891360143117590",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 33,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oErEkIKwgAoLFejRRFf0iqDBYQ5H5EEbuoWpBm~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=zXCXaLs5g0C21OS04a51%2BPHfyr0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oErEkIKwgAoLFejRRFf0iqDBYQ5H5EEbuoWpBm~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=zXCXaLs5g0C21OS04a51%2BPHfyr0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 8205,
+      "shareCount": 743,
+      "playCount": 103200,
+      "collectCount": 319,
+      "commentCount": 51,
+      "repostCount": 0,
+      "mentions": [
+        "@Wolt Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7490829928331101206",
+          "name": "wolt.romania",
+          "nickName": "Wolt Romania",
+          "profileUrl": "https://www.tiktok.com/@7490829928331101206"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702196085154106646",
+      "text": "Ce replici am ratat? 🐈😂\n\nDeja a făcut furori noua gamă de mâncare de pisici de la @Lidl Romania , Mila’s World. Am venit și eu să vă reamintesc de ea. \n \nPisica Mărioara iubește mai ales conservele în formă de inimioară, un deliciu!💜\n \n#LidlRomania #MaxMilasWorld #PetParents #animallove ",
+      "textLanguage": "ro",
+      "createTime": 1793307278,
+      "createTimeISO": "2026-10-29T20:54:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/f08e6c90092b75e51a5afeb00662db0d/6b1ebbb5/video/tos/no1a/tos-no1a-v-2370-no/oo3AEFCFIIAjHJAgBHU4jKI72QZQDfiBkSfqaH/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M2toZWs5cjd1ZTMzbzU8NUBpM2toZWs5cjd1ZTMzbzU8NUBoNV9kMmQ0MmVhLS1kMTFzYSNoNV9kMmQ0MmVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7702196101364845334"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7702196085154106646",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owfpTrKAgIwOHaNL2ZVIHGSDxgY3I02eAAmLfj~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=UVsCwv8%2FUlY9KKekAE9%2BJW5ttvU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261029205438-7702196085154106646-eng-US.vtt?signature=1kedp6YAXb9UbS4GKCzY3",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/f1c0ea7df3b686d295f631c2040c5fb5/6b200d35/video/tos/no1a/tos-no1a-v-0037-no/7f32972021e84b0f9f2b6b1e9180f465/?a=1988&bti=ODszNWYuMDE6&&bt=2191&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2ZodXQ5cnd1ZTMzbzczNUBpM2ZodXQ5cnd1ZTMzbzczNUAtbmJwMmQ0MWVhLS1kMTFzYSMtbmJwMmQ0MWVhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261029205438-7702196085154106646-ron-RO.vtt?signature=bGQsWgpLD3nvmeGKZlr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/d403c3385f2554d3da332ae2a43ef11d/6b200d35/video/tos/no1a/tos-no1a-v-0037-no/282df543bbe94b5594b8f046da69d0db/?a=1988&bti=ODszNWYuMDE6&&bt=2191&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2ZodXQ5cnd1ZTMzbzczNUBpM2ZodXQ5cnd1ZTMzbzczNUAtbmJwMmQ0MWVhLS1kMTFzYSMtbmJwMmQ0MWVhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/owfpTrKAgIwOHaNL2ZVIHGSDxgY3I02eAAmLfj~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=UVsCwv8%2FUlY9KKekAE9%2BJW5ttvU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 107600,
+      "shareCount": 25800,
+      "playCount": 875000,
+      "collectCount": 9735,
+      "commentCount": 346,
+      "repostCount": 0,
+      "mentions": [
+        "@Lidl Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7418477900061869089",
+          "name": "lidlromania",
+          "nickName": "Lidl Romania",
+          "profileUrl": "https://www.tiktok.com/@7418477900061869089"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "lidlromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "maxmilasworld",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "petparents",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "animallove",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701776336397880598",
+      "text": "make up @Cristian Buca ",
+      "textLanguage": "en",
+      "createTime": 1793209548,
+      "createTimeISO": "2026-10-28T17:45:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/6157e47c10edb454cd5f7906122b9ed7/6b1ebba5/video/tos/no1a/tos-no1a-v-2370-no/oUHimAwcfBE1qpDOABE1gMAJNiCyiKAJrRAEh3/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=ajN2cnE5cm02ZTMzbzU8NUBpajN2cnE5cm02ZTMzbzU8NUAxZi1pMmRjNmVhLS1kMTFzYSMxZi1pMmRjNmVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7701776355435793174"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7701776336397880598",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMfgIgN3AAmTLpjujLeyGVGD57xtYIIjMfGLGi~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=JEEWE8znUOWNpW9kHNdfwzAUl9A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261028174548-7701776336397880598-eng-US.vtt?signature=XlSZFXTCnCHQKRjTlaNH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/f82cd4019dfbe588c8ac530331b2973f/6b200d25/video/tos/no1a/tos-no1a-v-0037-no/54e756017fd942748760dcc3ec3e82d9/?a=1988&bti=ODszNWYuMDE6&&bt=2979&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M3U5OnI5cms2ZTMzbzczNUBpM3U5OnI5cms2ZTMzbzczNUBnZTFxMmRjNmVhLS1kMTFzYSNnZTFxMmRjNmVhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261028174548-7701776336397880598-ron-RO.vtt?signature=1dcE99Xbs0aSvlLYetWCA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/93876a808ee06cceaceab821e48196e0/6b200d25/video/tos/no1a/tos-no1a-v-0037-no/fde7440a5d24479b8ab8a5d310ae090f/?a=1988&bti=ODszNWYuMDE6&&bt=2979&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M3U5OnI5cms2ZTMzbzczNUBpM3U5OnI5cms2ZTMzbzczNUBnZTFxMmRjNmVhLS1kMTFzYSNnZTFxMmRjNmVhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oMfgIgN3AAmTLpjujLeyGVGD57xtYIIjMfGLGi~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=JEEWE8znUOWNpW9kHNdfwzAUl9A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 6710,
+      "shareCount": 70,
+      "playCount": 123500,
+      "collectCount": 224,
+      "commentCount": 30,
+      "repostCount": 0,
+      "mentions": [
+        "@Cristian Buca"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6797895144415773702",
+          "name": "cristian.buca",
+          "nickName": "Cristian Buca",
+          "profileUrl": "https://www.tiktok.com/@6797895144415773702"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701457877055098134",
+      "text": "În care din astea v-a prins și pe voi?",
+      "textLanguage": "ro",
+      "createTime": 1793135401,
+      "createTimeISO": "2026-10-27T21:10:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/f5384d050e9f8ac7326f33b0e3fbd1e4/6b1ebb9f/video/tos/no1a/tos-no1a-v-2370-no/oEAhDA4rjZvCKuziEcyt6pYEBAEaBiZTylpAE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=ajw5OnI5cmRrZTMzbzU8NUBpajw5OnI5cmRrZTMzbzU8NUBqazBxMmRrM2RhLS1kMTFzYSNqazBxMmRrM2RhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7701457872227863318"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7701457877055098134",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUYVffRKKAoLZj7iABXJwTIMt83dbKiQLIDeEA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=NbCVgOT84gdEJJ04LIeEGZUX7mM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261027211001-7701457877055098134-ron-RO.vtt?signature=g1IiFJTGgYiPr09I4uO1",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/924bb25d7c464ae3c39097260c60c45d/6b200d1f/video/tos/no1a/tos-no1a-v-0037-no/d9320f78866e4fee89f54d520edc10ae/?a=1988&bti=ODszNWYuMDE6&&bt=2617&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=anU4a3M5cmdrZTMzbzczNUBpanU4a3M5cmdrZTMzbzczNUBoM2thMmRrMWRhLS1kMTFzYSNoM2thMmRrMWRhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00070000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261027211001-7701457877055098134-eng-US.vtt?signature=1efSbMKDw4sbcQZlEbEcc",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/ae9ddf209c5899078be53e3999602df7/6b200d1f/video/tos/no1a/tos-no1a-v-0037-no/2b4dc0a5b15c49d4b6984c553489ed48/?a=1988&bti=ODszNWYuMDE6&&bt=2617&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=anU4a3M5cmdrZTMzbzczNUBpanU4a3M5cmdrZTMzbzczNUBoM2thMmRrMWRhLS1kMTFzYSNoM2thMmRrMWRhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUYVffRKKAoLZj7iABXJwTIMt83dbKiQLIDeEA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=NbCVgOT84gdEJJ04LIeEGZUX7mM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 111500,
+      "shareCount": 26800,
+      "playCount": 820100,
+      "collectCount": 7079,
+      "commentCount": 322,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7699178267672153366",
+      "text": "xoxo @Therme Bucuresti AD Sauna Fest 5-25 Octombrie",
+      "textLanguage": "ro",
+      "createTime": 1792604641,
+      "createTimeISO": "2026-10-21T17:44:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/96bf565e90921c8ce793c73aea0d6878/6b1ebbcd/video/tos/no1a/tos-no1a-v-2370-no/og5QsefjnANmG6AQAlDIJJGQ5WYLQffnrgPIAN/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=anI4NWo5cnNpZTMzbzU8NUBpanI4NWo5cnNpZTMzbzU8NUAyZ2NtMmQ0Z2BhLS1kMTFzYSMyZ2NtMmQ0Z2BhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7699178296273128195"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7699178267672153366",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oAeraPGORfGY3xQIo8LMJgf8WQgLgAG1flPQaA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=FAN0DVtDjSO%2BvSk%2FkUfPxUY17p0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oAeraPGORfGY3xQIo8LMJgf8WQgLgAG1flPQaA~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=FAN0DVtDjSO%2BvSk%2FkUfPxUY17p0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 40800,
+      "shareCount": 5875,
+      "playCount": 337500,
+      "collectCount": 3412,
+      "commentCount": 403,
+      "repostCount": 0,
+      "mentions": [
+        "@Therme Bucuresti"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7119022476734465030",
+          "name": "thermebucuresti",
+          "nickName": "Therme Bucuresti",
+          "profileUrl": "https://www.tiktok.com/@7119022476734465030"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698699449178049814",
+      "text": "Replying to @Boss tăticu meu ",
+      "textLanguage": "ro",
+      "createTime": 1792493158,
+      "createTimeISO": "2026-10-20T10:45:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/2a3451497d6dd301fa47c0a2da64e308/6b1ebba6/video/tos/no1a/tos-no1a-v-2370-no/o8RxYgChiYotlI0APWDGiArjZXmdAEaEBaBA3/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M244cnE5cnRuZTMzbzU8NUBpM244cnE5cnRuZTMzbzU8NUAxYTNpMmQ0YF9hLS1kMTFzYSMxYTNpMmQ0YF9hLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7698699477670562582"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7698699449178049814",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 20,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okR61CI7KBBywpA9EZbCAWrXsyimIaAiKSbTfV~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=FWyk0aHvMKV8oCUN5Q8PpMljRu4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261020104558-7698699449178049814-eng-US.vtt?signature=1gQZSXWMfPNo5dBjWRfzw",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/863e25faa8c6df54cd9e42ff02ca8238/6b200d26/video/tos/no1a/tos-no1a-v-0037-no/df4a304f64b04a6ea21856faac0fbc48/?a=1988&bti=ODszNWYuMDE6&&bt=4273&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzM6dHU5cnhuZTMzbzczNUBpMzM6dHU5cnhuZTMzbzczNUBqMXE2MmRzXl9hLS1kMTFzYSNqMXE2MmRzXl9hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261020104558-7698699449178049814-ron-RO.vtt?signature=wNGwJOIjG0ajQqCg8loJ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/65394399ec6186cf4f8429e8879619b2/6b200d26/video/tos/no1a/tos-no1a-v-0037-no/edf0fad90d0e493bb4219790a9dace06/?a=1988&bti=ODszNWYuMDE6&&bt=4273&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzM6dHU5cnhuZTMzbzczNUBpMzM6dHU5cnhuZTMzbzczNUBqMXE2MmRzXl9hLS1kMTFzYSNqMXE2MmRzXl9hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okR61CI7KBBywpA9EZbCAWrXsyimIaAiKSbTfV~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=FWyk0aHvMKV8oCUN5Q8PpMljRu4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 12800,
+      "shareCount": 854,
+      "playCount": 140700,
+      "collectCount": 447,
+      "commentCount": 84,
+      "repostCount": 0,
+      "mentions": [
+        "@Boss"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7570355890445599766",
+          "name": "bigpatronnn",
+          "nickName": "Boss",
+          "profileUrl": "https://www.tiktok.com/@7570355890445599766"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698435857157557526",
+      "text": "și dacă n-ar fi, nu s-ar mai povesti ",
+      "textLanguage": "ro",
+      "createTime": 1792431782,
+      "createTimeISO": "2026-10-19T17:43:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/84df99b4d17cf30db202b302f910fa64/6b1ebc01/video/tos/no1a/tos-no1a-v-2370-no/oAD1kEpEDxHalBVzgEfqCnAAfFc6AqFUnuaJyW/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M202OnE5cmQ4ZTMzbzU8NUBpM202OnE5cmQ4ZTMzbzU8NUBhc180MmRjYV9hLS1kMTFzYSNhc180MmRjYV9hLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7698435876577151766"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7698435857157557526",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 111,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYq0kzWYYBdElAFRkFaIjqnBS1E3gufL6aVDEe~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=cGQmVSDAJrkPXEC0uW7gY7BWPkM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261019174302-7698435857157557526-eng-US.vtt?signature=g3cLXatMqGVN0gHzZxk2",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/9c098e7f84b8281380934304e746af0b/6b200d81/video/tos/no1a/tos-no1a-v-0037-no/27ec5fcb860b4f2186f07f1d18b11a6c/?a=1988&bti=ODszNWYuMDE6&&bt=3328&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2hoN2w5cjk4ZTMzbzczNUBpM2hoN2w5cjk4ZTMzbzczNUBzbmMzMmQ0YV9hLS1kMTFzYSNzbmMzMmQ0YV9hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261019174302-7698435857157557526-ron-RO.vtt?signature=1LjknYGpHF58Pr19rcI8j",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/4225b34310e9c1b72c65e9b24d3c940a/6b200d81/video/tos/no1a/tos-no1a-v-0037-no/1d98d78ddd5848e8b440a171cec084dc/?a=1988&bti=ODszNWYuMDE6&&bt=3328&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2hoN2w5cjk4ZTMzbzczNUBpM2hoN2w5cjk4ZTMzbzczNUBzbmMzMmQ0YV9hLS1kMTFzYSNzbmMzMmQ0YV9hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oYq0kzWYYBdElAFRkFaIjqnBS1E3gufL6aVDEe~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=cGQmVSDAJrkPXEC0uW7gY7BWPkM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 246200,
+      "shareCount": 20300,
+      "playCount": 2300000,
+      "collectCount": 28838,
+      "commentCount": 2297,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7696205114180193558",
+      "text": "Mintea mea când intru într-un magazin.\n\n@bipa_romania are peste 1000 de produse sub 10 lei. M-au provocat să fac un coș de 50 de lei și zic că am luat și pentru casă, și pentru mine, și pentru pisică Mărioara și pentru sufletul lui tătăiță. ",
+      "textLanguage": "ro",
+      "createTime": 1791912395,
+      "createTimeISO": "2026-10-13T17:26:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/df909e6c231793ef3e68bbc173180c63/6b1ebbb2/video/tos/no1a/tos-no1a-v-2370-no/oEzoyiBcEKC2PEAmaOiEPTABaAnwc5AbZ1f8WD/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M3BoNnM5cm05ZTMzbzU8NUBpM3BoNnM5cm05ZTMzbzU8NUByYm9oMmRjZzRhLS1kMTFzYSNyYm9oMmRjZzRhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7696205121562200854"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7696205114180193558",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 32,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osB0pusOPAAkBIRrc1PBaazUEiYrRiDI5Z5Oz~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=Lz39qYGEAPGFTdRS0tszo%2FPIZvs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261013172635-7696205114180193558-ron-RO.vtt?signature=19uzghAyX63hOCrcQClsp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/89414cb04a4d0b77d3e9b42568151c0d/6b200d32/video/tos/no1a/tos-no1a-v-0037-no/58e4e9ca23024bc48fb6bb7daf76ae3d/?a=1988&bti=ODszNWYuMDE6&&bt=5476&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2lsN205cmg5ZTMzbzczNUBpM2lsN205cmg5ZTMzbzczNUBramItMmQ0ZjRhLS1kMTFzYSNramItMmQ0ZjRhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261013172635-7696205114180193558-eng-US.vtt?signature=rimJvBlB1xs7wkJG9Zik",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/e688aec5b719e49a54121c2cd0341a70/6b200d32/video/tos/no1a/tos-no1a-v-0037-no/359e287fac6c411aa308a5e69573ad95/?a=1988&bti=ODszNWYuMDE6&&bt=5476&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M2lsN205cmg5ZTMzbzczNUBpM2lsN205cmg5ZTMzbzczNUBramItMmQ0ZjRhLS1kMTFzYSNramItMmQ0ZjRhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/osB0pusOPAAkBIRrc1PBaazUEiYrRiDI5Z5Oz~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=Lz39qYGEAPGFTdRS0tszo%2FPIZvs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 10700,
+      "shareCount": 860,
+      "playCount": 169900,
+      "collectCount": 870,
+      "commentCount": 99,
+      "repostCount": 0,
+      "mentions": [
+        "@bipa_romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7577026270531601430",
+          "name": "bipa_romania",
+          "nickName": "bipa_romania",
+          "profileUrl": "https://www.tiktok.com/@7577026270531601430"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7694350939343392022",
+      "text": "Să zic mai clar că știu ca vb prea repede \n🐱 CODU ăla MARIOARA cu reducere de 20j de lei merge la absolut orice comandați de pe eMAG zilele astea.\n➕ Se adaugă 50 de lei de reducere dacă ești la PRIMA comandă în APLICAȚIA eMAG. Deci cumulat amândouă vin 70j de lei.\nNu doar chestii pt animale, la orice vă luați. \ncomandă minimă 150. deci vă comandați de 150 de lei și plătiți la checkout doar 80. \n@emagromania ",
+      "textLanguage": "ro",
+      "createTime": 1791480689,
+      "createTimeISO": "2026-10-08T17:31:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/752ece681f76ef24be869d634a72fa28/6b1ebbc0/video/tos/no1a/tos-no1a-v-2370-no/ogiEwyYE4bA0Cr1RtifcK0iAHB53vLBbEAATDy/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=anVoZXM5cnZ3ZTMzbzU8NUBpanVoZXM5cnZ3ZTMzbzU8NUA1MV9wMmRrMzBhLS1kMTFzYSM1MV9wMmRrMzBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7694350956549032726"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7694350939343392022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 45,
+        "coverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIQDqxDmxFl9EBIAcENFKaFAEPk3H6fIigfFR0~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=VDzcLAHuMUN6Zkab4VxB89%2F0DhA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261008173129-7694350939343392022-eng-US.vtt?signature=1z1Dc0Itv7CeCGknAw1Nq",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/b8a225335c5a0c40e83eb77088175347/6b200d3f/video/tos/no1a/tos-no1a-v-0037-no/3699430e2a764e22ab80717a5d6dbe80/?a=1988&bti=ODszNWYuMDE6&&bt=3622&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M3dkN205cnN3ZTMzbzczNUBpM3dkN205cnN3ZTMzbzczNUAvbjUtMmRjMzBhLS1kMTFzYSMvbjUtMmRjMzBhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261008173129-7694350939343392022-ron-RO.vtt?signature=1QzWf1i32kjrQHOKa9zT2",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/9c6c21b8241f962fe0e43916862b0276/6b200d3f/video/tos/no1a/tos-no1a-v-0037-no/6b87d5fcb55e434d8fb077e3aa00c459/?a=1988&bti=ODszNWYuMDE6&&bt=3622&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=M3dkN205cnN3ZTMzbzczNUBpM3dkN205cnN3ZTMzbzczNUAvbjUtMmRjMzBhLS1kMTFzYSMvbjUtMmRjMzBhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIQDqxDmxFl9EBIAcENFKaFAEPk3H6fIigfFR0~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=VDzcLAHuMUN6Zkab4VxB89%2F0DhA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 33700,
+      "shareCount": 6760,
+      "playCount": 271200,
+      "collectCount": 2717,
+      "commentCount": 190,
+      "repostCount": 0,
+      "mentions": [
+        "@emagromania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6810399612827321350",
+          "name": "emagromania",
+          "nickName": "emagromania",
+          "profileUrl": "https://www.tiktok.com/@6810399612827321350"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693982740475104515",
+      "text": "ciclul vieții ♾️",
+      "textLanguage": "ro",
+      "createTime": 1791394961,
+      "createTimeISO": "2026-10-07T17:42:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Paulo Dybala",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/f1c290d50ab625ece9265b0c30ef386b/6b1ebbac/video/tos/no1a/tos-no1a-v-2370c710-no/oQMkyBTiS05TZl5AUyAW4XwAEwKUOECxABPiM/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M3E4Zmw5cm02czMzZjU8M0BpM3E4Zmw5cm02czMzZjU8M0BfMWteMmQ0LzRgLS1kMWNzYSNfMWteMmQ0LzRgLS1kMWNzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/e88823a3b13688f6f0de24358f2139eb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=ad5aaf2e&x-expires=1797260400&x-signature=epBvzKWxS28KU9KRLR5NmDaACUs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/e88823a3b13688f6f0de24358f2139eb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=ad5aaf2e&x-expires=1797260400&x-signature=epBvzKWxS28KU9KRLR5NmDaACUs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7371883837225503521"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7693982740475104515",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ooAcMbhiBiIJLFAGcaBRYZvE6EzsBaHNBihE6~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=T7BL2cKcXtDTFhbt21a2kz%2F2nds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ooAcMbhiBiIJLFAGcaBRYZvE6EzsBaHNBihE6~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=T7BL2cKcXtDTFhbt21a2kz%2F2nds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 173700,
+      "shareCount": 7671,
+      "playCount": 925300,
+      "collectCount": 8602,
+      "commentCount": 1297,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693239774328442134",
+      "text": "credeți că a ieșit băiatu din domeniu’ după? \nparteneriat plătit pt Wolt, aveți abonament wolt+ gratis cu livrări nelimitate gratuite. ",
+      "textLanguage": "ro",
+      "createTime": 1791221973,
+      "createTimeISO": "2026-10-05T17:39:33.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/87eed590d215beeca9f66f03734071d1/6b1ebbca/video/tos/no1a/tos-no1a-v-2370-no/owlPswzaAgA42TLkBgEPABNDVE6ZixzAYDCPi/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=anRnZmo5cnB4ZTMzbzU8NUBpanRnZmo5cnB4ZTMzbzU8NUAyX2JmMmQ0Li5hLS1kMTFzYSMyX2JmMmQ0Li5hLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7693239780255664918"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7693239774328442134",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 56,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okHBsBABUWiH9I7VEZBtIPxFaDEvcYgNP4iZu~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5BlY1KFJ%2FlEcSXz580owX0j4fZI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261005173933-7693239774328442134-eng-US.vtt?signature=1K7zV69axyJL7vWEoMNOA",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/03c6966c3f463a9cdb23319890eb9687/6b200d4a/video/tos/no1a/tos-no1a-v-0037-no/3b8c3588b45142d58cd18d37344447c6/?a=1988&bti=ODszNWYuMDE6&&bt=2117&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzhzOHU5cjt4ZTMzbzczNUBpMzhzOHU5cjt4ZTMzbzczNUBebF5rMmRrLS5hLS1kMTFzYSNebF5rMmRrLS5hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20261005173933-7693239774328442134-ron-RO.vtt?signature=qUtGf3LZcFfklNTmihvU",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/a933be15b6ba37b4392589075e291cc1/6b200d4a/video/tos/no1a/tos-no1a-v-0037-no/41f9f3bd14a344a3aaa528b550093025/?a=1988&bti=ODszNWYuMDE6&&bt=2117&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzhzOHU5cjt4ZTMzbzczNUBpMzhzOHU5cjt4ZTMzbzczNUBebF5rMmRrLS5hLS1kMTFzYSNebF5rMmRrLS5hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okHBsBABUWiH9I7VEZBtIPxFaDEvcYgNP4iZu~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=5BlY1KFJ%2FlEcSXz580owX0j4fZI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 12500,
+      "shareCount": 2281,
+      "playCount": 158800,
+      "collectCount": 722,
+      "commentCount": 124,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691385359212530966",
+      "text": "un moment de apreciere pentru toți curierii care ne aduc de toate pe ploaie, ninsoare, caniculă. să fiți sănătoși!  \nAD @Wolt Romania ",
+      "textLanguage": "ro",
+      "createTime": 1790790212,
+      "createTimeISO": "2026-09-30T17:43:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/b7709d07322c8699220b82567585126b/6b1ebbac/video/tos/no1a/tos-no1a-v-2370-no/ooCPA1qA9XUiKHiEQKEATVByOSwfli99ACXEkB/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=amRzbXc5cmtuZDMzbzU8NUBpamRzbXc5cmtuZDMzbzU8NUBmYm1yMmRjaHJhLS1kMTFzYSNmYm1yMmRjaHJhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7691385369778719510"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7691385359212530966",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUGiASY9isee7RSEQqgYek4gg1ToAjeTWQ9rSG~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=mtf%2BLSUjVFChmGJpdOta%2FL2IYyM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20260930174332-7691385359212530966-eng-US.vtt?signature=tmHNEF6RdyWCEG0UEa5b",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/337082e58c69c8fde107471c1c926ef9/6b200d2c/video/tos/no1a/tos-no1a-v-0037-no/79c9c820d97a41e1984d5a9759c07208/?a=1988&bti=ODszNWYuMDE6&&bt=4346&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=Mzl4cG05cmhuZDMzbzczNUBpMzl4cG05cmhuZDMzbzczNUAxNmdvMmRraHJhLS1kMTFzYSMxNmdvMmRraHJhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000"
+          },
+          {
+            "language": "urd-PK",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20260930174332-7691385359212530966-urd-PK.vtt?signature=1cAZ4tdhXIUJQ3J9FnbJF",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktok.com/18b24681b04a69c262195984eb3fa232/6b200d2c/video/tos/no1a/tos-no1a-v-0037-no/af5de79895de422a9f221dbb2e30a1c5/?a=1988&bti=ODszNWYuMDE6&&bt=4346&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=Mzl4cG05cmhuZDMzbzczNUBpMzl4cG05cmhuZDMzbzczNUAxNmdvMmRraHJhLS1kMTFzYSMxNmdvMmRraHJhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oUGiASY9isee7RSEQqgYek4gg1ToAjeTWQ9rSG~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=mtf%2BLSUjVFChmGJpdOta%2FL2IYyM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 36500,
+      "shareCount": 9275,
+      "playCount": 274700,
+      "collectCount": 1607,
+      "commentCount": 245,
+      "repostCount": 0,
+      "mentions": [
+        "@Wolt Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7490829928331101206",
+          "name": "wolt.romania",
+          "nickName": "Wolt Romania",
+          "profileUrl": "https://www.tiktok.com/@7490829928331101206"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7689155358811606294",
+      "text": "Și tații voştri tot așa?\nLidl împlinește 15 de ani și are un merch dedicat, de la bormaşina Lidl, la haine și o grămadă de alte ustensile. Până pe 11.10.2026, cumperi de minimum 150 lei, scanezi cardul Lidi Plus, confirmi participarea la concurs în aplicație și poți câștiga premii aniversare. Mai multe detalii pe site!\nLa mulți ani, Lidl! @Lidl Romania \nAD #Lid|Romania15Ani #StiiCaMerita #LidlMerch",
+      "textLanguage": "ro",
+      "createTime": 1790270997,
+      "createTimeISO": "2026-09-24T17:29:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original",
+        "musicAuthor": "⋆˚⋆ 𝓜𝓲𝓪𝓾𝓜𝓲𝓪𝓾 ⋆˚⋆🪫🥀",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/e10e3ffd7cf016835c4d314973912fef/6b1ebbc4/video/tos/maliva/tos-maliva-v-27dcd7c799-us/oMbySSw2fBEW1vCwABE0t6ArFiBpiKAOkQAEl9/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=amxmZXc5cjw0OTMzZzU8NEBpamxmZXc5cjw0OTMzZzU8NEBpcF9mMmRjY21hLS1kMS9zYSNpcF9mMmRjY21hLS1kMS9zcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/2c79d8d6ea35cb766356616b63baa1df~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=2834b3fa&x-expires=1797260400&x-signature=vE5PQLrfgG2gKU7NXOWOLf9EWCc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/2c79d8d6ea35cb766356616b63baa1df~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=2834b3fa&x-expires=1797260400&x-signature=vE5PQLrfgG2gKU7NXOWOLf9EWCc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7616175855579990798"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7689155358811606294",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 23,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIEeN0MfRqE8KkFBBVD1P2FVchWtgA1I9jXdIE~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=%2F9RUxt3OpbpRZGPVkNcuk6caP4E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oIEeN0MfRqE8KkFBBVD1P2FVchWtgA1I9jXdIE~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=%2F9RUxt3OpbpRZGPVkNcuk6caP4E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 38500,
+      "shareCount": 4822,
+      "playCount": 302800,
+      "collectCount": 2875,
+      "commentCount": 217,
+      "repostCount": 0,
+      "mentions": [
+        "@Lidl Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7418477900061869089",
+          "name": "lidlromania",
+          "nickName": "Lidl Romania",
+          "profileUrl": "https://www.tiktok.com/@7418477900061869089"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "lid",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "stiicamerita",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lidlmerch",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7688786196499074326",
+      "text": "rulota este de la @greencamperexperience ",
+      "textLanguage": "es",
+      "createTime": 1790185045,
+      "createTimeISO": "2026-09-23T17:37:25.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Piano Man",
+        "musicAuthor": "Billy Joel",
+        "musicOriginal": false,
+        "musicAlbum": "Piano Man (Legacy Edition)",
+        "playUrl": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/d213fc6988214f46ad2fd1082985c721",
+        "coverMediumUrl": "https://p16-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/3a1494b8650e495ea6eb81aa56577030.jpeg",
+        "originalCoverMediumUrl": "https://p16-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/3a1494b8650e495ea6eb81aa56577030.jpeg",
+        "musicId": "6696415095108405250"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7688786196499074326",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/91c2240577fc46728ee7cdb1a2f4374f~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=rTNJKhpaQe%2FPQ52ZQtBEi5Kr9QQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/91c2240577fc46728ee7cdb1a2f4374f~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=rTNJKhpaQe%2FPQ52ZQtBEi5Kr9QQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+      },
+      "diggCount": 10100,
+      "shareCount": 219,
+      "playCount": 117000,
+      "collectCount": 301,
+      "commentCount": 99,
+      "repostCount": 0,
+      "mentions": [
+        "@greencamperexperience"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7211846684061254661",
+          "name": "greencamperexperience",
+          "nickName": "greencamperexperience",
+          "profileUrl": "https://www.tiktok.com/@7211846684061254661"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/91c2240577fc46728ee7cdb1a2f4374f~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=rTNJKhpaQe%2FPQ52ZQtBEi5Kr9QQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/91c2240577fc46728ee7cdb1a2f4374f~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=rTNJKhpaQe%2FPQ52ZQtBEi5Kr9QQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/2a4d665bc18a4e09987faacbebe2e25d~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=mWzoRk6ETcWxlVQKXfD0lH4Z9kY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/2a4d665bc18a4e09987faacbebe2e25d~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=mWzoRk6ETcWxlVQKXfD0lH4Z9kY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/46aeca9eae3a4a1fb3c6da163cbae33f~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Zawptc4iK7zUTfJMg8i%2FSVuuyC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/46aeca9eae3a4a1fb3c6da163cbae33f~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Zawptc4iK7zUTfJMg8i%2FSVuuyC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/4e62993013d242539700762ead89e047~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=A8Boxlade634uhPB3xYvvd5rfh8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/4e62993013d242539700762ead89e047~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=A8Boxlade634uhPB3xYvvd5rfh8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/41a5a2302e1e42e589a8baaec2e5d978~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=fKG97tons1J3fUoG28xJbsm8TmI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/41a5a2302e1e42e589a8baaec2e5d978~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=fKG97tons1J3fUoG28xJbsm8TmI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/74275ed78a29453296636688db197ce4~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Ssry8%2FW7EgT91Yb55%2FBYN5O1ff4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/74275ed78a29453296636688db197ce4~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Ssry8%2FW7EgT91Yb55%2FBYN5O1ff4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/52f79fb22d064fc6aa04262d8a288d30~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Q4zJRgGws9%2FASvHatf8JAOzGhgk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/52f79fb22d064fc6aa04262d8a288d30~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Q4zJRgGws9%2FASvHatf8JAOzGhgk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/63235b8d7a9d4b418d8f1f6b11c9be60~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=JoKLdYCDsLFhZbHjgeeatCWh%2BCo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/63235b8d7a9d4b418d8f1f6b11c9be60~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=JoKLdYCDsLFhZbHjgeeatCWh%2BCo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/24198948c34e4eca9fd314a1a5633a33~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=BXxIrgaQVWYRuWNj73amMr44qGo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/24198948c34e4eca9fd314a1a5633a33~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=BXxIrgaQVWYRuWNj73amMr44qGo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/68c6643cff7e408fbd90ae335d50c7e3~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=3rrkxV9Y%2FcAiOlDFX31Ka%2FJTI78%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/68c6643cff7e408fbd90ae335d50c7e3~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=3rrkxV9Y%2FcAiOlDFX31Ka%2FJTI78%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/c9884d5d5b814843996b757f19a35193~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Ji0nODbX3yO6ttfpaSzCLrKD4vA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/c9884d5d5b814843996b757f19a35193~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Ji0nODbX3yO6ttfpaSzCLrKD4vA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/04deed67ee6046f1996af9f6ca325ca1~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=8RnG3g1Kpljz1EbVT5FHWQGjlv0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/04deed67ee6046f1996af9f6ca325ca1~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=8RnG3g1Kpljz1EbVT5FHWQGjlv0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/09ac920b188d40cd98e4988bf30e1613~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Xjw4rQ7SxftaQ5HVUo5mJV8fIck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/09ac920b188d40cd98e4988bf30e1613~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=Xjw4rQ7SxftaQ5HVUo5mJV8fIck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/539058d5407c4fdf840b8e8d4b41ff54~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=DBg9xHkCyhmApFhuGVCKeUChR88%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/539058d5407c4fdf840b8e8d4b41ff54~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=DBg9xHkCyhmApFhuGVCKeUChR88%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/2511c98dccb2478484df5bec37888530~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=z1SIGvjCLHXKf9rZ1WS208PApZE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/2511c98dccb2478484df5bec37888530~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=z1SIGvjCLHXKf9rZ1WS208PApZE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/4ae686a8a7324ef5bd7d7d9064281956~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=41OGKWclD4%2B7WEfXBI1VtLeVtR0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/4ae686a8a7324ef5bd7d7d9064281956~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=41OGKWclD4%2B7WEfXBI1VtLeVtR0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/04c6eef10a4e4e4cbde03d293f5ed95d~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=ySn2b5sd1yIZrQ4HxyDZcENIkPA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn.com/tos-no1a-i-photomode-no/04c6eef10a4e4e4cbde03d293f5ed95d~tplv-photomode-image.jpeg?dr=14555&x-expires=1797260400&x-signature=ySn2b5sd1yIZrQ4HxyDZcENIkPA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=my2&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7688422649772412182",
+      "text": "10/10 plecatul cu rulota-n lume, recomand",
+      "textLanguage": "ro",
+      "createTime": 1790100400,
+      "createTimeISO": "2026-09-22T18:06:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/0d0d5f20e611bfc88c46412b52bd147b/6b1ebbe2/video/tos/no1a/tos-no1a-v-2370-no/oc6K8CiWPEBNg5ABHuAwfqi01yEHEYWCyA8WwA/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M2l1ZHM5cmpmZDMzbzU8NUBpM2l1ZHM5cmpmZDMzbzU8NUBrbGZuMmRjNG1hLS1kMTFzYSNrbGZuMmRjNG1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7688422722535181078"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7688422649772412182",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 80,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oE99ICA1CwHIKOIdWiK7fCJAyCwBWi7HWydw2C~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=N6ZRsXGwvNuvhGPn0PJmBa%2BcDBY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20260922180640-7688422649772412182-eng-US.vtt?signature=6gKozSPeeCgfqQMYttXk",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/22e43df3671f732ad370f7847da7af65/6b200d62/video/tos/no1a/tos-no1a-v-0037-no/45160a9b17c04c619b277723679ba47d/?a=1988&bti=ODszNWYuMDE6&&bt=3908&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=ajxzeXU5cjRmZDMzbzczNUBpajxzeXU5cjRmZDMzbzczNUBibmJyMmRjNG1hLS1kMTFzYSNibmJyMmRjNG1hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20260922180640-7688422649772412182-ron-RO.vtt?signature=jyd1IgOCsnr92xlNJBBB",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktok.com/648b2a352813fa5c8f12845158f132e4/6b200d62/video/tos/no1a/tos-no1a-v-0037-no/22c7adfd98074d98abcde9053c264ca1/?a=1988&bti=ODszNWYuMDE6&&bt=3908&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=ajxzeXU5cjRmZDMzbzczNUBpajxzeXU5cjRmZDMzbzczNUBibmJyMmRjNG1hLS1kMTFzYSNibmJyMmRjNG1hLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oE99ICA1CwHIKOIdWiK7fCJAyCwBWi7HWydw2C~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=N6ZRsXGwvNuvhGPn0PJmBa%2BcDBY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 148400,
+      "shareCount": 23400,
+      "playCount": 1100000,
+      "collectCount": 8325,
+      "commentCount": 2620,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7687671208984251670",
+      "text": "CIORBARIUM le zice, 10/10\nÎi găsiți pe @Wolt Romania \nAD by Wolt",
+      "textLanguage": "ro",
+      "createTime": 1789925443,
+      "createTimeISO": "2026-09-20T17:30:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v77.tiktokcdn.com/896d2b711697da2f86c12de45306c841/6b1ebbb6/video/tos/no1a/tos-no1a-v-2370-no/oEfg0UgIEFDCsksFBNBWFqMh2A2FJUAAIMIjf5/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M2s8bHU5cms0ZDMzbzU8NUBpM2s8bHU5cms0ZDMzbzU8NUBxbW1hMmRjZGxhLS1kMTFzYSNxbW1hMmRjZGxhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7687671217622272790"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7687671208984251670",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 36,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oADIeYDmOLbuADI3QVfvjxA7BII4eLjGIwGEXK~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qPCdXPOfyux%2F11%2FT0U90ut5QPgQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20260920173043-7687671208984251670-eng-US.vtt?signature=RSfDCFLeifir3GLs2M7L",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktok.com/11e55cc82827f2e3e8e07a285e0a5ab3/6b200d36/video/tos/no1a/tos-no1a-v-0037-no/edfc34eb8d004a63ae6d9ae4a3f5f4db/?a=1988&bti=ODszNWYuMDE6&&bt=3718&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzY0cXk5cmc0ZDMzbzczNUBpMzY0cXk5cmc0ZDMzbzczNUBra2ZnMmRzZGxhLS1kMTFzYSNra2ZnMmRzZGxhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/NUFvhsE4nMcQf1dOC/records/subtitle-adadumitru-20260920173043-7687671208984251670-ron-RO.vtt?signature=FJCKv0wnlQcFOdZSiT87",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktok.com/dfc29495227419574fb8488a7c75db29/6b200d36/video/tos/no1a/tos-no1a-v-0037-no/9aac950bdf3b406f96638f13c6180e13/?a=1988&bti=ODszNWYuMDE6&&bt=3718&ft=-ElcomDoPD12NQz_kY-UxswFPY6e3wv25scAp&mime_type=video_mp4&rc=MzY0cXk5cmc0ZDMzbzczNUBpMzY0cXk5cmc0ZDMzbzczNUBra2ZnMmRzZGxhLS1kMTFzYSNra2ZnMmRzZGxhLS1kMTFzcw%3D%3D&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/oADIeYDmOLbuADI3QVfvjxA7BII4eLjGIwGEXK~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=qPCdXPOfyux%2F11%2FT0U90ut5QPgQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 4972,
+      "shareCount": 194,
+      "playCount": 98000,
+      "collectCount": 572,
+      "commentCount": 28,
+      "repostCount": 0,
+      "mentions": [
+        "@Wolt Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7490829928331101206",
+          "name": "wolt.romania",
+          "nickName": "Wolt Romania",
+          "profileUrl": "https://www.tiktok.com/@7490829928331101206"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7684363771430571286",
+      "text": "make up @Cristian Buca 😍",
+      "textLanguage": "en",
+      "createTime": 1789155369,
+      "createTimeISO": "2026-09-11T19:36:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6567752922585890822",
+        "name": "adadumitru",
+        "profileUrl": "https://www.tiktok.com/@adadumitru",
+        "nickName": "Ada Dumitru",
+        "verified": false,
+        "signature": "cringefest",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1529174961,
+        "hasActiveStory": false,
+        "following": 492,
+        "friends": 94,
+        "fans": 200000,
+        "heart": 7400000,
+        "video": 165,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Ada Dumitru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn.com/291ab0522c9b545802293b200da08691/6b1ebbb7/video/tos/no1a/tos-no1a-v-2370-no/o4U0sqAFfCBcApDyUGxIgpIg7FJVFpfAGkEIFk/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThBbYcVXq8Zmo&mime_type=audio_mpeg&rc=M2RwZ3Q5cmY4ZDMzbzU8NUBpM2RwZ3Q5cmY4ZDMzbzU8NUA2MzReMmRrZGZhLS1kMTFzYSM2MzReMmRrZGZhLS1kMTFzcw%3D%3D&vvpl=1&l=202612122336508FF62648E3A1D86FA24C&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/7322927844451500037~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&refresh_token=1fd37702&x-expires=1797260400&x-signature=bUHDAyHKORh939WGiiceaj06j5s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+        "musicId": "7684363813755325206"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@adadumitru/video/7684363771430571286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 37,
+        "coverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ooBkGe1fRIbQQCWIBCqALGdkIdGWAICeeWmihz~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=83HI3h7jaJeeC9GvTdwFRNoaiKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/ooBkGe1fRIbQQCWIBCqALGdkIdGWAICeeWmihz~tplv-tiktokx-origin.image?dr=14575&x-expires=1797260400&x-signature=83HI3h7jaJeeC9GvTdwFRNoaiKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=my2"
+      },
+      "diggCount": 12100,
+      "shareCount": 368,
+      "playCount": 122300,
+      "collectCount": 458,
+      "commentCount": 86,
+      "repostCount": 0,
+      "mentions": [
+        "@Cristian Buca"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6797895144415773702",
+          "name": "cristian.buca",
+          "nickName": "Cristian Buca",
+          "profileUrl": "https://www.tiktok.com/@6797895144415773702"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "adadumitru",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

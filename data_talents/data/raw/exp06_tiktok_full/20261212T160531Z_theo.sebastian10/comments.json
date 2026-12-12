@@ -1,0 +1,100 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@theo.sebastian10/video/7696645555459476758",
+      "https://www.tiktok.com/@theo.sebastian10/video/7707814181050830102"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "JxD2gpPLjLdDJjgdL",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 2,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 6,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "gxARmePq1YvO3G7ft"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@theo.sebastian10/video/7707814181050830102",
+      "comment_id": "7709441354837213974",
+      "text": "Primu",
+      "created": "2026-11-18T09:30:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@theo.sebastian10/video/7707814181050830102",
+      "comment_id": "7714451823239824150",
+      "text": "kgn6782",
+      "created": "2026-12-01T21:33:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@theo.sebastian10/video/7696645555459476758",
+      "comment_id": "7696645811346096918",
+      "text": "prm",
+      "created": "2026-10-14T21:57:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@theo.sebastian10/video/7696645555459476758",
+      "comment_id": "7696658666350445334",
+      "text": "😁😁",
+      "created": "2026-10-14T22:47:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@theo.sebastian10/video/7696645555459476758",
+      "comment_id": "7696854960310436630",
+      "text": "👍👍👍",
+      "created": "2026-10-15T11:28:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@theo.sebastian10/video/7696645555459476758",
+      "comment_id": "7698760241152246550",
+      "text": "Pentru comenzile expediate în România din afara UE se vor aplica taxe suplimentare legate de import.",
+      "created": "2026-10-20T14:42:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": true
+    }
+  ]
+}

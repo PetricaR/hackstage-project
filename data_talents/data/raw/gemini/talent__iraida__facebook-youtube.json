@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:iraida",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: IRAIDA\nInternal id: talent:iraida\nAgency (Global Talent United) profile: music. IRAIDA is a singer, songwriter and composer from Romania, working her way up to the #1 hit charts. She has written songs for artists like Banx & Ranx, Rêve, INNA, Alexandra Stan, Sak Noel, SICKOTOY, Antonia, Nicole Cherry, Elvana Gjata and more. Also, her collab with Manuel Riva, “Modern Love”, broke the charts becoming no. 1 most Shazamed song in several countries. IRAIDA is one of the most appreciated and well-known Romanian composers in the music industry, continuously rising due to her imagination and ability to immerse herself in various creative roles, successfully expressing any human e\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/iraidaofficial/\n- tiktok: https://www.tiktok.com/@iraidahere (IRAIDAofficial), followers 58100\n\nFind this person's OWN official account on each of these platforms: youtube, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@IraidaOfficial\",\"url\":\"https://www.youtube.com/@IraidaOfficial\",\"display_name\":\"IRAIDA\",\"followers\":34300,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"IRAIDA's official YouTube channel (@IraidaOfficial, channel ID UCB8oboX8EzyrUoa2wE0oxNg) shows 34.3K subscribers, publishes her Global Records / Hybrid Records releases through 2026, and cross-links to her confirmed Instagram (instagram.com/iraidaofficial) and TikTok (tiktok.com/@iraidahere) in its Links section and video descriptions. It is also corroborated by Viberate and her Unbooked artist profile.\",\"sources\":[\"https://www.youtube.com/@IraidaOfficial\",\"https://www.youtube.com/channel/UCB8oboX8EzyrUoa2wE0oxNg\",\"https://unbooked.ro/iraida\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"irairaida\",\"url\":\"https://www.facebook.com/irairaida\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Officially cross-linked as facebook.com/irairaida in the Links section of IRAIDA's official YouTube channel (@IraidaOfficial) alongside her confirmed Instagram and TikTok, and consistently listed as fb.com/irairaida in her official Global Records / Hybrid Records music video descriptions through 2026. Also confirmed in her November 2025 Daily Magazine interview and Unbooked artist profile.\",\"sources\":[\"https://www.youtube.com/@IraidaOfficial\",\"https://www.youtube.com/watch?v=_zPeje-QNkQ\",\"https://unbooked.ro/iraida\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 28,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1427
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1655
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1427,
+  "total_output_tokens": 1655,
+  "total_thought_tokens": 2917,
+  "total_tokens": 5999,
+  "total_tool_use_tokens": 0
+ }
+}

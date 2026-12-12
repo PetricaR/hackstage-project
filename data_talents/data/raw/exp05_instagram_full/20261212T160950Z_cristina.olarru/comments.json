@@ -1,0 +1,164 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DfZW--wsQBV/",
+      "https://www.instagram.com/p/DghsUTdMudG/",
+      "https://www.instagram.com/p/DgpSe-7MfeD/",
+      "https://www.instagram.com/p/DgfImaZM2U7/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "QagPrUPVBo3NMSF0C",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 11
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgpSe-7MfeD/",
+      "comment_id": "18102364259393822",
+      "text": "😍",
+      "timestamp": "2026-12-10T10:03:53.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpSe-7MfeD/",
+      "comment_id": "17918420238579765",
+      "text": "❤️❤️",
+      "timestamp": "2026-12-08T07:45:17.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgpSe-7MfeD/",
+      "comment_id": "17927213715220202",
+      "text": "wowwww, ce păr superb 😍😍",
+      "timestamp": "2026-12-07T22:09:14.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18139412182657596",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-11-09T15:16:33.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18119262488025329",
+      "text": "Ce tare 😂❤️",
+      "timestamp": "2026-11-09T14:03:06.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18127868206926969",
+      "text": "😍😍",
+      "timestamp": "2026-11-06T12:27:34.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18656619619028121",
+      "text": "😍😍😍😍 ador",
+      "timestamp": "2026-11-06T11:01:24.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18130643927486744",
+      "text": "Supeeer tareee Cristinaa🙌❤️",
+      "timestamp": "2026-11-06T10:48:33.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18112070300628859",
+      "text": "😍😍😍",
+      "timestamp": "2026-11-06T10:47:23.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "18112999325112004",
+      "text": "ce idee faină de clip 😍😍",
+      "timestamp": "2026-11-06T10:36:03.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfZW--wsQBV/",
+      "comment_id": "17964897534237819",
+      "text": "Genial❤️",
+      "timestamp": "2026-11-06T10:23:32.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgfImaZM2U7/",
+      "comment_id": "18137868091675362",
+      "text": "Haha, intresantă noțiunea de \"pink flag\"",
+      "timestamp": "2026-12-03T13:16:58.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DghsUTdMudG/",
+      "comment_id": "18178215748452219",
+      "text": "Beauty 😍",
+      "timestamp": "2026-12-06T12:32:31.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DghsUTdMudG/",
+      "comment_id": "17971341837217615",
+      "text": "Senzuală!❤️",
+      "timestamp": "2026-12-05T16:09:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DghsUTdMudG/",
+      "comment_id": "18152625979601849",
+      "text": "Wow 🥰",
+      "timestamp": "2026-12-04T13:09:24.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DghsUTdMudG/",
+      "comment_id": "17978161977188474",
+      "text": "Superbă ești❤️",
+      "timestamp": "2026-12-04T12:26:22.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

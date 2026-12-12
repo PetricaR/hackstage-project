@@ -1,0 +1,110 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "https://www.tiktok.com/@gusturoi/video/7714730864189443350"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "OqtK0Jh3aZGRa1cIO",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 2,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 7,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "gOeabIerSLeiDGWSn"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7714730864189443350",
+      "comment_id": "7714731768456659734",
+      "text": "De ani de zile,Fairy!Indiferent de formula 😁😁😁",
+      "created": "2026-12-02T15:40:05.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7714730864189443350",
+      "comment_id": "7714876719858172694",
+      "text": "sunt fairycit 🫪",
+      "created": "2026-12-03T01:06:02.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "comment_id": "7714620432104719143",
+      "text": "consumă mult am si eu in Anglia asa",
+      "created": "2026-12-02T08:28:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "comment_id": "7696576708225221398",
+      "text": "Hala madrid",
+      "created": "2026-10-14T17:29:01.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "comment_id": "7696542307311633174",
+      "text": "",
+      "created": "2026-10-14T15:15:41.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "comment_id": "7698077275185513218",
+      "text": "se poate folosi si cu h de copt?",
+      "created": "2026-10-18T18:32:01.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "comment_id": "7696548198681608982",
+      "text": "Top,mâine vine airfrayer ul și mă apuc și eu 😅",
+      "created": "2026-10-14T15:38:31.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

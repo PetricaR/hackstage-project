@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:domnisoara-ovaz",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Domnisoara ovaz\nInternal id: talent:domnisoara-ovaz\nAgency (Global Talent United) profile: Content Creator. Passionate about cooking healthy desserts, photography, traveling, flowers, music, and many other things, Domnisoara ovaz shows us her passion for oats, specifically her desire to make it as popular in Romania as it is in the UK (porridge). Additionally, she is a big foodie – she loves creating content with restaurants and delicious food.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/domnisoara_ovaz_/\n- tiktok: https://www.tiktok.com/@foodie_ella_ (🌸 Domnișoara Ovăz 🌸), followers 26600\n\nFind this person's OWN official account on each of these platforms: youtube, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"No official YouTube channel was found under Domnisoara Ovaz, domnisoara_ovaz_, foodie_ella_, oatsupella, or her real name Elena Curea. Her Global Talent United agency page and unbooked.ro profile only list Instagram and TikTok, and her Instagram bio contains no YouTube link. A similarly named channel (@EllaCooking) belongs to a different Austria-based creator.\", \"sources\": [\"https://www.instagram.com/domnisoara_ovaz_/\", \"https://www.tiktok.com/@foodie_ella_\"]}, {\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"No official Facebook page or creator profile was found under Domnisoara Ovaz, domnisoara_ovaz_, foodie_ella_, oatsupella, or Elena Curea. Her Global Talent United agency profile, unbooked.ro listing, and Instagram bio only reference Instagram and TikTok with no Facebook link.\", \"sources\": [\"https://www.instagram.com/domnisoara_ovaz_/\", \"https://www.tiktok.com/@foodie_ella_\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 32,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1384
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1610
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1384,
+  "total_output_tokens": 1610,
+  "total_thought_tokens": 2338,
+  "total_tokens": 5332,
+  "total_tool_use_tokens": 0
+ }
+}

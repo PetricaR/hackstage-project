@@ -1,0 +1,53 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DeeownNNzTb/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "zFbYeuTZQ2RC2yTPC",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DeeownNNzTb/",
+      "comment_id": "18097101470559714",
+      "text": "Mușchiuleț de piept de pui?N-am auzit in viata mea...",
+      "timestamp": "2026-10-14T21:20:30.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DeeownNNzTb/",
+      "comment_id": "18179585548438329",
+      "text": "Dă-mi adresa, că viiin! 😍",
+      "timestamp": "2026-10-14T17:04:22.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DeeownNNzTb/",
+      "comment_id": "18130646767809527",
+      "text": "The king is back",
+      "timestamp": "2026-10-14T15:03:59.000Z",
+      "likes": 6,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DeeownNNzTb/",
+      "comment_id": "18125891335879709",
+      "text": "E cel mai top! Jur 🔥",
+      "timestamp": "2026-10-14T14:57:32.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

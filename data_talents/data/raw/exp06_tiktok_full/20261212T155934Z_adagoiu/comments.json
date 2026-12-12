@@ -1,0 +1,71 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@adagoiu/video/7713971642623479062",
+      "https://www.tiktok.com/@adagoiu/video/7718356475097140502",
+      "https://www.tiktok.com/@adagoiu/video/7716231656692124950"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "rum6cl75E6TBGi5qd",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 3,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 3,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "DRcGVXOBhicR61OlV"
+  ],
+  "posts_rescraped": 3,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@adagoiu/video/7713971642623479062",
+      "comment_id": "7713973352809562902",
+      "text": "am zis ca esti sienna spiro 🤍",
+      "created": "2026-11-30T14:36:54.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@adagoiu/video/7718356475097140502",
+      "comment_id": "7718404745156707094",
+      "text": "De unde e jacheta/sacoul?",
+      "created": "2026-12-12T13:12:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@adagoiu/video/7716231656692124950",
+      "comment_id": "7716768944291562262",
+      "text": "Ada,de unde este blanita?btw:esti superba😍🤗",
+      "created": "2026-12-08T03:27:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

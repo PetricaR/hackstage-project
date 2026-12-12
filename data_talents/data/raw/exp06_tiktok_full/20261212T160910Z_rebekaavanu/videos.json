@@ -1,0 +1,3216 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "rebekaavanu"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "AO0SkAE1BH3UAxW0B",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7657852929159843094",
+      "text": "toate rutinele mele intr-un singur clip, par, skincare, body care v-am lasat intro la ce minut le gasiti pe fiecare 🥰🥰 nu uita de like si fllw daca ti a placut 🎥🎀 #skincare #haircare #nightroutine #rebekaavanu #theshinediaries ",
+      "textLanguage": "ro",
+      "createTime": 1782982835,
+      "createTimeISO": "2026-07-02T09:00:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Rebeka Avanu ⭐️",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/b884ef6a1f1246af6e39f6b520a968f8/6b1dc971/video/tos/no1a/tos-no1a-v-2370-no/oMBPQolhnGBECYZdjAB5cid9JAOkKiEaAYMA6/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=andscXc5cnM1PDMzbzU8NUBpandscXc5cnM1PDMzbzU8NUAxYi5kMmQ0ZTBhLS1kMTFzYSMxYi5kMmQ0ZTBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00068000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7657853163973659414"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7657852929159843094",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 869,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAIinqI9EiMNBNZxAKDYTY59VwB8UPPaGkBvT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=OuY5EvKJbNmZ9YbVgsTAOnIw%2BUg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20260702090035-7657852929159843094-eng-US.vtt?signature=1HtJKJ2l8xiy0vCa07dS0",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0db13929d61c03fbb8d1ff1707ec7268/6b201811/video/tos/useast5/tos-useast5-v-0068c799-tx/fc034bacf47245a79d44cfa505e7b17a/?a=1988&bti=ODszNWYuMDE6&&bt=3344&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=amlpOHc5cmc1PDMzbzczNUBpamlpOHc5cmc1PDMzbzczNUAzbi9pMmRrYjBhLS1kMTFzYSMzbi9pMmRrYjBhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00068000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20260702090035-7657852929159843094-ron-RO.vtt?signature=j4gDo7Y5n3HyO9NAiWJk",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8f4359e77f0a58133233dc6345b3f8d2/6b201811/video/tos/useast5/tos-useast5-v-0068c799-tx/682f5663bc024efc850cbec3422d1f27/?a=1988&bti=ODszNWYuMDE6&&bt=3344&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=amlpOHc5cmc1PDMzbzczNUBpamlpOHc5cmc1PDMzbzczNUAzbi9pMmRrYjBhLS1kMTFzYSMzbi9pMmRrYjBhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00068000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAIinqI9EiMNBNZxAKDYTY59VwB8UPPaGkBvT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=OuY5EvKJbNmZ9YbVgsTAOnIw%2BUg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1290,
+      "shareCount": 15,
+      "playCount": 68200,
+      "collectCount": 152,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "skincare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "haircare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nightroutine",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "theshinediaries",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7652441504304074006",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1781722886,
+      "createTimeISO": "2026-06-17T19:01:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - ️",
+        "musicAuthor": "reall.shiii25",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/77b3b34b20e3bf9c56eb80e6dc292f45/6b1dc65c/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ooCAQFIZt061D6sAJfLBOnUsgQE3BDAEfoqGE9/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=anlma3A5cnBoNjMzODU8NEBpanlma3A5cnBoNjMzODU8NEByNWBiMmRjajVhLS1kMS1zYSNyNWBiMmRjajVhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/588fb1d182e0c1ca593c5b4d9e361267~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bd6e0120&x-expires=1797264000&x-signature=oXiXlBzvHa2F8dbp1dipeuVV2CE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/588fb1d182e0c1ca593c5b4d9e361267~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bd6e0120&x-expires=1797264000&x-signature=oXiXlBzvHa2F8dbp1dipeuVV2CE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7552795343113521921"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7652441504304074006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okBtumZvoCEiFGyLU4P76IABjIawICi1YB8hY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jC0HAPb99alb%2BdldC0efecwqTO8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okBtumZvoCEiFGyLU4P76IABjIawICi1YB8hY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jC0HAPb99alb%2BdldC0efecwqTO8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3999,
+      "shareCount": 67,
+      "playCount": 118800,
+      "collectCount": 197,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7568425757790309634",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1762161451,
+      "createTimeISO": "2025-11-03T09:17:31.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Rebeka Avanu ⭐️",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/7e56011d97a1e82b3b1b1a4ebb51e499/6b1dc687/video/tos/no1a/tos-no1a-v-2370-no/oo1MIkOuvDCl5dAeAHFoFJpAAUigGBKCIKfoQE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=ajZvbW45cmU6NzMzbzU8NUBpajZvbW45cmU6NzMzbzU8NUAwL2hfMmRzMzFhLS1kMTFzYSMwL2hfMmRzMzFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7568425750001453826"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7568425757790309634",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 123,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8IMT4PIjIfAyI3efkIAFxGSMyVLILNODAiZcE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jgA91E%2BbZEwz%2BKV1gJsEoMFBCdc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20251103091731-7568425757790309634-eng-US.vtt?signature=1pfgywpJzGOpz4FznMywG",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/db8237c6717f4fcaa6024886ed440bb7/6b201527/video/tos/useast5/tos-useast5-v-0068c799-tx/b471d8f87c2b4e15854565fa7d542f92/?a=1988&bti=ODszNWYuMDE6&&bt=848&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=am03a3k5cjw6NzMzbzczNUBpam03a3k5cjw6NzMzbzczNUBebGJzMmRrMzFhLS1kMTFzYSNebGJzMmRrMzFhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20251103091731-7568425757790309634-ron-RO.vtt?signature=FOjKmTSJQlEc0QDStYpH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b8367b7ee20dcc57df3ec5d40b795a4d/6b201527/video/tos/useast5/tos-useast5-v-0068c799-tx/1bcb61d3bab34101bd80a21220ef2161/?a=1988&bti=ODszNWYuMDE6&&bt=848&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=am03a3k5cjw6NzMzbzczNUBpam03a3k5cjw6NzMzbzczNUBebGJzMmRrMzFhLS1kMTFzYSNebGJzMmRrMzFhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8IMT4PIjIfAyI3efkIAFxGSMyVLILNODAiZcE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=jgA91E%2BbZEwz%2BKV1gJsEoMFBCdc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 45900,
+      "shareCount": 1677,
+      "playCount": 610700,
+      "collectCount": 3369,
+      "commentCount": 617,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718443009389497623",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1797090061,
+      "createTimeISO": "2026-12-12T15:41:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "envyexus",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/4f28f1df1d46b444fdb79a9ffca7560b/6b1dc642/video/tos/useast5/tos-useast5-v-27dcd7-tx/osACpEYEBoR8kAnMwifjBEAABiOyA1BK29HE0U/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=amYzZnc5cmY8OzMzZzU8NEBpamYzZnc5cmY8OzMzZzU8NEAwL2k0MmRjcF5hLS1kMS9zYSMwL2k0MmRjcF5hLS1kMS9zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/0a61b5244169991576b46e06146f8f04~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7baa910e&x-expires=1797264000&x-signature=OU6gssc1CAn16yotxWtq4j0Oca4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/0a61b5244169991576b46e06146f8f04~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7baa910e&x-expires=1797264000&x-signature=OU6gssc1CAn16yotxWtq4j0Oca4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7643908338321378062"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718443009389497623",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 198,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oITQCfJ9DFMrFFeEAdEaWlIwHBkItH8g09RTrA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=GA%2F4GUa%2Ba7%2FxRyEiui79NrkfEvc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20261212154101-7718443009389497623-ron-RO.vtt?signature=1OvqlzAlM8p6NPj9TGpJE",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/32f46dd80193e50f280d43d6a90845f9/6b201572/video/tos/useast5/tos-useast5-v-0068c799-tx/2a3a1796f3a34b95b419cdd87904d6b1/?a=1988&bti=ODszNWYuMDE6&&bt=10697&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=ajx1aXQ5cmpwZjMzbzczNUBpajx1aXQ5cmpwZjMzbzczNUAwbGtfMmQ0aWJhLS1kMTFzYSMwbGtfMmQ0aWJhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oITQCfJ9DFMrFFeEAdEaWlIwHBkItH8g09RTrA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=GA%2F4GUa%2Ba7%2FxRyEiui79NrkfEvc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 120,
+      "shareCount": 1,
+      "playCount": 1146,
+      "collectCount": 3,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718365639697501462",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1797072048,
+      "createTimeISO": "2026-12-12T10:40:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "lyrics",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/78236bbcb623d9ffdcce501ca5c1fec8/6b1dc646/video/tos/no1a/tos-no1a-v-2370-no/o8oAdLfEWAv8UDyIRIDvTREgAnIMFkoAD9Ce6f/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=amg7Zng5cmp4PDMzbzU8NUBpamg7Zng5cmp4PDMzbzU8NUBwZXJoMmRza2NhLS1kMTFzYSNwZXJoMmRza2NhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/140d94f6f04eebef40069be90217e157~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5a00cd0a&x-expires=1797264000&x-signature=Qcf%2BHnRbLC3htnnDkwBF%2BlLP3yE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/140d94f6f04eebef40069be90217e157~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5a00cd0a&x-expires=1797264000&x-signature=Qcf%2BHnRbLC3htnnDkwBF%2BlLP3yE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7665104286141008662"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718365639697501462",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4bfe98bf847b4cc4ba230a647faba756~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=hZvnxiWs1K820dwa46ZzTlztTKE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4bfe98bf847b4cc4ba230a647faba756~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=hZvnxiWs1K820dwa46ZzTlztTKE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 168,
+      "shareCount": 1,
+      "playCount": 1412,
+      "collectCount": 1,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4bfe98bf847b4cc4ba230a647faba756~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=dq2K%2Bpxcxnv%2FCe%2FcdmizT%2F2CAN0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4bfe98bf847b4cc4ba230a647faba756~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=dq2K%2Bpxcxnv%2FCe%2FcdmizT%2F2CAN0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/17ec6a1cff1c4b27bb63d3a34e35f762~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=uVEbwsiWtpeRemz4id48oU94CdA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/17ec6a1cff1c4b27bb63d3a34e35f762~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=uVEbwsiWtpeRemz4id48oU94CdA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/39f7b740869a4383a45fd828068750a9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=o0O0OnfWFC69F9wDubZwOKVnzYQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/39f7b740869a4383a45fd828068750a9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=o0O0OnfWFC69F9wDubZwOKVnzYQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/baee119b6ac3436f9f6b5205ed98c704~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=hENdYR6Vhvpbx11RxefzP8ZR0R8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/baee119b6ac3436f9f6b5205ed98c704~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=hENdYR6Vhvpbx11RxefzP8ZR0R8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c027f8c7a1e41f7aa9e420ad371c41e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=W2R%2BIpBLGAOdefSn61ZX16xZKIw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/2c027f8c7a1e41f7aa9e420ad371c41e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=W2R%2BIpBLGAOdefSn61ZX16xZKIw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718350627222392086",
+      "text": "#yungstar #newmusic #bff ",
+      "textLanguage": "un",
+      "createTime": 1797068556,
+      "createTimeISO": "2026-12-12T09:42:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "YUNGSTAR",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/6841e40be74928f22b2c8a0dec758f05/6b1dc61f/video/tos/no1a/tos-no1a-v-2370-no/o4AHkEFEDfUmFBWYgEfYCUAAtF8VArFUR2WJmc/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3J4NXU5cjQ4ZjMzbzU8NUBpM3J4NXU5cjQ4ZjMzbzU8NUBfbmtjMmRjZ2JhLS1kMTFzYSNfbmtjMmRjZ2JhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718142265889245974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718350627222392086",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oswnI8LxfHIN3ygdLDGAQ3OMj0WAFDwIoiIeek~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=XYQkpJAVheuurilO40fatVgz0lQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oswnI8LxfHIN3ygdLDGAQ3OMj0WAFDwIoiIeek~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=XYQkpJAVheuurilO40fatVgz0lQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 93,
+      "shareCount": 9,
+      "playCount": 1457,
+      "collectCount": 0,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "yungstar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "newmusic",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bff",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718152064169413910",
+      "text": "nemzz vin",
+      "textLanguage": "en",
+      "createTime": 1797022321,
+      "createTimeISO": "2026-12-11T20:52:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "YUNGSTAR",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/bf977d3bfe04e7d6e148090af4d07867/6b1dc632/video/tos/no1a/tos-no1a-v-2370-no/oYfrbEocjIAAwIEWANLeLDAG3HTA18EGTAGeoh/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3E1cXk5cmZrZjMzbzU8NUBpM3E1cXk5cmZrZjMzbzU8NUByZXIuMmQ0cWFhLS1kMTFzYSNyZXIuMmQ0cWFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7717796110265355030"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718152064169413910",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEGEtHCYzFyKABkzDr1tRhgZJEIefFrDQ4xOJ8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=oyeo6BeQKjE2q6EgmjuaAKMgIH8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEGEtHCYzFyKABkzDr1tRhgZJEIefFrDQ4xOJ8~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=oyeo6BeQKjE2q6EgmjuaAKMgIH8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 338,
+      "shareCount": 7,
+      "playCount": 3101,
+      "collectCount": 6,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718045128065174806",
+      "text": "grwm în timp ce vorbim de paris #paristrip #grwm #storytime ",
+      "textLanguage": "ro",
+      "createTime": 1796997423,
+      "createTimeISO": "2026-12-11T13:57:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Rebeka Avanu ⭐️",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/c59948f12183227a05905da1f882ceb3/6b1dc861/video/tos/no1a/tos-no1a-v-2370-no/oEpYwEAlvAABAixlAa0AYCTZuAcBiixNEvBWA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=MzV0c2s5cnIzZjMzbzU8NUBpMzV0c2s5cnIzZjMzbzU8NUAtc2E2MmRrL2JhLS1kMTFzYSMtc2E2MmRrL2JhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00060000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718045378997668630"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718045128065174806",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 597,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooIL8lD7FrzZNA4fVjiCADEI0wrIQICfAWfptE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=SHd9ZxANGo823MxsYIeSAXxR3P4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20261211135703-7718045128065174806-ron-RO.vtt?signature=1eeBATENZhg2BqbSVCELg",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f37168c97c50bd33e1ccf296354b23b0/6b201701/video/tos/useast5/tos-useast5-v-0068c799-tx/7b39340e39f44a46989f45f1df98f349/?a=1988&bti=ODszNWYuMDE6&&bt=5624&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=anNwOHI5cjl5ZjMzbzczNUBpanNwOHI5cjl5ZjMzbzczNUBkMTNhMmRjcmFhLS1kMTFzYSNkMTNhMmRjcmFhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00060000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooIL8lD7FrzZNA4fVjiCADEI0wrIQICfAWfptE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=SHd9ZxANGo823MxsYIeSAXxR3P4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3895,
+      "shareCount": 139,
+      "playCount": 42800,
+      "collectCount": 303,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paristrip",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "grwm",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "storytime",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718020127534501142",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796991601,
+      "createTimeISO": "2026-12-11T12:20:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Rebeka Avanu ⭐️",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/f36d1edc07ac8e28a5ad19f7603e229d/6b1dc631/video/tos/no1a/tos-no1a-v-2370-no/owIDWNAmrAyeoD05fWpL4pAEEAIO3BAI7AfFT1/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=MzM0aW05cnZ4ZjMzbzU8NUBpMzM0aW05cnZ4ZjMzbzU8NUBxNmBiMmRraGFhLS1kMTFzYSNxNmBiMmRraGFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/1fa9aeb1c1a3f393c5eb81d9106e17ca~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=096a2cb9&x-expires=1797264000&x-signature=PaBS%2FX3eAj0Cn07GistdojUEJUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7718020153438571286"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718020127534501142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 37,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0pNDfeqIE6IIn6kFBWAFDgbEdjeAlKOkLE7bm~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=La%2FKHI3oAKI%2BMDFazBS0KDqgiEU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20261211122001-7718020127534501142-ron-RO.vtt?signature=1xgb9g9qu3LbdXcpcrCsF",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2ed6b73eeeffc879ebc411f06f953fb0/6b2014d1/video/tos/useast5/tos-useast5-v-0068c799-tx/42c934e218d14596a1e067636fa1cc91/?a=1988&bti=ODszNWYuMDE6&&bt=7003&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=Mzdmcng5cnR4ZjMzbzczNUBpMzdmcng5cnR4ZjMzbzczNUA0aTAvMmRraGFhLS1kMTFzYSM0aTAvMmRraGFhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0pNDfeqIE6IIn6kFBWAFDgbEdjeAlKOkLE7bm~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=La%2FKHI3oAKI%2BMDFazBS0KDqgiEU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 482,
+      "shareCount": 15,
+      "playCount": 6726,
+      "collectCount": 15,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718010631512673558",
+      "text": "Cozonac Latte + gloss Cozonac de la Cupio = the perfect match☕💋 Între 11–13 decembrie, la Cream Dream, primești un gloss cadou la fiecare băutură cumpărată, iar 40% din vânzări merg către construirea celor două case. Facem bine împreună! 🤍#rebekaavanu #fyp #creamdream ",
+      "textLanguage": "ro",
+      "createTime": 1796989389,
+      "createTimeISO": "2026-12-11T11:43:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sugar",
+        "musicAuthor": "🎶memory lane🎶",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/c452bc80d7edae2ee880663fbf93fb86/6b1dc629/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ab03bc3c48ef4df6937f9e9b833c11fe/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=video_mp4&rc=M3I7aDhseXRkNTMzODU8M0BpM3I7aDhseXRkNTMzODU8M0AtM28zXjY1LmlgLS1kMTRzYSMtM28zXjY1LmlgLS1kMTRzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0118aa231ab75effb5d5ade3de7aaa46~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=50fd3f6c&x-expires=1797264000&x-signature=Zf6MxCTI1KrR7pMK7ZTiyVx6WTA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0118aa231ab75effb5d5ade3de7aaa46~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=50fd3f6c&x-expires=1797264000&x-signature=Zf6MxCTI1KrR7pMK7ZTiyVx6WTA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "6965556634680691462"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7718010631512673558",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0325634c5f8491998550b2a8152b3d5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=87fqxT%2FBSBeL%2B7Uk2uv%2BrSGsP%2Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0325634c5f8491998550b2a8152b3d5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=87fqxT%2FBSBeL%2B7Uk2uv%2BrSGsP%2Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 148,
+      "shareCount": 4,
+      "playCount": 3314,
+      "collectCount": 7,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "creamdream",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0325634c5f8491998550b2a8152b3d5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=87fqxT%2FBSBeL%2B7Uk2uv%2BrSGsP%2Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0325634c5f8491998550b2a8152b3d5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=87fqxT%2FBSBeL%2B7Uk2uv%2BrSGsP%2Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a0abe7be46e34b11b10ba70157f37b0b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=F%2BJgkw3IhfUm7Z50CKqXV9AroqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a0abe7be46e34b11b10ba70157f37b0b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=F%2BJgkw3IhfUm7Z50CKqXV9AroqE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0fef0274e9c0451ba3780a94fc60de15~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=xzlh7mm5z%2BBGIgPGTXYJn5QPCCw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0fef0274e9c0451ba3780a94fc60de15~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=xzlh7mm5z%2BBGIgPGTXYJn5QPCCw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/94e97be6bea94e0eafce9e600db6a668~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=tQGtZpk13N7TJQUIRsPf3vmrhQI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/94e97be6bea94e0eafce9e600db6a668~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=tQGtZpk13N7TJQUIRsPf3vmrhQI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b570ddb850f14a5a8abe2af3ded4c9ea~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=xh6uoXgZFsV3z4x0RyRDVXk4IMQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b570ddb850f14a5a8abe2af3ded4c9ea~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=xh6uoXgZFsV3z4x0RyRDVXk4IMQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/43fdb6bd51e44e6cafbe9f71876b0558~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=M8FFpTZiiXq7XNnLdBumYEOmGUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/43fdb6bd51e44e6cafbe9f71876b0558~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=M8FFpTZiiXq7XNnLdBumYEOmGUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717966567845154070",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796979131,
+      "createTimeISO": "2026-12-11T08:52:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "21 savage a lot",
+        "musicAuthor": "Kev",
+        "musicOriginal": true,
+        "musicAlbum": "kevboyperry",
+        "playUrl": "https://v19.tiktokcdn-us.com/f41e191bf1bee9361dccfbbe3a1604b6/6b1dc615/video/tos/useast5/tos-useast5-v-27dcd7-tx/29d962e9a00545faa3388922cedece73/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=anY5M2Y6ZjU3NzMzNzU8M0BpanY5M2Y6ZjU3NzMzNzU8M0ByLS4ycjRvX2dgLS1kMTZzYSNyLS4ycjRvX2dgLS1kMTZzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00070000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7335047451847426053~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=211c0df6&x-expires=1797264000&x-signature=9%2BQpO%2Bw00T48Q5U%2FT2zMVNW%2FcNA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7335047451847426053~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=211c0df6&x-expires=1797264000&x-signature=9%2BQpO%2Bw00T48Q5U%2FT2zMVNW%2FcNA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "6642503577241651974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717966567845154070",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocvt2i5IBBAbiPtNXIEbQaYuvxCxEtwZcBruG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=c6rzAuiObcTFtgIDTvlj3KZzlS0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocvt2i5IBBAbiPtNXIEbQaYuvxCxEtwZcBruG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=c6rzAuiObcTFtgIDTvlj3KZzlS0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 130,
+      "shareCount": 1,
+      "playCount": 3110,
+      "collectCount": 0,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717965716258835734",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796978934,
+      "createTimeISO": "2026-12-11T08:48:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "look",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/7c2251c12322d9aa2833156fe0f546c6/6b1dc628/video/tos/alisg/tos-alisg-v-27dcd7/o8PIcfyeQpmQAr2F5YLGeGMmfFJLAAPAAkvrQX/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=amh2OHM5cnI2ZTMzODU8NEBpamh2OHM5cnI2ZTMzODU8NEA2bWJpMmRrc29hLS1kMS1zYSM2bWJpMmRrc29hLS1kMS1zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c04d29f028b8b95af209bd34c59212e1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3b84183&x-expires=1797264000&x-signature=rk1leGGjGAvW2ySKf6eAEF1UToY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c04d29f028b8b95af209bd34c59212e1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e3b84183&x-expires=1797264000&x-signature=rk1leGGjGAvW2ySKf6eAEF1UToY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7707418045029403412"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717965716258835734",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oALHenLWNAhqLSlKI4Z3hj4DI1uegeP1IOAAQG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=KNsegkVi26q4MVUJP8xhfkNe4zo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oALHenLWNAhqLSlKI4Z3hj4DI1uegeP1IOAAQG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=KNsegkVi26q4MVUJP8xhfkNe4zo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 379,
+      "shareCount": 4,
+      "playCount": 5582,
+      "collectCount": 3,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717965313404308758",
+      "text": "outfit of the dayy 🫶🏻🫶🏻 #rebekaavanu #outfitinspo ",
+      "textLanguage": "en",
+      "createTime": 1796978839,
+      "createTimeISO": "2026-12-11T08:47:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Originalton",
+        "musicAuthor": "Sergy",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/728161bc26507487d73708e35b1c3714/6b1dc62e/video/tos/useast2a/tos-useast2a-v-2370-euttp/oMviaAA0BCiAlsCLAHCEEBwpgzQsMiyqozoZX/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=amo3am05cjVtZDMzZjU8NUBpamo3am05cjVtZDMzZjU8NUAwL2ltMmRrMjJhLS1kMTNzYSMwL2ltMmRrMjJhLS1kMTNzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/7a93a8120fdab34e39145a1f30b5cf1e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=05e3f95f&x-expires=1797264000&x-signature=S%2FSQEtp%2FCZYGJAXOU%2Bxj%2FYrSinE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/7a93a8120fdab34e39145a1f30b5cf1e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=05e3f95f&x-expires=1797264000&x-signature=S%2FSQEtp%2FCZYGJAXOU%2Bxj%2FYrSinE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7677285553527802656"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717965313404308758",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMbcpFBRkDr0G7EgugeVAXJ1IfKiJdFELlQg7C~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=ZIBCfFIKkJoauGuYVObfot0Oezg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMbcpFBRkDr0G7EgugeVAXJ1IfKiJdFELlQg7C~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=ZIBCfFIKkJoauGuYVObfot0Oezg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 446,
+      "shareCount": 0,
+      "playCount": 4361,
+      "collectCount": 3,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outfitinspo",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717948408366992662",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796974900,
+      "createTimeISO": "2026-12-11T07:41:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "belong to the city drake version",
+        "musicAuthor": "Champagnepapi",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/8dbb192dccf7c5fd162e39bf184101cd/6b1dc63b/video/tos/useast5/tos-useast5-v-27dcd7-tx/oURgqIf0CK7UnoSnJJyBDAxivEIdIAF0ACAWfD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=ajc1b245cnc6dzMzZzU8NEBpajc1b245cnc6dzMzZzU8NEBgLV8vMmQ0cWFgLS1kMS9zYSNgLV8vMmQ0cWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d1ebe50b0df99af9920998b199ddeddf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fcabe6c7&x-expires=1797264000&x-signature=b13NRD%2F8U1wUr3brD4EyNUFvQII%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d1ebe50b0df99af9920998b199ddeddf~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fcabe6c7&x-expires=1797264000&x-signature=b13NRD%2F8U1wUr3brD4EyNUFvQII%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7447404418541374254"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717948408366992662",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6b9f168463a34521bc9f499fb37a988f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=CtD%2FySJfQwI1nXcMSdls6b4Kp4Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6b9f168463a34521bc9f499fb37a988f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=CtD%2FySJfQwI1nXcMSdls6b4Kp4Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 1023,
+      "shareCount": 16,
+      "playCount": 15900,
+      "collectCount": 21,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6b9f168463a34521bc9f499fb37a988f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=CtD%2FySJfQwI1nXcMSdls6b4Kp4Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6b9f168463a34521bc9f499fb37a988f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=CtD%2FySJfQwI1nXcMSdls6b4Kp4Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dc84e00618e74b158435fd3c8592352e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=UgLyCDiEZFi6JgIMDsnSUP%2BBn9c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dc84e00618e74b158435fd3c8592352e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=UgLyCDiEZFi6JgIMDsnSUP%2BBn9c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": true,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717800932280388886",
+      "text": "ador mel astaaaaaa #fyp #rebekaavanu #makemeviral ",
+      "textLanguage": "ro",
+      "createTime": 1796940564,
+      "createTimeISO": "2026-12-10T22:09:24.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "YUNGSTAR",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/bf977d3bfe04e7d6e148090af4d07867/6b1dc632/video/tos/no1a/tos-no1a-v-2370-no/oYfrbEocjIAAwIEWANLeLDAG3HTA18EGTAGeoh/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3E1cXk5cmZrZjMzbzU8NUBpM3E1cXk5cmZrZjMzbzU8NUByZXIuMmQ0cWFhLS1kMTFzYSNyZXIuMmQ0cWFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7717796110265355030"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717800932280388886",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o88XeIDRI6jIoVeXr8XNbQkeWxGIpMTQNDQAAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=nrQixQFJWkG026Cx7lqGguf8Sg0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o88XeIDRI6jIoVeXr8XNbQkeWxGIpMTQNDQAAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=nrQixQFJWkG026Cx7lqGguf8Sg0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 80,
+      "shareCount": 8,
+      "playCount": 2979,
+      "collectCount": 0,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makemeviral",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717800026747030806",
+      "text": "shhhhhhh #fyp #paris #yungstar",
+      "textLanguage": "en",
+      "createTime": 1796940353,
+      "createTimeISO": "2026-12-10T22:05:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "YUNGSTAR",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/bf977d3bfe04e7d6e148090af4d07867/6b1dc632/video/tos/no1a/tos-no1a-v-2370-no/oYfrbEocjIAAwIEWANLeLDAG3HTA18EGTAGeoh/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3E1cXk5cmZrZjMzbzU8NUBpM3E1cXk5cmZrZjMzbzU8NUByZXIuMmQ0cWFhLS1kMTFzYSNyZXIuMmQ0cWFhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/02b5836a35976e47d7407b9e01c0e1a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6708f55&x-expires=1797264000&x-signature=Iw%2BGgC%2F4z7Spyc85dHfVSyZ%2FTfw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7717796110265355030"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717800026747030806",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/26ee7f3384cd4563b4117019df06b8b1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=jZNX0eZLjGT1CZaReTIVD9C7rxQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/26ee7f3384cd4563b4117019df06b8b1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=jZNX0eZLjGT1CZaReTIVD9C7rxQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 282,
+      "shareCount": 3,
+      "playCount": 3711,
+      "collectCount": 1,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paris",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "yungstar",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/26ee7f3384cd4563b4117019df06b8b1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=jZNX0eZLjGT1CZaReTIVD9C7rxQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/26ee7f3384cd4563b4117019df06b8b1~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=jZNX0eZLjGT1CZaReTIVD9C7rxQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1b5e25656b6b46d4898c6709a39ec63a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=xDc6SCqq%2BQUBorRm3MajxQlla0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1b5e25656b6b46d4898c6709a39ec63a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=xDc6SCqq%2BQUBorRm3MajxQlla0s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4b9217cd4e5f4fe889a5b8ac408bfae0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=fkR6THh2tNwX2dOdhqFvf7xBb9s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4b9217cd4e5f4fe889a5b8ac408bfae0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=fkR6THh2tNwX2dOdhqFvf7xBb9s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dc350da830d0433eac3908bc46a53494~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=9qwe74qlMnqBtwQaEBI%2F4clvo1Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dc350da830d0433eac3908bc46a53494~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=9qwe74qlMnqBtwQaEBI%2F4clvo1Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717783503760264470",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796936505,
+      "createTimeISO": "2026-12-10T21:01:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "xotw8t",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/8825f858c0bed2e0d215c632ad4974ce/6b1dc634/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oIfohzJCUMDtn0WEF6FtxEA3E1AHEABfO4AVAC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=anJ5NHk5cnZoNTMzaTU8NEBpanJ5NHk5cnZoNTMzaTU8NEBuNHAtMmRjam5hLS1kMTJzYSNuNHAtMmRjam5hLS1kMTJzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/ad14dcb2786336ce5bf1733c658621d6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=38578de1&x-expires=1797264000&x-signature=2pr1Z4eeK68hkhsPttKW1pQMo3g%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/ad14dcb2786336ce5bf1733c658621d6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=38578de1&x-expires=1797264000&x-signature=2pr1Z4eeK68hkhsPttKW1pQMo3g%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7544914077206711070"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717783503760264470",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/95c3f4c3971542819935c10af3c6906e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ADSBcwKO7DGKyqMwC0K%2F2OzyUmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/95c3f4c3971542819935c10af3c6906e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ADSBcwKO7DGKyqMwC0K%2F2OzyUmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 637,
+      "shareCount": 19,
+      "playCount": 6145,
+      "collectCount": 18,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/95c3f4c3971542819935c10af3c6906e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ADSBcwKO7DGKyqMwC0K%2F2OzyUmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/95c3f4c3971542819935c10af3c6906e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ADSBcwKO7DGKyqMwC0K%2F2OzyUmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717781021529296150",
+      "text": "ig:rebekaavanu #dailyvlog #vlogrebekaavanuu #rebekaavanu #theshinediaries ",
+      "textLanguage": "fi",
+      "createTime": 1796935930,
+      "createTimeISO": "2026-12-10T20:52:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Lyrics",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/fe00584322c2496179adf0315f3bf6f2/6b1dc6f1/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oYA66TmfE0i2AqiQAbBWlvi2A6VCAB6EYc1AEK/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3RoaHQ5cjxnMzMzaTU8NEBpM3RoaHQ5cjxnMzMzaTU8NEBnX2dgMmRzY19hLS1kMTJzYSNnX2dgMmRzY19hLS1kMTJzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00058000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/22d111c090dd9390ca34e96b72bfa961~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c3dff079&x-expires=1797264000&x-signature=IwFb8wlzmIX70QtejdwhsmVqfX0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/22d111c090dd9390ca34e96b72bfa961~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c3dff079&x-expires=1797264000&x-signature=IwFb8wlzmIX70QtejdwhsmVqfX0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7500419202042333983"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717781021529296150",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 163,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUpQg7GI5zeEFAr86FxzEGEIbDmPfoAQRCBBQk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=EagYDQvH%2Fpg3idHIE1BPWRUMSTs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20261210205210-7717781021529296150-ron-RO.vtt?signature=1L6LYfqsLZ6698axb2UkR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/2dffcd864da6f33850ec774915c9993a/6b201550/video/tos/useast5/tos-useast5-v-0068c799-tx/3f8357a8a426485b9472b77f78445fd0/?a=1988&bti=ODszNWYuMDE6&&bt=10943&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=Mzs6aW05cnZrZjMzbzczNUBpMzs6aW05cnZrZjMzbzczNUBjNl9iMmRzLWFhLS1kMTFzYSNjNl9iMmRzLWFhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUpQg7GI5zeEFAr86FxzEGEIbDmPfoAQRCBBQk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=EagYDQvH%2Fpg3idHIE1BPWRUMSTs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1224,
+      "shareCount": 13,
+      "playCount": 11800,
+      "collectCount": 32,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "dailyvlog",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vlogrebekaavanuu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "theshinediaries",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717756679672089878",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796930261,
+      "createTimeISO": "2026-12-10T19:17:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Little fox",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/54a79813831562aed6e7696374381fa7/6b1dc626/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/dce796eb18d74858a70e6fce2b188c72/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=am47dDs6Zm9maTMzODU8NEBpam47dDs6Zm9maTMzODU8NEBsMmdpcjRvMC1gLS1kMS1zYSNsMmdpcjRvMC1gLS1kMS1zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a8a7042764f67f2638d69642b0b2a070~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=725dc679&x-expires=1797264000&x-signature=o%2BlihJgy%2Feis33zajnGQLUpnNbc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a8a7042764f67f2638d69642b0b2a070~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=725dc679&x-expires=1797264000&x-signature=o%2BlihJgy%2Feis33zajnGQLUpnNbc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7187958091273489154"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717756679672089878",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4WBMWeImAatsFiQbQGVGOAbQfITL9R9GpQfe1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=fMEMRudv2FugwvoWSbIVqTbXQ3A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20261210191741-7717756679672089878-eng-US.vtt?signature=1u6rM2kVuzGXBIIV8SuGT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/de451dcdade450b00d250aad4c7d8c06/6b2014b1/video/tos/useast5/tos-useast5-v-0068c799-tx/73b192d7fa5e4e668996c2715c689b65/?a=1988&bti=ODszNWYuMDE6&&bt=3459&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=ajl0aXQ5cjtpZjMzbzczNUBpajl0aXQ5cjtpZjMzbzczNUA1YnNfMmRraWFhLS1kMTFzYSM1YnNfMmRraWFhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4WBMWeImAatsFiQbQGVGOAbQfITL9R9GpQfe1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=fMEMRudv2FugwvoWSbIVqTbXQ3A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1978,
+      "shareCount": 161,
+      "playCount": 23400,
+      "collectCount": 51,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717623402109881622",
+      "text": "@selly @Beach, Please! Festival @Selly Media #rebekaavanu #globalrecords #beachplease #romania ",
+      "textLanguage": "un",
+      "createTime": 1796899232,
+      "createTimeISO": "2026-12-10T10:40:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "kane",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/df645c013f1c5b5beb50208bd387f890/6b1dc62f/video/tos/useast2a/tos-useast2a-v-2370-euttp/o09KsKAB4iSXBAnARz1xERoA8iEbfhyBEXvmNL/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=amw4ZW85cnJ1czMzZjU8M0Bpamw4ZW85cnJ1czMzZjU8M0BfMi9wMmRzcF9gLS1kMWNzYSNfMi9wMmRzcF9gLS1kMWNzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/f7ab0d3353edba6bb1e4f8c4d21f06f3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d481f59c&x-expires=1797264000&x-signature=k5s50mXAIox2lVpC5LInKcFVPOQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/f7ab0d3353edba6bb1e4f8c4d21f06f3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d481f59c&x-expires=1797264000&x-signature=k5s50mXAIox2lVpC5LInKcFVPOQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7374572223929027360"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717623402109881622",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfYtNaQorx7QgENghdFEEKDBPeOGQRaGukADF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=UJVpNmOrzSfgSnpfB9%2BORvhM2PE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEfYtNaQorx7QgENghdFEEKDBPeOGQRaGukADF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=UJVpNmOrzSfgSnpfB9%2BORvhM2PE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1482,
+      "shareCount": 15,
+      "playCount": 11700,
+      "collectCount": 14,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [
+        "@selly",
+        "@Beach, Please! Festival",
+        "@Selly Media"
+      ],
+      "detailedMentions": [
+        {
+          "id": "18102438",
+          "name": "selly",
+          "nickName": "selly",
+          "profileUrl": "https://www.tiktok.com/@18102438"
+        },
+        {
+          "id": "7073558701823230982",
+          "name": "beachplease",
+          "nickName": "Beach, Please! Festival",
+          "profileUrl": "https://www.tiktok.com/@7073558701823230982"
+        },
+        {
+          "id": "7100479993646580741",
+          "name": "selly.media",
+          "nickName": "Selly Media",
+          "profileUrl": "https://www.tiktok.com/@7100479993646580741"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "globalrecords",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "beachplease",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717619444620610838",
+      "text": "🤓🤓🤓",
+      "textLanguage": "un",
+      "createTime": 1796898314,
+      "createTimeISO": "2026-12-10T10:25:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "ℰ．",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/7cca9ec08e9937ee00b939c24db11d3f/6b1dc618/video/tos/useast2a/tos-useast2a-v-2370-euttp/oIEaKwnAivJiqqBEAxsbgClAc0ImAGPApB9AZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=ajttM2s5cjk8ZjMzZjU8NUBpajttM2s5cjk8ZjMzZjU8NUBhbjJnMmRrbDJhLS1kMTNzYSNhbjJnMmRrbDJhLS1kMTNzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/c814594eb5f9f9a48f4c5caf8a708759~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=df1db2d1&x-expires=1797264000&x-signature=r3SrsZC9mk5zCDqrUF4pD28T2Bc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/c814594eb5f9f9a48f4c5caf8a708759~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=df1db2d1&x-expires=1797264000&x-signature=r3SrsZC9mk5zCDqrUF4pD28T2Bc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713148933115759393"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717619444620610838",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIrGYrcfQWncBEcEQI40ZFAoJRFgxkfc2guDzE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=ADlRzzOIW8YRLHSk8JfjzNop82Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIrGYrcfQWncBEcEQI40ZFAoJRFgxkfc2guDzE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=ADlRzzOIW8YRLHSk8JfjzNop82Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 159,
+      "shareCount": 0,
+      "playCount": 2779,
+      "collectCount": 3,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717618551284059414",
+      "text": "i used to pray for times like this #rebekaavanu #globalrecords #party #majorat #romania ",
+      "textLanguage": "en",
+      "createTime": 1796898103,
+      "createTimeISO": "2026-12-10T10:21:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "2010s",
+        "musicAuthor": "👑",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/5eb21bddd58d265f5e88c0c3209b07fc/6b1dc618/video/tos/useast5/tos-useast5-v-27dcd7-tx/o0IEICIvmWGATFAE5uA2LeFHeLkAJPQof5QvzF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=MzRzdWw5cmdxeDMzZzU8NEBpMzRzdWw5cmdxeDMzZzU8NEAubzRxMmRzcjVgLS1kMS9zYSMubzRxMmRzcjVgLS1kMS9zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/d50acf454c90deedf16259565607c518~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9a22e9ce&x-expires=1797264000&x-signature=vn2KOhBCXap%2BRL%2FW1P2sRMCPfqg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/d50acf454c90deedf16259565607c518~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9a22e9ce&x-expires=1797264000&x-signature=vn2KOhBCXap%2BRL%2FW1P2sRMCPfqg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7462885821897640747"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717618551284059414",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/08d868372a4f4190ac8695d089bd9fe0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=oqKKj6%2FMNtTLaXw%2BAHFz%2B2%2BI1Sc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/08d868372a4f4190ac8695d089bd9fe0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=oqKKj6%2FMNtTLaXw%2BAHFz%2B2%2BI1Sc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 397,
+      "shareCount": 3,
+      "playCount": 5191,
+      "collectCount": 2,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "globalrecords",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "party",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "majorat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/08d868372a4f4190ac8695d089bd9fe0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=oqKKj6%2FMNtTLaXw%2BAHFz%2B2%2BI1Sc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/08d868372a4f4190ac8695d089bd9fe0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=oqKKj6%2FMNtTLaXw%2BAHFz%2B2%2BI1Sc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0ac81b932c08432a9eec471d3b696554~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=WKd4Lzbx4NtnMQl2gMingKF4YPw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/0ac81b932c08432a9eec471d3b696554~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=WKd4Lzbx4NtnMQl2gMingKF4YPw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/371c4376a615480b869e985826cbe623~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=GUngcHZ812pV11fpqJNVhP9mSyI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/371c4376a615480b869e985826cbe623~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=GUngcHZ812pV11fpqJNVhP9mSyI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/3267ca0b348d4497ae974d9ac114fb63~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=1h9hH7ecJ4Lv1UXN23wXLaFeXyU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/3267ca0b348d4497ae974d9ac114fb63~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=1h9hH7ecJ4Lv1UXN23wXLaFeXyU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d734d772fe6f4bcc80df59307e87a45c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=t9h8TiH6B2qsPHFNIaplhGFNFmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d734d772fe6f4bcc80df59307e87a45c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=t9h8TiH6B2qsPHFNIaplhGFNFmY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d72e869b0e7842e689620720a262d7a3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=yK64K3ftPk%2FeC%2FhcIpPm6abWjAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d72e869b0e7842e689620720a262d7a3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=yK64K3ftPk%2FeC%2FhcIpPm6abWjAI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717385603452554518",
+      "text": "👀👀👀👀 #fyp #rebekaavanu ",
+      "textLanguage": "un",
+      "createTime": 1796843863,
+      "createTimeISO": "2026-12-09T19:17:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "E85 x swimming pools",
+        "musicAuthor": "avery",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/ff57fb7b88725744294d461ffaca374a/6b1dc647/video/tos/useast8/tos-useast8-v-27dcd7-tx2/owk9vnAAIEEL0FAEiVpUcDfBjIvQVPAfAC8FEJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=MzVwNW05cnk1OTMzaTU8NEBpMzVwNW05cnk1OTMzaTU8NEAtYy1zMmRjazRhLS1kMTJzYSMtYy1zMmRjazRhLS1kMTJzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/50bb389e197d0a9e5778c913f1b9a6b6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=cbeba069&x-expires=1797264000&x-signature=jYJAJaUQypwK3UgmoGTYhJPqN3A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/50bb389e197d0a9e5778c913f1b9a6b6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=cbeba069&x-expires=1797264000&x-signature=jYJAJaUQypwK3UgmoGTYhJPqN3A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7606064985881807647"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717385603452554518",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEEzYiGrIB2Z2FAeBYgfbirrZItRzZFkiVZqB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=DsKFXWjGf2mwqDUCztLKgyWk57c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEEzYiGrIB2Z2FAeBYgfbirrZItRzZFkiVZqB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=DsKFXWjGf2mwqDUCztLKgyWk57c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1394,
+      "shareCount": 44,
+      "playCount": 18700,
+      "collectCount": 10,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rebekaavanu",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717369784056253718",
+      "text": "sellyyyty",
+      "textLanguage": "fi",
+      "createTime": 1796840180,
+      "createTimeISO": "2026-12-09T18:16:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "🐜",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/e9567a06dd91728d1c8d00b85f621a0b/6b1dc61b/video/tos/useast8/tos-useast8-v-27dcd7-tx2/ocRlwAECVgSiagABCAgAc88dEPACGATAqJAai/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M2RrNXY5cjM7OzMzaTU8NEBpM2RrNXY5cjM7OzMzaTU8NEByNF82MmQ0MTBhLS1kMTJzYSNyNF82MmQ0MTBhLS1kMTJzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d3fa367591dc52be5ae7b0ca1f139ecd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=27b73cd2&x-expires=1797264000&x-signature=ZJMYIU1kgFO8qU5hbKEIHkJ7GKw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/d3fa367591dc52be5ae7b0ca1f139ecd~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=27b73cd2&x-expires=1797264000&x-signature=ZJMYIU1kgFO8qU5hbKEIHkJ7GKw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7639936692400556830"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717369784056253718",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oksxBmCRAYg7oATfhaUG4seRoWQeTAmQGmZe3J~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Or5M1n1gt3rAwzuwnlcy7cb3Z0Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hOPhRcARxZAkxNHqb/records/subtitle-rebekaavan-20261209181620-7717369784056253718-eng-US.vtt?signature=kqbijJBACsZAo18TjUA0",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1474fe9c73ebb4c106b2cb426bfe98ff/6b2014b2/video/tos/useast5/tos-useast5-v-0068c799-tx/15f03f632eac4df0b749d868e4348d38/?a=1988&bti=ODszNWYuMDE6&&bt=4208&ft=aEKq_qT0mIoPD12Pds4S3wUqZ_AbMeF~O5&mime_type=video_mp4&rc=MzNpams5cjRzZjMzbzczNUBpMzNpams5cjRzZjMzbzczNUBeXmcvMmQ0aWBhLS1kMTFzYSNeXmcvMmQ0aWBhLS1kMTFzcw%3D%3D&l=202612121609165DCEFD295B093B74FBF9&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oksxBmCRAYg7oATfhaUG4seRoWQeTAmQGmZe3J~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Or5M1n1gt3rAwzuwnlcy7cb3Z0Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 249,
+      "shareCount": 4,
+      "playCount": 6119,
+      "collectCount": 4,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717366751104601346",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796839472,
+      "createTimeISO": "2026-12-09T18:04:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "exotic",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/12903b474b41b7b83d845b7ec535ab7d/6b1dc623/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oMBCVglESAZiAQBJVjBuGw8OTUUlyP9iAAE3R/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=ajhyZnY5cm84dzMzNzU8M0BpajhyZnY5cm84dzMzNzU8M0BlYS5kMmQ0L21gLS1kMTZzYSNlYS5kMmQ0L21gLS1kMTZzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d24c46af2e1f30678e113742a5c2da93~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f6ecaab1&x-expires=1797264000&x-signature=CGijXLjWdLxal2q8gRc7baoFPjE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d24c46af2e1f30678e113742a5c2da93~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f6ecaab1&x-expires=1797264000&x-signature=CGijXLjWdLxal2q8gRc7baoFPjE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7454109715574770437"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717366751104601346",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocFEYAFGNIDEo0DAgwWgfeEtrZIIR9aFksDZmB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Q477bGZWEdjxYqYGnUKTUxkyF24%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocFEYAFGNIDEo0DAgwWgfeEtrZIIR9aFksDZmB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Q477bGZWEdjxYqYGnUKTUxkyF24%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 32,
+      "shareCount": 0,
+      "playCount": 2351,
+      "collectCount": 0,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717362776741580054",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796838547,
+      "createTimeISO": "2026-12-09T17:49:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "lyrics_spotttttt🇬🇧",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/215e967ff7a195e0f9f9b5f6fe4e416a/6b1dc648/video/tos/no1a/tos-no1a-v-2370-no/osdEiiP1aD2YECNEH2LZA4CBAlA0NRcA8xAiB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3ZqNW45cnB5NjMzbzU8NUBpM3ZqNW45cnB5NjMzbzU8NUBvbmwtMmQ0MDVhLS1kMTFzYSNvbmwtMmQ0MDVhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c5b1169e494b3aafa4f33ea087cf1f2b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bc8b4888&x-expires=1797264000&x-signature=MKFFdNNsbkXG6W8HYCPo%2B%2BBS6FA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/c5b1169e494b3aafa4f33ea087cf1f2b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=bc8b4888&x-expires=1797264000&x-signature=MKFFdNNsbkXG6W8HYCPo%2B%2BBS6FA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7553083853695404822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717362776741580054",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/65bb92e5a50a4f6b89130b71ed812867~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OvwyRwcz%2FLM1emqVT5TK5zFA%2B5o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/65bb92e5a50a4f6b89130b71ed812867~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OvwyRwcz%2FLM1emqVT5TK5zFA%2B5o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 67,
+      "shareCount": 1,
+      "playCount": 2534,
+      "collectCount": 0,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/65bb92e5a50a4f6b89130b71ed812867~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OvwyRwcz%2FLM1emqVT5TK5zFA%2B5o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/65bb92e5a50a4f6b89130b71ed812867~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OvwyRwcz%2FLM1emqVT5TK5zFA%2B5o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717357208467524886",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796837253,
+      "createTimeISO": "2026-12-09T17:27:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "aya 𓏲ּ𝄢",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/98b3ba9ce84c4d4cf3b8c2a77d7bc108/6b1dc61e/video/tos/useast5/tos-useast5-v-27dcd7-tx/okYUHfxJegwJD2mME8sECEBSiDBFInnMr1n4VA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=NThpODU4NDplOzw3NWk1NkBpam9zNHA5cmtrZjMzZzU8NEBjYDMwMWIwNV4xXjI0Ll4uYSMwcWdiMmQ0ZzBhLS1kMS9zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e000b8000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/3dd3cf798bd8a63abffcb5a47e19bd06~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6946535d&x-expires=1797264000&x-signature=lpRfhwbXvdArogjY7iqVSae9%2FNs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/3dd3cf798bd8a63abffcb5a47e19bd06~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6946535d&x-expires=1797264000&x-signature=lpRfhwbXvdArogjY7iqVSae9%2FNs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712161223613401870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717357208467524886",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osjKaoEgiYjxB92pvUQPiBGpZZ4mAIgIBaBIx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=W6Yc%2Bhn5tcrBzrz7Yzvso1ET9Ck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osjKaoEgiYjxB92pvUQPiBGpZZ4mAIgIBaBIx~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=W6Yc%2Bhn5tcrBzrz7Yzvso1ET9Ck%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 145,
+      "shareCount": 1,
+      "playCount": 3005,
+      "collectCount": 1,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717356984042900758",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796837200,
+      "createTimeISO": "2026-12-09T17:26:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "mind.fultreasuress",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/7ed9467fa2c861a396b5c7dd9ff6ea43/6b1dc61e/video/tos/useast5/tos-useast5-v-27dcd7-tx/o4aJEeFUA0Sl63NDDADCEmw8J1ogKBDUAyEWfZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=M3VmaHg5cjxsNjMzZzU8NEBpM3VmaHg5cjxsNjMzZzU8NEBzNmVhMmRjZy5hLS1kMS9zYSNzNmVhMmRjZy5hLS1kMS9zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/9d0cbadea409c8d24be3bb7b7407e4f2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2a886f9e&x-expires=1797264000&x-signature=Cru7ZLeMw%2FodkBqoRRPYOoyAXXY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/9d0cbadea409c8d24be3bb7b7407e4f2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2a886f9e&x-expires=1797264000&x-signature=Cru7ZLeMw%2FodkBqoRRPYOoyAXXY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7548923135270210317"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717356984042900758",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owIR9krAYzSBOEnZDFIrRGF8a6CBPgfhEjEQf1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=zT6%2BsFIqSF3YxR66hlkQWwpX%2BUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owIR9krAYzSBOEnZDFIrRGF8a6CBPgfhEjEQf1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=zT6%2BsFIqSF3YxR66hlkQWwpX%2BUE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 811,
+      "shareCount": 10,
+      "playCount": 7248,
+      "collectCount": 10,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717356765108636950",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796837150,
+      "createTimeISO": "2026-12-09T17:25:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Location",
+        "musicAuthor": "Playboi Carti",
+        "musicOriginal": false,
+        "musicAlbum": "Playboi Carti",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/f430071e4d9145ee90dc1385a490862e",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okKeTHgPfCIMJnBvADZmydBMCEBQFtA87gAIC1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okKeTHgPfCIMJnBvADZmydBMCEBQFtA87gAIC1~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "5000000001440887503"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717356765108636950",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY8Ig9GI5HtjFcrEriYLEpiLZBzyfAARRCBe8k~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=wRUgHclbP17%2FDJILxTm3eebRn4s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oY8Ig9GI5HtjFcrEriYLEpiLZBzyfAARRCBe8k~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=wRUgHclbP17%2FDJILxTm3eebRn4s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 97,
+      "shareCount": 0,
+      "playCount": 2166,
+      "collectCount": 0,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717355010027212054",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1796836740,
+      "createTimeISO": "2026-12-09T17:19:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7449873744526590998",
+        "name": "rebekaavanu",
+        "profileUrl": "https://www.tiktok.com/@rebekaavanu",
+        "nickName": "Rebeka Avanu ⭐️",
+        "verified": false,
+        "signature": "your glow up bestie  \nig: rebekaavanu 🌺\n💌ilinca.teodorescu@wbt.ro\nsecundar & live @theshinediaries",
+        "bioLink": "https://linktr.ee/rebekaavanu",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1734559172,
+        "hasActiveStory": true,
+        "following": 857,
+        "friends": 169,
+        "fans": 23200,
+        "heart": 3400000,
+        "video": 3212,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - percy ★",
+        "musicAuthor": "percy ★",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/c56e56642d70605e31c8b52497413ae7/6b1dc619/video/tos/useast5/tos-useast5-v-27dcd7-tx/ogqDI0RUCDEKngVWy5UBfFceRDS0cMGxJn85qD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThzDPcVXq8Zmo&mime_type=audio_mpeg&rc=ZTk4Z2g2aDZkN2QzZTc6ZUBpM2s5a3g5cnE6ZTMzZzU8NEAuNDA2Xl5hX2MxYS1eNi0wYSNtYmtsMmQ0NW1hLS1kMS9zcw%3D%3D&vvpl=1&l=202612121609165DCEFD295B093B74FBF9&btag=e000b0000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/e4c78bae52f1b525350f6f9ebd5c3380~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c19d0062&x-expires=1797264000&x-signature=W0jp6M1IIGd0PyLcp3rndUrIbaY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/e4c78bae52f1b525350f6f9ebd5c3380~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c19d0062&x-expires=1797264000&x-signature=W0jp6M1IIGd0PyLcp3rndUrIbaY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706349827205909262"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@rebekaavanu/video/7717355010027212054",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oE1IgFGIzfgjFFrybFYoE4EhZD1YfYA4RBBygk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=x8zalRZnk%2F4L5yaw5AMS270DaCI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oE1IgFGIzfgjFFrybFYoE4EhZD1YfYA4RBBygk~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=x8zalRZnk%2F4L5yaw5AMS270DaCI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 257,
+      "shareCount": 1,
+      "playCount": 3694,
+      "collectCount": 1,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1654743232",
+          "name": "dalia lite",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "750092298",
+          "name": "Fashion UV Purpink",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "rebekaavanu",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

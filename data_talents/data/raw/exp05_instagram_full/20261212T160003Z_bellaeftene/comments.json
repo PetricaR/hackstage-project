@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Dd86rRdgcu8/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "HaZgHCvJENiXb4Nn5",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 10
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18152328673529435",
+      "text": "😍😍😍😍yeaaa we love it",
+      "timestamp": "2026-10-09T13:19:14.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18072197144570570",
+      "text": "Toooo pretty 💓",
+      "timestamp": "2026-10-01T17:18:39.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18101146127148169",
+      "text": "Peachhhh 🍑",
+      "timestamp": "2026-10-01T17:04:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18177821686428414",
+      "text": "😍😍😍😍😍",
+      "timestamp": "2026-10-01T16:27:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18187829860416148",
+      "text": "SUPERBAAAAAA",
+      "timestamp": "2026-10-01T14:23:43.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18084679220324932",
+      "text": "girl we’re starstrucked",
+      "timestamp": "2026-10-01T14:18:28.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18105642857253801",
+      "text": "😍😍😍",
+      "timestamp": "2026-10-01T13:55:34.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "17917201587453361",
+      "text": "Adorooooo",
+      "timestamp": "2026-10-01T13:55:31.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18116098327792814",
+      "text": "",
+      "timestamp": "2026-10-01T13:18:50.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd86rRdgcu8/",
+      "comment_id": "18076453358710966",
+      "text": "superba!!",
+      "timestamp": "2026-10-01T13:08:02.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

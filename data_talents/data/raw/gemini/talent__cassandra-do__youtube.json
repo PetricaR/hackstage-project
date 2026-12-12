@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:cassandra-do",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Cassandra Do\nInternal id: talent:cassandra-do\nAgency (Global Talent United) profile: Beauty & Fashion. As a model with over 12 years of experience and a content creator, I’ve found that this dream team of passions allows me to truly connect with my audience. I’m dedicated to inspiring others through beauty, fashion and lingerie; while sharing tips and tricks that help everyone feel confident and stylish. My goal is to make women life easier with my hacks, while collaborating with brands that align with my love for beauty and fashion\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/casandraxdo/\n- tiktok: https://www.tiktok.com/@casandraxdo (Beautytalks), followers 19300\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCHj2_6e0Y2YdzHZDkkLa53Q [review; followers=2460000; name on profile=Cassandra Bankson; YouTube API search; title 'Cassandra Bankson' matches name; 2460000 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"No official YouTube channel was found for Romanian beauty/fashion creator Cassandra Do (also listed as Casandra Ban, @casandraxdo, Beautytalks, from Oradea). Her Keepface creator profile explicitly states she is active across 2 platforms and links only Instagram and TikTok. Exhaustive searches on YouTube for @casandraxdo, Cassandra Do, Casandra Ban, and Beautytalks returned no matching channel for her; the earlier candidate belongs to the unrelated American YouTuber Cassandra Bankson, while other similarly named channels belong to unrelated people such as Casandra Contora (@casandracontora) or a student account (@CD-hres).\",\"sources\":[\"https://keepface.com/casandraxdo\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 27,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1461
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1136
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1461,
+  "total_output_tokens": 1136,
+  "total_thought_tokens": 1743,
+  "total_tokens": 4340,
+  "total_tool_use_tokens": 0
+ }
+}

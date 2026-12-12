@@ -1,0 +1,49 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@corinahendler/video/7713279916598496534"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "0GGkmieP1FS4cc62p",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 1,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 1,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "n1cc4Fcu40rSkbqPF"
+  ],
+  "posts_rescraped": 1,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@corinahendler/video/7713279916598496534",
+      "comment_id": "7713328203314676502",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-28T20:53:29.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

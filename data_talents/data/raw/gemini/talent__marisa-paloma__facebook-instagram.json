@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:marisa-paloma",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Marisa Paloma\nInternal id: talent:marisa-paloma\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- tiktok: https://www.tiktok.com/@marisa.paloma (MARISA PALOMA), followers 122000\n\nFind this person's OWN official account on each of these platforms: instagram, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/marisa.paloma/ [review; followers=?; name on profile=?; 522K, Bravo ai stil winner]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- facebook: https://www.facebook.com/marisa.palomaa/ [review; followers=?; name on profile=?; 104K]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"instagram\",\"status\":\"found\",\"handle\":\"marisa.paloma\",\"url\":\"https://www.instagram.com/marisa.paloma/\",\"display_name\":\"MARISA PALOMA\",\"followers\":515000,\"verified_badge\":true,\"confidence\":\"high\",\"evidence\":\"Confirmed across multiple 2026 influencer analytics directories and biographical sources as Marisa Paloma's verified official Instagram account (@marisa.paloma, display name MARISA PALOMA) with 515K followers on Heepsy and HypeAuditor and 516.6K with a verified checkmark on Hexrate. Her Instagram bio lists her as a mom, entrepreneur, founder of @marisapalomashop (marisapaloma.ro), and managed by @monica_munteanu, matching her confirmed identity, business, and TikTok handle @marisa.paloma.\",\"sources\":[\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaevQIxkGadiDCtlST9t4tcUiqyVWGg3X7Z1xCs-C20K0m1gRto43irrJ1tVEon6NUCAASuNs1ajM3yjX56mxsnL-ucu-wOPH8isF18ZH8-ADIzc5NMMA_LV9V_RIyrlOo18bfkoH_3gl6nrRy1uXoYqWBzH_YKJlygsyXxw0==\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTXtmOPY2pFQS3UiW8ONIx2DitN4kelO75M8kLJuirx72k4NBURoeveCXXe-Fx8vkBWrVmAcwJDy-GnuXJYFXgeM8zSGUyLs1PuwW1gVFZAUPb1ibVMhxruDg4A3HnOrdte0lhpBtO7jWR\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGce6MMUvOW2aa9PMLW_EusHveAkqi2ZK6GoUBSjOL4KpzwO0RSBwdoSd1p1YRWKQsIchTD3BZxJjcDwGdAisOE9NmZAN5lsQctSC_XkGIxmAK-sWn84JH3Rw7iY05y3Qvt_5T9--bl\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaWVZ4-JZHretpoWwJ6KKHt0DoxxxilFVqdDAGF5HE8QF42kdLdzyERItKqySEltFcGeaV2CS-mtoG1cbDwIDmg3VuVHymgDn2RmeIL31nnqn-tZX3IWfqUBR3xwTUpWFxZw-LdnIvIOd65wtcSvwrB_CLhX6lFlqldQrF27jcgA==\"]},{\"platform\":\"facebook\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"low\",\"evidence\":\"Romanian press articles confirm Marisa Paloma posts on a Facebook page, including a November 2025 hospital update cited by KFetele. However, facebook.com profile pages could not be browsed directly [3.3], her official website marisapaloma.ro does not display a Facebook link, and web searches found zero independent mentions confirming the unverified candidate handle marisa.palomaa or any other specific Facebook URL.\",\"sources\":[\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZJaC1YyctSAbEOBmwqlM1CF0ZRD8XD38R26SdlsrYxo44_N8Zgvq-tVtT567DroKOseBNONcmJShnp3C8qz0SZH0T81mZKD3Vy4w1gE64uYJlM9Xdf6LX2f35vtY7IipmrPMaSJkbJQ74_XqeCZizbmhPKX5QTNvz53tFLKlif9NIudNSBSSbHHed0JvZ4uLn6CTZrOruaxzUFSTI2qCKbQqYndAdeXtOlV8TZJyLF6GFYU6gRNyiUdPpYDwZqtjVqHf327dnzzSp_o48tILCzcg5HZax0qJBp8LOV9uxp-c_gwwHmhRG418h_hD8YPJ0kgrrKx0zy_AHpI9l\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCBJCinwf0ga2drZKb5l7hbYzk8QzvOl4zU0IReDUiFxQJPAetLJAEvDaaztvOyVqn-zoVV8uP9kHSRtqJ61eDNJbK0yYW3eRkmlSGA==\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 52,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1373
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 3319
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1373,
+  "total_output_tokens": 3319,
+  "total_thought_tokens": 3841,
+  "total_tokens": 8533,
+  "total_tool_use_tokens": 0
+ }
+}

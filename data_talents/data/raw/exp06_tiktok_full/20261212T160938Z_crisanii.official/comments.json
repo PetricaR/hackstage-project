@@ -1,0 +1,240 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "https://www.tiktok.com/@crisanii.official/video/7628919990531509526"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "oqZzJwsAkt4G93FHi",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 0,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "b1YejRbluJMVXUktn"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7631177805292536598",
+      "text": "Dumnezeu să vă binecuvânteze !",
+      "created": "2026-04-21T11:47:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7629343342631830294",
+      "text": "Frumoși copii și talentați! Am fost colega de facultate cu mama voastră. O frumusete de femeie!",
+      "created": "2026-04-16T13:09:04.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7630422315701224214",
+      "text": "ador muzica e minunata",
+      "created": "2026-04-19T10:55:58.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7629766107651654422",
+      "text": "Talentati si foarte frumosi! Succes maxim!",
+      "created": "2026-04-17T16:29:30.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7630901902582973206",
+      "text": "Frumos..🥰🥰",
+      "created": "2026-04-20T17:56:57.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7630343899912274710",
+      "text": "O melodie superbă interpretată de doi tineri frumoși și talentați ! Succes!!",
+      "created": "2026-04-19T05:52:13.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7630446721576092438",
+      "text": "Doamnee ce tineri frumoși ! Așa părinți , așa copii ! Felicitări și mult succes!!",
+      "created": "2026-04-19T12:30:41.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7628989483081712406",
+      "text": "♥️♥️♥️",
+      "created": "2026-04-15T14:15:45.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7629317199140258582",
+      "text": "🥰🥰🥰🥰🥰🥰",
+      "created": "2026-04-16T11:27:32.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7628919990531509526",
+      "comment_id": "7629078389302772502",
+      "text": "🥰🥰🥰",
+      "created": "2026-04-15T20:00:40.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7487951946814522118",
+      "text": "Ador piesa😍😍😍",
+      "created": "2025-03-31T12:38:31.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7487874249269560086",
+      "text": "Superb!",
+      "created": "2025-03-31T07:36:34.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7487931788766380822",
+      "text": "❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+      "created": "2025-03-31T11:19:48.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7487991651132146454",
+      "text": "❤️💛💙",
+      "created": "2025-03-31T15:12:06.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7487874556322448150",
+      "text": "🔥🔥🔥🔥",
+      "created": "2025-03-31T07:37:48.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7488068374594093846",
+      "text": "❤️🥰",
+      "created": "2025-03-31T20:09:44.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7489227701682373398",
+      "text": "😍",
+      "created": "2025-04-03T23:08:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7489223258412745494",
+      "text": "😂",
+      "created": "2025-04-03T22:51:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7490223346728207126",
+      "text": "❤️❤️",
+      "created": "2025-04-06T15:32:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@crisanii.official/video/7487872032877628694",
+      "comment_id": "7489146459465122582",
+      "text": "🤣",
+      "created": "2025-04-03T17:53:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

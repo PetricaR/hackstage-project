@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:yasmin-awad",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Yasmin Awad\nInternal id: talent:yasmin-awad\nAgency (Global Talent United) profile: Content Creators. Yasmin Awad is a beautiful make-up artist, passionate about this art for many years. She creates fabulous, colorful and flawless makeup and brings her smile to every work. Her passion is appreciated by thousands of people and we trust that her talent will be well known in the world. Full of confidence and always with a smile on her face, Yasmin always makes us smile and enjoy life, and that makes us even happier to have her by our side in GTU.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/yasminnawad\n\nFind this person's OWN official account on each of these platforms: tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- tiktok: https://www.tiktok.com/@yasminnawad_ [not_found; followers=?; name on profile=?; gtu_site_link (agency-provided, not checked by a person); stale count on GTU page: 23K fol]  [the link we have no longer resolves on the platform]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"theyasminawad\",\"url\":\"https://www.tiktok.com/@theyasminawad\",\"display_name\":\"Yasminawad\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Directly cross-linked as @theyasminawad from Yasmin Awad's official YouTube channel (@yasminnawad), which also links her confirmed Instagram (@yasminnawad). Active Romanian makeup and lifestyle TikTok posts appear under display name Yasminawad (@theyasminawad), including special-effects makeup content and December 2026 uploads.\",\"sources\":[\"https://www.youtube.com/@yasminnawad\",\"https://www.tiktok.com/@theyasminawad\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 19,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1414
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 868
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1414,
+  "total_output_tokens": 868,
+  "total_thought_tokens": 1681,
+  "total_tokens": 3963,
+  "total_tool_use_tokens": 0
+ }
+}

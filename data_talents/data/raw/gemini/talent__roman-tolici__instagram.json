@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:roman-tolici",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Roman Tolici\nInternal id: talent:roman-tolici\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: instagram\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/romantolici/ [review; followers=?; name on profile=?; exact-name handle, 7.6K; no bio in snippet]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"instagram\", \"status\": \"found\", \"handle\": \"romantolici\", \"url\": \"https://www.instagram.com/romantolici/\", \"display_name\": \"Roman Tolici\", \"followers\": 5812, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Confirmed as Roman Tolici's official Instagram account: the official 2024 Activity Report of the Brasov Art Museum cites their collaborative Instagram exhibition post with Mobius Gallery and Centrul Multicultural tagging @romantolici for his solo exhibition NEW HOPE. StarNgage also indexes @romantolici under the display name Roman Tolici with 5,812 followers, and his official website romantolici.ro links to his Instagram presence.\", \"sources\": [\"https://www.instagram.com/romantolici/\", \"https://romantolici.ro/\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 20,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1286
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1003
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1286,
+  "total_output_tokens": 1003,
+  "total_thought_tokens": 2609,
+  "total_tokens": 4898,
+  "total_tool_use_tokens": 0
+ }
+}

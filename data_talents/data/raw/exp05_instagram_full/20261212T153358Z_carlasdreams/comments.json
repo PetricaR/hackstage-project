@@ -1,0 +1,107 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Df2Qy6cIi1_/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "YQL0lrVLQOH0x116n",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18104986910538982",
+      "text": "Carla's Dream's aș vrea sămi răspunzi 😍 pe anul viitor mai faci concert în chișinău mi-ar părea bine să vin 🥹🫂❤️",
+      "timestamp": "2026-11-28T23:15:31.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18473854327187849",
+      "text": "Oare avem vreo șansă ca acest concert simfonic să se țină și la Timișoara?? 🤍",
+      "timestamp": "2026-11-19T18:50:02.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18015930251993036",
+      "text": "@carlasdreams ce se întâmplă cu cei care am luat bilete pe data de 24 octombrie pentru că am primit un e-mail că sa făcut reorganizare de locuri și ne-au trimis alte bilete (fără cost) în locul la cele avute.(bilete au fost cumpărate de pe @iabilet )",
+      "timestamp": "2026-11-18T16:50:26.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "17880919602567940",
+      "text": "Neatzaa!! Să ne scuture de rele!",
+      "timestamp": "2026-11-18T08:10:34.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "17886436419525530",
+      "text": "@carlasdreams spune-mi te rog, o să mai scoateți merch-uri noi cu simfonic si piesele noi?",
+      "timestamp": "2026-11-17T19:56:21.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18081545465729338",
+      "text": "Abia aștept să ne vedem!! Mult succes! ❤️ AMR🔥",
+      "timestamp": "2026-11-17T18:34:34.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18646616833019800",
+      "text": "Schade das ich keine Möglichkeit habe daran teilzunehmen. Ich habe meine Karten in Deutschland über iaBilet gekauft. Ich würde für ein paar Handschuhe alles tun...alles",
+      "timestamp": "2026-11-17T17:51:08.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18209991760369712",
+      "text": "@carlasdreams sau pentru cei care vin din celălalt capăt de țară🥰😉",
+      "timestamp": "2026-11-17T17:40:47.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18242322481318493",
+      "text": "\"Magia voastră prinde viață în fiecare proiect! Sunteți cei mai buni. 🖤\"🔥🔥",
+      "timestamp": "2026-11-17T16:39:36.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df2Qy6cIi1_/",
+      "comment_id": "18153830728530078",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-11-17T16:37:49.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

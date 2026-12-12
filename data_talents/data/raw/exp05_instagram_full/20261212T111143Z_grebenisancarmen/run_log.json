@@ -1,0 +1,51 @@
+{
+  "handle": "grebenisancarmen",
+  "started_at": "2026-12-12T11:11:43.413776+00:00",
+  "since": "2025-12-12",
+  "budget": 4.9,
+  "monthly_usage_before": 0,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "ZH5otNnnLWloT53rs",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0
+    },
+    {
+      "step": "posts",
+      "run_id": "kF0tVrlvuQI6bC06w",
+      "status": "SUCCEEDED",
+      "items": 200,
+      "errors": 0,
+      "spent_so_far_usd": 0.5427
+    },
+    {
+      "step": "reels",
+      "run_id": "naHbtDZvLjbZHaVHu",
+      "status": "SUCCEEDED",
+      "items": 133,
+      "errors": 0,
+      "spent_so_far_usd": 0.8911
+    },
+    {
+      "step": "tagged",
+      "run_id": "G3vh7ZIe3HdIvpUYU",
+      "status": "SUCCEEDED",
+      "items": 21,
+      "errors": 0,
+      "spent_so_far_usd": 0.8917
+    },
+    {
+      "step": "comments",
+      "run_id": "ugYKaRVURMdKL6po4",
+      "status": "SUCCEEDED",
+      "items": 566,
+      "errors": 0,
+      "spent_so_far_usd": 2.3889
+    }
+  ],
+  "monthly_usage_after": 2.3888851349381803,
+  "spent_usd": 2.3889
+}

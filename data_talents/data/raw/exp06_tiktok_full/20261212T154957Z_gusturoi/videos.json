@@ -1,0 +1,3435 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "gusturoi"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "LkfyleUHllDwMPBVb",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7276509755181387041",
+      "text": "Două dintre personalitățile mele:",
+      "textLanguage": "ro",
+      "createTime": 1694194454,
+      "createTimeISO": "2023-09-08T17:34:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/df8cd09cb68deef21d9adfa8deb66ecc/6b1ebeba/video/tos/no1a/tos-no1a-v-2370c710-no/oQuneExV1oSAMDs7EAAxDbVaeWexJEEesGRTgu/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=amY4aTw6ZjlvbTMzZjU8M0BpamY4aTw6ZjlvbTMzZjU8M0BeL2oycjRnanFgLS1kMWNzYSNeL2oycjRnanFgLS1kMWNzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7276509772134845217"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7276509755181387041",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/23340a9958aa44dd9f772a85c2271180_1694194458~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=5FFPwWuM4wxuByjvuVhig3SiIus%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/23340a9958aa44dd9f772a85c2271180_1694194458~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=5FFPwWuM4wxuByjvuVhig3SiIus%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 86600,
+      "shareCount": 7270,
+      "playCount": 686100,
+      "collectCount": 6283,
+      "commentCount": 169,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7191451636802407686",
+      "text": "Replying to @Andrei🤙 SALVATORI INCARCATI sau loaded fries cum se mai zice doar ca mai buni, bineinteles 😮‍💨 #gusturoi ",
+      "textLanguage": "ro",
+      "createTime": 1674390318,
+      "createTimeISO": "2023-01-22T12:25:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "PIANISTU",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/63c10cf3de6a4e4f616052c5ad94fb95/6b1ebed8/video/tos/useast2a/tos-useast2a-v-27dcd7/a16b46fd6a384a29a22403ad8335df16/?a=1233&bti=ODszNWYuMDE6&&bt=106&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mp4&rc=M2g0NTY6ZjtsZjMzNzU8M0BpM2g0NTY6ZjtsZjMzNzU8M0BoXzJhcjRfX2tgLS1kMTZzYSNoXzJhcjRfX2tgLS1kMTZzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/0f314ce9add7418d7504866984343d14~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3ffe8880&x-expires=1797260400&x-signature=kCCAbNI6ziL6nKRbmXstVQ%2B7JzQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/0f314ce9add7418d7504866984343d14~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3ffe8880&x-expires=1797260400&x-signature=kCCAbNI6ziL6nKRbmXstVQ%2B7JzQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7146972499267635974"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7191451636802407686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 44,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/a0e1573c06f641598c66da31f3f7e5ed_1674390319~tplv-tiktokx-dmt-logom:tos-useast2a-v-0068/0409ae1f71d348889e61a9ca00de0c50.image?dr=10393&x-expires=1797260400&x-signature=S8jTPz%2BMlzg2JgOQ3JiZSQHJuKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/a0e1573c06f641598c66da31f3f7e5ed_1674390319~tplv-tiktokx-dmt-logom:tos-useast2a-v-0068/0409ae1f71d348889e61a9ca00de0c50.image?dr=10393&x-expires=1797260400&x-signature=S8jTPz%2BMlzg2JgOQ3JiZSQHJuKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 267700,
+      "shareCount": 55100,
+      "playCount": 5200000,
+      "collectCount": 108123,
+      "commentCount": 499,
+      "repostCount": 0,
+      "mentions": [
+        "@Andrei🤙"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6860791211630085126",
+          "name": "andreizmv",
+          "nickName": "Andrei🤙",
+          "profileUrl": "https://www.tiktok.com/@6860791211630085126"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7060120119954951430",
+      "text": "Acum și in varianta cu melodia blana de la @pianistu 🚀",
+      "textLanguage": "ro",
+      "createTime": 1643812313,
+      "createTimeISO": "2022-02-02T14:31:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "PIANISTU",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/3db5997656462523affe214e8cee5f99/6b1ebee5/video/tos/useast2a/tos-useast2a-v-27dcd7/0c3093a69cde4858b6bac329b88b7665/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=video_mp4&rc=M2RrZjQ6ZnlyOjMzNzU8M0BpM2RrZjQ6ZnlyOjMzNzU8M0AzXjZncjRvZmZgLS1kMTZzYSMzXjZncjRvZmZgLS1kMTZzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/0f314ce9add7418d7504866984343d14~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3ffe8880&x-expires=1797260400&x-signature=kCCAbNI6ziL6nKRbmXstVQ%2B7JzQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/0f314ce9add7418d7504866984343d14~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3ffe8880&x-expires=1797260400&x-signature=kCCAbNI6ziL6nKRbmXstVQ%2B7JzQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7054195541039024901"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7060120119954951430",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 31,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/8c407e9ec08a4ab4bf2f9481a85655b1~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=px6RpO7GDTwWLdbIE8DFsJfzZ%2BQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/8c407e9ec08a4ab4bf2f9481a85655b1~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=px6RpO7GDTwWLdbIE8DFsJfzZ%2BQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 234600,
+      "shareCount": 11500,
+      "playCount": 4500000,
+      "collectCount": 31008,
+      "commentCount": 904,
+      "repostCount": 0,
+      "mentions": [
+        "@pianistu"
+      ],
+      "detailedMentions": [
+        {
+          "id": "17008318",
+          "name": "pianistu",
+          "nickName": "pianistu",
+          "profileUrl": "https://www.tiktok.com/@17008318"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718410821692312854",
+      "text": "Carlo și Davide Ancelotti la Real Madrid 😘🤣🤣 #gusturoi #sumudica ",
+      "textLanguage": "ro",
+      "createTime": 1797082566,
+      "createTimeISO": "2026-12-12T13:36:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинален звук",
+        "musicAuthor": "Dani Z ⭐️",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/fc14ac5100f00ff2b02f0ad42a0450ad/6b1ebec3/video/tos/no1a/tos-no1a-v-2370-no/oQAAQIDKWLAtMvbDEGDjAfZMLAAIIIeTBofTwo/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M3FuaWo5cjY0ZjMzbzU8NUBpM3FuaWo5cjY0ZjMzbzU8NUBuZHBuMmRjZGBhLS1kMTFzYSNuZHBuMmRjZGBhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/46812a632b300053a622ecf6c9d3e9bb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=cf85ceb4&x-expires=1797260400&x-signature=hWByKskP4WNhRVcJ1%2F2YbwRbrIM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/46812a632b300053a622ecf6c9d3e9bb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=cf85ceb4&x-expires=1797260400&x-signature=hWByKskP4WNhRVcJ1%2F2YbwRbrIM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7716944393566948118"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7718410821692312854",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osIgHzjIILAecIQdCWiAEf0VIDLcfTOGpXP3LM~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=FWJK4f7ciCgAuOQXh04uBMeWLiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osIgHzjIILAecIQdCWiAEf0VIDLcfTOGpXP3LM~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=FWJK4f7ciCgAuOQXh04uBMeWLiA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 121,
+      "shareCount": 1,
+      "playCount": 2170,
+      "collectCount": 0,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sumudica",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7718083932796800278",
+      "text": "#brad #cg ",
+      "textLanguage": "un",
+      "createTime": 1797006458,
+      "createTimeISO": "2026-12-11T16:27:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Ioana❤",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/8d44ea02129113c2697b8317dcb875c1/6b1ebec7/video/tos/useast2a/tos-useast2a-v-27dcd7/10055b92d1e24b3b84a406b48e0e72c6/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=video_mp4&rc=amc0bGk6ZjdoZTMzNzU8M0Bpamc0bGk6ZjdoZTMzNzU8M0BnbS9xcjQwY2FgLS1kMTZzYSNnbS9xcjQwY2FgLS1kMTZzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b36f047fdacde9454c3e7d20d7444310~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=937893b5&x-expires=1797260400&x-signature=waO%2BBdl1kv9IXlnLKiwb4P%2F41Lk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b36f047fdacde9454c3e7d20d7444310~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=937893b5&x-expires=1797260400&x-signature=waO%2BBdl1kv9IXlnLKiwb4P%2F41Lk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7123260347028474629"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7718083932796800278",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ad1f8b02a02246f3b97f6418667dc122~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=lUt2odnUK931CEPdWooPyjNs49Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ad1f8b02a02246f3b97f6418667dc122~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=lUt2odnUK931CEPdWooPyjNs49Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+      },
+      "diggCount": 1005,
+      "shareCount": 36,
+      "playCount": 15600,
+      "collectCount": 27,
+      "commentCount": 29,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "brad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cg",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ad1f8b02a02246f3b97f6418667dc122~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=lUt2odnUK931CEPdWooPyjNs49Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ad1f8b02a02246f3b97f6418667dc122~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=lUt2odnUK931CEPdWooPyjNs49Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717648600846765335",
+      "text": "MujDAILY vlog ep 2️⃣ O ZI CA O SHAORMA #gusturoi #mujdailyvlog #mujdaily@Lidl Romania @casandramurarasu @Casa Angus ",
+      "textLanguage": "ro",
+      "createTime": 1796905100,
+      "createTimeISO": "2026-12-10T12:18:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/4478ac5ac52174c3b2f4915ebb4fe307/6b1ebf4a/video/tos/no1a/tos-no1a-v-2370-no/ocAEyEmkwBxnCd5zEifnU1BAWAj1yiKJJAwKAa/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M20zc3M5cjg8ZjMzbzU8NUBpM20zc3M5cjg8ZjMzbzU8NUBtZ3JiMmRjZWFhLS1kMTFzYSNtZ3JiMmRjZWFhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7717648668912519958"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7717648600846765335",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 160,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okYEDiaviqpYIAxIwAB9YpyABJaBAP4IBEmiA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=OApnfLqKLc0NWlulcNJbiRvRk%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261210121820-7717648600846765335-ron-RO.vtt?signature=5LYDXQa5pd3U1gA7qSYm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/8bae3161f83ff0bda3bf19a85da597ba/6b2010ca/video/tos/no1a/tos-no1a-v-0037-no/fe1d3c8ad2a04d829b0b2c17bdabd48c/?a=1988&bti=ODszNWYuMDE6&&bt=16208&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=ajZ4Onc5cjw8ZjMzbzczNUBpajZ4Onc5cjw8ZjMzbzczNUBhY3FeMmRrZGFhLS1kMTFzYSNhY3FeMmRrZGFhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okYEDiaviqpYIAxIwAB9YpyABJaBAP4IBEmiA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=OApnfLqKLc0NWlulcNJbiRvRk%2BI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 219,
+      "shareCount": 3,
+      "playCount": 2810,
+      "collectCount": 6,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Lidl Romania",
+        "@casandramurarasu",
+        "@Casa Angus"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7418477900061869089",
+          "name": "lidlromania",
+          "nickName": "Lidl Romania",
+          "profileUrl": "https://www.tiktok.com/@7418477900061869089"
+        },
+        {
+          "id": "7047112534600205318",
+          "name": "casandramurarasu",
+          "nickName": "casandramurarasu",
+          "profileUrl": "https://www.tiktok.com/@7047112534600205318"
+        },
+        {
+          "id": "7522405341130523670",
+          "name": "casa.angus.ro",
+          "nickName": "Casa Angus",
+          "profileUrl": "https://www.tiktok.com/@7522405341130523670"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mujdailyvlog",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mujdaily",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717355741668969751",
+      "text": "Șumudică și Alibec în prime 🤣🤣🤣 @Bianca #gusturoi #sumudica#alibec",
+      "textLanguage": "ro",
+      "createTime": 1796836910,
+      "createTimeISO": "2026-12-09T17:21:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "som original - Fut_Artes",
+        "musicAuthor": "Fut_Artes",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/d544ec7aa549b4d92b7ff7ad8d3ac57f/6b1ebed9/video/tos/alisg/tos-alisg-v-27dcd7/owYiEpPkIVzKoY4AiRdBfA5ENUBiLWawpgz0M8/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=ODM7NDY2ZDNpZzw0NmhnM0BpajVqeW05cmRuOjMzODU8NEBiMGEzYTAvXy4xNi8yXjJhYSNwcy1eMmRjYS5hLS1kMS1zcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/d65d0a41e739cc3742244ed9c1eedc37~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=89231253&x-expires=1797260400&x-signature=zBL%2BsF4Rjha11%2BM1Jm8IyoqzkaA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/d65d0a41e739cc3742244ed9c1eedc37~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=89231253&x-expires=1797260400&x-signature=zBL%2BsF4Rjha11%2BM1Jm8IyoqzkaA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7621012698219547413"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7717355741668969751",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4Z42YijxBNmzNBAiZmxNjaaJBwDbIFvKIEmg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RD%2Feb7QdidjvKz2j3RJHxtbrqY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4Z42YijxBNmzNBAiZmxNjaaJBwDbIFvKIEmg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RD%2Feb7QdidjvKz2j3RJHxtbrqY0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 268,
+      "shareCount": 28,
+      "playCount": 5116,
+      "collectCount": 6,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Bianca"
+      ],
+      "detailedMentions": [
+        {
+          "id": "279757931397443584",
+          "name": "_bianca0207",
+          "nickName": "Bianca",
+          "profileUrl": "https://www.tiktok.com/@279757931397443584"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sumudica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alibec",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717001061495622934",
+      "text": "#balkanfamily #balkanparents #balkanchristmas",
+      "textLanguage": "un",
+      "createTime": 1796754332,
+      "createTimeISO": "2026-12-08T18:25:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "𝓝𝓲𝓰𝓱𝓽 𝓫𝓪𝓼𝓼",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/52b4597150df0869842b50c3667af1b4/6b1ebee4/video/tos/no1a/tos-no1a-v-2370-no/oYWcnWeIwAfQrnaQDYGcmoJMrVQELUQMGfAQfA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=OTU8ZTY1Ozk0ODo1ZDk3O0Bpam08dHk5cjc7ZTMzbzU8NUAxNjQ2L2MvXmAxLTIvNTY2YSNqNWlkMmRzNHNhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2180d683cdf6f537fb96ff7c7de6592b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=50da249d&x-expires=1797260400&x-signature=4E83Gwf7Z492AW2z8D6W4VlCetQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/2180d683cdf6f537fb96ff7c7de6592b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=50da249d&x-expires=1797260400&x-signature=4E83Gwf7Z492AW2z8D6W4VlCetQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7709744270676200215"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7717001061495622934",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fee813d7c3ee496cb3dc72564a8200fa~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=UvKLnA8jy0mRdKJ%2Bxf0gGYLPKwg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fee813d7c3ee496cb3dc72564a8200fa~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=UvKLnA8jy0mRdKJ%2Bxf0gGYLPKwg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+      },
+      "diggCount": 373,
+      "shareCount": 9,
+      "playCount": 5594,
+      "collectCount": 9,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "balkanfamily",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "balkanparents",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "balkanchristmas",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fee813d7c3ee496cb3dc72564a8200fa~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=UvKLnA8jy0mRdKJ%2Bxf0gGYLPKwg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fee813d7c3ee496cb3dc72564a8200fa~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=UvKLnA8jy0mRdKJ%2Bxf0gGYLPKwg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/24e5e8fbb7614bcebb999cf485f4a495~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=VkENNa8eGO4xc1o6QQSbrhU2H8Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/24e5e8fbb7614bcebb999cf485f4a495~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=VkENNa8eGO4xc1o6QQSbrhU2H8Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/1c511f9e2d194a39aacf1fcf318013c8~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=H6ye4dRoUmSopPkAaF7s9jBA4ac%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/1c511f9e2d194a39aacf1fcf318013c8~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=H6ye4dRoUmSopPkAaF7s9jBA4ac%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e533a98fc233475ba46026140ee1016e~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=012O1igatWATBDYDNYUTj0cTfPU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e533a98fc233475ba46026140ee1016e~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=012O1igatWATBDYDNYUTj0cTfPU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/9074db4f01904928b66754cacbefc02b~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=CMGfUPf3EBjy%2FmTpKt95OQD8Ndc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/9074db4f01904928b66754cacbefc02b~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=CMGfUPf3EBjy%2FmTpKt95OQD8Ndc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/79e963dc4d36434bb66115873b85c8e8~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=YCE%2ByRsZQwaPUKVhjn60cgg0F6M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/79e963dc4d36434bb66115873b85c8e8~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=YCE%2ByRsZQwaPUKVhjn60cgg0F6M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/1b9a5d3f17b64e8f807286e0545bb294~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=qNbBeXVXPnmA9MRh2lXYWQTpFEg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/1b9a5d3f17b64e8f807286e0545bb294~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=qNbBeXVXPnmA9MRh2lXYWQTpFEg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716130469430988034",
+      "text": "Hai ziceți la mulți ani lu nepoata ca face 2 ani astăzi, altfel ne supărăm gravvvv 😘😘😘😘",
+      "textLanguage": "ro",
+      "createTime": 1796551630,
+      "createTimeISO": "2026-12-06T10:07:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/54fcb2b0ba1d6ff84bcb505bf7a340ce/6b1ebed4/video/tos/no1a/tos-no1a-v-2370-no/ogAAlXMABiE9AChV0aB4YZPznC6xAU7UlicEb/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=anZpeHQ5cm5tZjMzbzU8NUBpanZpeHQ5cm5tZjMzbzU8NUBfajBkMmQ0NF5hLS1kMTFzYSNfajBkMmQ0NF5hLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7716130490863913751"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7716130469430988034",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooVxIvFKAYvjAQR6WwQgwJLfI6LqImeZDeC2Gw~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RbinDyV09GgrXfKwwEUCziXmrH4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261206100710-7716130469430988034-ron-RO.vtt?signature=1hD5p1T8fIu7j929tHfuA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/f5f4b620cac0de7255e1c5c98aba24fb/6b201054/video/tos/no1a/tos-no1a-v-0037-no/2d840a7703434952859c1b97f0addd1d/?a=1988&bti=ODszNWYuMDE6&&bt=681&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=amlreXU5cjVtZjMzbzczNUBpamlreXU5cjVtZjMzbzczNUBhcS1xMmRrM15hLS1kMTFzYSNhcS1xMmRrM15hLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooVxIvFKAYvjAQR6WwQgwJLfI6LqImeZDeC2Gw~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RbinDyV09GgrXfKwwEUCziXmrH4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 853,
+      "shareCount": 7,
+      "playCount": 8061,
+      "collectCount": 12,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715801295411596566",
+      "text": "Nici nu mai am cuvinte…",
+      "textLanguage": "ro",
+      "createTime": 1796474990,
+      "createTimeISO": "2026-12-05T12:49:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Stefan_alex70",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/2772e7dbae1ec75dd75bf0df51fb6b6c/6b1ebeb4/video/tos/useast2a/tos-useast2a-v-27dcd7/3e7e05a3e7054d2383a3a35f296d5212/?a=1233&bti=ODszNWYuMDE6&&bt=121&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mp4&rc=am9lczM6ZnV4ODMzNzU8M0Bpam9lczM6ZnV4ODMzNzU8M0BiZTI2cjQwXm1gLS1kMTZzYSNiZTI2cjQwXm1gLS1kMTZzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/626df5b29b033a7694ca3aabea8bdd18~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3d474ed9&x-expires=1797260400&x-signature=l%2FoeC5hlZbFQ%2FNZzikGbunJKvuc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/626df5b29b033a7694ca3aabea8bdd18~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3d474ed9&x-expires=1797260400&x-signature=l%2FoeC5hlZbFQ%2FNZzikGbunJKvuc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7022208313454578438"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7715801295411596566",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8si8CWHIUxCyriATUKBfCSIPmAiDagwxQ71IH~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Od%2BcFTGFWZ4iTTqu0bkdCHXdCAY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261205124950-7715801295411596566-eng-US.vtt?signature=wtcqzjykvnYdMsiig1HI",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/5ac4089c71c56bbd884f1894ec01244d/6b201033/video/tos/no1a/tos-no1a-v-0037-no/6ac88b5c4c3a4c13ac742a7a6312e9c3/?a=1988&bti=ODszNWYuMDE6&&bt=4876&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=M21rNGs5cm0zZjMzbzczNUBpM21rNGs5cm0zZjMzbzczNUA2YHNeMmRjY15hLS1kMTFzYSM2YHNeMmRjY15hLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261205124950-7715801295411596566-ron-RO.vtt?signature=2WSEg4i1sWXcs8v70J2n",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/b7ed8737ea1b710fbdf2446dc7ecf232/6b201033/video/tos/no1a/tos-no1a-v-0037-no/0ad0b5df5aa04967a816adb084175d88/?a=1988&bti=ODszNWYuMDE6&&bt=4876&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=M21rNGs5cm0zZjMzbzczNUBpM21rNGs5cm0zZjMzbzczNUA2YHNeMmRjY15hLS1kMTFzYSM2YHNeMmRjY15hLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8si8CWHIUxCyriATUKBfCSIPmAiDagwxQ71IH~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Od%2BcFTGFWZ4iTTqu0bkdCHXdCAY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 125,
+      "shareCount": 12,
+      "playCount": 2217,
+      "collectCount": 3,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715546215760366870",
+      "text": "L am supărat pe nea Gigi?",
+      "textLanguage": "ro",
+      "createTime": 1796415597,
+      "createTimeISO": "2026-12-04T20:19:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f9f19cb1b22d3ee95334310f50f99021/6b1ebf11/video/tos/no1a/tos-no1a-v-2370-no/oYemIQG5AufyAAVmekGfIqiQAALNWsJITRGQAI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M3k1OHU5cnVsZjMzbzU8NUBpM3k1OHU5cnVsZjMzbzU8NUAtNV9rMmRzLTZhLS1kMTFzYSMtNV9rMmRzLTZhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7715546223797914390"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7715546215760366870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 103,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oM4GzTEw2RkjfmQNRUffQ7AQDfAxFWHDHG8sHQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=k3rqKMQ78vnsTqsKyHKo13U3uIc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261204201957-7715546215760366870-ron-RO.vtt?signature=Dmpylj8gmgJbW82Dh9Uc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/943b6739f48a83f02ef5fc7a50c3bdae/6b201091/video/tos/no1a/tos-no1a-v-0037-no/5f455d4e09d746ffb7d3ec08e4d45a32/?a=1988&bti=ODszNWYuMDE6&&bt=2281&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=MzRmNXM5cnlrZjMzbzczNUBpMzRmNXM5cnlrZjMzbzczNUByNGdtMmRzczZhLS1kMTFzYSNyNGdtMmRzczZhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oM4GzTEw2RkjfmQNRUffQ7AQDfAxFWHDHG8sHQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=k3rqKMQ78vnsTqsKyHKo13U3uIc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 103,
+      "shareCount": 2,
+      "playCount": 4452,
+      "collectCount": 3,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715179541949467926",
+      "text": "Trădarea secolului ???? #rapid #fcsb ",
+      "textLanguage": "ro",
+      "createTime": 1796330228,
+      "createTimeISO": "2026-12-03T20:37:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/a399e6f682a170a6f8c6fd9d12486a8f/6b1ebf40/video/tos/no1a/tos-no1a-v-2370-no/owAAtqEEEFgr6DEfU0FkR8A8xvLeLUC8DBdJA2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=amd1NXU5cnh3ZjMzbzU8NUBpamd1NXU5cnh3ZjMzbzU8NUBsbWdjMmRrMjVhLS1kMTFzYSNsbWdjMmRrMjVhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7715179584689376023"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7715179541949467926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 150,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMQjVKAHJxY9AfMPDA85WtAIkRB4feMhL6IWSI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=uxxc1mNwJC5dnIGu9F3H6PGPF5c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261203203708-7715179541949467926-ron-RO.vtt?signature=1h8IHepqW7LoaoVM3OaJm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/7d8a0a311dcf3e63700484f66467a140/6b2010c0/video/tos/no1a/tos-no1a-v-0037-no/79525364c9d9482cb7502172a6b093dd/?a=1988&bti=ODszNWYuMDE6&&bt=4155&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=anlkdWs5cmZ3ZjMzbzczNUBpanlkdWs5cmZ3ZjMzbzczNUAwZ3EzMmQ0MTVhLS1kMTFzYSMwZ3EzMmQ0MTVhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMQjVKAHJxY9AfMPDA85WtAIkRB4feMhL6IWSI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=uxxc1mNwJC5dnIGu9F3H6PGPF5c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 360,
+      "shareCount": 9,
+      "playCount": 17600,
+      "collectCount": 16,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rapid",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fcsb",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715160506876644630",
+      "text": "Lucicăăă ma omori ce mi faci 😭😭😭😭😭. #gusturoi #friday",
+      "textLanguage": "ro",
+      "createTime": 1796325792,
+      "createTimeISO": "2026-12-03T19:23:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Cont_cu_de_.toate_",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/25a1e63899bfe763280b683d9484f418/6b1ebeb9/video/tos/useast2a/tos-useast2a-v-27dcd7/cb40519b500842a4b9d8abac431fd7db/?a=1233&bti=ODszNWYuMDE6&&bt=127&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=video_mp4&rc=ajVqdGU6Zm08NjMzNzU8M0BpajVqdGU6Zm08NjMzNzU8M0AxMzZycjRfMG5gLS1kMTZzYSMxMzZycjRfMG5gLS1kMTZzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/6a798a06d7e71f776405e9132c63489d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=c4060246&x-expires=1797260400&x-signature=GodM%2Fs7bDnQ7Fn4dcB8frfyOV1E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/6a798a06d7e71f776405e9132c63489d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=c4060246&x-expires=1797260400&x-signature=GodM%2Fs7bDnQ7Fn4dcB8frfyOV1E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "6986369086653549317"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7715160506876644630",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocsvfADESw4FaFR5rDrrBEkEgQxRBxWQfN1cE7~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=DR64zH6%2Fy6A78VHYJ7%2BLfPamdwc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261203192312-7715160506876644630-ron-RO.vtt?signature=EESbFX5B4wqPaONR3Grf",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/ca1385548338d00ebdb9bf32b2430ada/6b201039/video/tos/no1a/tos-no1a-v-0037-no/71d8b1c07dde418aa8bea98a48f9d80d/?a=1988&bti=ODszNWYuMDE6&&bt=3101&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=am9teHQ5cnR2ZjMzbzczNUBpam9teHQ5cnR2ZjMzbzczNUBobzRkMmRzLTVhLS1kMTFzYSNobzRkMmRzLTVhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocsvfADESw4FaFR5rDrrBEkEgQxRBxWQfN1cE7~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=DR64zH6%2Fy6A78VHYJ7%2BLfPamdwc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 281,
+      "shareCount": 33,
+      "playCount": 6224,
+      "collectCount": 18,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "friday",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715130630048255255",
+      "text": "S1 | EP1 O ZI OBIȘNUITĂ 📚 #gusturoi #teacherlife #rapidgiulesti ",
+      "textLanguage": "ro",
+      "createTime": 1796318835,
+      "createTimeISO": "2026-12-03T17:27:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Morning Routine",
+        "musicAuthor": "Ima Burger",
+        "musicOriginal": false,
+        "coverMediumUrl": "https://p16-sign-sg.tiktokcdn.com/tos-alisg-v-2774/oYyePFltEECEgTqy8rfvUACCZAJIoDDCAAh8B8~200x200.jpeg?lk3s=08d74b56&x-expires=1797112202&x-signature=5J9U9BxAG4sRK5lMwSi6Sreryqo%3D",
+        "originalCoverMediumUrl": "https://p16-sign-sg.tiktokcdn.com/tos-alisg-v-2774/oYyePFltEECEgTqy8rfvUACCZAJIoDDCAAh8B8~200x200.jpeg?lk3s=08d74b56&x-expires=1797112202&x-signature=5J9U9BxAG4sRK5lMwSi6Sreryqo%3D",
+        "musicId": "7542116696246388787"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7715130630048255255",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 192,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okFZOACrEAeJFuyAE2vaARTCkVjfQgKAEv2gID~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=p6V3cUBbsnWUGNdABIV%2F085RGQM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261203172715-7715130630048255255-ron-RO.vtt?signature=e8dCOitGZXDc3mJiKF5O",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/66c30e2012f9ad77676f06a8a6d03ece/6b2010ea/video/tos/no1a/tos-no1a-v-0037-no/d335a5a0082945a58a76cfc460ed1278/?a=1988&bti=ODszNWYuMDE6&&bt=3607&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=MzdpaGs5cjN0ZjMzbzczNUBpMzdpaGs5cjN0ZjMzbzczNUA0amRiMmQ0XzVhLS1kMTFzYSM0amRiMmQ0XzVhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00058000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okFZOACrEAeJFuyAE2vaARTCkVjfQgKAEv2gID~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=p6V3cUBbsnWUGNdABIV%2F085RGQM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 334,
+      "shareCount": 3,
+      "playCount": 4664,
+      "collectCount": 12,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teacherlife",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rapidgiulesti",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714815670998813974",
+      "text": "Haide Rapid Haide Real cum ar cânta tribunele 😘😘😘😘 #gusturoi #rapidbucuresti #realmadrid ",
+      "textLanguage": "ro",
+      "createTime": 1796245506,
+      "createTimeISO": "2026-12-02T21:05:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - Digital Passion Events",
+        "musicAuthor": "Digital Passion Events",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/35a677271153b76f8e20fce3c1c429b9/6b1ebec8/video/tos/no1a/tos-no1a-v-2370-no/oELUVCo5LPHjeDMkOx8bDBQj8YQ8AGINJknfUw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=NTg1NDo4ZTM2OTY1NGc7ZEBpM3Z0PGk6ZmZlbTMzZjU8M0AyNWI0Ll82NS0xLy02X19hYSMwZWNncjQwLS9gLS1kMWNzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/9638f07ca187786abf7ad87c85cef6b2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=a666d922&x-expires=1797260400&x-signature=LCIqRhBA%2FAendBtmHgq18Yl%2FbqA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/9638f07ca187786abf7ad87c85cef6b2~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=a666d922&x-expires=1797260400&x-signature=LCIqRhBA%2FAendBtmHgq18Yl%2FbqA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7261122021990337306"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7714815670998813974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYIqQWfI2DQElAjprfIAULIL8iGt9IDYUeu3AI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ntI2QuUwP9QScjVHABU5WM2hPJY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYIqQWfI2DQElAjprfIAULIL8iGt9IDYUeu3AI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ntI2QuUwP9QScjVHABU5WM2hPJY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 187,
+      "shareCount": 9,
+      "playCount": 6914,
+      "collectCount": 4,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rapidbucuresti",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "realmadrid",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714730864189443350",
+      "text": "#fairy #putereaspumei (AD) Gătesc cu drag, dar vasele parcă se spală singure doar în visele mele. 😂 Noroc cu noua formulă @Fairy Romania și spuma sa mai densă! 🫧 Mai puțin timp la chiuvetă, mai mult timp pentru ce contează. ❤️",
+      "textLanguage": "ro",
+      "createTime": 1796225762,
+      "createTimeISO": "2026-12-02T15:36:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/02ff57a24e7bdbbd2bd55e4a4ece55c6/6b1ebecd/video/tos/no1a/tos-no1a-v-2370-no/ogAAxXiEECw1yVifVOiyQCAKCu170KBQBABEAw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M2tmOGo5cnM2ZjMzbzU8NUBpM2tmOGo5cnM2ZjMzbzU8NUAuaWM1MmRjaTVhLS1kMTFzYSMuaWM1MmRjaTVhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7714730907936721686"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7714730864189443350",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYpaEFAFBQQtoRGgI0EElmQD5wd1DffBkc5rtg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=OMEX3JdyH4f%2FaElvhD%2B0ml0baXY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261202153602-7714730864189443350-eng-US.vtt?signature=WtEaoXMwvrVDfiYvMg23",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/b9ee90772b8ad768ea69654271f791ae/6b20104d/video/tos/no1a/tos-no1a-v-0037-no/574322b1e29b4f678614ddc51f1c5709/?a=1988&bti=ODszNWYuMDE6&&bt=2220&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=M2xsOHA5cmc2ZjMzbzczNUBpM2xsOHA5cmc2ZjMzbzczNUBwLmpmMmRjZzVhLS1kMTFzYSNwLmpmMmRjZzVhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261202153602-7714730864189443350-ron-RO.vtt?signature=1OVTkMiKzhQ1RPdwdUHmO",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/103d107b62f00f29f588bba0664034c3/6b20104d/video/tos/no1a/tos-no1a-v-0037-no/1a48fa9a25f34bbea0ae51e3a7c0cd51/?a=1988&bti=ODszNWYuMDE6&&bt=2220&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=M2xsOHA5cmc2ZjMzbzczNUBpM2xsOHA5cmc2ZjMzbzczNUBwLmpmMmRjZzVhLS1kMTFzYSNwLmpmMmRjZzVhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYpaEFAFBQQtoRGgI0EElmQD5wd1DffBkc5rtg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=OMEX3JdyH4f%2FaElvhD%2B0ml0baXY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 93,
+      "shareCount": 0,
+      "playCount": 1637,
+      "collectCount": 3,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [
+        "@Fairy Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7561504433126589462",
+          "name": "fairy.romania",
+          "nickName": "Fairy Romania",
+          "profileUrl": "https://www.tiktok.com/@7561504433126589462"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fairy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "putereaspumei",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": true,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714719412481248534",
+      "text": "O zi random din august… #gusturoi #ceaun #august ",
+      "textLanguage": "ro",
+      "createTime": 1796223095,
+      "createTimeISO": "2026-12-02T14:51:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Coffee Shop",
+        "musicAuthor": "Sunnery James & Ryan Marciano & Kes Kross",
+        "musicOriginal": false,
+        "musicAlbum": "Affective EP",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osIJ8POWYP4My2EbUABibiCr2cBaOjAvrk71R",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/oYvtsFFsRIDXntACNoAgfkE2qmIeZZzBQAs35B~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/oYvtsFFsRIDXntACNoAgfkE2qmIeZZzBQAs35B~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "musicId": "6741004523805870081"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7714719412481248534",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEQgQPWQGYKQAVGsiLgvelwfEw5RfIEAQnLPGf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=tvMHvs2bdP3OOesbIsUX9e4GDXs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEQgQPWQGYKQAVGsiLgvelwfEw5RfIEAQnLPGf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=tvMHvs2bdP3OOesbIsUX9e4GDXs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 4117,
+      "shareCount": 1806,
+      "playCount": 58300,
+      "collectCount": 167,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ceaun",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "august",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714634516253396246",
+      "text": "Nu mă mai scoate nimeni din geacă asta până la primăvară ",
+      "textLanguage": "ro",
+      "createTime": 1796203333,
+      "createTimeISO": "2026-12-02T09:22:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "prodandrem",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/ca23ef6329ba2e8715a9d4655f9403e2/6b1ebec2/video/tos/no1a/tos-no1a-v-2370-no/o8KfYAyB0Av4p65iiAAF8BExKCoov95wQEE1DX/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=Mzw2bnI5cnFlOjMzbzU8NUBpMzw2bnI5cnFlOjMzbzU8NUAyZzJsMmRrcmhhLS1kMTFzYSMyZzJsMmRrcmhhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/323d334a6f5aa76556018964a8d9a3fc~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=97928d04&x-expires=1797260400&x-signature=YeKR7BgXdeGZd6HsXn40dAbjRcc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/323d334a6f5aa76556018964a8d9a3fc~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=97928d04&x-expires=1797260400&x-signature=YeKR7BgXdeGZd6HsXn40dAbjRcc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7631559953714989846"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7714634516253396246",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIECi0Blid59h4PJLI0WAAnCD1iIIyCPw1fXPi~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=NR9QimjkpXdCUin9Xst9OrhTzqg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIECi0Blid59h4PJLI0WAAnCD1iIIyCPw1fXPi~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=NR9QimjkpXdCUin9Xst9OrhTzqg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 123,
+      "shareCount": 1,
+      "playCount": 3146,
+      "collectCount": 1,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714366434054262038",
+      "text": "#gusturoi #respect #chiajna",
+      "textLanguage": "un",
+      "createTime": 1796140907,
+      "createTimeISO": "2026-12-01T16:01:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "matthiasdaudeville",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/7b922d205493db39bcf3a75c085a9e42/6b1ebeb4/video/tos/no1a/tos-no1a-v-2370-no/ocF9ApWBkFREUbFJw6EAJPCkeZgfAjqFADxEGD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M3RyOm85cnJwOjMzbzU8NUBpM3RyOm85cnJwOjMzbzU8NUAtX2s2MmRzNS9hLS1kMTFzYSMtX2s2MmRzNS9hLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/b35fe93d37ec696c803e67ebb0e5e03b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=eab0f045&x-expires=1797260400&x-signature=o1O18%2F4EekXShMP2Vyppmx1Ze9A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/b35fe93d37ec696c803e67ebb0e5e03b~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=eab0f045&x-expires=1797260400&x-signature=o1O18%2F4EekXShMP2Vyppmx1Ze9A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7621608295211584259"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7714366434054262038",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oI2uXDDIIAkSqVEEtF7Epf877IARgGFOrOBkxf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Lsn6hGL6wTiqQIGPF10BDlB9584%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oI2uXDDIIAkSqVEEtF7Epf877IARgGFOrOBkxf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Lsn6hGL6wTiqQIGPF10BDlB9584%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 5986,
+      "shareCount": 995,
+      "playCount": 117800,
+      "collectCount": 168,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "respect",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chiajna",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714089241810046230",
+      "text": "Aș putea face zeci de astfel de clipuri cu momente pe care le am trăit și amintiri pe care mi le-am făcut anul ăsta ❤️ ",
+      "textLanguage": "ro",
+      "createTime": 1796076369,
+      "createTimeISO": "2026-11-30T22:06:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "She Bakes Maldives",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f005e71c0b0008f6ff9cd59cf76d5f95/6b1ebebf/video/tos/alisg/tos-alisg-v-27dcd7/owBUCsAfPiDAbUlAEqiB3cfvEAlZgjO1BQ8k4J/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=ajN1d3E5cmxlZTMzODU8NEBpajN1d3E5cmxlZTMzODU8NEBrZDZhMmRjMHJhLS1kMS1zYSNrZDZhMmRjMHJhLS1kMS1zcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/88bc865a81c5f58f78276114f8dee9a0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=229137f4&x-expires=1797260400&x-signature=3JC9yZ59NkAam8e1W1jzcSvL%2BGM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/88bc865a81c5f58f78276114f8dee9a0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=229137f4&x-expires=1797260400&x-signature=3JC9yZ59NkAam8e1W1jzcSvL%2BGM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7709232132087237394"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7714089241810046230",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 21,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o81NGsweN0BIR8raWAQfDrZeBcRALLQGIQQGIe~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=4VKJi2H5oFn%2BzdbT950CsjTwGmo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o81NGsweN0BIR8raWAQfDrZeBcRALLQGIQQGIe~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=4VKJi2H5oFn%2BzdbT950CsjTwGmo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 135,
+      "shareCount": 0,
+      "playCount": 2823,
+      "collectCount": 3,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713937332071599382",
+      "text": "Crezi ca îi lipsește ceva? #gusturoi #gyros #gyrosrecipe #retetagyros #gyrosdepui",
+      "textLanguage": "ro",
+      "createTime": 1796041006,
+      "createTimeISO": "2026-11-30T12:16:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "𝗖𝗮𝗿 𝗦𝗼𝗻𝗴𝘀 🎶",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/7b52b1fad80c76c58ec0032d47517453/6b1ebecc/video/tos/alisg/tos-alisg-v-27dcd7/o0quDfyrUEvQEqme8AqgFBk6E4JpCAYmCBuA1L/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M3hkN3M5cmQ8ZDMzODU8NEBpM3hkN3M5cmQ8ZDMzODU8NEBnbGdjMmRzaXFhLS1kMS1zYSNnbGdjMmRzaXFhLS1kMS1zcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b08233d32e7e471eda749b6620dc737e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3297f9a9&x-expires=1797260400&x-signature=axSsmEqvy66SCI75C0NB06SwIUY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/b08233d32e7e471eda749b6620dc737e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=3297f9a9&x-expires=1797260400&x-signature=axSsmEqvy66SCI75C0NB06SwIUY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7690629373370288917"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7713937332071599382",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/672a952583a44fefb59619e144c75747~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=A%2BaAFA4eFcakBVRZblhjXqLOSds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/672a952583a44fefb59619e144c75747~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=A%2BaAFA4eFcakBVRZblhjXqLOSds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+      },
+      "diggCount": 69,
+      "shareCount": 6,
+      "playCount": 2495,
+      "collectCount": 13,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gyros",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gyrosrecipe",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "retetagyros",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gyrosdepui",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/672a952583a44fefb59619e144c75747~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=A%2BaAFA4eFcakBVRZblhjXqLOSds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/672a952583a44fefb59619e144c75747~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=A%2BaAFA4eFcakBVRZblhjXqLOSds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8c37cf01b3374ccca6ff7bd6fbbb9fc7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2BnkDPPaRr98Skr8yz64mMRudNqg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8c37cf01b3374ccca6ff7bd6fbbb9fc7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2BnkDPPaRr98Skr8yz64mMRudNqg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2df9b26be88146b5943547979fcac113~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=kMYsI0bvIVGuNLI4Ee8yogOqNVU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2df9b26be88146b5943547979fcac113~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=kMYsI0bvIVGuNLI4Ee8yogOqNVU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/221808a1ebe34c7ea683bbc11a449ac5~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=alVoAQLUU7hg6sK%2BTJa7bkewlR4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/221808a1ebe34c7ea683bbc11a449ac5~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=alVoAQLUU7hg6sK%2BTJa7bkewlR4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/777ab260660143f4afdb8bac62694c18~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=YwdWc8%2BGWw7h6IL0y1h2rYzZIVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/777ab260660143f4afdb8bac62694c18~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=YwdWc8%2BGWw7h6IL0y1h2rYzZIVA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c9952544b87c46b185df84a82608e4fe~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=icsNlZYoimkcBs%2FzbkfNzVPdASI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c9952544b87c46b185df84a82608e4fe~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=icsNlZYoimkcBs%2FzbkfNzVPdASI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713187545370381590",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795866430,
+      "createTimeISO": "2026-11-28T11:47:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "ClipsMoments",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/3919840437df93fc57f6cc48b382caad/6b1ebede/video/tos/no1a/tos-no1a-v-2370-no/oE9jBANUJIXCfkJfvGIABZDqA1CFEFyuBgUPx3/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=ajNtcnE5cnZoZTMzbzU8NUBpajNtcnE5cnZoZTMzbzU8NUBkMDJpMmRrNGNhLS1kMTFzYSNkMDJpMmRrNGNhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/b0de28a3ed2f4407791737e5c20ff0ed~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=5d9c42e4&x-expires=1797260400&x-signature=%2FqfnnVVYHTdonOiA55uxzTGNe%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/b0de28a3ed2f4407791737e5c20ff0ed~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=5d9c42e4&x-expires=1797260400&x-signature=%2FqfnnVVYHTdonOiA55uxzTGNe%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7700843006059891478"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7713187545370381590",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 18,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0IB1hE05rGVCAclUB9C3poAi0y0KLKIUwfiIv~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0KqmssKZUfsRgGUo27v181%2B8j7s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261128114710-7713187545370381590-ron-RO.vtt?signature=3tuqOza5whJ4kTz6Ws86",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/6b28ab303952e74882b76dc248fb8578/6b20103c/video/tos/no1a/tos-no1a-v-0037-no/e016a988c5464c93ae78731e4c9f4aac/?a=1988&bti=ODszNWYuMDE6&&bt=3503&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=M2Vob245cjZlZjMzbzczNUBpM2Vob245cjZlZjMzbzczNUBiZjJmMmRjcTJhLS1kMTFzYSNiZjJmMmRjcTJhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0IB1hE05rGVCAclUB9C3poAi0y0KLKIUwfiIv~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0KqmssKZUfsRgGUo27v181%2B8j7s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 2238,
+      "shareCount": 745,
+      "playCount": 48800,
+      "collectCount": 109,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712159538706664726",
+      "text": "Bogăție #gusturoi #muraturi #gogosari ",
+      "textLanguage": "ro",
+      "createTime": 1795627073,
+      "createTimeISO": "2026-11-25T17:17:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/50443407d8ef4deec0b95a243d1fcb64/6b1ebf02/video/tos/no1a/tos-no1a-v-2370-no/ogHv1AxKEEIBEyPfyAEAgTB1ApBiiCh4AwXwGg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=am9oO2w5cmprZjMzbzU8NUBpam9oO2w5cmprZjMzbzU8NUAtcy8xMmRzZDBhLS1kMTFzYSMtcy8xMmRzZDBhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7712159549012183830"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7712159538706664726",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 88,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAAEcGAEIWzEksBBmHUDfFXRcvAFEMxgAUvrIe~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=MhvtXB%2Bgx6NAgCz%2BBffY8KVq030%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261125171753-7712159538706664726-ron-RO.vtt?signature=130yADjLbiDNx4AeS9ehC",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/3f8b7b50764f14cfff76a9055697d49f/6b201082/video/tos/no1a/tos-no1a-v-0037-no/86de60842e9e4a2989ad14879fe9d7c9/?a=1988&bti=ODszNWYuMDE6&&bt=2167&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=ajlqcXM5cmVrZjMzbzczNUBpajlqcXM5cmVrZjMzbzczNUBfLmdpMmRzYjBhLS1kMTFzYSNfLmdpMmRzYjBhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAAEcGAEIWzEksBBmHUDfFXRcvAFEMxgAUvrIe~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=MhvtXB%2Bgx6NAgCz%2BBffY8KVq030%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 447,
+      "shareCount": 9,
+      "playCount": 8546,
+      "collectCount": 7,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "muraturi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gogosari",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704020071378832662",
+      "text": "Nici în ligile superioare nu e mare diferență 🤣🤣🤣 #gusturoi ",
+      "textLanguage": "ro",
+      "createTime": 1793731960,
+      "createTimeISO": "2026-11-03T18:52:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/908df8f7d59645a8d455e456f0df873b/6b1ebee8/video/tos/no1a/tos-no1a-v-2370-no/oEAfLisRDEDXtq71CkFAksJ7pBfwqAFEE8gQU6/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=ajx4ZHc5cng1ZTMzbzU8NUBpajx4ZHc5cng1ZTMzbzU8NUBqNjBoMmRzbmlhLS1kMTFzYSNqNjBoMmRzbmlhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7704020099295972118"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7704020071378832662",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osXfQwLzu3QfU0HqWFGAQRqcG5rALGfRsLImeg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Xy0PK2HdPEyOBpUdKpMGXXSY%2BCE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261103185240-7704020071378832662-ron-RO.vtt?signature=1MYlcO6OJjiyMhMclccwa",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/400315d960cfd1ef2ef72b195b41b787/6b201068/video/tos/no1a/tos-no1a-v-0037-no/cab1fe9ba2084d65bd08815cd4add4bc/?a=1988&bti=ODszNWYuMDE6&&bt=3011&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=M3Q5OnE5cjo1ZTMzbzczNUBpM3Q5OnE5cjo1ZTMzbzczNUBgc2M0MmRzbmlhLS1kMTFzYSNgc2M0MmRzbmlhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osXfQwLzu3QfU0HqWFGAQRqcG5rALGfRsLImeg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Xy0PK2HdPEyOBpUdKpMGXXSY%2BCE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 188,
+      "shareCount": 10,
+      "playCount": 10200,
+      "collectCount": 4,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7696537632011996438",
+      "text": "O zi întreagă de mâncare făcută la airfryer. 👀\n\nMic dejun: muffins cu albuș 🍳\nPrânz: lasagna de leneși 🍝\nGustare: foitaj cu brânză în două modele 🧀\nCină: frigărui de pui curry + cartofi dulci 🍗🍠\n\nȘi toate cu Philips Airfryer Dual Basket Seria 5000. 🔥\n\nDouă coșuri = mai multe preparate, mai puțin timp pierdut și, cel mai important, mai puține vase de spălat. 😂\n\nEu zic că airfryer-ul a trecut testul. ⭐️🏆 @PhilipsHomeLivingRomania #PhilipsUltra #PhilipsUltraAbur #paidpartnership",
+      "textLanguage": "ro",
+      "createTime": 1791989816,
+      "createTimeISO": "2026-10-14T14:56:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/43665a270bb3cacfac74182992bd52f2/6b1ebf22/video/tos/no1a/tos-no1a-v-2370-no/oozMHAAUVMLqeadfDwLIABG7onETSuAQQHe7Iz/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=anB3eXY5cmlzZTMzbzU8NUBpanB3eXY5cmlzZTMzbzU8NUBmcTMtMmRjZDRhLS1kMTFzYSNmcTMtMmRjZDRhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7696537658285132566"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7696537632011996438",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 120,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oERDWF3EAfAI9ADqg5kFEgqzECCfpAcPpgDmEt~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=K3vEvc7%2F3ThgkJf0wKkylDH4SRA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261014145656-7696537632011996438-eng-US.vtt?signature=1MqUQdr0DSRKCKCCmtmiD",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/aa6d029b899dca7b0b54ada425f1e74a/6b2010a2/video/tos/no1a/tos-no1a-v-0037-no/8f83bc2698a54258a79c0ff8d9d50956/?a=1988&bti=ODszNWYuMDE6&&bt=1741&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=aml2Znk5cmRzZTMzbzczNUBpaml2Znk5cmRzZTMzbzczNUBfMzYuMmRzYzRhLS1kMTFzYSNfMzYuMmRzYzRhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261014145656-7696537632011996438-ron-RO.vtt?signature=1a1Bm2wQeJb6u17jItw3z",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/726a6343bb22827ba43e7a0f08a4f08d/6b2010a2/video/tos/no1a/tos-no1a-v-0037-no/22198325deb1459d9e41dcf6bcf8b256/?a=1988&bti=ODszNWYuMDE6&&bt=1741&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=aml2Znk5cmRzZTMzbzczNUBpaml2Znk5cmRzZTMzbzczNUBfMzYuMmRzYzRhLS1kMTFzYSNfMzYuMmRzYzRhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oERDWF3EAfAI9ADqg5kFEgqzECCfpAcPpgDmEt~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=K3vEvc7%2F3ThgkJf0wKkylDH4SRA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 297,
+      "shareCount": 25,
+      "playCount": 10700,
+      "collectCount": 37,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [
+        "@PhilipsHomeLivingRomania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7597465677209715734",
+          "name": "philipshomelivingromania",
+          "nickName": "PhilipsHomeLivingRomania",
+          "profileUrl": "https://www.tiktok.com/@7597465677209715734"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "philipsultra",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "philipsultraabur",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paidpartnership",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7695461251941469462",
+      "text": "UuooOoOoooo",
+      "textLanguage": "es",
+      "createTime": 1791739202,
+      "createTimeISO": "2026-10-11T17:20:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Naco Paul",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/e4e26a912f2bb9217798042fcd76ae33/6b1ebebd/video/tos/no1a/tos-no1a-v-2370-no/oQZfmF0nClhJSD2TY2pF7St9fdEUyqmkgJBLQC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=aWc3OWdmO2U2aWY7ZzVlaEBpajx1anU5cmg5ZTMzbzU8NUAxXy4zMy02X2IxMF81XjYyYSNxLl8xMmRzbjJhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e000bd000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7329181843923271685~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=dc7cd858&x-expires=1797260400&x-signature=YdnuZgfRpKHQz7HGKusf%2FIEXnkI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7329181843923271685~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=dc7cd858&x-expires=1797260400&x-signature=YdnuZgfRpKHQz7HGKusf%2FIEXnkI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7695083015703989014"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7695461251941469462",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogxxKiUEiI3EgXy6eLfK1aIARoyNqBkOFDPUBQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Vn9OD%2Bt4RKb7hmavHWChxU8rzNQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261011172002-7695461251941469462-eng-US.vtt?signature=1AuwemhqkEAO3fJX4DaIB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/0a61bb2825501c8e5a6bac76127b040d/6b201037/video/tos/no1a/tos-no1a-v-0037-no/f184246db39d4a48a3f8a5959c948e10/?a=1988&bti=ODszNWYuMDE6&&bt=8345&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=amR1Zms5cjd2ZTMzbzczNUBpamR1Zms5cjd2ZTMzbzczNUBuaGVeMmRjXjJhLS1kMTFzYSNuaGVeMmRjXjJhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20261011172002-7695461251941469462-ron-RO.vtt?signature=16epUxJwY7beKA4QHHKrW",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/cfaeb44abdefb0b94556c3b6ff92faa3/6b201037/video/tos/no1a/tos-no1a-v-0037-no/e44b328c612345edbd4008e237db7c35/?a=1988&bti=ODszNWYuMDE6&&bt=8345&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=amR1Zms5cjd2ZTMzbzczNUBpamR1Zms5cjd2ZTMzbzczNUBuaGVeMmRjXjJhLS1kMTFzYSNuaGVeMmRjXjJhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogxxKiUEiI3EgXy6eLfK1aIARoyNqBkOFDPUBQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Vn9OD%2Bt4RKb7hmavHWChxU8rzNQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 435,
+      "shareCount": 28,
+      "playCount": 12100,
+      "collectCount": 9,
+      "commentCount": 8,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7692812905267399958",
+      "text": "#onthisday încă rad cu lacrimi ",
+      "textLanguage": "ro",
+      "createTime": 1791122587,
+      "createTimeISO": "2026-10-04T14:03:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/6069d39971e99f30916b543d56fe5e41/6b1ebeb2/video/tos/no1a/tos-no1a-v-2370-no/o4cGEJwwgylJCEoJqAEDjxFoUyFCklfXBfAEDA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M3lrZmw5cjo4ZTMzbzU8NUBpM3lrZmw5cjo4ZTMzbzU8NUAvZmJmMmQ0bS5hLS1kMTFzYSMvZmJmMmQ0bS5hLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7692812924289288982"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7692812905267399958",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIJlSDwjIAkLtRAEvFXEmSyisEHRg1FfqCBJrf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Rv%2FOmZHIaOS6mo45ef5q4RvSrOg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIJlSDwjIAkLtRAEvFXEmSyisEHRg1FfqCBJrf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Rv%2FOmZHIaOS6mo45ef5q4RvSrOg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 235,
+      "shareCount": 28,
+      "playCount": 14700,
+      "collectCount": 5,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "onthisday",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691006106310692118",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1790701910,
+      "createTimeISO": "2026-09-29T17:11:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "sadasfucksticledevin",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/ee14a5375c7755668ece0de3763bdfba/6b1ebeb7/video/tos/no1a/tos-no1a-v-2370-no/oEfqbnJCUxDooibEyuFvcEA9FWALEgBgrvAkeC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M2k1NWo5cnFlZDMzbzU8NUBpM2k1NWo5cnFlZDMzbzU8NUBfY3FjMmQ0a2VhLS1kMTFzYSNfY3FjMmQ0a2VhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00075000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/ffceee81d3fee542ed70b36f573ae452~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f8b7e1d9&x-expires=1797260400&x-signature=O6gCuMt8CxbKgSApSYLpg5Bou%2Bk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/ffceee81d3fee542ed70b36f573ae452~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f8b7e1d9&x-expires=1797260400&x-signature=O6gCuMt8CxbKgSApSYLpg5Bou%2Bk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7683910435997174550"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7691006106310692118",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/9d1bfc9174334ae4a4860ff86db15b26~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ka811J8WGIqyL6VX5n1jzOQ3tcg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/9d1bfc9174334ae4a4860ff86db15b26~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ka811J8WGIqyL6VX5n1jzOQ3tcg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+      },
+      "diggCount": 185,
+      "shareCount": 0,
+      "playCount": 6194,
+      "collectCount": 8,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/9d1bfc9174334ae4a4860ff86db15b26~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ka811J8WGIqyL6VX5n1jzOQ3tcg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/9d1bfc9174334ae4a4860ff86db15b26~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ka811J8WGIqyL6VX5n1jzOQ3tcg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/bfa91c91df4d418d9ba6c86e6f431135~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=agruGiy%2BpHk7aaeQd4b5f1PjJrY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/bfa91c91df4d418d9ba6c86e6f431135~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=agruGiy%2BpHk7aaeQd4b5f1PjJrY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/91b21e6f1240459ca938cf9c2faca3cb~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=RQP7Q2Y5IVm1ntEt9lOGbeP2bw8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/91b21e6f1240459ca938cf9c2faca3cb~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=RQP7Q2Y5IVm1ntEt9lOGbeP2bw8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b1873f66a13f42909421fc1bbbcb1e2b~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=7%2BRsy2M66t55L3YgwiViJOtzF%2FQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b1873f66a13f42909421fc1bbbcb1e2b~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=7%2BRsy2M66t55L3YgwiViJOtzF%2FQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/bc460f32a678435da0b9a3167eeb8929~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=V8XOl%2Bszfko93RyhSGcaJS1dL1w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/bc460f32a678435da0b9a3167eeb8929~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=V8XOl%2Bszfko93RyhSGcaJS1dL1w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/37d5277970c64349a127def50608f6b7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=5PEMo57B%2B6t11hRaRxx5rVEKM4Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/37d5277970c64349a127def50608f6b7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=5PEMo57B%2B6t11hRaRxx5rVEKM4Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d80e9840e7ea48b5a3db43c6a69f3d15~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=3Ok3hiui0VjJ6Mjf9r%2BBRRnGf8s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d80e9840e7ea48b5a3db43c6a69f3d15~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=3Ok3hiui0VjJ6Mjf9r%2BBRRnGf8s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fd2ff1cb9a2545928afb9b829e0ad26a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=PlHadkjwE5h%2BxJWQZRbilgPREGU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fd2ff1cb9a2545928afb9b829e0ad26a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=PlHadkjwE5h%2BxJWQZRbilgPREGU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/cdda9788ec4d4e7d84e7a933897f1e2a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=jPv3NuNUPnr%2F11XnEuUx4HaeVqw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/cdda9788ec4d4e7d84e7a933897f1e2a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=jPv3NuNUPnr%2F11XnEuUx4HaeVqw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/048b609077e14ed0ae020b46156d99bf~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=nTeZoZKfMyw58wU4eU9AflmDdTc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/048b609077e14ed0ae020b46156d99bf~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=nTeZoZKfMyw58wU4eU9AflmDdTc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2f71c770e46e443f998e43dbfbbbbd36~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=h8TjApBovVtCAhINcDSvR6Fiaj0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2f71c770e46e443f998e43dbfbbbbd36~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=h8TjApBovVtCAhINcDSvR6Fiaj0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/45db2f5ae9564b8981799880ed0ae977~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=dokhWjCOEb3w8DuAXl5XGgybmDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/45db2f5ae9564b8981799880ed0ae977~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=dokhWjCOEb3w8DuAXl5XGgybmDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/7fde7ec6aeec40599e7ff51022429e0d~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=R10eV7Dllt8QmR5lP8QgUlxiEN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/7fde7ec6aeec40599e7ff51022429e0d~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=R10eV7Dllt8QmR5lP8QgUlxiEN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/f1c36e614a8c4e4298898fcc1e8de7fd~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FRuhq9xCxYQrWGGvh1SpaNANgWY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/f1c36e614a8c4e4298898fcc1e8de7fd~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FRuhq9xCxYQrWGGvh1SpaNANgWY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/342ce19ac2644879829dc86c067ddaa3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=qsJIyw9U3OEexhe%2FMGiMG0Xo6ZE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/342ce19ac2644879829dc86c067ddaa3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=qsJIyw9U3OEexhe%2FMGiMG0Xo6ZE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/af2cd61e64984cd6ab8e87cead3046b5~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=us2%2FfeOE9dtqYzj5VAKP7J7h6UA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/af2cd61e64984cd6ab8e87cead3046b5~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=us2%2FfeOE9dtqYzj5VAKP7J7h6UA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7688061651303681302",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1790016348,
+      "createTimeISO": "2026-09-21T18:45:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Insula Iubirii 2026",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/6394d7b039f8199c7f87577bf26341f3/6b1ebeb9/video/tos/no1a/tos-no1a-v-2370-no/o4EFZKDbFA4Tmb2fAJQACBLUJnmIIkAfgqzCWE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=M3ZmO205cm5tZDMzbzU8NUBpM3ZmO205cm5tZDMzbzU8NUAtX15mMmRzYGFhLS1kMTFzYSMtX15mMmRzYGFhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/77bfc863d2a5c5856ed8a3882a9b25fa~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=5de3ceff&x-expires=1797260400&x-signature=mPJ9xIAi46zCHAU%2B8kTB%2FX02vpw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/77bfc863d2a5c5856ed8a3882a9b25fa~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=5de3ceff&x-expires=1797260400&x-signature=mPJ9xIAi46zCHAU%2B8kTB%2FX02vpw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7681793294044547862"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7688061651303681302",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c4df3a4b783b47a689bb1289a0e9fe80~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FcAE%2BeFyAMvLb2c2BFDciY7suMg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c4df3a4b783b47a689bb1289a0e9fe80~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FcAE%2BeFyAMvLb2c2BFDciY7suMg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+      },
+      "diggCount": 243,
+      "shareCount": 37,
+      "playCount": 8028,
+      "collectCount": 14,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c4df3a4b783b47a689bb1289a0e9fe80~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FcAE%2BeFyAMvLb2c2BFDciY7suMg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c4df3a4b783b47a689bb1289a0e9fe80~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FcAE%2BeFyAMvLb2c2BFDciY7suMg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast2b&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7687669797408001302",
+      "text": "Mămăligă la plic ep 2 CU BRÂNZĂ ???🧀🫪 #gusturoi #mamaligalaplic #mamaliga",
+      "textLanguage": "ro",
+      "createTime": 1789925112,
+      "createTimeISO": "2026-09-20T17:25:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6757790969846449157",
+        "name": "gusturoi",
+        "profileUrl": "https://www.tiktok.com/@gusturoi",
+        "nickName": "Vali Gusturoi",
+        "verified": false,
+        "signature": "Full-time teacher🏫",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1573421016,
+        "hasActiveStory": false,
+        "following": 753,
+        "friends": 284,
+        "fans": 419900,
+        "heart": 15300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Vali Gusturoi",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/1ac2b96964d7d150ee44926a0545e408/6b1ebef5/video/tos/no1a/tos-no1a-v-2370-no/oMLYIQ5QMfG3CDWEAQ8fEiAAGWlVAVLofiYTUA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHXKcp9GZmo0P&mime_type=audio_mpeg&rc=MzR5ZG45cnk0ZDMzbzU8NUBpMzR5ZG45cnk0ZDMzbzU8NUAwMGleMmQ0YWxhLS1kMTFzYSMwMGleMmQ0YWxhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/1fdf45454efbde689609d1d8a0455a15~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=6cc45b87&x-expires=1797260400&x-signature=mw%2FHfYCM5cgvYFr66RIcSn9ax6U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7687669804207016726"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@gusturoi/video/7687669797408001302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 75,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/og8cAYNALQDQcWANeFMQIVgfYgA3eWjECW8IrG~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2Fy%2BPl2ZaiDdNk%2BIKjaDTbDlpVxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20260920172512-7687669797408001302-eng-US.vtt?signature=gtKSHVlu7TxgyitNiagw",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/07a545a4bcb0d95807c45aa2925a7e77/6b201075/video/tos/no1a/tos-no1a-v-0037-no/88fa3734615e458a93c53587ce6b4e43/?a=1988&bti=ODszNWYuMDE6&&bt=4357&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=ajd2bnE5cnM0ZDMzbzczNUBpajd2bnE5cnM0ZDMzbzczNUA0X2BlMmRrYWxhLS1kMTFzYSM0X2BlMmRrYWxhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/6ekt1XCKbJSHKzXBT/records/subtitle-gusturoi-20260920172512-7687669797408001302-ron-RO.vtt?signature=7vVrTfnAO2CYFpQoLeKM",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/5c3cf4ccc3e1275ae0cb0f392b537955/6b201075/video/tos/no1a/tos-no1a-v-0037-no/456c6a9de2594b5b9bd385b3be496ceb/?a=1988&bti=ODszNWYuMDE6&&bt=4357&ft=ISpIcAjCg9wUxRWqzTb6~OegB-whPHCfxtmO-A41Wo4ka&mime_type=video_mp4&rc=ajd2bnE5cnM0ZDMzbzczNUBpajd2bnE5cnM0ZDMzbzczNUA0X2BlMmRrYWxhLS1kMTFzYSM0X2BlMmRrYWxhLS1kMTFzcw%3D%3D&l=2026121215500284B6BC77BA5F3887CD1E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/og8cAYNALQDQcWANeFMQIVgfYgA3eWjECW8IrG~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2Fy%2BPl2ZaiDdNk%2BIKjaDTbDlpVxU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 4633,
+      "shareCount": 1030,
+      "playCount": 191500,
+      "collectCount": 373,
+      "commentCount": 57,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gusturoi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mamaligalaplic",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mamaliga",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "5220877713",
+          "name": "Cariera ta în România",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "917144",
+          "name": "Green Screen",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "gusturoi",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

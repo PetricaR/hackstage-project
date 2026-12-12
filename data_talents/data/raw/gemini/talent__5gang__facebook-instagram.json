@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:5gang",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: 5Gang\nInternal id: talent:5gang\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- youtube: https://www.youtube.com/5gang (5GANG), followers 293000\n\nFind this person's OWN official account on each of these platforms: instagram, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- instagram: https://www.instagram.com/5gang/ [review; followers=?; name on profile=?; official page, promotes Tabăra film]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- facebook: https://www.facebook.com/5GangOficiall/ [review; followers=?; name on profile=?; page lists members Selly, Gami, Dia, Pain, Exploit]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"instagram\", \"status\": \"found\", \"handle\": \"5gang\", \"url\": \"https://www.instagram.com/5gang/\", \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Directly cross-linked as https://instagram.com/5gang from the confirmed official 5GANG YouTube channel and its video descriptions, official 5GANG music video descriptions, Selly's YouTube video descriptions, the official 5gang.ro website, official movie promotional campaigns on IQads, and Selly's farewell Instagram post tagging @5gang.\", \"sources\": [\"https://www.youtube.com/5gang\", \"https://5gang.ro\"]}, {\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"No official 5GANG Facebook page is linked on the official website 5gang.ro (which lists only YouTube and Instagram), the confirmed 5GANG YouTube channel, or Selly's official video descriptions. The unconfirmed candidate facebook.com/5GangOficiall/ uses a misspelled handle ('Oficiall'), has no cross-links or verification in search results, and could not be verified as an official account.\", \"sources\": [\"https://5gang.ro\", \"https://www.youtube.com/5gang\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 24,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1370
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1249
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1370,
+  "total_output_tokens": 1249,
+  "total_thought_tokens": 2507,
+  "total_tokens": 5126,
+  "total_tool_use_tokens": 0
+ }
+}

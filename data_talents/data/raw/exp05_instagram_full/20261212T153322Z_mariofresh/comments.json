@@ -1,0 +1,281 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DankV1-oONL/",
+      "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "https://www.instagram.com/p/DcL20b-IdiI/",
+      "https://www.instagram.com/p/DceHklxCDKL/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "qFmTXLtddi7oqZKmT",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 20
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DceHklxCDKL/",
+      "comment_id": "18444131083123098",
+      "text": "❤️🔥",
+      "timestamp": "2026-08-31T13:34:15.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DceHklxCDKL/",
+      "comment_id": "17876242836545946",
+      "text": "So beautiful ❣️❣️❣️",
+      "timestamp": "2026-08-29T13:06:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DceHklxCDKL/",
+      "comment_id": "18111521713996392",
+      "text": "Frătiucuuuu❤️👏",
+      "timestamp": "2026-08-25T20:15:29.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DceHklxCDKL/",
+      "comment_id": "17899104390568733",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-08-25T17:55:33.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DceHklxCDKL/",
+      "comment_id": "18036597692657595",
+      "text": "Ce frumos esti❤️",
+      "timestamp": "2026-08-25T16:59:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "18094893182084597",
+      "text": "🔥🔥",
+      "timestamp": "2026-08-31T23:45:28.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "18072767588405158",
+      "text": "🔥🔥🔥🔥",
+      "timestamp": "2026-08-19T12:26:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "17978836860085169",
+      "text": "salut mario,scuze ca te deranjez poti raspunde in pv? am putina nevoie de tine",
+      "timestamp": "2026-08-18T19:57:26.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "18107127527585153",
+      "text": "I wish I was there!!! Looks like so much fun 😂",
+      "timestamp": "2026-08-18T17:14:08.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "17902336020503285",
+      "text": "Cei mai tarii suntetii",
+      "timestamp": "2026-08-18T14:53:07.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "18138639148716234",
+      "text": "❤️❤️❤️❤️sper ca ti a placut cadoul meu ❤️❤️",
+      "timestamp": "2026-08-18T14:52:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcL20b-IdiI/",
+      "comment_id": "17968681791133525",
+      "text": "🔥🔥",
+      "timestamp": "2026-08-18T14:47:26.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "18110204312026548",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-08-25T06:16:19.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "17970355955932990",
+      "text": "❤️❤️",
+      "timestamp": "2026-07-28T12:00:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "18336648079248544",
+      "text": "Abia aștept să mă odihnesc",
+      "timestamp": "2026-07-28T05:42:29.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "18144103006526068",
+      "text": "❤️❤️",
+      "timestamp": "2026-07-27T19:18:39.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "18105243913873291",
+      "text": "❤️",
+      "timestamp": "2026-07-27T18:33:12.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "18086997953449039",
+      "text": "cand ma inviti la tine?",
+      "timestamp": "2026-07-27T18:18:40.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "17911663257437201",
+      "text": "😍 abia aștept să le încerc",
+      "timestamp": "2026-07-27T18:05:54.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DbTdmtBIKDP/",
+      "comment_id": "18075300728509879",
+      "text": "Te iubim ❤️❤️Mario sper ca într-o zi sa devin un manager de sucess in echipa ta ❤️",
+      "timestamp": "2026-07-27T17:46:28.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "18102092054564058",
+      "text": "Simplitatea",
+      "timestamp": "2026-10-02T11:45:30.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "17983896044867851",
+      "text": "Nu am nevoie de cadouri😂",
+      "timestamp": "2026-08-05T21:13:18.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "17897669820487638",
+      "text": "🔥🔥🔥🔥",
+      "timestamp": "2026-07-17T00:09:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "18478304803106283",
+      "text": "Telefonul cu clapeta",
+      "timestamp": "2026-07-16T11:49:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "17860437015662758",
+      "text": "Reportofon",
+      "timestamp": "2026-07-11T19:30:12.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "18123710083779662",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-07-10T16:59:40.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "18014201549858639",
+      "text": "❤️❤️❤️❤️",
+      "timestamp": "2026-07-10T16:57:17.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "17992622924810714",
+      "text": "I love your stil and your all ❤️you are the best",
+      "timestamp": "2026-07-10T16:20:10.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DankV1-oONL/",
+      "comment_id": "18153503185496210",
+      "text": "Ma primești in echipa ta my idol ??😮",
+      "timestamp": "2026-07-10T16:19:49.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

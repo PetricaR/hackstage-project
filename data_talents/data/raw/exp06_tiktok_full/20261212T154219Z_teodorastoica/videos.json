@@ -1,0 +1,4247 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "teodorastoica"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "QFzSN3F4qAwCshcz7",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7715350240680971543",
+      "text": "sau 10000 🫪 #fypromania #tiktokromania #teodorastoica ",
+      "textLanguage": "ro",
+      "createTime": 1796369971,
+      "createTimeISO": "2026-12-04T07:39:31.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "camille pessoa",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/a7693810addbc91e301ddc8f2d4eb3b2/6b1ebcea/video/tos/alisg/tos-alisg-v-27dcd7/o8fqLnJaUBDAoqeEtTF9zQNABkaIYgB34RFQhC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=aGc1NzxkNWllZTVkZmloZkBpMztrPHU5cnZyOzMzODU8NEAwXmNhNTBgXl8xYDAwYDA1YSNtNC9sMmRzci5hLS1kMS1zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e000b5000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/1f36191bde8500711829c4ee24bf9251~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d2ffc14e&x-expires=1797260400&x-signature=xbUp%2FwnC7XMwiWV0%2FetIE2Cg90c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/1f36191bde8500711829c4ee24bf9251~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d2ffc14e&x-expires=1797260400&x-signature=xbUp%2FwnC7XMwiWV0%2FetIE2Cg90c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7639107112274119431"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7715350240680971543",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2bd99bf1185e48d3a0a293c43d9ac410~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FIIVFrBl3aqknhjOykaenP4Amh0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2bd99bf1185e48d3a0a293c43d9ac410~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FIIVFrBl3aqknhjOykaenP4Amh0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+      },
+      "diggCount": 742,
+      "shareCount": 82,
+      "playCount": 18400,
+      "collectCount": 40,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2bd99bf1185e48d3a0a293c43d9ac410~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FIIVFrBl3aqknhjOykaenP4Amh0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2bd99bf1185e48d3a0a293c43d9ac410~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FIIVFrBl3aqknhjOykaenP4Amh0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/04a7489f8e9140ecb37350d2622ca8fb~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=x6kC8lK%2FGELfHtFokKlmiYMVpag%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/04a7489f8e9140ecb37350d2622ca8fb~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=x6kC8lK%2FGELfHtFokKlmiYMVpag%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d19e2302e7584833afc85481240d72f3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=E9oUoS9QLmwrmDYCXVooKEgqILk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d19e2302e7584833afc85481240d72f3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=E9oUoS9QLmwrmDYCXVooKEgqILk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d6ec7e4393f440fc8b4fbc035231571a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=uUYuRSFC7cooMpZc8YZDEzqhUAE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d6ec7e4393f440fc8b4fbc035231571a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=uUYuRSFC7cooMpZc8YZDEzqhUAE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715349914640747798",
+      "text": "am dat si apa pe mine inainte sa filmez 🫪 #fypromania #tiktokromania #teodorastoica #justagirl ",
+      "textLanguage": "ro",
+      "createTime": 1796369895,
+      "createTimeISO": "2026-12-04T07:38:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "valere",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/90d3e82106e61188fb50bde575359fa5/6b1ebd1b/video/tos/no1a/tos-no1a-v-2370-no/o0l8CSaBixpSJtAwq0xO1gBIcSIPbsi7ZYMDv/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=NWhlZTo5ODs1M2lpOmc3NUBpams5dms5cmduZTMzbzU8NUAxM2JfLjM0X2ExM18wNTYvYSNxLi5oMmQ0ZTNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/846637848019499fbc643f4bcd164e5c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d11958c5&x-expires=1797260400&x-signature=KXtXy0wmEV7ezpj7JSiW7Ep4f4c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/846637848019499fbc643f4bcd164e5c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d11958c5&x-expires=1797260400&x-signature=KXtXy0wmEV7ezpj7JSiW7Ep4f4c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7695887265003768598"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7715349914640747798",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owRLAvWQk1dGDFf2AJIeNeIBLIAjAAJJS88WAI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2BXTCiCtE2w0k%2FhNMZVpKXqXUnG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owRLAvWQk1dGDFf2AJIeNeIBLIAjAAJJS88WAI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2BXTCiCtE2w0k%2FhNMZVpKXqXUnG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 400,
+      "shareCount": 28,
+      "playCount": 7828,
+      "collectCount": 8,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "justagirl",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714890886722620694",
+      "text": "just a girl & her multiple personalities #fypromania #teodorastoica #normalgirl #tiktokromania #justagirl ",
+      "textLanguage": "en",
+      "createTime": 1796263046,
+      "createTimeISO": "2026-12-03T01:57:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "vie",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/8b32826fcd88766520651e90a0fd6c73/6b1ebcfd/video/tos/alisg/tos-alisg-v-27dcd7/os1YgFhQH2TEBQqAgFvXUjEtBDjpfiCZJOBmfQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=NDQzOmRmZDMzNTUzPDZlNkBpM2Zndms5cjhpZDMzODU8NEAwMmAwNi80NTMxYTQ1MTRiYSNkaTBlMmRzZzBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/be8cf468c81f7290605ac1502c82ac86~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f1ccb647&x-expires=1797260400&x-signature=M6E3h8VlWI0GZrqCGISbTU0Fcps%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-alisg-avt-0068/be8cf468c81f7290605ac1502c82ac86~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f1ccb647&x-expires=1797260400&x-signature=M6E3h8VlWI0GZrqCGISbTU0Fcps%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7676097031270877968"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7714890886722620694",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/6db6b54a540d46579d8803a01d037074~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=5DjutnBiGOkjyzGpAlNU8rafmAk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/6db6b54a540d46579d8803a01d037074~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=5DjutnBiGOkjyzGpAlNU8rafmAk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+      },
+      "diggCount": 133,
+      "shareCount": 1,
+      "playCount": 2542,
+      "collectCount": 6,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "normalgirl",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "justagirl",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/6db6b54a540d46579d8803a01d037074~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=5DjutnBiGOkjyzGpAlNU8rafmAk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/6db6b54a540d46579d8803a01d037074~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=5DjutnBiGOkjyzGpAlNU8rafmAk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a84c0baa52bf4961af76085da92cb7d3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=8r3HV%2FcLi20IuXFbINmz%2BZA8DFc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a84c0baa52bf4961af76085da92cb7d3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=8r3HV%2FcLi20IuXFbINmz%2BZA8DFc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c9e14060e7b34ea0a4e253126d377c03~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=SoGScM7PZrbZBrgyPSA4%2BkL6B9s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c9e14060e7b34ea0a4e253126d377c03~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=SoGScM7PZrbZBrgyPSA4%2BkL6B9s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2409ff20ee82445baf0f34fc8b02e366~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=FVqxjIs9Fgrc2KvriFE9SPpEhjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/2409ff20ee82445baf0f34fc8b02e366~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=FVqxjIs9Fgrc2KvriFE9SPpEhjU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/604941f62a84425cbabe2b011194a2e1~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=obtejDo8OVXwRMj82Y4OnIvlCBA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/604941f62a84425cbabe2b011194a2e1~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=obtejDo8OVXwRMj82Y4OnIvlCBA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/73d2c98de99243c9923f2eae35db3bf2~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=JxLWeLO7yPVY0bmdb7N3%2F8y%2FqHg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/73d2c98de99243c9923f2eae35db3bf2~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=JxLWeLO7yPVY0bmdb7N3%2F8y%2FqHg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fbe932742bc548079f989cf1e675cae3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=TR9KGzEVbAiXl%2FWs%2Bm1Ed%2FHJrHI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/fbe932742bc548079f989cf1e675cae3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=TR9KGzEVbAiXl%2FWs%2Bm1Ed%2FHJrHI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/258e47720a4c4d8788a8b13838138527~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=eckHhNN5eikEu5havg0byRt2ZBM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/258e47720a4c4d8788a8b13838138527~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=eckHhNN5eikEu5havg0byRt2ZBM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/58bfffe680174877a61c7ae3e1c3d460~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FBQhBSRDsFq0oyi6NMu1ynDaKPg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/58bfffe680174877a61c7ae3e1c3d460~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FBQhBSRDsFq0oyi6NMu1ynDaKPg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/3c09155cca464721b7cc8520ae589d31~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=RknvrmuMzuVDG1actV200QhQnIw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/3c09155cca464721b7cc8520ae589d31~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=RknvrmuMzuVDG1actV200QhQnIw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/db044f27a2304e42a392a6040081acb2~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=R%2FF4%2FMUYjNZ2Hr%2FiKnxV4m1lqDk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/db044f27a2304e42a392a6040081acb2~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=R%2FF4%2FMUYjNZ2Hr%2FiKnxV4m1lqDk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a0340d29ec4a43b9ba24bc1de4e981bd~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=zZ%2FAGP4CH4sa0Sd6FhZdp8ZsjMo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a0340d29ec4a43b9ba24bc1de4e981bd~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=zZ%2FAGP4CH4sa0Sd6FhZdp8ZsjMo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e38b413add9647fd99c869603f96d374~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Cjigxn3uhTUg8PFdpPk1KqPVDqI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e38b413add9647fd99c869603f96d374~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Cjigxn3uhTUg8PFdpPk1KqPVDqI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e3b3293ac6aa4f138205661ca0a26492~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=aQ8mBBjCKHatHS8c%2FX%2B90S%2BHSlA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e3b3293ac6aa4f138205661ca0a26492~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=aQ8mBBjCKHatHS8c%2FX%2B90S%2BHSlA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d290916514664cf0ad9e8dd6577a6716~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=YAgK1QRgrny9fSGm70ihdi4OStk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d290916514664cf0ad9e8dd6577a6716~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=YAgK1QRgrny9fSGm70ihdi4OStk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/90012033f52f4db49f5c1b3fdf47a8c6~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=DXitTv54%2FmKZOhIbGG4VkrPGdnY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/90012033f52f4db49f5c1b3fdf47a8c6~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=DXitTv54%2FmKZOhIbGG4VkrPGdnY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/63500c7601d148a68b9eb89312a42be5~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=INPTTOCZt9Qt55%2FOgMyeRFaNv8k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/63500c7601d148a68b9eb89312a42be5~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=INPTTOCZt9Qt55%2FOgMyeRFaNv8k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/0d68bb3c7d264fdfb8563d0d84c6cac6~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FlEnFgwv%2FVd5U8vXY1iyWqfxUbo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/0d68bb3c7d264fdfb8563d0d84c6cac6~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=%2FlEnFgwv%2FVd5U8vXY1iyWqfxUbo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/85b5b2aac3474bfcb00a9d1ac61ebd00~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=8wP54fYtxEU9uxeLRQdMbyrCuVE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/85b5b2aac3474bfcb00a9d1ac61ebd00~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=8wP54fYtxEU9uxeLRQdMbyrCuVE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713978079718149398",
+      "text": "cred ca glumesti #fypromania #tiktokromania #teodorastoica #overpacking #traveltok ",
+      "textLanguage": "ro",
+      "createTime": 1796050488,
+      "createTimeISO": "2026-11-30T14:54:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "delulu",
+        "musicAuthor": "NESYA",
+        "musicOriginal": false,
+        "musicAlbum": "Never Truly Happy",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/ogm0tdgDNCppWJrFErJUXFQDaDMyfZLAqzYqef",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/oUtSeHIgQpCFQESWC9ZPjQfXA3DDBBAIIA4pEC~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/oUtSeHIgQpCFQESWC9ZPjQfXA3DDBBAIIA4pEC~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=no1a",
+        "musicId": "7311392286842210305"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7713978079718149398",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/db407b5577ed4ce48b8f485834bee552~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=tNhJx5eT%2BzDNU%2FP0HZVLAi8H6tA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/db407b5577ed4ce48b8f485834bee552~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=tNhJx5eT%2BzDNU%2FP0HZVLAi8H6tA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+      },
+      "diggCount": 136,
+      "shareCount": 10,
+      "playCount": 3492,
+      "collectCount": 4,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "overpacking",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "traveltok",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/db407b5577ed4ce48b8f485834bee552~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=tNhJx5eT%2BzDNU%2FP0HZVLAi8H6tA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/db407b5577ed4ce48b8f485834bee552~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=tNhJx5eT%2BzDNU%2FP0HZVLAi8H6tA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713217855335976214",
+      "text": "debrief ul nu se anuleaza orice ar fi @Ally #fypromania #tiktokromania #teodorastoica #coffee ",
+      "textLanguage": "ro",
+      "createTime": 1795873484,
+      "createTimeISO": "2026-11-28T13:44:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "valere",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/90d3e82106e61188fb50bde575359fa5/6b1ebd1b/video/tos/no1a/tos-no1a-v-2370-no/o0l8CSaBixpSJtAwq0xO1gBIcSIPbsi7ZYMDv/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=NWhlZTo5ODs1M2lpOmc3NUBpams5dms5cmduZTMzbzU8NUAxM2JfLjM0X2ExM18wNTYvYSNxLi5oMmQ0ZTNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/846637848019499fbc643f4bcd164e5c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d11958c5&x-expires=1797260400&x-signature=KXtXy0wmEV7ezpj7JSiW7Ep4f4c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/846637848019499fbc643f4bcd164e5c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d11958c5&x-expires=1797260400&x-signature=KXtXy0wmEV7ezpj7JSiW7Ep4f4c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7695887265003768598"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7713217855335976214",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okoP2W6bBIYs0K51AWiFySIjyAfW1mCIiHwGCh~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQBipocyAhBEwB7jiA2RlaKiAaIYAsEvAAryh.image?dr=10393&x-expires=1797260400&x-signature=PeXGhNuSu0fEW8kLYysZhAXI0cw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okoP2W6bBIYs0K51AWiFySIjyAfW1mCIiHwGCh~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQBipocyAhBEwB7jiA2RlaKiAaIYAsEvAAryh.image?dr=10393&x-expires=1797260400&x-signature=PeXGhNuSu0fEW8kLYysZhAXI0cw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 121,
+      "shareCount": 3,
+      "playCount": 3362,
+      "collectCount": 2,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [
+        "@Ally"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6822340540266546182",
+          "name": "balinotali",
+          "nickName": "Ally",
+          "profileUrl": "https://www.tiktok.com/@6822340540266546182"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "coffee",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713216819800116502",
+      "text": "placerea nr 1 #fypromania #teodorastoica #tiktokromania #coffee  ",
+      "textLanguage": "ro",
+      "createTime": 1795873243,
+      "createTimeISO": "2026-11-28T13:40:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "son original",
+        "musicAuthor": "valere",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/90d3e82106e61188fb50bde575359fa5/6b1ebd1b/video/tos/no1a/tos-no1a-v-2370-no/o0l8CSaBixpSJtAwq0xO1gBIcSIPbsi7ZYMDv/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=NWhlZTo5ODs1M2lpOmc3NUBpams5dms5cmduZTMzbzU8NUAxM2JfLjM0X2ExM18wNTYvYSNxLi5oMmQ0ZTNhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/846637848019499fbc643f4bcd164e5c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d11958c5&x-expires=1797260400&x-signature=KXtXy0wmEV7ezpj7JSiW7Ep4f4c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/846637848019499fbc643f4bcd164e5c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d11958c5&x-expires=1797260400&x-signature=KXtXy0wmEV7ezpj7JSiW7Ep4f4c%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7695887265003768598"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7713216819800116502",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocMtSBIQQLAWj5FeCsLIViwXaeBn7IA0GDbjGf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=DqKZy5d%2FMKA6fl2FaZkFUT1dxTA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261128134043-7713216819800116502-eng-US.vtt?signature=12WlQJS8g33xVqToy3y6m",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/0d061be2cd69459eec9a767642cdf0fa/6b200e72/video/tos/no1a/tos-no1a-v-0037-no/451813b21a844834be0f352aff7421a0/?a=1988&bti=ODszNWYuMDE6&&bt=7295&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=ajxoM3k5cmZnZjMzbzczNUBpajxoM3k5cmZnZjMzbzczNUAza15xMmRjZDJhLS1kMTFzYSMza15xMmRjZDJhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261128134043-7713216819800116502-ron-RO.vtt?signature=KxyDYTjz0HVrvyLmLUj0",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/aee0672869d24fef776ca043c4175fdf/6b200e72/video/tos/no1a/tos-no1a-v-0037-no/da2260cd644940989a2e5e38a7f898d3/?a=1988&bti=ODszNWYuMDE6&&bt=7295&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=ajxoM3k5cmZnZjMzbzczNUBpajxoM3k5cmZnZjMzbzczNUAza15xMmRjZDJhLS1kMTFzYSMza15xMmRjZDJhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocMtSBIQQLAWj5FeCsLIViwXaeBn7IA0GDbjGf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=DqKZy5d%2FMKA6fl2FaZkFUT1dxTA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 584,
+      "shareCount": 2,
+      "playCount": 11200,
+      "collectCount": 8,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "coffee",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712835266246954262",
+      "text": "@evani🪽 pe repeat 🤍 #fypromania #teodorastoica #tiktokromania ",
+      "textLanguage": "en",
+      "createTime": 1795784408,
+      "createTimeISO": "2026-11-27T13:00:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Fata lui tata",
+        "musicAuthor": "evani🪽",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f4e480bc57c2b741b382bc8ee71ea50f/6b1ebd2f/video/tos/no1a/tos-no1a-v-2370-no/ooLJCWcD6tTEoeFTOLYgpREIZpAfof0QdQDQTD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=Ozw3PDhoZGg0Zzs1Zjk4NkBpMzhta3Q5cnloZjMzbzU8NUA1YF8yLmIyNmAxYjNjY2I0YSNuYTJiMmRzMTBhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/64250d2eaf6c65c320cf9c4db9f80b0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=81802ea3&x-expires=1797260400&x-signature=rxxc92K%2BGku6FRw5mCSm6SyD2hg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/64250d2eaf6c65c320cf9c4db9f80b0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=81802ea3&x-expires=1797260400&x-signature=rxxc92K%2BGku6FRw5mCSm6SyD2hg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7712100433422994198"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7712835266246954262",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEvLsIFTQNjIA2AttewklgvgWaAfnG0fEAIAAL~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=B0jd%2F907opOxWUfcWKqrNDPAvCM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEvLsIFTQNjIA2AttewklgvgWaAfnG0fEAIAAL~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=B0jd%2F907opOxWUfcWKqrNDPAvCM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 220,
+      "shareCount": 15,
+      "playCount": 5086,
+      "collectCount": 6,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [
+        "@evani🪽"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7350230963256935456",
+          "name": "evani.baby",
+          "nickName": "evani🪽",
+          "profileUrl": "https://www.tiktok.com/@7350230963256935456"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712466898247503126",
+      "text": "o iubesc atat de mult #fypromania #teodorastoica #tiktokromania #london #amstaff ",
+      "textLanguage": "ro",
+      "createTime": 1795698640,
+      "createTimeISO": "2026-11-26T13:10:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "My Love Mine All Mine",
+        "musicAuthor": "Mitski",
+        "musicOriginal": false,
+        "musicAlbum": "The Land Is Inhospitable and So Are We",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oUt7660DmBZO7wSgEB8kCeqngIQOVBfxbvrtJ0",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ooPZ0QAmIDXOl0ABvfktdnRBrIraQtAbgCbeFZ.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ooPZ0QAmIDXOl0ABvfktdnRBrIraQtAbgCbeFZ.jpeg",
+        "musicId": "7255011118329989121"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7712466898247503126",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocIaziBRkBrMCBEfLg7XAx98If0l1SFio7IyCA~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oIfTxAflkCIAWLRAEngxEliiD8AHArI8B1FCCb.image?dr=10393&x-expires=1797260400&x-signature=hB5B%2BoqkCLDrTelEI2YkkXEPHg4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261126131040-7712466898247503126-ron-RO.vtt?signature=1wMvToH2OLq5qRbJUwSu9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/592b5ff06f57a0ed8120e6bf064f7a9a/6b200e72/video/tos/no1a/tos-no1a-v-0037-no/9a28f0a3a46844fb9e8d34c6f22e1bb1/?a=1988&bti=ODszNWYuMDE6&&bt=1166&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M246b205cmw1ZjMzbzczNUBpM246b205cmw1ZjMzbzczNUBhbWxuMmRzczFhLS1kMTFzYSNhbWxuMmRzczFhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocIaziBRkBrMCBEfLg7XAx98If0l1SFio7IyCA~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oIfTxAflkCIAWLRAEngxEliiD8AHArI8B1FCCb.image?dr=10393&x-expires=1797260400&x-signature=hB5B%2BoqkCLDrTelEI2YkkXEPHg4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 653,
+      "shareCount": 7,
+      "playCount": 12100,
+      "collectCount": 8,
+      "commentCount": 23,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "london",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "amstaff",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710314909271248150",
+      "text": "MY MEN #fypromania #teodorastoica #tiktokromania #london #mmstoica ",
+      "textLanguage": "en",
+      "createTime": 1795197587,
+      "createTimeISO": "2026-11-20T17:59:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "my moon my man finneas cover",
+        "musicAuthor": "niki ִֶָ🪽་༘",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f046c409df613cd96307e512e20816dc/6b1ebd1a/video/tos/useast2a/tos-useast2a-v-2370-euttp/oQD8TvG1wLje0mtCkujfMwrIOeaLIoVBGMgEB8/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=NjdmOmU3O2Q5NDU1Ojk0aUBpM3g3dXA5cjhrZTMzZjU8NUBgLmFiYl5gNi8xL2NiMjReYSNjLnBpMmRjcWRhLS1kMTNzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/f2c9cafe2f0c469a65ca3ff7c81e9ef6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=0f53bc20&x-expires=1797260400&x-signature=k2l2q8tuzPGVURU1K0AVOWthwQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/f2c9cafe2f0c469a65ca3ff7c81e9ef6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=0f53bc20&x-expires=1797260400&x-signature=k2l2q8tuzPGVURU1K0AVOWthwQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7701470458784320288"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7710314909271248150",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owYDLEeGIQfhjAWI5ivSIAHRADpAyIPzLJf1QA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=LGD%2F%2BNo9OxxLpS8DxdHrqPzzgf4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owYDLEeGIQfhjAWI5ivSIAHRADpAyIPzLJf1QA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=LGD%2F%2BNo9OxxLpS8DxdHrqPzzgf4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 2577,
+      "shareCount": 120,
+      "playCount": 104400,
+      "collectCount": 63,
+      "commentCount": 44,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tiktokromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "london",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mmstoica",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709524599859334422",
+      "text": "am facut video-ul asta in caz ca vreti sa tineti un gut cleanse, poate va inspira retetele lor. \nAsta cred ca a fost una dintre cele mai mari provocari ale saptamanii.. alimentatia. Nu neaparat pt ca mi-a fost foame, ci pt ca a trebuit sa renunt la aproape tot ce eram obisnuita sa mananc. Acasa mananc picant, cu ceapa, usturoi, multe condimente, in ultima vreme si mult zahar (de toate tipurile), asa ca mi-a fost greu sa ma obisnuiesc. De lipsa cafelei nu mai zic!!\nDar experienta asta m-a facut sa fiu mai atenta la cum mananc, cat de repede mananc (cat de putin mestec) si cat de rar imi acord timp sa ma bucur cu adevarat de o masa. \nNot gonna lie, mi-e greu sa nu ma uit la tv in timp ce mananc, acum ca m-am intors, dar deocamdata inca reusesc 🫪 #fypromania #teodorastoica #vivamayrmariawoerth #vivamayr #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1795013581,
+      "createTimeISO": "2026-11-18T14:53:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Chilling at Sunrise",
+        "musicAuthor": "The Machinist Beats",
+        "musicOriginal": false,
+        "musicAlbum": "Peaceful Journey",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oAHYAEigzlCQNFefzaScFfW6cSHDaCFmgX3DJW",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/owmAQ1fAYBBIyCFZqBUInBjAA3tygxfGbgKDEs~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/owmAQ1fAYBBIyCFZqBUInBjAA3tygxfGbgKDEs~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=no1a",
+        "musicId": "7402221602023671809"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7709524599859334422",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okIDVfD1yWsbIDe5MEtLIVSAELI99NDIJAfFju~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o88EFflkSIAtMASA4tu39fAuKgi1ICBDqEMRAi.image?dr=10393&x-expires=1797260400&x-signature=oK%2BkhyNqKtaWNbu%2B8M%2BcaEGUM6c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okIDVfD1yWsbIDe5MEtLIVSAELI99NDIJAfFju~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o88EFflkSIAtMASA4tu39fAuKgi1ICBDqEMRAi.image?dr=10393&x-expires=1797260400&x-signature=oK%2BkhyNqKtaWNbu%2B8M%2BcaEGUM6c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 85,
+      "shareCount": 2,
+      "playCount": 5304,
+      "collectCount": 17,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709073607003000086",
+      "text": "acum inteleg de ce oamenii revin an de an, are ceva special locul asta, oraselul asta, lacul, tot.. #fypromania #teodorastoica #vivamayrmariawoerth #vivamayr #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1794908582,
+      "createTimeISO": "2026-11-17T09:43:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Kimberland Crafts",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/7b916d19239e799a1b0957abf8681150/6b1ebdc0/video/tos/maliva/tos-maliva-ve-27dcd7c799-us/oI9B8Ai0LlBDEtwweicwidQBPwpQM0MKMMIOYy/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=Njs7NGg5NzppNTs3NzU2OEBpM2ptOWo5cmg8OjMzZzU8NEBhXjMzMzJiXjExLi4uLjM1YSNyLi5lMmQ0cGthLS1kMS9zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e0009d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/86d24774abead0f2b981d3487ab08bf0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=a1c86a42&x-expires=1797260400&x-signature=ku%2Bg4FTq5J6XZyxB9z5b%2FUxrpIo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/86d24774abead0f2b981d3487ab08bf0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=a1c86a42&x-expires=1797260400&x-signature=ku%2Bg4FTq5J6XZyxB9z5b%2FUxrpIo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7633212340502022926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7709073607003000086",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 79,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4SEbDifUEB1S5AADyAgfriwq8IVRwyFkAahIC~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocqrTsN6AAAfAGSMAEL3eIQGJeeX9aEIWRKD8I.image?dr=10393&x-expires=1797260400&x-signature=71xRDhqdzJwW2ULkYq1m9bjgN5M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261117094302-7709073607003000086-eng-US.vtt?signature=5VXnrvz3a2C4TKYnQpLo",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/aa9379cccd162a28c298466497779abb/6b200eae/video/tos/no1a/tos-no1a-v-0037-no/81ad8c5ee4784c6382047609fdbd7a39/?a=1988&bti=ODszNWYuMDE6&&bt=3384&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=ajZrOHQ5cmw1ZTMzbzczNUBpajZrOHQ5cmw1ZTMzbzczNUA1MzZvMmQ0LnJhLS1kMTFzYSM1MzZvMmQ0LnJhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261117094302-7709073607003000086-ron-RO.vtt?signature=1lGxSvL2qHbFKB6RLCBG6",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/79722bef41ed201fa1b747449a1a16c8/6b200eae/video/tos/no1a/tos-no1a-v-0037-no/0097074e7bc84aa0b24f89ab238c7075/?a=1988&bti=ODszNWYuMDE6&&bt=3384&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=ajZrOHQ5cmw1ZTMzbzczNUBpajZrOHQ5cmw1ZTMzbzczNUA1MzZvMmQ0LnJhLS1kMTFzYSM1MzZvMmQ0LnJhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4SEbDifUEB1S5AADyAgfriwq8IVRwyFkAahIC~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ocqrTsN6AAAfAGSMAEL3eIQGJeeX9aEIWRKD8I.image?dr=10393&x-expires=1797260400&x-signature=71xRDhqdzJwW2ULkYq1m9bjgN5M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 1574,
+      "shareCount": 25,
+      "playCount": 42000,
+      "collectCount": 50,
+      "commentCount": 48,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709061818731269398",
+      "text": "Ultimul vlog de aici 🥹 O sapt care a trecut atat de repede si in acelasi timp, atat de greu. O sa fac un reel separat cu tot ce am invatat aici. Sunt multe lucruri interesante, acum ramane de vazut cate dintre ele o sa reusesc sa pastrez si acasa.😅\nDar vreau sa va mai spun ceva. Daca aveti drum prin Austria, vizitati Maria Wörth, e un loc..magic. E un sat minuscul pe malul lacului Wörthersee, la aprox 3h de Viena, 50 de min de Ljubljana si 20 de minute de Klagenfurt (ca repere pentru aeroporturi). Biserica de aici are peste 1.100 de ani de istorie. Iar linistea de aici, lacul, muntii si energia locului sunt greu de descris. Nu stiu unde o sa mai gasesc ceva asemanator (dar o sa incerc).\nAcum inteleg de ce oamenii se intorc anual la Vivamayr (pt ca majoritatea celor cu care am vorbit aici vin de zeci de ani). Eu m-am dus cu gandul la un #restart, dar nu ma asteptam sa ma atasez atat de mult de locul asta. Si parca dupa atatea momente in care abia asteptam sa treaca ziua (mostly pt ca mi-era FOAME), acum parca as mai sta.\nSper doar sa nu uit prea repede cum m-am simtit aici si cat de bine mi-a facut sa nu ma mai grabesc nicaieri. 🤍 #vivamayr #vivamayrmariawörth #teodorastoica #RestartWithMe ",
+      "textLanguage": "ro",
+      "createTime": 1794905838,
+      "createTimeISO": "2026-11-17T08:57:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Silo Window Glow",
+        "musicAuthor": "Mildred Catt",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/owlCsBibIqBHZKg2hUZkiqVAf4CQKqMtuLIfkq",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/osAQBrGSHiCA6WtAE1iBxmf1EAM6QcKvAhVxXs.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/osAQBrGSHiCA6WtAE1iBxmf1EAM6QcKvAhVxXs.jpeg",
+        "musicId": "7680235044019963923"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7709061818731269398",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 76,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okDfkE2IBmMtgCFGgifuA0AAZiuWAqFEm9iR28~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=uF8EqY1SB1%2Bu5dbY87feLWd8fRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261117085718-7709061818731269398-ron-RO.vtt?signature=BHbPtSgjXcuRcOc8ThEm",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/b2fb96f5f4ceef9a2045981f302261d2/6b200eab/video/tos/no1a/tos-no1a-v-0037-no/b2bb804e1ed840d085b21ff9b88a80dd/?a=1988&bti=ODszNWYuMDE6&&bt=2294&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M3MzdWs5cjM0ZTMzbzczNUBpM3MzdWs5cjM0ZTMzbzczNUBlZG0zMmRjYXJhLS1kMTFzYSNlZG0zMmRjYXJhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okDfkE2IBmMtgCFGgifuA0AAZiuWAqFEm9iR28~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=uF8EqY1SB1%2Bu5dbY87feLWd8fRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 589,
+      "shareCount": 11,
+      "playCount": 15900,
+      "collectCount": 36,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "restart",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawörth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708716622113934614",
+      "text": "cred ca azi e prima zi (dupa mult timp) in care incep sa ma simt din nou bine in pielea mea. in care am simtit ca in inima mea mai e loc si pt altceva, in afara de durere (first in my bloodline to post EVERYTHING I FEEL on the internet 🫪)\n#vivamayr #vivamayrmariawörth #teodorastoica #RestartWithMe #fypromania ",
+      "textLanguage": "ro",
+      "createTime": 1794825461,
+      "createTimeISO": "2026-11-16T10:37:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Saturday",
+        "musicAuthor": "wizzow",
+        "musicOriginal": false,
+        "musicAlbum": "WIZTRUMENTALS",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oAgDdEVqoBFjXMjeCDB082qNFQzIQMfZOtRz1C",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/osCABtOoQEhAAZTEzE1fBFXNADwHRVE5fjO1Tg.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/osCABtOoQEhAAZTEzE1fBFXNADwHRVE5fjO1Tg.jpeg",
+        "musicId": "7509009712340715536"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7708716622113934614",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 80,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooPiaAAYB2iABrD6AxEEImmsB5F339cTP6vpv~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/okDEn3iPETyIIgeFf6NDfL7jzzAFAAtAAaVVIC.image?dr=10393&x-expires=1797260400&x-signature=2Sknxmc%2BVVaxFN57BlqhCYcZ%2Bfg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261116103741-7708716622113934614-ron-RO.vtt?signature=sIHeEGLPW1WeNBMG0EsY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/0cf229ecb14f130e487b6b096f9322f4/6b200eaf/video/tos/no1a/tos-no1a-v-0037-no/b3d584d2e0cf44debb19056e36342cda/?a=1988&bti=ODszNWYuMDE6&&bt=3485&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M2hkPGw5cjNnZTMzbzczNUBpM2hkPGw5cjNnZTMzbzczNUBuXmVgMmRzbXFhLS1kMTFzYSNuXmVgMmRzbXFhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooPiaAAYB2iABrD6AxEEImmsB5F339cTP6vpv~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/okDEn3iPETyIIgeFf6NDfL7jzzAFAAtAAaVVIC.image?dr=10393&x-expires=1797260400&x-signature=2Sknxmc%2BVVaxFN57BlqhCYcZ%2Bfg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 841,
+      "shareCount": 18,
+      "playCount": 22100,
+      "collectCount": 33,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawörth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708405203183127830",
+      "text": "Astazi a fost prima zi in care am simtit nevoia sa fac mai multe pt corpul meu. Am fost la sauna, am facut dusuri reci si mi-am dat seama ca uitasem cat de bine te poti simti dupa 🥹 getting outside your comfort zone helps so much.\nDar ce m-a dat cu adevarat pe spate a fost hipnoza ericksoniana. Nu e ca in filme (cum speram😅), esti in control, e mai mult ca o meditatie ghidata, dar sper din suflet sa ma ajute cu cosmarurile. Le aveam si inainte sa moara Rutzi, dar acum il visez cum moare aproape in fiecare seara (cand nu e asta, retraiesc anticipatory grief-ul din ultima luna, cand stiam ca moare dar nu puteam sa accept). Am ajuns sa adorm cu frica, oare ce cosmar avem diseara.. rare sunt visele cu el viu, in brate 🥹 #fypromania #teodorastoica #vivamayrmariawoerth #vivamayr #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1794752953,
+      "createTimeISO": "2026-11-15T14:29:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Oh My Starlight",
+        "musicAuthor": "Wilbur Pratt",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/okJDA8MsMCeqXfe1VnQ8eEgXnEIxCs0AcNmtLK",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/oYYksjGT1EhAWAg2bAMiXBbiEVBAgHBcQQfRaQ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/oYYksjGT1EhAWAg2bAMiXBbiEVBAgHBcQQfRaQ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=no1a",
+        "musicId": "7685314689185630234"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7708405203183127830",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 70,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8cbIFDJjILgtIA4b5EEMGFAwA1AbfAYeVfpQD~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogRb5AHhOkAcPiIqDfifFCgHJwQADyEMRAByEb.image?dr=10393&x-expires=1797260400&x-signature=biFTI6nHDS%2BQHb4kAB7WjFpHZ%2Bo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261115142913-7708405203183127830-ron-RO.vtt?signature=fXkK7ZLZg4wXSIf8ZCId",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/ebe245c70ad26c4151133ce9ad8e3643/6b200ea5/video/tos/no1a/tos-no1a-v-0037-no/20e992e9f28444249a46990427140ea5/?a=1988&bti=ODszNWYuMDE6&&bt=2845&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=anlpN3A5cmh2ZTMzbzczNUBpanlpN3A5cmh2ZTMzbzczNUBjaTYwMmQ0L3BhLS1kMTFzYSNjaTYwMmQ0L3BhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8cbIFDJjILgtIA4b5EEMGFAwA1AbfAYeVfpQD~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogRb5AHhOkAcPiIqDfifFCgHJwQADyEMRAByEb.image?dr=10393&x-expires=1797260400&x-signature=biFTI6nHDS%2BQHb4kAB7WjFpHZ%2Bo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 1023,
+      "shareCount": 65,
+      "playCount": 30500,
+      "collectCount": 84,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706989115115326742",
+      "text": "sunt zile in care inca nu-mi vine sa cred ca am ajuns acolo. cea mai mare frica a mea",
+      "textLanguage": "ro",
+      "createTime": 1794423240,
+      "createTimeISO": "2026-11-11T18:54:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Satie \"Gymnopedie\" felt piano(1379072)",
+        "musicAuthor": "SoLaTiDo",
+        "musicOriginal": false,
+        "playUrl": "https://sf19-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oYhDUo3NEDCIYwWsWivxgQfQbZUzZNwABBJJ4A",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/55bd140de38546eeb87ad7b20bdc00d0.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/55bd140de38546eeb87ad7b20bdc00d0.jpeg",
+        "musicId": "7179699834301974530"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7706989115115326742",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 17,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0AScX2dMQH4ephOAAXAIdjNfF8SVALIQeA0I6~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2FUsQOO36AcVPvRnNwpNbQFx4qUc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261111185400-7706989115115326742-eng-US.vtt?signature=p5K96DiaDS3eQBHvTqyP",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/4b6408913071adf3e929a332655b33e5/6b200e70/video/tos/no1a/tos-no1a-v-0037-no/5b6ebdfcbfef42e1ae315735f614d68a/?a=1988&bti=ODszNWYuMDE6&&bt=7066&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M2x0d3Y5cjRlZTMzbzczNUBpM2x0d3Y5cjRlZTMzbzczNUBybm0uMmRrZm5hLS1kMTFzYSNybm0uMmRrZm5hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261111185400-7706989115115326742-ron-RO.vtt?signature=eIEmItvcouqTaWqKONX4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/324defa9a4080c604769c29155267ff5/6b200e70/video/tos/no1a/tos-no1a-v-0037-no/7a0862326a7c410c901a38363ca929b0/?a=1988&bti=ODszNWYuMDE6&&bt=7066&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M2x0d3Y5cjRlZTMzbzczNUBpM2x0d3Y5cjRlZTMzbzczNUBybm0uMmRrZm5hLS1kMTFzYSNybm0uMmRrZm5hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0AScX2dMQH4ephOAAXAIdjNfF8SVALIQeA0I6~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2FUsQOO36AcVPvRnNwpNbQFx4qUc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 787,
+      "shareCount": 17,
+      "playCount": 23200,
+      "collectCount": 9,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706988054736571670",
+      "text": "ma uit prin drafturi si imi dau seama cat de fericiti am fost. am avut tot #fypromania #teodorastoica #teodorasiroata",
+      "textLanguage": "ro",
+      "createTime": 1794422993,
+      "createTimeISO": "2026-11-11T18:49:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригінальний звук",
+        "musicAuthor": "Classical Music",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/cc7f79dc4b0c1a6a96700691725f3cdd/6b1ebd32/video/tos/alisg/tos-alisg-v-27dcd7/o8oz1BZRhKXQMHfwx1DBNTQtswNEATKjLIAGJZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=Mzg7OWQ5NjY7Nzk5NWU4Z0BpajZvNWc6Zjw0ZjMzODU8NEBhYzJgYmEzNjAxNS0xYWMxYSNuZjZqcjRvZGFgLS1kMS1zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7327824750814068742~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=04f911ba&x-expires=1797260400&x-signature=AUdIhihF32bTka0zOeIGLjfuAD8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/7327824750814068742~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=04f911ba&x-expires=1797260400&x-signature=AUdIhihF32bTka0zOeIGLjfuAD8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7141046708225854210"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7706988054736571670",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAQGV6Es4ybXIDesflGLiRdAInIapFXQhAeLjc~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=AAHVTnd5HwgiWnHZb%2FG%2F21M8sSI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261111184953-7706988054736571670-eng-US.vtt?signature=lCNac59FL6tmIwlQ5Pqo",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/609e3fa83899177f7989ca573314c2b6/6b200e6d/video/tos/no1a/tos-no1a-v-0037-no/9ca9dbe541c34cd297a3cc0d48fc0415/?a=1988&bti=ODszNWYuMDE6&&bt=2553&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=amtsbHU5cm1lZTMzbzczNUBpamtsbHU5cm1lZTMzbzczNUBjNTAyMmRjZW5hLS1kMTFzYSNjNTAyMmRjZW5hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261111184953-7706988054736571670-ron-RO.vtt?signature=1OWUoVl4MCs67SsuvVAUo",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1ab5f5b5ba1cd53b1a1fbcad1c647be0/6b200e6d/video/tos/no1a/tos-no1a-v-0037-no/406b6d8651db4bacaefb7ce920fee6b8/?a=1988&bti=ODszNWYuMDE6&&bt=2553&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=amtsbHU5cm1lZTMzbzczNUBpamtsbHU5cm1lZTMzbzczNUBjNTAyMmRjZW5hLS1kMTFzYSNjNTAyMmRjZW5hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAQGV6Es4ybXIDesflGLiRdAInIapFXQhAeLjc~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=AAHVTnd5HwgiWnHZb%2FG%2F21M8sSI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 1358,
+      "shareCount": 20,
+      "playCount": 26800,
+      "collectCount": 25,
+      "commentCount": 40,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorasiroata",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706987116990942486",
+      "text": "Bali, tanned, before the 27th of august..#fypromania #teodorastoica #bali #uluwatu ",
+      "textLanguage": "en",
+      "createTime": 1794422777,
+      "createTimeISO": "2026-11-11T18:46:17.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "drizzy flume dj cara",
+        "musicAuthor": "dj cara",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/9b96cbf312b07a9a27fa20698e0129d5/6b1ebd1b/video/tos/maliva/tos-maliva-ve-27dcd7c799-us/o44QSYhygCHuDwyrJFfoTqDB4lDCcEUpbeoVdU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=MzRpZWRnMzg6OGlkZTU3NUBpM29rOHM5cm9tOzMzZzU8NEAtNmJeXy8tNmIxMV8uMzFhYSNrNi9gMmRjMDNhLS1kMS9zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/a01235ca04bf80262f8fe6dc3c91a9f3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=7ce7f35e&x-expires=1797260400&x-signature=tVosNbOp%2FKqTZNMO26bW7N9lR68%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/a01235ca04bf80262f8fe6dc3c91a9f3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=7ce7f35e&x-expires=1797260400&x-signature=tVosNbOp%2FKqTZNMO26bW7N9lR68%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7641818904704486158"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7706987116990942486",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEBAYEevBgfAAaqgecS4ps3SPYAef3QRhhbegA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=vBOaGsjvzl89OohE4uRpTTiy6rY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEBAYEevBgfAAaqgecS4ps3SPYAef3QRhhbegA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=vBOaGsjvzl89OohE4uRpTTiy6rY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 265,
+      "shareCount": 5,
+      "playCount": 7667,
+      "collectCount": 4,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bali",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "uluwatu",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706558638931873046",
+      "text": "Monday at #vivamayrmariawoerth 🤍\nNu stiam niciunul dintre tratamentele pe care le-am facut astazi Acum citesc si eu despre ele, ma documentez si le descopar odata cu voi.\nCe stiu e ca ma simt bine aici, at peace cumva, desi astazi, pt prima data de cand am ajuns, am avut un mare crash de energie. Probabil si pentru ca am avut ziua plina de tratamente, consultatii si tot felul de activitati. Very low, dar macar durerea de cap s-a dus 🫪\nAbia am reusit sa fac un antrenament super scurt (a humbling experience).\nAm rugat-o pe doamna doctor sa-mi dea un spread in plus la cina. Aici la cina primim doar o supa, pe care o combinam fie cu paine (fara gluten in cazul meu), fie cu cartofi. Eu am renuntat la paine, am ales cartofii si am negociat si un humus pe langa 🤓\nIncerc sa invat sa-mi ascult corpul, nu sa trag de el ca de obicei. E mare lucru ca am cerut si spread-ul ala extra!! \nMeditatia a fost wind down ul ideal dupa o zi atat de plina, m-am relaxat si de aia n-am mai filmat nimic, mi-am facut liver wrap-ul si am citit 🤍 #fypromania #teodorastoica #RestartWithMe #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1794323015,
+      "createTimeISO": "2026-11-10T15:03:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Chasing Your Light",
+        "musicAuthor": "RAMADHAN HUSEIN NUR JASMAN",
+        "musicOriginal": false,
+        "musicAlbum": "Chasing Your Light",
+        "coverMediumUrl": "https://p77-sign-sg.tiktokcdn.com/tos-alisg-v-2774/oIKpSADrEBBEABfpftCgEhAFpNI4xXPd3ZwZQ1~200x200.jpeg?lk3s=08d74b56&x-expires=1797111743&x-signature=i5wsRq%2BU0e%2FjWdE0MGXP8USnxHU%3D",
+        "originalCoverMediumUrl": "https://p77-sign-sg.tiktokcdn.com/tos-alisg-v-2774/oIKpSADrEBBEABfpftCgEhAFpNI4xXPd3ZwZQ1~200x200.jpeg?lk3s=08d74b56&x-expires=1797111743&x-signature=i5wsRq%2BU0e%2FjWdE0MGXP8USnxHU%3D",
+        "musicId": "7586549883198523409"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7706558638931873046",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 139,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQ6qp9GHHAU0DRg7gIF78MkDufKSfkzEFEBHzI~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQzAuRAJiByDMg1vBYZbahMiEA7Bk4d7vpIAE.image?dr=10393&x-expires=1797260400&x-signature=8KxOSMpk4VGhWlqXMkGSKaqR2cw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261110150335-7706558638931873046-eng-US.vtt?signature=1CrLNTrIJO1FVtZBkX0SB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/98919d6c8b6fa320945c9ca9c663a3c0/6b200eea/video/tos/no1a/tos-no1a-v-0037-no/debb5aff675e4040b3e825dac4398458/?a=1988&bti=ODszNWYuMDE6&&bt=2225&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=amxpa3Q5cmVtZTMzbzczNUBpamxpa3Q5cmVtZTMzbzczNUBxcjViMmRrMG1hLS1kMTFzYSNxcjViMmRrMG1hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261110150335-7706558638931873046-ron-RO.vtt?signature=K42ka6ZHLFZCHl7YG67d",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/7806646d8ae66192bf6572e7d4d4c436/6b200eea/video/tos/no1a/tos-no1a-v-0037-no/356e3974968843a1837feba3231ed0a2/?a=1988&bti=ODszNWYuMDE6&&bt=2225&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=amxpa3Q5cmVtZTMzbzczNUBpamxpa3Q5cmVtZTMzbzczNUBxcjViMmRrMG1hLS1kMTFzYSNxcjViMmRrMG1hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQ6qp9GHHAU0DRg7gIF78MkDufKSfkzEFEBHzI~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQzAuRAJiByDMg1vBYZbahMiEA7Bk4d7vpIAE.image?dr=10393&x-expires=1797260400&x-signature=8KxOSMpk4VGhWlqXMkGSKaqR2cw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 1096,
+      "shareCount": 71,
+      "playCount": 22900,
+      "collectCount": 66,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706261324359027990",
+      "text": "duminica e day off aici 🤍 lumea profita de ziua libera ca sa mearga la sauna, la sala sau la piscina. Darrr eu m-am ales cu o durere de cap ingrozitoare de la lipsa cofeinei (aici nu avem voie cafea 😅), asa ca am simtit nevoia sa stau in natura si sa citesc. UNLIKE ME, pt ca eu nu prea stiu sa stau, mereu tb sa am programul packed. Dar tocmai asta a fost unul dintre obiectivele mele aici, sa invat sa stau cu mine.\nVa las si in scris ce suplimente iau aici si de ce mi-au fost recomandate:\n✨ Pulbere alcalinizanta pentru ca pH-ul meu era usor acid, iar aici este folosita pentru sustinerea echilibrului acido-bazic.\n✨ Magnesium peroxide – folosit in protocolul Mayr pentru sustinerea tranzitului intestinal\n✨ Bitter drops – picaturi cu extracte din plante amare, care stimuleaza secretiile digestive si ajuta digestia\nNu iau nimic de capul meu!! Toate fac parte din protocolul meu personalizat, recomandat de medicii de aici. \nMaine, in schimb, am program de la 8:45 pana la 20:00, plin de teste, consultatii si activitati. Abia astept sa descoperim tot, va tin la curent🤍 #fypromania #teodorastoica #vivamayrmariawoerth #healthresort #RestartWithMe ",
+      "textLanguage": "ro",
+      "createTime": 1794253791,
+      "createTimeISO": "2026-11-09T19:49:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Honey Morning",
+        "musicAuthor": "Malorie Young",
+        "musicOriginal": false,
+        "musicAlbum": "Sheets of Dried Grass",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oYfznq4hfCBYQGDotiJC4oMgGFZ4pQNBNCEIAU",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oEezyhQCFAfJkFaXau15PeAIM8FtXBAJNCAUTI.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oEezyhQCFAfJkFaXau15PeAIM8FtXBAJNCAUTI.jpeg",
+        "musicId": "7656856136082016302"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7706261324359027990",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 70,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEymlAmERIUA9k3f0DEAqqBqAGgiiFuRCgmHIe~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ooHyHqyui0QRAiBDlAkEAgFIAuAeC6B8EI9fRp.image?dr=10393&x-expires=1797260400&x-signature=x7YBD3gQnIpN3%2FYfZaFOhJbViIY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261109194951-7706261324359027990-ron-RO.vtt?signature=1ngsddVWfM4Xhe4n0apMZ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/979bb2acc3fc4f11658626e19eeca284/6b200ea5/video/tos/no1a/tos-no1a-v-0037-no/b8edb7c9622047108710d0ee030627b3/?a=1988&bti=ODszNWYuMDE6&&bt=3327&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M3d3ZG05cmQ1ZTMzbzczNUBpM3d3ZG05cmQ1ZTMzbzczNUBuXy1qMmRrM21hLS1kMTFzYSNuXy1qMmRrM21hLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEymlAmERIUA9k3f0DEAqqBqAGgiiFuRCgmHIe~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ooHyHqyui0QRAiBDlAkEAgFIAuAeC6B8EI9fRp.image?dr=10393&x-expires=1797260400&x-signature=x7YBD3gQnIpN3%2FYfZaFOhJbViIY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 830,
+      "shareCount": 47,
+      "playCount": 25800,
+      "collectCount": 86,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705821189746347286",
+      "text": "s-a inseninat pt prima data de cand sunt aici🥹🥹 #fypromania #teodorastoica #vivamayrmariawoerth #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1794151315,
+      "createTimeISO": "2026-11-08T15:21:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Kimberland Crafts",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/7b916d19239e799a1b0957abf8681150/6b1ebdc0/video/tos/maliva/tos-maliva-ve-27dcd7c799-us/oI9B8Ai0LlBDEtwweicwidQBPwpQM0MKMMIOYy/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=Njs7NGg5NzppNTs3NzU2OEBpM2ptOWo5cmg8OjMzZzU8NEBhXjMzMzJiXjExLi4uLjM1YSNyLi5lMmQ0cGthLS1kMS9zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e0009d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/86d24774abead0f2b981d3487ab08bf0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=a1c86a42&x-expires=1797260400&x-signature=ku%2Bg4FTq5J6XZyxB9z5b%2FUxrpIo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/86d24774abead0f2b981d3487ab08bf0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=a1c86a42&x-expires=1797260400&x-signature=ku%2Bg4FTq5J6XZyxB9z5b%2FUxrpIo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7633212340502022926"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7705821189746347286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIgT3EJ1qFpVkZGjADBqfFQ8FIOQkQfR5E9Lw2~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQ4wIjniASRsAIHEHCiqAkDBgGkwAFv5fEeEg0.image?dr=10393&x-expires=1797260400&x-signature=SdBN9H2L%2FzQKU2LOJW9bTp0yQWE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261108152155-7705821189746347286-eng-US.vtt?signature=16puJ6Lpwng6Lc6LBRnuT",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/77fc4d6a13e13ffb4192e091c64ac5f1/6b200e79/video/tos/no1a/tos-no1a-v-0037-no/05c0f41c1e8f44048b41d21315d058a4/?a=1988&bti=ODszNWYuMDE6&&bt=5572&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=amZleWs5cjQ8ZTMzbzczNUBpamZleWs5cjQ8ZTMzbzczNUBxa2tmMmRrNGxhLS1kMTFzYSNxa2tmMmRrNGxhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261108152155-7705821189746347286-ron-RO.vtt?signature=1FWHZldFReUQhdixzz4Dp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/bf6d3b5b32644e778eda474c0027b90b/6b200e79/video/tos/no1a/tos-no1a-v-0037-no/dd3cefb40ec040f28f1edc3641109751/?a=1988&bti=ODszNWYuMDE6&&bt=5572&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=amZleWs5cjQ8ZTMzbzczNUBpamZleWs5cjQ8ZTMzbzczNUBxa2tmMmRrNGxhLS1kMTFzYSNxa2tmMmRrNGxhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIgT3EJ1qFpVkZGjADBqfFQ8FIOQkQfR5E9Lw2~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oQ4wIjniASRsAIHEHCiqAkDBgGkwAFv5fEeEg0.image?dr=10393&x-expires=1797260400&x-signature=SdBN9H2L%2FzQKU2LOJW9bTp0yQWE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 858,
+      "shareCount": 2,
+      "playCount": 23500,
+      "collectCount": 21,
+      "commentCount": 23,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705820120601431318",
+      "text": "mi-e extrem de foame ok? #fypromania #teodorastoica #RestartWithMe #healthresort #vivamayr ",
+      "textLanguage": "ro",
+      "createTime": 1794151065,
+      "createTimeISO": "2026-11-08T15:17:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Teodora Stoica",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/4e0a25fbd0375127838b956ed643d47a/6b1ebcf7/video/tos/no1a/tos-no1a-v-2370-no/osiJX9Ew0DXqA7BqBgfNiUCkAlEwpAuNFEeqkU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=amp4ZG45cjk8ZTMzbzU8NUBpamp4ZG45cjk8ZTMzbzU8NUAzaWZeMmRzMmxhLS1kMTFzYSMzaWZeMmRzMmxhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/013b5e0651d0d46756ffb504daee0a9d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=18785f77&x-expires=1797260400&x-signature=XoAWldAZIRthsEGuDzjC8CKugCg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/013b5e0651d0d46756ffb504daee0a9d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=18785f77&x-expires=1797260400&x-signature=XoAWldAZIRthsEGuDzjC8CKugCg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7705820148053347094"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7705820120601431318",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 24,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owV0YuiIIFgqFPefUkikwtz8RpkVVEAIBBERD7~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYRhY0KEAiR4AQDINCFqAJHDg6k3AFfTfJ8EA1.image?dr=10393&x-expires=1797260400&x-signature=y7aQ7ywAQsS7bXHAWdcnZztim8k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261108151745-7705820120601431318-eng-US.vtt?signature=136wTL4uNfk5GTvEmcIGK",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1d81d15ab1ba4c2a3ccc9afb8c683714/6b200e77/video/tos/no1a/tos-no1a-v-0037-no/d2782fc8467b4e4da12d1e44ad52335b/?a=1988&bti=ODszNWYuMDE6&&bt=8449&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=anJxOHU5cjU8ZTMzbzczNUBpanJxOHU5cjU8ZTMzbzczNUA1bC8xMmRzMWxhLS1kMTFzYSM1bC8xMmRzMWxhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261108151745-7705820120601431318-ron-RO.vtt?signature=1I3eC8U8HeOG6an5EJOKE",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/a94bbcfcfa37e43c31882be275628b78/6b200e77/video/tos/no1a/tos-no1a-v-0037-no/294e7e13177c4888b5959e4bc8309fcd/?a=1988&bti=ODszNWYuMDE6&&bt=8449&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=anJxOHU5cjU8ZTMzbzczNUBpanJxOHU5cjU8ZTMzbzczNUA1bC8xMmRzMWxhLS1kMTFzYSM1bC8xMmRzMWxhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owV0YuiIIFgqFPefUkikwtz8RpkVVEAIBBERD7~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oYRhY0KEAiR4AQDINCFqAJHDg6k3AFfTfJ8EA1.image?dr=10393&x-expires=1797260400&x-signature=y7aQ7ywAQsS7bXHAWdcnZztim8k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 514,
+      "shareCount": 10,
+      "playCount": 17200,
+      "collectCount": 18,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705803825248029974",
+      "text": "DAY 1/7 at Vivamayr Health Resort 🤍\nCe am invatat azi:\n1. Oil pulling – primul lucru dimineata, timp de 10-15 minute. Il poti face in timp ce te pregatesti pentru zi.zi. Plimba uleiul prin toata gura si trage usor obrajii spre interior, ca si cum i-ai suge, pt ca uleiul sa ajunga cat mai bine in toate zonele cavitatii bucale.\n2. Mestecatul e extrem de important! Fiecare inghititura trebuie mestecata de 40-60 de ori, pana cand mancarea devine lichida. Chiar si supa trebuie plimbata prin gura si amestecata cu saliva inainte sa o inghiti.\n3. Am avut prima consultatie medicala. Analizele mele arata bine, dar pentru ca ma confrunt cu balonare destul de des, am decis sa elimin glutenul si sa vad cum reactioneaza organismul meu. \n4. In filosofia Mayr, digestia e in centrul sanatatii. Nu conteaza doar ce mananci, ci si cum mananci, cat mesteci si cat timp ii oferi sistemului digestiv sa se odihneasca. Am realizat ca trebuie sa imi schimb relatia cu mancarea, sa nu o mai vad ca pe ceva “fun”(“hai sa comandam ceva si sa punem un film”).\nTo be continued. 🤍 O sa impartasesc cu voi tot ce invat aici, pe masura ce descopar si eu. Maine e zi libera, e duminica, so i get time to be with myself, to journal, to take long walks, discover the town.. abia astept.\n#fypromania #RestartWithMe #teodorastoica #vivamayrmariawoerth #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1794147272,
+      "createTimeISO": "2026-11-08T14:14:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Teodora Stoica",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/7354fdf10c0863d40826e23caf10efc4/6b1ebd67/video/tos/no1a/tos-no1a-v-2370-no/oUOyxIgefCI7hH7jQBJqRXBoXiFkiUEXjECM93/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=OmdoZGc0ZjQ5Nzw5Ozw7aUBpMztzbnE5cnI7ZTMzbzU8NUA1Li0uYS8uNS4xYy4zXi81YSNoYjZlMmRzNGxhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/013b5e0651d0d46756ffb504daee0a9d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=18785f77&x-expires=1797260400&x-signature=XoAWldAZIRthsEGuDzjC8CKugCg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/013b5e0651d0d46756ffb504daee0a9d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=18785f77&x-expires=1797260400&x-signature=XoAWldAZIRthsEGuDzjC8CKugCg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7705803944701725462"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7705803825248029974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 136,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owQKwHOAHgeGd54aAAAG4PeeRDWLhBIrAIcQWf~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogEE8JYEpAaiABBCx1DtQJ8ubYgBwvTiAAIvD.image?dr=10393&x-expires=1797260400&x-signature=xUVgUh86Zwck4wPcxGjRTKI1fNU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261108141432-7705803825248029974-eng-US.vtt?signature=1dY0RBUyDBgAAcjAJq6TA",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/351dd239d4a348fc10ce01fa4ed8352a/6b200ee7/video/tos/no1a/tos-no1a-v-0037-no/078371ab208c40a592540427e3aa45e7/?a=1988&bti=ODszNWYuMDE6&&bt=3210&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M3g8ZnU5cng7ZTMzbzczNUBpM3g8ZnU5cng7ZTMzbzczNUBqYmI0MmRzMGxhLS1kMTFzYSNqYmI0MmRzMGxhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261108141432-7705803825248029974-ron-RO.vtt?signature=16XJ7hx0CIOxuMSnHjEbj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/46fe727ce76b2fa6777b63d0de6d443b/6b200ee7/video/tos/no1a/tos-no1a-v-0037-no/8618bde8d17b4acfbc4289fe410e4b14/?a=1988&bti=ODszNWYuMDE6&&bt=3210&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M3g8ZnU5cng7ZTMzbzczNUBpM3g8ZnU5cng7ZTMzbzczNUBqYmI0MmRzMGxhLS1kMTFzYSNqYmI0MmRzMGxhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owQKwHOAHgeGd54aAAAG4PeeRDWLhBIrAIcQWf~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogEE8JYEpAaiABBCx1DtQJ8ubYgBwvTiAAIvD.image?dr=10393&x-expires=1797260400&x-signature=xUVgUh86Zwck4wPcxGjRTKI1fNU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 5091,
+      "shareCount": 725,
+      "playCount": 109300,
+      "collectCount": 960,
+      "commentCount": 39,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fypromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705510911980604694",
+      "text": "Nimic nu mai are sens in viata mea acum, EU nu mai am sens in viata mea acum, asa ca mi-am facut bagajele si am plecat timp de o saptamana, singura, la unul din cele mai tari health resorts din lume. Ca sa imi dau un restart, sa ma reimprietenesc cu mine insami (pt ca de cand a murit Roata, mananc numai porcarii, zici ca vreau sa ma imbolnavesc. adorm tarziu, nu prea fac sport, nu mai am UN OBICEI sanatos. si nu ma mai recunosc). \nImi tot vine in cap un quote: “I know you’d die for the people you love, but would you live?” \nCred ca o perioada, am ramas blocata in prima parte. Dar acum incerc, usor usor, sa.. traiesc. \nVa iau cu mine zilnic, o sa impart cu voi tot ce invat aici, ce incerc si ce merita luat acasa 🤍 \n#teodorastoica #RestartWithMe #vivamayr #vivamayrmariawoerth #healthresort ",
+      "textLanguage": "ro",
+      "createTime": 1794079070,
+      "createTimeISO": "2026-11-07T19:17:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Coffee & Vinyl",
+        "musicAuthor": "Emi Izumi",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oEgGgE8NpAGcwzxxCDBHmhG3FgDQNYfZPtU7f0",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMFfNTOTIBe4FLvNRAEQAABgkRAvCIGYaQ1ezy.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMFfNTOTIBe4FLvNRAEQAABgkRAvCIGYaQ1ezy.jpeg",
+        "musicId": "7629028310059599882"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7705510911980604694",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 120,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooQAeVtIzFvALAj85CgAOLILKeGYd3Axieg5VI~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogOLKVGxLAP53eecAjzcAFdIWm2QgIAeAVvKQI.image?dr=10393&x-expires=1797260400&x-signature=ac6rgyxzOIO0rXeRyqgOfWBgiQQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261107191750-7705510911980604694-ron-RO.vtt?signature=2vfNmT82RcHAgxBxIGwF",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/3d4ae23ae0809f1d35af723aeb7d8642/6b200ed7/video/tos/no1a/tos-no1a-v-0037-no/c83c0f32eb224692be8ecd6fa5435a8f/?a=1988&bti=ODszNWYuMDE6&&bt=2813&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M3U2bXc5cjNxZTMzbzczNUBpM3U2bXc5cjNxZTMzbzczNUBiZ3BjMmQ0ZmthLS1kMTFzYSNiZ3BjMmQ0ZmthLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261107191750-7705510911980604694-eng-US.vtt?signature=1AN4dD9php5mEcbSS3PmG",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/c2256409d5431ea92ce2185c4d72535e/6b200ed7/video/tos/no1a/tos-no1a-v-0037-no/e1096ca0c62a43788634e9aa7e2fb73e/?a=1988&bti=ODszNWYuMDE6&&bt=2813&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=M3U2bXc5cjNxZTMzbzczNUBpM3U2bXc5cjNxZTMzbzczNUBiZ3BjMmQ0ZmthLS1kMTFzYSNiZ3BjMmQ0ZmthLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooQAeVtIzFvALAj85CgAOLILKeGYd3Axieg5VI~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/ogOLKVGxLAP53eecAjzcAFdIWm2QgIAeAVvKQI.image?dr=10393&x-expires=1797260400&x-signature=ac6rgyxzOIO0rXeRyqgOfWBgiQQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 462,
+      "shareCount": 32,
+      "playCount": 14000,
+      "collectCount": 44,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "restartwithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayr",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "vivamayrmariawoerth",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "healthresort",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701372040850263318",
+      "text": "NU MAI ZIC CA CERNEALA NU E DELOC SANATOASA @Columna Esthetic #teodorastoica #tattooremoval #indepartaretatuaje #tattoo ",
+      "textLanguage": "ro",
+      "createTime": 1793115416,
+      "createTimeISO": "2026-10-27T15:36:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "оригинальный звук",
+        "musicAuthor": "danchmerk",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f948c14eeacfd3f598d31294e8616700/6b1ebcee/video/tos/alisg/tos-alisg-v-27dcd7/ool0A6DZx1iKI2vshCvUAHinM3oPpayIArBY6/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=ZDxpOjY3aTw2OTg3ZGZlN0BpanBuOXE5cm46ZDMzODU8NEAuXmAwLzJeNTIxLWMxX18wYSNrY2ItMmQ0aWBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e000bd000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/96b441c767952b6f00f8b432cf983d57~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=8cced2e8&x-expires=1797260400&x-signature=m4FdrPwaFvJ2wwY%2BVTa4c3Xcnuo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/96b441c767952b6f00f8b432cf983d57~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=8cced2e8&x-expires=1797260400&x-signature=m4FdrPwaFvJ2wwY%2BVTa4c3Xcnuo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7681024194470234887"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7701372040850263318",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 11,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEfRIEUuI6WTHAKBIfCwQuPigAFiFqAM43DkAE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oUAAbUiIECw1KycfxxiSgRDXWRKLCCAkBBGIA1.image?dr=10393&x-expires=1797260400&x-signature=qLXvj3DmGEsDZjSzrjuLb7xwEqs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEfRIEUuI6WTHAKBIfCwQuPigAFiFqAM43DkAE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/oUAAbUiIECw1KycfxxiSgRDXWRKLCCAkBBGIA1.image?dr=10393&x-expires=1797260400&x-signature=qLXvj3DmGEsDZjSzrjuLb7xwEqs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 756,
+      "shareCount": 75,
+      "playCount": 65800,
+      "collectCount": 38,
+      "commentCount": 30,
+      "repostCount": 0,
+      "mentions": [
+        "@Columna Esthetic"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7291674154733323296",
+          "name": "columnaestheticc",
+          "nickName": "Columna Esthetic",
+          "profileUrl": "https://www.tiktok.com/@7291674154733323296"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "teodorastoica",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tattooremoval",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "indepartaretatuaje",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tattoo",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697966936587521302",
+      "text": "where do i go now",
+      "textLanguage": "en",
+      "createTime": 1792322603,
+      "createTimeISO": "2026-10-18T11:23:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Save My Soul",
+        "musicAuthor": "noahrinker",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/497207089ac7bb1736b5b01b079b4b58/6b1ebd24/video/tos/maliva/tos-maliva-ve-27dcd7c799-us/osEoREgDAlCCPf7FfHLTHgExQLbRUaYGrEfEtk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=ODQ7OWg7ZjRpOWlnaWlnNUBpM2x5dHI5cmtvcDMzZzU8NEAyNmBjNjJhXzAxNjVeYTJiYSNsbzFmMmQ0c25gLS1kMS9zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00095000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/4e4179f3bfa7444ed1c33cefd94b7485~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d3311f5c&x-expires=1797260400&x-signature=QEPP%2FmWx0E27e%2FqCrm%2BtJWdTPw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/4e4179f3bfa7444ed1c33cefd94b7485~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d3311f5c&x-expires=1797260400&x-signature=QEPP%2FmWx0E27e%2FqCrm%2BtJWdTPw4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7328869241331370798"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7697966936587521302",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/443348f103fd4620a8294f7771627d45~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Ap8gVGlcVMn%2FPc2brK50TVEt%2FLA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/443348f103fd4620a8294f7771627d45~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Ap8gVGlcVMn%2FPc2brK50TVEt%2FLA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+      },
+      "diggCount": 1450,
+      "shareCount": 21,
+      "playCount": 22000,
+      "collectCount": 23,
+      "commentCount": 32,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/443348f103fd4620a8294f7771627d45~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Ap8gVGlcVMn%2FPc2brK50TVEt%2FLA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/443348f103fd4620a8294f7771627d45~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Ap8gVGlcVMn%2FPc2brK50TVEt%2FLA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/4579df93b9d3404095e37d88b0bf38c3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=vDcJqVqg%2FfQY%2FmNqCcqGyqlDG4M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/4579df93b9d3404095e37d88b0bf38c3~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=vDcJqVqg%2FfQY%2FmNqCcqGyqlDG4M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b11bdc185f874a619c02df769a57b8e9~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=or5%2Fenx6QfJlHW8IFNtWYGJSDjc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b11bdc185f874a619c02df769a57b8e9~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=or5%2Fenx6QfJlHW8IFNtWYGJSDjc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/f1767330d03d45be90ea6203936012db~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=eVRxaGE0%2F%2BPj7VodNo9FolaiAH0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/f1767330d03d45be90ea6203936012db~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=eVRxaGE0%2F%2BPj7VodNo9FolaiAH0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ecdeb677bbaa490ca7cb90ce2b3e3c87~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=OffZwlVCGvmyyBinzC%2Fh%2BzPw37E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ecdeb677bbaa490ca7cb90ce2b3e3c87~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=OffZwlVCGvmyyBinzC%2Fh%2BzPw37E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8b359ef6d6f046a98e8d5303e96a0255~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=a47rzA%2BF1ab5aWoalLhPqUUwFWI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8b359ef6d6f046a98e8d5303e96a0255~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=a47rzA%2BF1ab5aWoalLhPqUUwFWI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b68a880b044f4548930e28a6ee0d967b~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=RdJUAMoImfvw3DCav9Kz%2FLLNu%2FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b68a880b044f4548930e28a6ee0d967b~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=RdJUAMoImfvw3DCav9Kz%2FLLNu%2FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/005702fec4214ecd850b9b3b34687809~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=LhVyfOxwVkstcwcLamB%2BItq7VQk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/005702fec4214ecd850b9b3b34687809~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=LhVyfOxwVkstcwcLamB%2BItq7VQk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8d73d1e5eb1c43169c8ea550a1dfeb2a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=W4hxQZ7OLBdw9ntkDr5CnDLS%2Fys%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8d73d1e5eb1c43169c8ea550a1dfeb2a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=W4hxQZ7OLBdw9ntkDr5CnDLS%2Fys%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/f55605f432064614abefb6028b9be0cd~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=W0wo28TcogPfmzVL3TmiZpFins4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/f55605f432064614abefb6028b9be0cd~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=W0wo28TcogPfmzVL3TmiZpFins4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/450d8612e20841dea08c12e73f0218f7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=bbeo07JGW%2BHVpvoGcmbnx9hyk%2Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/450d8612e20841dea08c12e73f0218f7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=bbeo07JGW%2BHVpvoGcmbnx9hyk%2Fw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/7af96d6fedee44318bbcc3e8488a6ff4~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Ru2grtg9Ol%2BWrNAmrknB3brHPmk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/7af96d6fedee44318bbcc3e8488a6ff4~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Ru2grtg9Ol%2BWrNAmrknB3brHPmk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e6d76e9347cb42c4ba78115e32e5fde7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=iw6FCndKcr5xpppaY0nGk9wXi14%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/e6d76e9347cb42c4ba78115e32e5fde7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=iw6FCndKcr5xpppaY0nGk9wXi14%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/440becc2f4a9450e96a100891401e4ac~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ocphqfab5hDklcUWZ71%2FLMombEI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/440becc2f4a9450e96a100891401e4ac~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ocphqfab5hDklcUWZ71%2FLMombEI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/6373b26cfea343b2a98f7434fc70b890~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=c2PAme%2B0ibho%2Fy6aGG3MwBgMBzU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/6373b26cfea343b2a98f7434fc70b890~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=c2PAme%2B0ibho%2Fy6aGG3MwBgMBzU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ae4af52c16b84072a3cf08ec8bda2ebe~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=T0whW%2FDUBbRVEGeZ08%2FnyOp07fo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/ae4af52c16b84072a3cf08ec8bda2ebe~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=T0whW%2FDUBbRVEGeZ08%2FnyOp07fo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/53eedd9fe2834462bd3fc43b92ee3746~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Waj2R8nAeAS2UZnBwywXVqf2Icw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/53eedd9fe2834462bd3fc43b92ee3746~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=Waj2R8nAeAS2UZnBwywXVqf2Icw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/312fef344f0f4800aa53c93617bc40c1~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=DoswQAIEwrDfefKSF0GspvpcKac%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/312fef344f0f4800aa53c93617bc40c1~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=DoswQAIEwrDfefKSF0GspvpcKac%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/80968c76b8d14de8a0e713bfde06fdf2~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=m3xMre70IuLFLv6ZDsS94qOMM0k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/80968c76b8d14de8a0e713bfde06fdf2~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=m3xMre70IuLFLv6ZDsS94qOMM0k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/75ea2003da0f413397642d65a6634266~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=s15xXyX2gG5al50Hb%2F6mKdlYzhw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/75ea2003da0f413397642d65a6634266~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=s15xXyX2gG5al50Hb%2F6mKdlYzhw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7694311232341380374",
+      "text": "primul workout dupa aproape 2 luni..",
+      "textLanguage": "ro",
+      "createTime": 1791471445,
+      "createTimeISO": "2026-10-08T14:57:25.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - theking_albert0",
+        "musicAuthor": "theking_albert0",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/c75cddfc46a9c4fc8d705766778a4598/6b1ebcfc/video/tos/maliva/tos-maliva-ve-27dcd7c799-us/ocIPYkqeg3dQvfoTXYETHOLCe7AGhIAHEIQIgC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=PDs5ZTNkPGk4OjY2aDY1PEBpajppeG45cmxqOTMzZzU8NEBjMmA2MzReNi4xYl9fNjBeYSNjMTAtMmRzLTFhLS1kMS9zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e000bd000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/974de91cd53dce033fe6088088cf5619~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=94413936&x-expires=1797260400&x-signature=AejwznoT7p0hzjcmm1%2FmwPmTRis%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/974de91cd53dce033fe6088088cf5619~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=94413936&x-expires=1797260400&x-signature=AejwznoT7p0hzjcmm1%2FmwPmTRis%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7604609728903138061"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7694311232341380374",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 29,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocxZ7tBwEEePXEZF6rqEHD1BxIRjkCFfgAvFLR~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=dE1c6a008uvRQ3pDGxoHaYx8l1s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocxZ7tBwEEePXEZF6rqEHD1BxIRjkCFfgAvFLR~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=dE1c6a008uvRQ3pDGxoHaYx8l1s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 5132,
+      "shareCount": 313,
+      "playCount": 195500,
+      "collectCount": 162,
+      "commentCount": 101,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693893286548737302",
+      "text": "word ",
+      "textLanguage": "en",
+      "createTime": 1791374138,
+      "createTimeISO": "2026-10-07T11:55:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Good Girl by Cloonee",
+        "musicAuthor": "TRACKID",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/ffca68d88da24a31876d888f6698f44a/6b1ebcf5/video/tos/no1a/tos-no1a-v-2370-no/ogTBsMp5PuqaAFi5iVBIBot7YClaBZvdZuHQk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=ZWRmNWlmNGRoZDw1MzU5NEBpM2ZzdXM5cmRoZDMzbzU8NUAyNF9eYTFhNjExNmA2MWFjYSM1X2EtMmQ0c2NhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e000bd000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/3c9cb8a15dea50765e8e8f390930a3a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=c89931ec&x-expires=1797260400&x-signature=0KA7Q7nNvHkvlfeUvWCzdgJnbMU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/3c9cb8a15dea50765e8e8f390930a3a9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=c89931ec&x-expires=1797260400&x-signature=0KA7Q7nNvHkvlfeUvWCzdgJnbMU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7682841492344605462"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7693893286548737302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIAAGIAxGeVAecjMJKI9FLjIjLzGWAZIhEeDrn~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=a8USxbfSccK5tzTh5K8nHV235iU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/sMgKh0tgoIaOOY4Aj/records/subtitle-teodorasto-20261007115538-7693893286548737302-eng-US.vtt?signature=1lcnO2p8D0OJNUNHpJQKt",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/e563982434630cc5ed09384c9f7e202d/6b200e64/video/tos/no1a/tos-no1a-v-0037-no/0a81da46e16741f487fe550adf227245/?a=1988&bti=ODszNWYuMDE6&&bt=4238&ft=_sO_C~00k12NvjDCkgcnRfFVvlcI6IxVvYRpiX&mime_type=video_mp4&rc=ajtudXk5cnQ2ZTMzbzczNUBpajtudXk5cnQ2ZTMzbzczNUAzc14xMmRzMjBhLS1kMTFzYSMzc14xMmRzMjBhLS1kMTFzcw%3D%3D&l=202612121542239BDE15B937A0A6EEB9BA&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIAAGIAxGeVAecjMJKI9FLjIjLzGWAZIhEeDrn~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=a8USxbfSccK5tzTh5K8nHV235iU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 756,
+      "shareCount": 15,
+      "playCount": 18900,
+      "collectCount": 11,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7689788090054921494",
+      "text": "mi-e atat de dor. my ☀️, 🌒 and ✨",
+      "textLanguage": "ro",
+      "createTime": 1790418321,
+      "createTimeISO": "2026-09-26T10:25:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "rares",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/e851dc2063da2c2071ba8c170da4b954/6b1ebcf3/video/tos/no1a/tos-no1a-v-2370-no/o0gUFTlkDYC1b8eWRgcpqfJoYgEvvBDqqQQJ0F/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=ZDRkODQ3OzdmZTtkOGc8OEBpM2czdHE5cnNvPDMzbzU8NUBjLjY0NDBjNTYxYTRhY14uYSNqZW1vMmRjaDRhLS1kMTFzcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e000bd000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/f8783155366cd3a256356f4a2622d4db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=e537abed&x-expires=1797260400&x-signature=WqwzQ96yQJGhufiHZg6LBa0sRo0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/f8783155366cd3a256356f4a2622d4db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=e537abed&x-expires=1797260400&x-signature=WqwzQ96yQJGhufiHZg6LBa0sRo0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7660706263277357846"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7689788090054921494",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIYfEFF4AHkObid3FADAI2tjRgqgnCCEA5EhfS~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xP3o5rjpJ0FZ7QEbaUs1gPz6iC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIYfEFF4AHkObid3FADAI2tjRgqgnCCEA5EhfS~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xP3o5rjpJ0FZ7QEbaUs1gPz6iC0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 4073,
+      "shareCount": 38,
+      "playCount": 47900,
+      "collectCount": 46,
+      "commentCount": 105,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7687903282911530243",
+      "text": "Lucrul pe care mi-l doresc cel mai mult nu mai poate sa se intample.\nAs da orice sa mai suflu o data in lumanari si sa-mi doresc doar sa fii sanatos. Sa fii aici. Ai fost lumina si caldura, prietenul meu cel mai bun, copilul meu. Acum esti ingerul meu pazitor dar nu ma pot obisnui cu ideea. Nu pot sa ma prefac fericita de ziua mea pt ca nu sunt.",
+      "textLanguage": "ro",
+      "createTime": 1789979479,
+      "createTimeISO": "2026-09-21T08:31:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "songs n lyrics",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/6b2990642cdb960fb9bb20cea502a77c/6b1ebcfa/video/tos/maliva/tos-maliva-ve-27dcd7c799-us/o4uIShX0DzidjSbNAPfmgIMhJCMLGUPtUwBkse/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHz1cp9GZmo0P&mime_type=audio_mpeg&rc=NzhkNDk2NGVkPGZnOjNmOEBpanFnZ2Y6Zjp2azMzZzU8NEAzYTU0NWExNjQxMS8wMF9iYSM0ajFrcjRvNW9gLS1kMS9zcw%3D%3D&vvpl=1&l=202612121542239BDE15B937A0A6EEB9BA&btag=e000bd000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/8c4b57f513450e35e4382288c46e776a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f279ec44&x-expires=1797260400&x-signature=hhSAJvNI9760sJJLWCrUNOe%2F5CM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-avt-0068/8c4b57f513450e35e4382288c46e776a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=f279ec44&x-expires=1797260400&x-signature=hhSAJvNI9760sJJLWCrUNOe%2F5CM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7239470513947527979"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7687903282911530243",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4H1BwIAiq1ikC6AAwPEWPsAIWoYBCAzCfWIES~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CFEYvhQZxQCJ89QaNjgJ%2FJ5bFYs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o4H1BwIAiq1ikC6AAwPEWPsAIWoYBCAzCfWIES~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CFEYvhQZxQCJ89QaNjgJ%2FJ5bFYs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 22400,
+      "shareCount": 610,
+      "playCount": 402600,
+      "collectCount": 567,
+      "commentCount": 205,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7686894942593109270",
+      "text": "mi-e atat de dor de tine, Roată. nu stiu sa fiu fara tine. am gasit asta in drafts dimineata (credeam ca sunt 1% mai bine), plang de atunci",
+      "textLanguage": "ro",
+      "createTime": 1789744703,
+      "createTimeISO": "2026-09-18T15:18:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "7088578522600588293",
+        "name": "teodorastoica",
+        "profileUrl": "https://www.tiktok.com/@teodorastoica",
+        "nickName": "Teodora Stoica",
+        "verified": false,
+        "signature": "My Health Journey, Shared | Soft Biohacking | Real Life",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1650438406,
+        "hasActiveStory": false,
+        "following": 301,
+        "friends": 156,
+        "fans": 105900,
+        "heart": 3200000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "The Night We Met",
+        "musicAuthor": "Lord Huron",
+        "musicOriginal": false,
+        "musicAlbum": "Strange Trails",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/okWfeVvmLA2HQQhfevW8MKAlYXHxfBBDMrM9rb",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oUBvoE3EBVRkXA8qwifmB9AArizvA0AWUz8sd6.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oUBvoE3EBVRkXA8qwifmB9AArizvA0AWUz8sd6.jpeg",
+        "musicId": "6684793902613923841"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@teodorastoica/video/7686894942593109270",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 9,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQt0eAtERISAjk2fsCEARDDqAyUFEF9VCggYVr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=zbPVUx6qoMnWG5uN%2FQ2wOY9oyZg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQt0eAtERISAjk2fsCEARDDqAyUFEF9VCggYVr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=zbPVUx6qoMnWG5uN%2FQ2wOY9oyZg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 6853,
+      "shareCount": 91,
+      "playCount": 95100,
+      "collectCount": 112,
+      "commentCount": 126,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "3549041312",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3549041328",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4471876053",
+          "name": "simple lashes",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3648705023",
+          "name": "Real",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "teodorastoica",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

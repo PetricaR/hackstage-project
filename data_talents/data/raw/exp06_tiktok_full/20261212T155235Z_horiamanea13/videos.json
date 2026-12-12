@@ -1,0 +1,3541 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "horiamanea13"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "xL8mNOjOFIaqUsCGh",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7547309891195604246",
+      "text": "Episodul 6 : Test burger.\n\n30 sec. - crud.\n1 min. \n2 min. - preferatul meu 🤪\n3 min. \n4 min. - mult prea gătit 🙄\n\nEste un test pentru a găti corect carnea de burger.\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 🥳\n\n#burger #meat #test #fyp #foryou ",
+      "textLanguage": "ro",
+      "createTime": 1757245024,
+      "createTimeISO": "2025-09-07T11:37:04.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7547309891195604246",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 73,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/og5DyAfNkvQAM3RFEdg2IEFEesARAo6LDyFWC9~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=98dIEGQ9c5w70%2BprN%2Bvj6IgqbQg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20250907113704-7547309891195604246-eng-US.vtt?signature=14BIwsxqZeCtnPv4HvSH8",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/b3b38cbf2398cd2cd1dced5677bb1065/6b201114/video/tos/no1a/tos-no1a-v-0037-no/88ece89c5bee4784b0235d3f2165eac3/?a=1988&bti=ODszNWYuMDE6&&bt=1965&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzY8NXY5cmVwNTMzbzczNUBpMzY8NXY5cmVwNTMzbzczNUBvcWZtMmRzb3JhLS1kMTFzYSNvcWZtMmRzb3JhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20250907113704-7547309891195604246-ron-RO.vtt?signature=tCS7G7Mxcf6RVjArg31D",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/0a5970e97865f10e58fa5372b77c343e/6b201114/video/tos/no1a/tos-no1a-v-0037-no/4a85bfeade164c16888a9234a5a655f0/?a=1988&bti=ODszNWYuMDE6&&bt=1965&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzY8NXY5cmVwNTMzbzczNUBpMzY8NXY5cmVwNTMzbzczNUBvcWZtMmRzb3JhLS1kMTFzYSNvcWZtMmRzb3JhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/og5DyAfNkvQAM3RFEdg2IEFEesARAo6LDyFWC9~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=98dIEGQ9c5w70%2BprN%2Bvj6IgqbQg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 414400,
+      "shareCount": 14300,
+      "playCount": 16400000,
+      "collectCount": 29389,
+      "commentCount": 4498,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "burger",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "meat",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "test",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7563290341110058262",
+      "text": "Episodul 19 : test FRIPTURĂ DE VITĂ.\n\n10 sec. - RARE\n30 sec. - MEDIUM RARE\n45 sec. - MEDIUM\n1 min. - MEDIUM WELL\n2 min. - WELL DONE\n\nEste un test pentru a găti corect friptura de vită.\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#beef #steak #rare #medium #welldone #fyp #foryou ",
+      "textLanguage": "ro",
+      "createTime": 1760965764,
+      "createTimeISO": "2025-10-20T13:09:24.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7563290341110058262",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEdR4eiDzA5HO2kIEWpBN9gEBfALiFAHMCAoxI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=GDuN72%2Bc%2FH3lqwqLIuOdIH0%2F35o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20251020130924-7563290341110058262-eng-US.vtt?signature=1magsjCBMgQntdbh5kWNx",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/911d8aa00c89f92c829e874293c6e8b3/6b201107/video/tos/no1a/tos-no1a-v-0037-no/7f8c02cf723d4d87ab96084abd4a55f3/?a=1988&bti=ODszNWYuMDE6&&bt=3979&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=amdza3c5cmo2NjMzbzczNUBpamdza3c5cmo2NjMzbzczNUBpZi1kMmRzNW9hLS1kMTFzYSNpZi1kMmRzNW9hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20251020130924-7563290341110058262-ron-RO.vtt?signature=1nyQyTzjy8KXxGNt4sZVH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/704227a0113a7f012bc86fa128897c43/6b201107/video/tos/no1a/tos-no1a-v-0037-no/2f7bef7e46274c8bbdcf46f440ea4278/?a=1988&bti=ODszNWYuMDE6&&bt=3979&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=amdza3c5cmo2NjMzbzczNUBpamdza3c5cmo2NjMzbzczNUBpZi1kMmRzNW9hLS1kMTFzYSNpZi1kMmRzNW9hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEdR4eiDzA5HO2kIEWpBN9gEBfALiFAHMCAoxI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=GDuN72%2Bc%2FH3lqwqLIuOdIH0%2F35o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 930000,
+      "shareCount": 29000,
+      "playCount": 37500000,
+      "collectCount": 62212,
+      "commentCount": 5858,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "beef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "steak",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "medium",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "welldone",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7549879757345738006",
+      "text": "Episodul 8 : Test ciocănele de pui/pulpe inferioare de pui.\n\n30 sec.  - fără crustă și total crud la interior 😵‍💫\n2 min. - crud, crud, crud 🥶\n4 min. - puțină crustă, dar tot crud 🙄\n6 min. - aproape bine 😁\n8 min. - crustă perfectă, carne suculentă dar gătită suficient! 🥳\n\nEste un test pentru a găti corect ciocănelele de pui.\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 🥳\n\n#pui #ciocanele #pulpepui #chicken #chickenlegs #test #fyp #foryou ",
+      "textLanguage": "ro",
+      "createTime": 1757843368,
+      "createTimeISO": "2025-09-14T09:49:28.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7549879757345738006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEQNPe9IACjwAQfIBFLRAHGGAkIpAL40eRjIpA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=M1Gf7dwhYsLucNBu06O0vp%2BCmEk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20250914094928-7549879757345738006-eng-US.vtt?signature=1rmOkXz91nWKofPIgejIX",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/f9b1f99e1c81b388b7b8b0cc379a1802/6b20110f/video/tos/no1a/tos-no1a-v-0037-no/30bebd68d2dd415b9c3d14e35b0f48fc/?a=1988&bti=ODszNWYuMDE6&&bt=2154&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=amY2ang5cmo7NjMzbzczNUBpamY2ang5cmo7NjMzbzczNUAwNWJeMmRjcTBhLS1kMTFzYSMwNWJeMmRjcTBhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20250914094928-7549879757345738006-ron-RO.vtt?signature=n68Df6pjwkRRAPnNuSmg",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/396abfa1b869eff944dfdd466e8c35ef/6b20110f/video/tos/no1a/tos-no1a-v-0037-no/e244a7527a5c44858982f6ce0e1b4c62/?a=1988&bti=ODszNWYuMDE6&&bt=2154&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=amY2ang5cmo7NjMzbzczNUBpamY2ang5cmo7NjMzbzczNUAwNWJeMmRjcTBhLS1kMTFzYSMwNWJeMmRjcTBhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEQNPe9IACjwAQfIBFLRAHGGAkIpAL40eRjIpA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=M1Gf7dwhYsLucNBu06O0vp%2BCmEk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 372900,
+      "shareCount": 14200,
+      "playCount": 18700000,
+      "collectCount": 30876,
+      "commentCount": 2392,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "pui",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ciocanele",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pulpepui",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chicken",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chickenlegs",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "test",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foryou",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717338919670435094",
+      "text": "🎄 NUMĂR LIMITAT DE COZONACI!\n\nPentru că mi-ați scris și vă doriți să pregătesc și în acest an cozonaci pentru masa de Crăciun, am decis să păstrez tradiția și să pregătesc un număr limitat de 100 de cozonaci.\n\nAm pregătit trei variante:\n\n🍞 Cozonac tradițional cu nucă și cacao – 150 lei\n\n🍞 Cozonac tradițional cu nucă, cacao și stafide – 160 lei\n\n🍞 Cozonac cu nucă și ciocolată belgiană – 165 lei\n\n📌 CUM PUTEȚI COMANDA?\n\nPrecomenzile se primesc până pe 20 decembrie, în limita celor 100 de bucăți disponibile.\n\n📍 Puncte de ridicare – Selected by Horia Manea:\n\n* Popești-Leordeni: Str. Biruinței, nr. 7\n* Domnești: Șos. Tudor Vladimirescu, nr. 1\n\nPuteți opta și pentru livrare la domiciliu, contra cost.\n\n🎁 Toate comenzile vor putea fi ridicate sau livrate pe 24 decembrie.\n\nVă mulțumesc pentru încredere, pentru toate mesajele frumoase și, mai ales, pentru că vă doriți să păstrez această tradiție și să continui să fac cozonaci pentru voi.\n\nSă avem un Crăciun cu gust de copilărie, de familie și de tradiție! ❤️\n\nHoria",
+      "textLanguage": "ro",
+      "createTime": 1796832992,
+      "createTimeISO": "2026-12-09T16:16:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "It's Beginning to Look a Lot like Christmas",
+        "musicAuthor": "Michael Bublé",
+        "musicOriginal": false,
+        "musicAlbum": "Christmas - Deluxe Special Edition",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/da7ebaa840d5440ba15ebc30a005332e",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/35467ed0648143179b29ab41275f0c6f.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/35467ed0648143179b29ab41275f0c6f.jpeg",
+        "musicId": "6753170535640729601"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7717338919670435094",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/62d82568bd36489687911f3e1959ee23~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=p8XyLcbPQlOjZDokCY8eMx%2BnRi4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/62d82568bd36489687911f3e1959ee23~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=p8XyLcbPQlOjZDokCY8eMx%2BnRi4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+      },
+      "diggCount": 11,
+      "shareCount": 0,
+      "playCount": 495,
+      "collectCount": 0,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/62d82568bd36489687911f3e1959ee23~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=p8XyLcbPQlOjZDokCY8eMx%2BnRi4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/62d82568bd36489687911f3e1959ee23~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=p8XyLcbPQlOjZDokCY8eMx%2BnRi4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": true,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707376442799115523",
+      "text": "De la 0 la IRONMAN 70.3 in mai puțin de un an!\n\nAntrenamentul 10 pentru @ironman \n\nFiecare antrenament mă aduce cu un pas mai aproape de acest obiectiv.\n\nNe motivăm, ne susținem și ne împingem reciproc să devenim mai buni. Nu avem întotdeauna aceleași obiective, dar știm că împreună suntem mai puternici.\n\nMy dream. Her support.Our journey\n\n#ironman #horiamanea ",
+      "textLanguage": "ro",
+      "createTime": 1794513422,
+      "createTimeISO": "2026-11-12T19:57:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/8b39e3ae98f94a4b1d0d723babff1d8c/6b1ebf72/video/tos/no1a/tos-no1a-v-2370-no/oUueAGQEIALDLgheoAY2fIVhGDTd7EzyIEODAA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=M2hzcXA5cjc0ZTMzbzU8NUBpM2hzcXA5cjc0ZTMzbzU8NUAxb200MmQ0aG9hLS1kMTFzYSMxb200MmQ0aG9hLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7707376454907988758"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7707376442799115523",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooizht5qeA5LFJzCi3kwDRGBkF2fIyJ7E20gIB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=oS3ef3KQsLgLAGgDtpT5SlkgCeo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooizht5qeA5LFJzCi3kwDRGBkF2fIyJ7E20gIB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=oS3ef3KQsLgLAGgDtpT5SlkgCeo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 35,
+      "shareCount": 0,
+      "playCount": 1786,
+      "collectCount": 2,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ironman",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701043213343214870",
+      "text": "Episodul 4\nTesting Ceafă de Porc!\n\n30 sec. - nu se poate mânca!\n1 min. - crudă. crudă. crudă!\n2 min. - aproape bine :))\n3 min. - perfectă!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testăm.\n\n#ceafa #testing #fy #chef ",
+      "textLanguage": "ro",
+      "createTime": 1793038853,
+      "createTimeISO": "2026-10-26T18:20:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Eine Kleine Nachtmusik 1st movement(996517)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/ok1IDDF8eQVsjzgAUjaebAoIHIANnbXCgCfGWx",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+        "musicId": "6954124602263996417"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7701043213343214870",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAeV1fjOIHGv1fEIhmLCxQ7gLQZwQADjz7FIpA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=mGtj%2B%2B3Q3y2SErBui81pugQPoTU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20261026182053-7701043213343214870-eng-US.vtt?signature=q8S9Pa1tOWxZ9A9nnoqG",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1c2291188cf430627b0b0d8974782935/6b20110e/video/tos/no1a/tos-no1a-v-0037-no/cf60146928bd4791969ec8802bc3eeda/?a=1988&bti=ODszNWYuMDE6&&bt=2833&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M3dvOnI5cnBzZTMzbzczNUBpM3dvOnI5cnBzZTMzbzczNUBocy5xMmQ0ZGNhLS1kMTFzYSNocy5xMmQ0ZGNhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20261026182053-7701043213343214870-ron-RO.vtt?signature=JJ7drZbwwB8vTVBKpg0s",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/9e86a83ca5fdbc5db3149aa855f47286/6b20110e/video/tos/no1a/tos-no1a-v-0037-no/779d73c5ce3f4472bd710116ebb0d21d/?a=1988&bti=ODszNWYuMDE6&&bt=2833&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M3dvOnI5cnBzZTMzbzczNUBpM3dvOnI5cnBzZTMzbzczNUBocy5xMmQ0ZGNhLS1kMTFzYSNocy5xMmQ0ZGNhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAeV1fjOIHGv1fEIhmLCxQ7gLQZwQADjz7FIpA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=mGtj%2B%2B3Q3y2SErBui81pugQPoTU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 4534,
+      "shareCount": 245,
+      "playCount": 426200,
+      "collectCount": 845,
+      "commentCount": 100,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ceafa",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7690149050955336982",
+      "text": "Episodul 3\nTesting Somon!\n\n30 sec. - tartar! Not bad :) \n1 min. - bun pentru mine! :)\n2 min. - Horia : perfect! Alina : nu! 🤪\n3 min. - un pic prea făcut. \n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testăm.\n\n#somon #testing #fy #chef ",
+      "textLanguage": "ro",
+      "createTime": 1790502361,
+      "createTimeISO": "2026-09-27T09:46:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7690149050955336982",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 75,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0CXIkEDWsfF2utD5qO4EIeIdQFOIRAuUPB4Ng~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=4sbzAeFA6QO8dNVHvM%2BQX7eqWJE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260927094601-7690149050955336982-eng-US.vtt?signature=15NPMrYQ996rWHCLHAT0Y",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/2b9436ed68219e3e0d90b37d1aab0a03/6b201116/video/tos/no1a/tos-no1a-v-0037-no/0920f170e68b406380868b6f02256f04/?a=1988&bti=ODszNWYuMDE6&&bt=2722&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=Mzc8NHE5cm1oZDMzbzczNUBpMzc8NHE5cm1oZDMzbzczNUBjai5fMmRzX3BhLS1kMTFzYSNjai5fMmRzX3BhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260927094601-7690149050955336982-ron-RO.vtt?signature=1B6hIkepaWlGoNqKUG8ns",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/b9b6248cdd3702a206a56d6222eb0e52/6b201116/video/tos/no1a/tos-no1a-v-0037-no/32bdb4779f7341c88d0da27d04bdc288/?a=1988&bti=ODszNWYuMDE6&&bt=2722&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=Mzc8NHE5cm1oZDMzbzczNUBpMzc8NHE5cm1oZDMzbzczNUBjai5fMmRzX3BhLS1kMTFzYSNjai5fMmRzX3BhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0CXIkEDWsfF2utD5qO4EIeIdQFOIRAuUPB4Ng~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=4sbzAeFA6QO8dNVHvM%2BQX7eqWJE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 8417,
+      "shareCount": 111,
+      "playCount": 646700,
+      "collectCount": 378,
+      "commentCount": 47,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "somon",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7687978177355877654",
+      "text": "Episodul 2\nTesting Burgeri!\n\n30 sec. - crud!\n2 min. - tot crud :)))\n4 min. - Horia : perfect! Alina : Inca nu! 🤪\n6 min. - perfect!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testăm.\n\n#burger #testing #fy #chef ",
+      "textLanguage": "ro",
+      "createTime": 1789996915,
+      "createTimeISO": "2026-09-21T13:21:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7687978177355877654",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAWxXStxDQNuKiz8AoFHkdR5iBf2qlFQEfgbEs~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CQWjIOHqVkHzlspDIY04%2BgEUVjA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260921132155-7687978177355877654-eng-US.vtt?signature=R1OT3x9iBQICwoEEREJp",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/8293f370ce27a153826e6662a7d33b98/6b20110f/video/tos/no1a/tos-no1a-v-0037-no/6d2bcf25e54f4de4aa1ad8ffee76bb40/?a=1988&bti=ODszNWYuMDE6&&bt=2761&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=ams2ZXM5cmhsZDMzbzczNUBpams2ZXM5cmhsZDMzbzczNUAvNWNwMmRjcmxhLS1kMTFzYSMvNWNwMmRjcmxhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260921132155-7687978177355877654-ron-RO.vtt?signature=OyPNqlR5Yie6n1GPZvtW",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/46dfee6989b74a687b6ffa5b0e3d3085/6b20110f/video/tos/no1a/tos-no1a-v-0037-no/db7997bc54ac47d5a33d27f697b99382/?a=1988&bti=ODszNWYuMDE6&&bt=2761&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=ams2ZXM5cmhsZDMzbzczNUBpams2ZXM5cmhsZDMzbzczNUAvNWNwMmRjcmxhLS1kMTFzYSMvNWNwMmRjcmxhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAWxXStxDQNuKiz8AoFHkdR5iBf2qlFQEfgbEs~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=CQWjIOHqVkHzlspDIY04%2BgEUVjA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 40400,
+      "shareCount": 545,
+      "playCount": 2200000,
+      "collectCount": 1866,
+      "commentCount": 285,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "burger",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7686057760961596694",
+      "text": "Testing Antricot de vita.\n\n30 sec. - blue sau crud!\n2 min. - rare. Eu mai aștept puțin. Alina mănâncă 🤪 \n4 min. - medium. Așa arată perfecțiunea!\n6 min. - medium well.\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testăm.\n\n#beef #testing #fy #chef ",
+      "textLanguage": "ro",
+      "createTime": 1789549783,
+      "createTimeISO": "2026-09-16T09:09:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7686057760961596694",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 78,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owrhQIo9NGAbukrbkLLvLjVGFIeAADfVQXeQUI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=H3Ualxf6LZaDZ%2BWF6g%2FKYsWOzmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260916090943-7686057760961596694-eng-US.vtt?signature=1Og4D01wt2NxYbhjv65T4",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/0cb49cac372c17f519147b1d18702638/6b201119/video/tos/no1a/tos-no1a-v-0037-no/54fd33d504c145d5b40bc25a96b16465/?a=1988&bti=ODszNWYuMDE6&&bt=3609&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzNxcHU5cjw4ZDMzbzczNUBpMzNxcHU5cjw4ZDMzbzczNUBecjVzMmRrbGlhLS1kMTFzYSNecjVzMmRrbGlhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260916090943-7686057760961596694-ron-RO.vtt?signature=eJsJe6zkb108yhH4HKqW",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/a86e066068d35455cdb219d75a3e2408/6b201119/video/tos/no1a/tos-no1a-v-0037-no/6c7e73722c0d4583ab17489f8945bf29/?a=1988&bti=ODszNWYuMDE6&&bt=3609&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzNxcHU5cjw4ZDMzbzczNUBpMzNxcHU5cjw4ZDMzbzczNUBecjVzMmRrbGlhLS1kMTFzYSNecjVzMmRrbGlhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owrhQIo9NGAbukrbkLLvLjVGFIeAADfVQXeQUI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=H3Ualxf6LZaDZ%2BWF6g%2FKYsWOzmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 14500,
+      "shareCount": 447,
+      "playCount": 726700,
+      "collectCount": 1226,
+      "commentCount": 123,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "beef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7683106355732925718",
+      "text": "Un business nou înseamnă multe lucruri de făcut, multe decizii și, de cele mai multe ori, foarte puțin timp.\n\nPentru mine, contează să am lucrurile importante mereu la îndemână. Cu BT Go, pot să-mi gestionez bankingul business direct de pe telefon, oriunde aș fi. 📱\n\nCă ești la început de drum sau ai business de mai mulți ani, îți poți deschide oricând contul direct din aplicație și beneficiezi de 24 de luni gratuite la pachetul de cont curent All Inclusive.\n\nMai multă flexibilitate. Mai mult control. Oriunde ai fi. 🤝\n\nBT Go - banking pentru business, simplu și de oriunde.",
+      "textLanguage": "ro",
+      "createTime": 1788862607,
+      "createTimeISO": "2026-09-08T10:16:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/8d45e9864b2a5dedad94ab1e56d48bf7/6b1ebf96/video/tos/no1a/tos-no1a-v-2370-no/okQEQAIGVD4sYgELIAA8CEIjoLAfePOAfTIJEn/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=M2YzaXU5cjd4ZDMzbzU8NUBpM2YzaXU5cjd4ZDMzbzU8NUAxMXAxMmRzLmNhLS1kMTFzYSMxMXAxMmRzLmNhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7683106388251331350"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7683106355732925718",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 75,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogCRmnEcaGtTLfkJEE8h46gQDfA0FFO2gB1q9Q~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=s98W3esnoAj3Pp5oF60eUX9Bn0c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260908101647-7683106355732925718-eng-US.vtt?signature=jsMTeb8qkM2rx8V6gzpJ",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/25e83cb69c56dd3f79379062178fee10/6b201116/video/tos/no1a/tos-no1a-v-0037-no/7c3aa32033294036b13465a3ea72b51f/?a=1988&bti=ODszNWYuMDE6&&bt=1514&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=anVvO205cjt3ZDMzbzczNUBpanVvO205cjt3ZDMzbzczNUAtLWVfMmRjcmNhLS1kMTFzYSMtLWVfMmRjcmNhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260908101647-7683106355732925718-ron-RO.vtt?signature=1ylGMjZecUeOSWSTepRpr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/86456ac6e67b2c1222b6196e20fd0f6e/6b201116/video/tos/no1a/tos-no1a-v-0037-no/cb0fdaaca73f4403816ee423aea6def6/?a=1988&bti=ODszNWYuMDE6&&bt=1514&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=anVvO205cjt3ZDMzbzczNUBpanVvO205cjt3ZDMzbzczNUAtLWVfMmRjcmNhLS1kMTFzYSMtLWVfMmRjcmNhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogCRmnEcaGtTLfkJEE8h46gQDfA0FFO2gB1q9Q~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=s98W3esnoAj3Pp5oF60eUX9Bn0c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 62,
+      "shareCount": 0,
+      "playCount": 3859,
+      "collectCount": 2,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7676025411993701654",
+      "text": "Uneori, să știți că spăl și vase… după cum puteți vedea 😬😂\n\nDe curând am descoperit Clarsanit și vă spun cu mâna pe inimă că am înjumătățit timpul pe care îl petrec spălând vasele.\n\nFace multă spumă și curăță foarte rapid grăsimea și murdăria de pe vase. Iar pentru cine gătește mult, credeți-mă, contează! 😂\n\nVoi l-ați încercat până acum? Ce ziceți, îi dați o șansă? 😬\n\n@ClarSanit ",
+      "textLanguage": "ro",
+      "createTime": 1787213948,
+      "createTimeISO": "2026-08-20T08:19:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/88180be35e26b1bd7f256186e591ec7a/6b1ebf79/video/tos/no1a/tos-no1a-v-2370-no/oERUDCFheEDD9mAChlAgfJEEqGE2J12FkAHruB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=anhmNG05cnllZDMzbzU8NUBpanhmNG05cnllZDMzbzU8NUBmMDQuMmRjZDBhLS1kMTFzYSNmMDQuMmRjZDBhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7676025438988241686"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7676025411993701654",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oknoaGBtKYIZyIzBuaEPAHN3iBYw2jC63ji6I~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=jd9zMenp2UJSN56DKGp9heZWOp8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260820081908-7676025411993701654-eng-US.vtt?signature=KG2RiUuyZIkWClqpqUTU",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/69f8b709168926a0333ed7ff4e48fec2/6b2010f9/video/tos/no1a/tos-no1a-v-0037-no/16834ff1acb0476690fdda29571c632e/?a=1988&bti=ODszNWYuMDE6&&bt=1777&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M2RvcnE5cjplZDMzbzczNUBpM2RvcnE5cjplZDMzbzczNUBxZG1lMmQ0YzBhLS1kMTFzYSNxZG1lMmQ0YzBhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260820081908-7676025411993701654-ron-RO.vtt?signature=QbqKxaHpL9UnHbyFtC3s",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1a16849c8c619718bda9eaa206cba960/6b2010f9/video/tos/no1a/tos-no1a-v-0037-no/e65567ce47984a9fa4f9905cb28cd7ec/?a=1988&bti=ODszNWYuMDE6&&bt=1777&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M2RvcnE5cjplZDMzbzczNUBpM2RvcnE5cjplZDMzbzczNUBxZG1lMmQ0YzBhLS1kMTFzYSNxZG1lMmQ0YzBhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oknoaGBtKYIZyIzBuaEPAHN3iBYw2jC63ji6I~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=jd9zMenp2UJSN56DKGp9heZWOp8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 57,
+      "shareCount": 7,
+      "playCount": 3586,
+      "collectCount": 3,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [
+        "@ClarSanit"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7382101003137074208",
+          "name": "clarsanit.ro",
+          "nickName": "ClarSanit",
+          "profileUrl": "https://www.tiktok.com/@7382101003137074208"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7665994721931873539",
+      "text": "Hei! Hei! Hei!\n\nContinuam postarile cu prietenii de la @Dandana.ro | +40 721 265 600 \n\nCu gandul la urmatoarea partida de pescuit din septembrie, dar pana atunci am timp sa mai verific site-ul celor de la dandana.ro.\n\nPuteti sa o faceti si voi, au niste super produse!\nSpecial thanks to @New Lake Lazuri 5(Bogdan Caba) \n\n #dandana#dandanaanea",
+      "textLanguage": "ro",
+      "createTime": 1784878494,
+      "createTimeISO": "2026-07-24T07:34:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/73c46e1326356b0173ebb86a9b8fe0bc/6b1ebf7c/video/tos/no1a/tos-no1a-v-2370-no/ooDWZzGeLAMfjKGWAmuOJG3QfVzIIQAeApF4NI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=ajk6eW85cjprPDMzbzU8NUBpajk6eW85cjprPDMzbzU8NUAwazBjMmRzX2VhLS1kMTFzYSMwazBjMmRzX2VhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7665994696807779094"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7665994721931873539",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 49,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMaEFYWknIAxGFhDmhFVjfDCHgEfIBDlqIKRjF~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2BH0g8s67apZpamxRNBiu68cSvzE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260724073454-7665994721931873539-eng-US.vtt?signature=1udOUwBHoccgf2PHXiEaF",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/88f998887d759c341767e6b7f88307a6/6b2010fc/video/tos/no1a/tos-no1a-v-0037-no/4c44cf1fccd94d30a62a0d5fb7aa378b/?a=1988&bti=ODszNWYuMDE6&&bt=1275&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=ajlkM3k5cm9rPDMzbzczNUBpajlkM3k5cm9rPDMzbzczNUAwYG0xMmRrXmVhLS1kMTFzYSMwYG0xMmRrXmVhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260724073454-7665994721931873539-ron-RO.vtt?signature=Njmlkw2DbTaTTieIokKJ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/85a7008ff6d3486acb13fc2e73515fa4/6b2010fc/video/tos/no1a/tos-no1a-v-0037-no/2c4877628b1a42d3a8eff0063b6589a9/?a=1988&bti=ODszNWYuMDE6&&bt=1275&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=ajlkM3k5cm9rPDMzbzczNUBpajlkM3k5cm9rPDMzbzczNUAwYG0xMmRrXmVhLS1kMTFzYSMwYG0xMmRrXmVhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMaEFYWknIAxGFhDmhFVjfDCHgEfIBDlqIKRjF~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2BH0g8s67apZpamxRNBiu68cSvzE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 81,
+      "shareCount": 4,
+      "playCount": 4064,
+      "collectCount": 6,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@Dandana.ro | +40 721 265 600",
+        "@New Lake Lazuri 5(Bogdan Caba)"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7303204700826960928",
+          "name": "dandana.ro",
+          "nickName": "Dandana.ro | +40 721 265 600",
+          "profileUrl": "https://www.tiktok.com/@7303204700826960928"
+        },
+        {
+          "id": "6898004158675551237",
+          "name": "bogdancaba16",
+          "nickName": "New Lake Lazuri 5(Bogdan Caba)",
+          "profileUrl": "https://www.tiktok.com/@6898004158675551237"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "dandana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dandana",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7664113052584856854",
+      "text": "Hei! Hei! Hei!\n\nContinuam postarile cu prietenii de la @Dandana.ro | +40 721 265 600 \n\nCu gandul la urmatoarea partida de pescuit din septembrie, dar pana atunci am timp sa mai verific site-ul celor de la dandana.ro.\n\nPuteti sa o faceti si voi, au niste super produse!\nSpecial thanks to @New Lake Lazuri 5(Bogdan Caba) \n\n#fishing #dandana #horiamanea",
+      "textLanguage": "ro",
+      "createTime": 1784440397,
+      "createTimeISO": "2026-07-19T05:53:17.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/404727b596960ea9664d236d6b1d9001/6b1ebf75/video/tos/no1a/tos-no1a-v-2370-no/okD64JfZAURGqFAUPq8BCPkCEXIFzI6gJFCAeT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=ajs7cXg5cm05PDMzbzU8NUBpajs7cXg5cm05PDMzbzU8NUBkMjZiMmRzYGJhLS1kMTFzYSNkMjZiMmRzYGJhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7664113081974393622"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7664113052584856854",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oskCCLGyqIAjW02ZWuZMcfB4ywizqABt1EKIqi~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=c7%2FC6ZMZOGIanVQnz8G2FLgwx5Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oskCCLGyqIAjW02ZWuZMcfB4ywizqABt1EKIqi~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=c7%2FC6ZMZOGIanVQnz8G2FLgwx5Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 51,
+      "shareCount": 2,
+      "playCount": 3361,
+      "collectCount": 4,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [
+        "@Dandana.ro | +40 721 265 600",
+        "@New Lake Lazuri 5(Bogdan Caba)"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7303204700826960928",
+          "name": "dandana.ro",
+          "nickName": "Dandana.ro | +40 721 265 600",
+          "profileUrl": "https://www.tiktok.com/@7303204700826960928"
+        },
+        {
+          "id": "6898004158675551237",
+          "name": "bogdancaba16",
+          "nickName": "New Lake Lazuri 5(Bogdan Caba)",
+          "profileUrl": "https://www.tiktok.com/@6898004158675551237"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fishing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dandana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7659054186268593430",
+      "text": "Testing smash burger cu @RAMORE💣 \n\n10 sec. - o caută Vânătoru’ 🤪\n30 sec. - nu este pentru cei slabi de înger 😎\n1 min. - perfecțiunea 🤯\n5 min. - programare la crematoriu\n\nS-au executat cei mai buni burgeri din universul cunoscut și NEcunoscut @Ramore Fresh Food 💥 \n\n#smash #burger #ramore #horiamanea ",
+      "textLanguage": "ro",
+      "createTime": 1783262528,
+      "createTimeISO": "2026-07-05T14:42:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7659054186268593430",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 97,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oob0hiCCiIlIw8JbTKfYkLcAIWhI1BytCCYUAQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=yI78LiiNMopncTBleLJXEvmPJU4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260705144208-7659054186268593430-eng-US.vtt?signature=1Ku7yueBxAmyZvFXtbsXe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/e7e6bceda74159dbb5c6e7da001a5eaf/6b20112c/video/tos/no1a/tos-no1a-v-0037-no/694e956ded2a47029b3b3ad2693735e2/?a=1988&bti=ODszNWYuMDE6&&bt=2277&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzRvO245cmg5PDMzbzczNUBpMzRvO245cmg5PDMzbzczNUBma2EuMmRjbDJhLS1kMTFzYSNma2EuMmRjbDJhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260705144208-7659054186268593430-ron-RO.vtt?signature=1uaFqoTIJw3VbhqTgXWjA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/cdc2f5b5c721ec12d87b5375b8bf2c3c/6b20112c/video/tos/no1a/tos-no1a-v-0037-no/bff98589c121418b8b660c9138093a83/?a=1988&bti=ODszNWYuMDE6&&bt=2277&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzRvO245cmg5PDMzbzczNUBpMzRvO245cmg5PDMzbzczNUBma2EuMmRjbDJhLS1kMTFzYSNma2EuMmRjbDJhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oob0hiCCiIlIw8JbTKfYkLcAIWhI1BytCCYUAQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=yI78LiiNMopncTBleLJXEvmPJU4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 5277,
+      "shareCount": 114,
+      "playCount": 346000,
+      "collectCount": 311,
+      "commentCount": 50,
+      "repostCount": 0,
+      "mentions": [
+        "@RAMORE💣",
+        "@Ramore Fresh Food 💥"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6679346078510908422",
+          "name": "ramore_",
+          "nickName": "RAMORE💣",
+          "profileUrl": "https://www.tiktok.com/@6679346078510908422"
+        },
+        {
+          "id": "7393617406070899745",
+          "name": "ramore.fresh.food",
+          "nickName": "Ramore Fresh Food 💥",
+          "profileUrl": "https://www.tiktok.com/@7393617406070899745"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "smash",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "burger",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ramore",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7658360428778573078",
+      "text": "Dragilor, vă anunț cu bucurie ca am început un parteneriat cu cei de la @Dandana.ro | +40 721 265 600 \n\nAș vrea să vă aruncați un ochi pe site-ul lor. \n\nAu produse de calitate și sunt perfecte pentru cei care iubesc natura, drumețiile, pescuitul și nu numai.\n\nPavilion Coleman\nPat pliabil Coleman\n\nSpecial thanks to Bogdan Caba și @New Lake Lazuri 5(Bogdan Caba) \n\nBig love,\nH.\n\n#wild #nature #fishing #dandana #horiamanea ",
+      "textLanguage": "ro",
+      "createTime": 1783100995,
+      "createTimeISO": "2026-07-03T17:49:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/ec5a98fe12b95d95fcb9ad70102defee/6b1ebf79/video/tos/no1a/tos-no1a-v-2370-no/o4UjBke9EAf6DA9oEFAHALEkATFkWIfHRA2DZE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=M3hmO2w5cmt5PDMzbzU8NUBpM3hmO2w5cmt5PDMzbzU8NUBxLXNjMmRjYDBhLS1kMTFzYSNxLXNjMmRjYDBhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7658360487238798103"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7658360428778573078",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUzpCMHiIynvD1J59wFfWIUIIAx1R4BCEtkCiA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=GWa2cr2py88um%2FFmXaFp75bGvWk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260703174955-7658360428778573078-eng-US.vtt?signature=tKk3DbbQIMccSljxMuoe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/f597f69fbab49e92c26c1e1b1772fd64/6b2010f9/video/tos/no1a/tos-no1a-v-0037-no/0047f5c2fda64b0fb5c25dbbed3371f5/?a=1988&bti=ODszNWYuMDE6&&bt=2055&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=ajw3c3I5cmd5PDMzbzczNUBpajw3c3I5cmd5PDMzbzczNUBwNG5sMmRrXzBhLS1kMTFzYSNwNG5sMmRrXzBhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260703174955-7658360428778573078-ron-RO.vtt?signature=MO7DYSfc54YtE25wptie",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/56260fcb856ac2df69fda3da18059f4a/6b2010f9/video/tos/no1a/tos-no1a-v-0037-no/d8e68a3e46fe46a0b27172a288fad0a1/?a=1988&bti=ODszNWYuMDE6&&bt=2055&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=ajw3c3I5cmd5PDMzbzczNUBpajw3c3I5cmd5PDMzbzczNUBwNG5sMmRrXzBhLS1kMTFzYSNwNG5sMmRrXzBhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUzpCMHiIynvD1J59wFfWIUIIAx1R4BCEtkCiA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=GWa2cr2py88um%2FFmXaFp75bGvWk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 58,
+      "shareCount": 4,
+      "playCount": 3934,
+      "collectCount": 4,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Dandana.ro | +40 721 265 600",
+        "@New Lake Lazuri 5(Bogdan Caba)"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7303204700826960928",
+          "name": "dandana.ro",
+          "nickName": "Dandana.ro | +40 721 265 600",
+          "profileUrl": "https://www.tiktok.com/@7303204700826960928"
+        },
+        {
+          "id": "6898004158675551237",
+          "name": "bogdancaba16",
+          "nickName": "New Lake Lazuri 5(Bogdan Caba)",
+          "profileUrl": "https://www.tiktok.com/@6898004158675551237"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "wild",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nature",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fishing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dandana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7657172367734557974",
+      "text": "Mergem în Grecia? 🇬🇷\n\nNuuuu… aducem Grecia la noi acasă, cu ajutorul cuptorului Ninja Woodfire, care ne ajută să pregătim toate bunătățile.\n\nHaideți să gătim!\n\nTăiem dovleceii, vinetele, lămâile și roșiile, apoi le punem pe grătarul Ninja Woodfire timp de 10 minute, la intensitate medie.\n\nApoi, bineînțeles, urmează carnea: souvlaki, creveții și halloumi. Exact ca în Grecia!\n\nDupă încă 15 minute, totul este gata.\n\nFetele mele m-au ajutat să pregătim masa, iar apoi ne-am bucurat împreună de o masă delicioasă în familie.\n\nSimplu, ușor și foarte gustos!\n\nAm pentru tine și un cod - HORIA15 - pentru un discount de 15% la orice produs Ninja \n\n#Ninja #Woodfire #Chef #HoriaManea ",
+      "textLanguage": "ro",
+      "createTime": 1782824378,
+      "createTimeISO": "2026-06-30T12:59:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/9f59921e7d6b41db3f3e2f77a4ac5476/6b1ebf89/video/tos/no1a/tos-no1a-v-2370-no/oEaEkADCbZEdAvlBTvivB7i93OAA2xksYPGBk/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=M2lnZXU5cml1PDMzbzU8NUBpM2lnZXU5cml1PDMzbzU8NUBvby9mMmQ0by5hLS1kMTFzYSNvby9mMmQ0by5hLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7657172363502504726"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7657172367734557974",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 61,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIeCiLiIw6xIAEKb1VIVkqiYC8CDydPvAoCYBo~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=bFpCII%2F7EB0jzV2Ja1eO3vnfzbQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260630125938-7657172367734557974-eng-US.vtt?signature=R8KoaC6SXHfQC8lLNaB8",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/8a2c209d396a2a2fb8a3e1824deb31f0/6b201108/video/tos/no1a/tos-no1a-v-0037-no/90328df0ace142fb9a928397e0ead06e/?a=1988&bti=ODszNWYuMDE6&&bt=1757&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=Mztlc2s5cnh1PDMzbzczNUBpMztlc2s5cnh1PDMzbzczNUBgbS4yMmQ0bi5hLS1kMTFzYSNgbS4yMmQ0bi5hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260630125938-7657172367734557974-ron-RO.vtt?signature=ggn384I9ZpbMiRpQN3BE",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/9c79a7563d687aadabe7f621c4f78fa7/6b201108/video/tos/no1a/tos-no1a-v-0037-no/b54e7063717d4918a63897ea14ec19a9/?a=1988&bti=ODszNWYuMDE6&&bt=1757&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=Mztlc2s5cnh1PDMzbzczNUBpMztlc2s5cnh1PDMzbzczNUBgbS4yMmQ0bi5hLS1kMTFzYSNgbS4yMmQ0bi5hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIeCiLiIw6xIAEKb1VIVkqiYC8CDydPvAoCYBo~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=bFpCII%2F7EB0jzV2Ja1eO3vnfzbQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 89,
+      "shareCount": 4,
+      "playCount": 4254,
+      "collectCount": 4,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ninja",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "woodfire",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7653414454884928790",
+      "text": "Testing Creveti prăjiți\n\nBy @draceab \n\n15 sec. - oceanu’ cu ulei :))\n30 sec. - s-a plictisit 😂\n45 sec. - e clară treaba. 40 lei/portia\n1 min. - perfect pentru cine mănâncă Creveti 😬\n2 min. - overcooked 🤪\n\nCum ti se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez și cu cine :))\n\n#shrimp #fried #testing #chef #fy ",
+      "textLanguage": "ro",
+      "createTime": 1781949421,
+      "createTimeISO": "2026-06-20T09:57:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7653414454884928790",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 79,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0eEAfmsigvRD5AQAxuEArCkxFNFIQjJqzPKAB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=mY3efJShjam%2FCT5dC83RPbBZur0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260620095701-7653414454884928790-eng-US.vtt?signature=xA5Pgv7hNaH1KxObzLe6",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/b4c3e290f509a862236622d50137df52/6b20111a/video/tos/no1a/tos-no1a-v-0037-no/e8cb9e5176c44053be2ef727b7d19f6e/?a=1988&bti=ODszNWYuMDE6&&bt=2022&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzpoOXI5cmc5OzMzbzczNUBpMzpoOXI5cmc5OzMzbzczNUBrbWFkMmQ0M29hLS1kMTFzYSNrbWFkMmQ0M29hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260620095701-7653414454884928790-ron-RO.vtt?signature=4PlGgg94i5EGP3AFo6RX",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1136db0f8b3107004eded74cac0ec60e/6b20111a/video/tos/no1a/tos-no1a-v-0037-no/18947fd1a55d4d26998ae5c5f75b1bd0/?a=1988&bti=ODszNWYuMDE6&&bt=2022&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzpoOXI5cmc5OzMzbzczNUBpMzpoOXI5cmc5OzMzbzczNUBrbWFkMmQ0M29hLS1kMTFzYSNrbWFkMmQ0M29hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0eEAfmsigvRD5AQAxuEArCkxFNFIQjJqzPKAB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=mY3efJShjam%2FCT5dC83RPbBZur0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 3931,
+      "shareCount": 73,
+      "playCount": 169400,
+      "collectCount": 159,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [
+        "@draceab"
+      ],
+      "detailedMentions": [
+        {
+          "id": "15213964",
+          "name": "draceab",
+          "nickName": "draceab",
+          "profileUrl": "https://www.tiktok.com/@15213964"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "shrimp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fried",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7645955800724262166",
+      "text": "Testing Coaste de porc afumat cu Ninja Woodfire!\n\n15 min. - crud!\n30 min. - mai avem de așteptat!\n45 min. -\n90 min. - perfect!\n\nHaideți să facem cele mai bune coaste de porc afumate!\nAvem nevoie de cuptorul Ninja Woodfire de la @Ninja Kitchen Romania bineînțeles 😬\nAdăugăm peste coaste boia dulce, pudră de usturoi, sare și piper! Apoi adăugăm pelete pentru afumare și începem testele. În 90 de minute sunt gata. Adăugăm și niște sos barbecue și gata! Un deliciu!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#ninja #ribs #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1780212831,
+      "createTimeISO": "2026-05-31T07:33:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Mozart Turkish March (1120879)",
+        "musicAuthor": "arachang",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/okezNGtGeFpWDIFgDObRZzHCgC5booUfavYAQn",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+        "musicId": "7021276196264478722"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7645955800724262166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 61,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocFpjAD5NA8fiAHeb4HvI5eEA8yFEIUVLIAAF6~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RXHn5dBbiO01myXC8uixz8E2gYg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260531073351-7645955800724262166-eng-US.vtt?signature=1vamHiZZswK63hZgAnNiY",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/07ceac7f02c59483a9668790e3c90f45/6b201108/video/tos/no1a/tos-no1a-v-0037-no/92e738fe6b014599a21aa14d27a7bbdb/?a=1988&bti=ODszNWYuMDE6&&bt=2234&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M2RvbnY5cnZ4OzMzbzczNUBpM2RvbnY5cnZ4OzMzbzczNUBtM2RsMmRrM2FhLS1kMTFzYSNtM2RsMmRrM2FhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260531073351-7645955800724262166-ron-RO.vtt?signature=prV0jhQkCvl30Q0fNLNt",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/993130324ac1ce55d228135a30e5d8e9/6b201108/video/tos/no1a/tos-no1a-v-0037-no/9e093192e7934846a8d02b0b412dbfff/?a=1988&bti=ODszNWYuMDE6&&bt=2234&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M2RvbnY5cnZ4OzMzbzczNUBpM2RvbnY5cnZ4OzMzbzczNUBtM2RsMmRrM2FhLS1kMTFzYSNtM2RsMmRrM2FhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ocFpjAD5NA8fiAHeb4HvI5eEA8yFEIUVLIAAF6~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=RXHn5dBbiO01myXC8uixz8E2gYg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 542,
+      "shareCount": 11,
+      "playCount": 21500,
+      "collectCount": 48,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [
+        "@Ninja Kitchen Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7386739442180834336",
+          "name": "kitchen.360.ro",
+          "nickName": "Ninja Kitchen Romania",
+          "profileUrl": "https://www.tiktok.com/@7386739442180834336"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ninja",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ribs",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7643389788103462166",
+      "text": "Testing Crispy de pui\nBy @George Tănase \n\n30 sec. - “foarte crud! Mai crud ca Daniela”\n1 min. - “crud cam cat soacra-mea”\n2 min. - “crud dar merge dacă îți este foame” :))\n3 min. - “mai durează un pic”\n4 min. - “perfect!”\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#chicken #crispy #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1779615374,
+      "createTimeISO": "2026-05-24T09:36:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7643389788103462166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 70,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIKSRsMrqEkAEAFtxCEF3AaEIlDAe1AJNgfuoP~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=r%2BQYxKfXMeIzW2sjqe9x9dTHx90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260524093614-7643389788103462166-eng-US.vtt?signature=5AZmaEOYVCOpTaoPVK6A",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/e73c7e9dd19e3d4bdf35b96154d6b262/6b201111/video/tos/no1a/tos-no1a-v-0037-no/0f2eb0cc3dbf4bfa853a13403a7018a3/?a=1988&bti=ODszNWYuMDE6&&bt=3433&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzQzaG85cjZmOzMzbzczNUBpMzQzaG85cjZmOzMzbzczNUBfXy80MmRzXjZhLS1kMTFzYSNfXy80MmRzXjZhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260524093614-7643389788103462166-ron-RO.vtt?signature=1i0hWjKNWf38YujCkEtXa",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/320e39d072aec3bebc42d3ae2be8d949/6b201111/video/tos/no1a/tos-no1a-v-0037-no/8e0121187c0d4272995788854e5e9b74/?a=1988&bti=ODszNWYuMDE6&&bt=3433&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzQzaG85cjZmOzMzbzczNUBpMzQzaG85cjZmOzMzbzczNUBfXy80MmRzXjZhLS1kMTFzYSNfXy80MmRzXjZhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIKSRsMrqEkAEAFtxCEF3AaEIlDAe1AJNgfuoP~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=r%2BQYxKfXMeIzW2sjqe9x9dTHx90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 37600,
+      "shareCount": 1546,
+      "playCount": 1100000,
+      "collectCount": 2958,
+      "commentCount": 154,
+      "repostCount": 0,
+      "mentions": [
+        "@George Tănase"
+      ],
+      "detailedMentions": [
+        {
+          "id": "245274432766627840",
+          "name": "tanasegeorge",
+          "nickName": "George Tănase",
+          "profileUrl": "https://www.tiktok.com/@245274432766627840"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "chicken",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "crispy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7643041680890809622",
+      "text": "Test 2.\nBeef vs oil.\n.\n.\n.\n#fyp #horiamanea #testing #beef #raw ",
+      "textLanguage": "en",
+      "createTime": 1779534319,
+      "createTimeISO": "2026-05-23T11:05:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Red Right Hand - Peaky Blinders Theme / Flood Remix",
+        "musicAuthor": "Nick Cave & The Bad Seeds",
+        "musicOriginal": false,
+        "musicAlbum": "Red Right Hand - Theme from 'Peaky Blinders'",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oIjB4HDfFqT7bncX7Z2CCBRtnr6QYQdfgpklDE",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMnaWAuisoqfhcBqTwAyNEAtEBB0XyBMuZjAiA.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMnaWAuisoqfhcBqTwAyNEAtEBB0XyBMuZjAiA.jpeg",
+        "musicId": "6705031398983469058"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7643041680890809622",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osjDwArIjQWA9I38qAIAkfMUAeeXQLdxFAZPEI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=M2bzC8cV82%2FiQx67SrUexSIeizc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osjDwArIjQWA9I38qAIAkfMUAeeXQLdxFAZPEI~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=M2bzC8cV82%2FiQx67SrUexSIeizc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 531,
+      "shareCount": 7,
+      "playCount": 29500,
+      "collectCount": 29,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "beef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "raw",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7642708743834144022",
+      "text": "Test 1.\nPopcorn vs cooking oil.\n.\n.\n.\n#fyp \n#horiamanea\n#testing \n#popcorn ",
+      "textLanguage": "en",
+      "createTime": 1779456809,
+      "createTimeISO": "2026-05-22T13:33:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Peaky Blinders - Red Right Hand - Main Title Theme",
+        "musicAuthor": "Geek Music",
+        "musicOriginal": false,
+        "musicAlbum": "Peaky Blinders - Red Right Hand - Main Title Theme",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oY6NBBvPcwAbfQfIG2YKhupTm7mAeFV1tHgf48",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8LdB5fDQI1jZylt2y9wH67WSByCfEWAFAARIg.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8LdB5fDQI1jZylt2y9wH67WSByCfEWAFAARIg.jpeg",
+        "musicId": "6891415347568576514"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7642708743834144022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 51,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAUAIegKPF4ILALjCLSQek4AAIIIA0eATZtGIQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=3Sb2h3%2Bvm1trzJM3GIraylqlvds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oAUAIegKPF4ILALjCLSQek4AAIIIA0eATZtGIQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=3Sb2h3%2Bvm1trzJM3GIraylqlvds%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 920,
+      "shareCount": 13,
+      "playCount": 65600,
+      "collectCount": 48,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "popcorn",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7637900796050361603",
+      "text": "Testing ciocănele de pui la grătar.\n\n30 sec. - crud!\n1 min. - crud!\n3 min.\n5 min. - aproape perfect!\n7 min. - perfect!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#chicken #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1778337365,
+      "createTimeISO": "2026-05-09T14:36:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7637900796050361603",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 55,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUl0JDfZQAITg0AI1LREMzZAPIHjAAFiTfFcUf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=UTbcuhfK%2FEs3vz5FUX2zEnopKfs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260509143605-7637900796050361603-eng-US.vtt?signature=1CnKN4rOWryUKTCUoOULs",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/5aeb480ee3c163fe39daba9e32393180/6b201102/video/tos/no1a/tos-no1a-v-0037-no/957f41d9b7604d5288dd49572f34caf6/?a=1988&bti=ODszNWYuMDE6&&bt=1960&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzdoOXM5cmVuOjMzbzczNUBpMzdoOXM5cmVuOjMzbzczNUBtYV5tMmQ0YHNhLS1kMTFzYSNtYV5tMmQ0YHNhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260509143605-7637900796050361603-ron-RO.vtt?signature=1iZYvgXT5neSkD6YOUB9S",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/5245c79844db7f0f0c6313d8d1c6030b/6b201102/video/tos/no1a/tos-no1a-v-0037-no/f7b699a3bd8c47228e585f61908fdc06/?a=1988&bti=ODszNWYuMDE6&&bt=1960&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzdoOXM5cmVuOjMzbzczNUBpMzdoOXM5cmVuOjMzbzczNUBtYV5tMmQ0YHNhLS1kMTFzYSNtYV5tMmQ0YHNhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUl0JDfZQAITg0AI1LREMzZAPIHjAAFiTfFcUf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=UTbcuhfK%2FEs3vz5FUX2zEnopKfs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 3165,
+      "shareCount": 93,
+      "playCount": 221900,
+      "collectCount": 340,
+      "commentCount": 24,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "chicken",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7637170690025606422",
+      "text": "Testing burger La grătar.\n\n30 sec. - crud!\n1 min. - crud!\n2 min. - puțină crustă dar tot crudă!\n3 min. - perfect!\n4 min. - prea gatit!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#burger #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1778167372,
+      "createTimeISO": "2026-05-07T15:22:52.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7637170690025606422",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 74,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osIFfmkADKeDU1nJAAAjkKf5InLF8rETAELINr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Jo%2B9eWnqqPifwc2tKhzRL92wg%2B8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260507152252-7637170690025606422-ron-RO.vtt?signature=tJE5RRpieVFKtpGxNxOF",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/41881661dcea75716b427d65167ded6f/6b201115/video/tos/no1a/tos-no1a-v-0037-no/046a6044567441ed90e89a6ad6477222/?a=1988&bti=ODszNWYuMDE6&&bt=2354&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=Mzo5ZXQ5cnVkOjMzbzczNUBpMzo5ZXQ5cnVkOjMzbzczNUAxL2cyMmRrb3JhLS1kMTFzYSMxL2cyMmRrb3JhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260507152252-7637170690025606422-eng-US.vtt?signature=1fvjSG0tQt2vxIjbJSM7U",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/95103a80832acc70e4d151288c12c5fc/6b201115/video/tos/no1a/tos-no1a-v-0037-no/c11825ca1cbe41c999b1ec81f36242db/?a=1988&bti=ODszNWYuMDE6&&bt=2354&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=Mzo5ZXQ5cnVkOjMzbzczNUBpMzo5ZXQ5cnVkOjMzbzczNUAxL2cyMmRrb3JhLS1kMTFzYSMxL2cyMmRrb3JhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osIFfmkADKeDU1nJAAAjkKf5InLF8rETAELINr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Jo%2B9eWnqqPifwc2tKhzRL92wg%2B8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 4419,
+      "shareCount": 61,
+      "playCount": 170600,
+      "collectCount": 376,
+      "commentCount": 53,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "burger",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7634145153673858326",
+      "text": "Oare cum mănâncă David Beckham micii romanesti gătiți pe grătarul Ninja Woodfire?\nGătiți un minut, două minute, patru minute? 😬\n\nFără gaz, fără cărbuni. Totul controlat în cel mai mic detaliu!\nControl total de pe telefon: Versiunea Pro Connect permite monitorizarea fripturii de pe canapea prin aplicație.\nSpecificații de Top \n• Capacitate XL: Suprafață de 45 x 29 cm. Poți găti pentru 10 persoane deodată (ex: 10 burgeri sau 2 pui întregi).\n• 7-în-1 Versatilitate: Nu e doar grătar. Face și Air Fry(cartofi prăjiți de exterior!), coace, deshidratează și, cel maiimportant, afumă.\n• Tehnologia Woodfire: Are o cutie laterală unde pui pelețidin lemn natural. Aceștia nu sunt combustibil (căldura e electrică), ci sunt arși doar pentru a infuza carnea cu aromăde fum.\n• Sonda Digitală: O introduci în carne, setezi nivelul de gătire(ex: \"Medium Rare\") și grătarul se oprește singur când e gata. Zero riscuri să arzi mâncarea.\n\nEfectiv sunt îndrăgostit de acest grătar.\n\nVoi îl aveți deja?\n\n#gratar #grill #ninja #horiamanea",
+      "textLanguage": "ro",
+      "createTime": 1777462934,
+      "createTimeISO": "2026-04-29T11:42:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Chef Horia Manea",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/62a000f5ee0b9663e245ad992f6e65a8/6b1ebf7f/video/tos/no1a/tos-no1a-v-2370-no/o4g0fAIGTD3KfjgLIAA9wEIGoLZje4IAvTITHz/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHNdcp9GZmo0P&mime_type=audio_mpeg&rc=M2lzdGw5cjl4OjMzbzU8NUBpM2lzdGw5cjl4OjMzbzU8NUBsZHJkMmRjcWxhLS1kMTFzYSNsZHJkMmRjcWxhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215524290DDFBAFEE1212DC520C&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-avt-0068-euttp/a174e335ca06142f343de6a3b240cca1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=73fe83cc&x-expires=1797260400&x-signature=WawWRWPn5aLkHnVxv2kG6nUhdUM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=no1a",
+        "musicId": "7634145152172395286"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7634145153673858326",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYMjz4EHkAk8tjISIz6V3mAIDfAfFLAA4FATeQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=UZx%2FdRyWZOzME4AcasAcDIglTWw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260429114214-7634145153673858326-eng-US.vtt?signature=1QadMXXeljezlJvUGiou2",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/88c4664c0d69e2e283f690b8e624e3f7/6b2010ff/video/tos/no1a/tos-no1a-v-0037-no/e63a3838d8b34f79a17de3f8ad1f440e/?a=1988&bti=ODszNWYuMDE6&&bt=2965&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M292aXA5cnh4OjMzbzczNUBpM292aXA5cnh4OjMzbzczNUA2MjUxMmRjcGxhLS1kMTFzYSM2MjUxMmRjcGxhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260429114214-7634145153673858326-ron-RO.vtt?signature=gvzUZXe97koJkz8AxKCM",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/35577eed2add0d4de1bb2ddcad02443c/6b2010ff/video/tos/no1a/tos-no1a-v-0037-no/9e80fce8d3094dc6b0c676450b3583f7/?a=1988&bti=ODszNWYuMDE6&&bt=2965&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M292aXA5cnh4OjMzbzczNUBpM292aXA5cnh4OjMzbzczNUA2MjUxMmRjcGxhLS1kMTFzYSM2MjUxMmRjcGxhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYMjz4EHkAk8tjISIz6V3mAIDfAfFLAA4FATeQ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=UZx%2FdRyWZOzME4AcasAcDIglTWw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 104,
+      "shareCount": 14,
+      "playCount": 7404,
+      "collectCount": 13,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gratar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "grill",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ninja",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "horiamanea",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7632688676673195286",
+      "text": "Testing ceafă de porc iberic\n\n30 sec. \n1 min. \n2 min. \n3 min. \n4 min. \n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#steak #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1777123823,
+      "createTimeISO": "2026-04-25T13:30:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7632688676673195286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owAAOyIQILATZi2eBgLIZQHSOePUQIAfGFYjAr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=c9tYtJsP7x4hlJ3Ha5E0yZxa0wQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260425133023-7632688676673195286-eng-US.vtt?signature=YVknt7EkdsmdGSQ8ly1M",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/f739f1a4d9c713bf9aedc22da2a21cae/6b20110e/video/tos/no1a/tos-no1a-v-0037-no/b3ae9def63954362a279a3386739d8c8/?a=1988&bti=ODszNWYuMDE6&&bt=2728&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=am1zcGw5cjpmOjMzbzczNUBpam1zcGw5cjpmOjMzbzczNUAvcC5gMmRrL2phLS1kMTFzYSMvcC5gMmRrL2phLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260425133023-7632688676673195286-ron-RO.vtt?signature=lfk9rcVaoqleeWJD4dwN",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/7f5a681694c20d29366d234676438b61/6b20110e/video/tos/no1a/tos-no1a-v-0037-no/a10d44c8740645ec9e0404caf8261c05/?a=1988&bti=ODszNWYuMDE6&&bt=2728&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=am1zcGw5cjpmOjMzbzczNUBpam1zcGw5cjpmOjMzbzczNUAvcC5gMmRrL2phLS1kMTFzYSMvcC5gMmRrL2phLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owAAOyIQILATZi2eBgLIZQHSOePUQIAfGFYjAr~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=c9tYtJsP7x4hlJ3Ha5E0yZxa0wQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 2207,
+      "shareCount": 64,
+      "playCount": 259000,
+      "collectCount": 153,
+      "commentCount": 69,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "steak",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7625273271583264022",
+      "text": "Testing ceafă de vita creekstone.\n\n30 sec. - crud\n1 min. - blue\n2 min. - rare\n3 min. - medium rare\n4 min. - medium \n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#steak #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1775397289,
+      "createTimeISO": "2026-04-05T13:54:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7625273271583264022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oErkPcNQAejSAQ9IfFXTA0GMAeIdALp08NpILj~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=4KK9JNUjmYPt%2BPI1kHSDW3Rv2Fg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260405135449-7625273271583264022-eng-US.vtt?signature=WQI5LttBk07bglyBtDZB",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/706767179648a5c17ca7d53ad22544db/6b201106/video/tos/no1a/tos-no1a-v-0037-no/3175ca7988d94931b88d6bfe2248b58f/?a=1988&bti=ODszNWYuMDE6&&bt=3132&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M3dsN3E5cnk5OjMzbzczNUBpM3dsN3E5cnk5OjMzbzczNUAtaGFhMmQ0ZjZhLS1kMTFzYSMtaGFhMmQ0ZjZhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260405135449-7625273271583264022-ron-RO.vtt?signature=1cNYL4Yj1EVDhbDalnWCp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/fdbb3821114fdbda9b5c494f067aaf51/6b201106/video/tos/no1a/tos-no1a-v-0037-no/7605f14a1ef2424db35cb2158ab61161/?a=1988&bti=ODszNWYuMDE6&&bt=3132&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M3dsN3E5cnk5OjMzbzczNUBpM3dsN3E5cnk5OjMzbzczNUAtaGFhMmQ0ZjZhLS1kMTFzYSMtaGFhMmQ0ZjZhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oErkPcNQAejSAQ9IfFXTA0GMAeIdALp08NpILj~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=4KK9JNUjmYPt%2BPI1kHSDW3Rv2Fg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 1770,
+      "shareCount": 46,
+      "playCount": 80500,
+      "collectCount": 152,
+      "commentCount": 40,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "steak",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7622716206750928150",
+      "text": "Testing Tomahawk de vită cu HONOR Magic8 Lite\n\n3 min. – RARE\n6 min. – MEDIUM RARE\n9 min. – MEDIUM\n12 min. – MEDIUM WELL\n\nAm pus tomahawk-ul pe grătar și, lângă el, un nou ajutor, telefonul HONOR Magic8 Lite.\n\nNu știu voi, dar când gătesc, lucrurile devin rapid ușor haotice. Stropi, fum, mâini ude, suprafețe fierbinți. Exact de asta mi-a atras atenția telefonul ăsta de prima oară când l-am văzut, pare făcut pentru viața reală, nu doar pentru poze. \nL-am ținut lângă zona de lucru, am filmat, am mutat, am continuat să gătesc fără stres. Dacă se murdărește, dacă se udă, nu e panică. Și asta contează mult când vrei să surprinzi momentul exact, nu doar rezultatul final.\nTomahawk-ul a ieșit perfect.\nTelefonul a trecut testul.\n\nAcum sunt curios: Voi ce ați vrea să mai testez cu HONOR Magic8 Lite? 😬\n\n#HONORMagic8Series\n#HONORMagic8Lite ",
+      "textLanguage": "ro",
+      "createTime": 1774801926,
+      "createTimeISO": "2026-03-29T16:32:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Elegant and gentle, Boccellini's Menuet",
+        "musicAuthor": "Kohrogi",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/ba700a20a2be4ec5ad852a3a2307eddd",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d.jpeg",
+        "musicId": "6817165380641884162"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7622716206750928150",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 85,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIWKFffDkEgoR2pESVUbDyHVJCAAEEQAFAAFIg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=u0711UKxb7CVMuKWW9IDZSi7krU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260329163206-7622716206750928150-eng-US.vtt?signature=1zDyC6uG0hy6jaJQwdbeW",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/0009b978f67372c2e63eb10715f9fa7e/6b201120/video/tos/no1a/tos-no1a-v-0037-no/cc64373683684320bd830fa33f77ad83/?a=1988&bti=ODszNWYuMDE6&&bt=3463&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M2x5a2o5cnNvOjMzbzczNUBpM2x5a2o5cnNvOjMzbzczNUBsX18xMmRrNDFhLS1kMTFzYSNsX18xMmRrNDFhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260329163206-7622716206750928150-ron-RO.vtt?signature=1c4AgF5JWGKlBzrM8WJgX",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/1aa10d581e22a506b7d5af5741d89833/6b201120/video/tos/no1a/tos-no1a-v-0037-no/04d73710b1ec4db5a17098d2be887587/?a=1988&bti=ODszNWYuMDE6&&bt=3463&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M2x5a2o5cnNvOjMzbzczNUBpM2x5a2o5cnNvOjMzbzczNUBsX18xMmRrNDFhLS1kMTFzYSNsX18xMmRrNDFhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIWKFffDkEgoR2pESVUbDyHVJCAAEEQAFAAFIg~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=u0711UKxb7CVMuKWW9IDZSi7krU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 24300,
+      "shareCount": 1961,
+      "playCount": 1500000,
+      "collectCount": 2378,
+      "commentCount": 609,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "honormagic8series",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "honormagic8lite",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7620764415897521430",
+      "text": "#beef #steak #testing ",
+      "textLanguage": "un",
+      "createTime": 1774347498,
+      "createTimeISO": "2026-03-24T10:18:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Idea 10",
+        "musicAuthor": "Clavier",
+        "musicOriginal": false,
+        "musicAlbum": "Idea 10",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oU1AApyzOlsQh5RWfcBg6IMzTwloibZAFUNbPO",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMIwN4l5B8pWcKoysxyAAHruPhExEAfTAAAiNz.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oMIwN4l5B8pWcKoysxyAAHruPhExEAfTAAAiNz.jpeg",
+        "musicId": "7283328443169146881"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7620764415897521430",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0IBBRpvkABiw4ZEaxJGcBtCZZiEDO6YWXkSm~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=nLmX%2BIMG8EhJ45yOiwkcuE5Kr%2B8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0IBBRpvkABiw4ZEaxJGcBtCZZiEDO6YWXkSm~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=nLmX%2BIMG8EhJ45yOiwkcuE5Kr%2B8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 2556,
+      "shareCount": 89,
+      "playCount": 174800,
+      "collectCount": 276,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "beef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "steak",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7618968331629989142",
+      "text": "Testing ribeye cap steak!\n\n30 sec. - crud!\n1 min. - blue!\n2 min. - rare!\n3 min. - medium!\n4 min. - medium well!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#steak #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1773929306,
+      "createTimeISO": "2026-03-19T14:08:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7618968331629989142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 55,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooAFtNplABRIEXKEFAAFyIQD4gZkvASCcffqqp~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xBBZuXS7ghQx1VzQ9DgJGEyJlHI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260319140826-7618968331629989142-eng-US.vtt?signature=x9j4W6QwjGcIPi4Tdksh",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/767614be0c12dc4d205650e6b0e4a8f0/6b201102/video/tos/no1a/tos-no1a-v-0037-no/5ff16d2bbae1457da1ffdc8b48cb6a5c/?a=1988&bti=ODszNWYuMDE6&&bt=3919&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M3dweXE5cmYzOTMzbzczNUBpM3dweXE5cmYzOTMzbzczNUA0LTBwMmRzMXJhLS1kMTFzYSM0LTBwMmRzMXJhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260319140826-7618968331629989142-ron-RO.vtt?signature=1ceS4QBLEFwgyxAo840ea",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/b90e3a4661e011752dc81aa95861761e/6b201102/video/tos/no1a/tos-no1a-v-0037-no/e0b5553ecc3b4824a9fbac9c14413871/?a=1988&bti=ODszNWYuMDE6&&bt=3919&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=M3dweXE5cmYzOTMzbzczNUBpM3dweXE5cmYzOTMzbzczNUA0LTBwMmRzMXJhLS1kMTFzYSM0LTBwMmRzMXJhLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooAFtNplABRIEXKEFAAFyIQD4gZkvASCcffqqp~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xBBZuXS7ghQx1VzQ9DgJGEyJlHI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 2592,
+      "shareCount": 120,
+      "playCount": 123300,
+      "collectCount": 188,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "steak",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7617420015767276822",
+      "text": "Testing Tomahawk de porc!\n\n30 sec. - crud! foarte crud!\n2 min. - \n4 min. - trebuie sa mai așteptăm! 😳\n6 min. - \n8 min. - perfect!\n\nCum ți se pare acest test?\nLasă-mi un comentariu și spune-mi ce vrei să mai testez 😬\n\n#steak #testing #chef #fyp",
+      "textLanguage": "ro",
+      "createTime": 1773568813,
+      "createTimeISO": "2026-03-15T10:00:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6875373651673482246",
+        "name": "horiamanea13",
+        "profileUrl": "https://www.tiktok.com/@horiamanea13",
+        "nickName": "Chef Horia Manea",
+        "verified": false,
+        "signature": "Chef\nTv Host @Antena Stars Oficial\nColaborări - andrei@wbt.ro",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1600769035,
+        "hasActiveStory": false,
+        "following": 151,
+        "friends": 53,
+        "fans": 133900,
+        "heart": 4100000,
+        "video": 266,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Famous Mozart's Turkish March(872150)",
+        "musicAuthor": "East Valley Music",
+        "musicOriginal": false,
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/79cc3a83b5af42bb9a19eebb14f8cd1b",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/e0fc9f7baf3b45eba26410943563282a.jpeg",
+        "musicId": "6886882532927752193"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@horiamanea13/video/7617420015767276822",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMyEFtrkBIAoRAoBE7gM2fAvzgEfgCDCpEBRAF~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=sed7%2FWLPEepSeClvZ1rS8HLSD1g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260315100013-7617420015767276822-eng-US.vtt?signature=kdyKVzHGEA9HzP6kTVvV",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/4c3fa2ee4f5edabde80f03243bdb8d12/6b201109/video/tos/no1a/tos-no1a-v-0037-no/bbf8b0a1e748473383e0187c045b247d/?a=1988&bti=ODszNWYuMDE6&&bt=3369&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzM5aW85cjQ7OTMzbzczNUBpMzM5aW85cjQ7OTMzbzczNUBxL2pjMmRrM29hLS1kMTFzYSNxL2pjMmRrM29hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/Sd7bERwRo08kZdecH/records/subtitle-horiamanea-20260315100013-7617420015767276822-ron-RO.vtt?signature=iJL6nBqYMymRrkz6PMzo",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/8090a1e23c5eb327db18f7ed67c0c02b/6b201109/video/tos/no1a/tos-no1a-v-0037-no/da5ae601a09c44f9bdc32e6ee98a3a9d/?a=1988&bti=ODszNWYuMDE6&&bt=3369&ft=4d54~OPPa2NvjV5ra3AzfuWel6AnBnRQjl6PXtG&mime_type=video_mp4&rc=MzM5aW85cjQ7OTMzbzczNUBpMzM5aW85cjQ7OTMzbzczNUBxL2pjMmRrM29hLS1kMTFzYSNxL2pjMmRrM29hLS1kMTFzcw%3D%3D&l=2026121215524290DDFBAFEE1212DC520C&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMyEFtrkBIAoRAoBE7gM2fAvzgEfgCDCpEBRAF~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=sed7%2FWLPEepSeClvZ1rS8HLSD1g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=no1a"
+      },
+      "diggCount": 1683,
+      "shareCount": 69,
+      "playCount": 91400,
+      "collectCount": 183,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "steak",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "testing",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "chef",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "horiamanea13",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:cezara-cristescu",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Cezara Cristescu\nInternal id: talent:cezara-cristescu\nAgency (Global Talent United) profile: Content Creator. Cezara teached us that life is a stage where you should perform based on feelings and she managed to reach a very impressive community because of that. She inspires everyone to be real and authentic and she is mixing fantastic lifestyle & beauty posts with the content creator videos. Young and wild she knows how to keep you watchful when she upload a new post.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/cezaracristescu/\n- youtube: https://www.youtube.com/channel/UCGZcOzbFOyVPIQ7Db_JUfMQ (Cezara), followers 210000\n- youtube: https://www.youtube.com/channel/UCGZcOzbFOyVPIQ7Db_JUfMQ\n- tiktok: https://www.tiktok.com/@cezaracristescu/ (cezara), followers 595200\n\nFind this person's OWN official account on each of these platforms: facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- facebook: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"No official Facebook page URL or handle could be found or verified. Her official Global Talent United agency profile only lists TikTok, Instagram, and YouTube, her YouTube channel bio only references Instagram and TikTok (@cezaracristescu), and her official Cat Music video descriptions only link to her YouTube and Instagram accounts. Although some Romanian media articles mention a Facebook account or page without a link, no verifiable public official Facebook profile or page URL was found.\", \"sources\": [\"https://www.youtube.com/channel/UCGZcOzbFOyVPIQ7Db_JUfMQ\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 34,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1432
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1218
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1432,
+  "total_output_tokens": 1218,
+  "total_thought_tokens": 2934,
+  "total_tokens": 5584,
+  "total_tool_use_tokens": 0
+ }
+}

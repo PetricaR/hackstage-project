@@ -1,0 +1,198 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DfrqliCiAAY/",
+      "https://www.instagram.com/p/De4jQiLiNVp/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "obBPda4WZ6UKhDPND",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 0
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18106082315030897",
+      "text": "❤️",
+      "timestamp": "2026-11-18T17:08:48.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18111164492242666",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-16T10:58:50.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18058762571653635",
+      "text": "SARBATORILE VIN SARBATORILE VIN❤️",
+      "timestamp": "2026-11-13T22:32:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18066453110629992",
+      "text": "Te iubesccc rauu❤️❤️❤️",
+      "timestamp": "2026-11-13T20:41:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18168842848470506",
+      "text": "Data viitoare când ești în Iași, desenează o inimă cu Bastien și Nicolecherry ❤️. Desenează pe jos cu vopsea.",
+      "timestamp": "2026-11-13T18:37:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18129587263868550",
+      "text": "🔥",
+      "timestamp": "2026-11-13T18:02:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "17925251796222121",
+      "text": "Adorrr 🔥",
+      "timestamp": "2026-11-13T16:01:34.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18358917265173646",
+      "text": "Doamnee câtă frumusete",
+      "timestamp": "2026-11-13T16:01:24.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18079285457756497",
+      "text": "Prea frumoasaaa ❤",
+      "timestamp": "2026-11-13T16:01:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfrqliCiAAY/",
+      "comment_id": "18060488699599241",
+      "text": "Chery  a noastră 😍",
+      "timestamp": "2026-11-13T13:49:02.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18688351396032545",
+      "text": "🥰🥰🥰",
+      "timestamp": "2026-11-05T18:40:29.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18131392261832122",
+      "text": "❤",
+      "timestamp": "2026-11-03T11:44:20.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18137038147567441",
+      "text": "Ador ❤️",
+      "timestamp": "2026-10-26T09:41:08.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18105559364362047",
+      "text": "😍😍😍",
+      "timestamp": "2026-10-25T07:43:14.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "17913444480492975",
+      "text": "You feel like you 👊",
+      "timestamp": "2026-10-24T20:14:39.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "17979142431134837",
+      "text": "Puuuupiicccii ❤️❤️❤️cea mai frumoasa femei🥹❤️",
+      "timestamp": "2026-10-24T19:39:27.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18393314563164747",
+      "text": "Supeerbaaaa❤️❤️❤️❤️lovveeeee uuuuu",
+      "timestamp": "2026-10-24T19:39:16.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18132050071854336",
+      "text": "👏",
+      "timestamp": "2026-10-24T18:57:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18221742811342149",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-10-24T17:55:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/De4jQiLiNVp/",
+      "comment_id": "18128112139630838",
+      "text": "Cea mai frumoasă ❤️",
+      "timestamp": "2026-10-24T17:12:10.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

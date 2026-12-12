@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:andrei-chiri",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Andrei Chiri\nInternal id: talent:andrei-chiri\nAgency (Global Talent United) profile: Content Creator. Andrei Chiri, who describes himself as a “postmodernist” architect, is known online for his unique blend of humor and architecture. With a childhood passion for acting, he uses his storytelling talent to create narratives that make architecture more accessible and relatable. He has a keen interest in all forms of art, often expressing this through acerbic commentary on the architecture, design and fashion industries. Andrei informs you about outdated trends, mocks interior design mistakes and provides what he believes are useful tips in the field of architecture and beyond. When he’s not desig\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/chiritoiuandrei/\n- tiktok: https://www.tiktok.com/@andreixchiri (Andrei Chiri), followers 179700\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCLft5gzv4SOYl4HyZiSEvaQ [review; followers=2030; name on profile=ChiriAndrei; YouTube API search; title 'ChiriAndrei' matches name; 2030 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@andreixchiri\",\"url\":\"https://www.youtube.com/channel/UCLft5gzv4SOYl4HyZiSEvaQ\",\"display_name\":\"ChiriAndrei\",\"followers\":1970,\"verified_badge\":false,\"confidence\":\"medium\",\"evidence\":\"The YouTube channel ChiriAndrei uses the exact same handle (@andreixchiri) as his confirmed TikTok account, links directly to his confirmed Instagram (instagram.com/chiritoiuandrei) in its bio, and uploads his Romanian real-estate and architecture satire Shorts with his #chiriandrei hashtag (1.97K subscribers, 20 videos). Rated medium confidence because his Global Talent United agency page only lists TikTok and Instagram rather than a reciprocal link to YouTube.\",\"sources\":[\"https://www.youtube.com/channel/UCLft5gzv4SOYl4HyZiSEvaQ\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 22,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1481
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 981
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1481,
+  "total_output_tokens": 981,
+  "total_thought_tokens": 3193,
+  "total_tokens": 5655,
+  "total_tool_use_tokens": 0
+ }
+}

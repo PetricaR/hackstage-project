@@ -1,0 +1,3194 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "nicolecherry"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "awUHjvqL7S1iW6Rcl",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7687566804482379030",
+      "text": "Habar n-ai tu ",
+      "textLanguage": "ro",
+      "createTime": 1789901135,
+      "createTimeISO": "2026-09-20T10:45:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9e46f0ffde2164c838e4b4d1d4ebe409/6b1dbd03/video/tos/no1a/tos-no1a-v-2370-no/oY8qHecUACAxAJcSgIFMrTkDofHwdlCEFUBFYI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M3I7M3I5cmQ1ZDMzbzU8NUBpM3I7M3I5cmQ1ZDMzbzU8NUAwcXFzMmQ0YmphLS1kMTFzYSMwcXFzMmQ0YmphLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7686561697204538134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7687566804482379030",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 41,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooeyI6DVLAKIKyj2aILVeCLAvPOGXL3K3IfuMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=XSAV8NTx4ko1OEiVaN76tt8g%2BzQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooeyI6DVLAKIKyj2aILVeCLAvPOGXL3K3IfuMI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=XSAV8NTx4ko1OEiVaN76tt8g%2BzQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3877,
+      "shareCount": 158,
+      "playCount": 53500,
+      "collectCount": 311,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7682841451041934614",
+      "text": "Iubirile adevarate raman pentru totdeauna. Devin infinit. “Infinit” este darul meu pentru voi. Din iubire pentru muzica, pentru oameni. Maine, 8 septembrie ♾️",
+      "textLanguage": "ro",
+      "createTime": 1788800924,
+      "createTimeISO": "2026-09-07T17:08:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/530b36e9804adfd9f0756daf5e0d9ae2/6b1dbd0f/video/tos/no1a/tos-no1a-v-2370-no/o4ffAK5EdVbTIAE97qXFrojDDiAgPITe8uIEAL/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=MzhudXE5cjpoZDMzbzU8NUBpMzhudXE5cjpoZDMzbzU8NUA1a2JeMmRzc2NhLS1kMTFzYSM1a2JeMmRzc2NhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7682841456280636182"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7682841451041934614",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUF85vmqnAcnFw7EEtSuER7Bk4efQgndEbSgQD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ZBP0ExwZnBhaF17pH2oOrg8aTVo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUF85vmqnAcnFw7EEtSuER7Bk4efQgndEbSgQD~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ZBP0ExwZnBhaF17pH2oOrg8aTVo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4167,
+      "shareCount": 141,
+      "playCount": 58400,
+      "collectCount": 255,
+      "commentCount": 95,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716189479832128790",
+      "text": "Va multumesc mult pentru toate mesajele si gandurile frumoase de ziua mea! M-ati facut sa zambesc si sa ma simt iubita. ❤️\n\nSarbatoarea continua!!!! 💃🏽🎉\n\nLa multi ani tuturor sarbatoritilor de astazi! Sa traim cu numele! 🥂❤️",
+      "textLanguage": "ro",
+      "createTime": 1796565370,
+      "createTimeISO": "2026-12-06T13:56:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sonido original",
+        "musicAuthor": "DJVICTOR506/PLENA/🇨🇷🇵🇦",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9d25cd6e77b98b1348932487edf272b3/6b1dbd17/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o4AEUAadEFCYxNAQEJqDJMc6LQvA33o0GBffBc/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=amptOnU5cm1lMzMzNzU8M0BpamptOnU5cm1lMzMzNzU8M0BiaG9qMmQ0b25hLS1kMTZzYSNiaG9qMmQ0b25hLS1kMTZzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e6ab07a12edcffb3e25f3c20a05ea10d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6f22f51&x-expires=1797260400&x-signature=4i%2BLgEbDM%2FLoZCqPg6WZ%2B7A4FUQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e6ab07a12edcffb3e25f3c20a05ea10d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c6f22f51&x-expires=1797260400&x-signature=4i%2BLgEbDM%2FLoZCqPg6WZ%2B7A4FUQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7508835123119311621"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7716189479832128790",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c64f035df98b4e65bc4540bcc95832d9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=F7Iy3NmakLQiGLZhOwXdgT9JV58%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c64f035df98b4e65bc4540bcc95832d9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=F7Iy3NmakLQiGLZhOwXdgT9JV58%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 1361,
+      "shareCount": 10,
+      "playCount": 18100,
+      "collectCount": 35,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c64f035df98b4e65bc4540bcc95832d9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=F7Iy3NmakLQiGLZhOwXdgT9JV58%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c64f035df98b4e65bc4540bcc95832d9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=F7Iy3NmakLQiGLZhOwXdgT9JV58%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/df511c16a95f4750a5d2590f4bce7f06~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=wlzLiz2nk%2F79K3VHx9L%2Fiew3AuA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/df511c16a95f4750a5d2590f4bce7f06~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=wlzLiz2nk%2F79K3VHx9L%2Fiew3AuA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/acaffc479c554739a5112590d58dbe65~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QH%2BMcCWEQW%2BYZy3m1eoiG3I2XSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/acaffc479c554739a5112590d58dbe65~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=QH%2BMcCWEQW%2BYZy3m1eoiG3I2XSo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/43e00ba7125f4a8d9bd6257fcb3ba81b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=OMzvIsk2ioRCKYz6beKZ%2Bqox6us%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/43e00ba7125f4a8d9bd6257fcb3ba81b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=OMzvIsk2ioRCKYz6beKZ%2Bqox6us%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b557c2af452541359fabb6e792e12b80~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=gG4ea2UlPDLn7qQfH1ZHLB7DE8Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b557c2af452541359fabb6e792e12b80~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=gG4ea2UlPDLn7qQfH1ZHLB7DE8Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715790963469258006",
+      "text": "28 de ani de visat fără limite, de muncit pentru ceea ce iubesc și de ales mereu să cred în mine.\n\nAm trăit deja atât de multe lucruri pentru care fata de 14 ani ar fi fost recunoscătoare.\n\nDar femeia de astăzi încă visează mai departe.\n\nȘi asta e partea mea preferată. ❤️",
+      "textLanguage": "ro",
+      "createTime": 1796472585,
+      "createTimeISO": "2026-12-05T12:09:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "locket4mads ⋆. 𐙚 ˚",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/873599099e3beb2283b1729c3a9d138e/6b1dbcf6/video/tos/useast2a/tos-useast2a-v-2370-euttp/oIEIhAzYguSefzAAINqYwfeUUfUAwOUzmal4Mw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M2l4d3I5cjR0ZDMzZjU8NUBpM2l4d3I5cjR0ZDMzZjU8NUBqXjJxMmRzZ2BhLS1kMTNzYSNqXjJxMmRzZ2BhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/4461568557499cbc55a22307dd33d0a1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ab940906&x-expires=1797260400&x-signature=TOgRbbdqQoW5RCGTnq2UAOQMI0s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/4461568557499cbc55a22307dd33d0a1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ab940906&x-expires=1797260400&x-signature=TOgRbbdqQoW5RCGTnq2UAOQMI0s%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7681357033605499681"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7715790963469258006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oERnRWATeAIim4ApAGGsLwKYfIWQLRAeVfAQDb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SbK8yCaUxo3nCuSwYHJvuhWEu%2FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oERnRWATeAIim4ApAGGsLwKYfIWQLRAeVfAQDb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=SbK8yCaUxo3nCuSwYHJvuhWEu%2FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1187,
+      "shareCount": 10,
+      "playCount": 13700,
+      "collectCount": 37,
+      "commentCount": 52,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715541251860401431",
+      "text": "Maine e ziua mea, dar Anastasia n-a mai avut rabdare pana la 00:00 si nici energie, a vrut neaparat sa fie prima care imi face o surpriza. 🥹\n\nAm auzit-o zile la rand pregatindu-se in secret si m-am emotionat atat de tare. E prima data cand traiesc bucuria asta, cand vad ca omuletul meu preferat intelege ce inseamna sa pregatesti o surpriza pentru mama ei, sa pastreze un secret si sa astepte cu atata nerabdare sa ma vada fericita.\n\nNu exista cadou mai frumos. Sunt cea mai norocoasa! ❤️",
+      "textLanguage": "ro",
+      "createTime": 1796414442,
+      "createTimeISO": "2026-12-04T20:00:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Birthday",
+        "musicAuthor": "MyWay",
+        "musicOriginal": false,
+        "musicAlbum": "Birthday",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/ocuE9AAsnDAeKsMIBvFEgnDqtZCZFWAIIPfdNA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=1e5d8954&x-expires=1797109200&x-signature=kZAQmgEl6v0lY2hb7WQKutJglMU%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/ocuE9AAsnDAeKsMIBvFEgnDqtZCZFWAIIPfdNA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=1e5d8954&x-expires=1797109200&x-signature=kZAQmgEl6v0lY2hb7WQKutJglMU%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7452252450482161701"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7715541251860401431",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 71,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQg3MW0IeDjAlAjQyugARLILdbGfMJNNCeAz7I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=QJbbEY7MfG0xzcNiCTt0mn%2BezyY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261204200042-7715541251860401431-eng-US.vtt?signature=eOqErEwO8ORnqCQmFXJd",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b7d7c4814f9c7ac6ca5e491d79c2b495/6b200bc2/video/tos/useast5/tos-useast5-v-0068c799-tx/3f9b4a29165b4dcfac7acf9c94139020/?a=1988&bti=ODszNWYuMDE6&&bt=2494&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=MzZoPHY5cmhrZjMzbzczNUBpMzZoPHY5cmhrZjMzbzczNUAtbi5kMmRjazZhLS1kMTFzYSMtbi5kMmRjazZhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261204200042-7715541251860401431-ron-RO.vtt?signature=1sxQUU902uNIYnVGwJ8aD",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1eb70080c7462aa55a112ed8eef3c071/6b200bc2/video/tos/useast5/tos-useast5-v-0068c799-tx/a5e17d49ae374a659a01b6363e9a4ed4/?a=1988&bti=ODszNWYuMDE6&&bt=2494&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=MzZoPHY5cmhrZjMzbzczNUBpMzZoPHY5cmhrZjMzbzczNUAtbi5kMmRjazZhLS1kMTFzYSMtbi5kMmRjazZhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQg3MW0IeDjAlAjQyugARLILdbGfMJNNCeAz7I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=QJbbEY7MfG0xzcNiCTt0mn%2BezyY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2296,
+      "shareCount": 3,
+      "playCount": 29200,
+      "collectCount": 49,
+      "commentCount": 49,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715497211366247702",
+      "text": "Am zis că nu-mi mai cumpăr rujuri anul ăsta. Din fericire, n-am dat nimic în scris. 🎄\nApoi au apărut cele 3 nuanțe Maybelline Vinyl Ink de Crăciun, cu sclipici și în ediție limitată. ✨\nÎn apărarea mea, le-am împachetat. Dacă sunt sub brad, sunt cadouri. 🎁\n#paidprojectmaybelline #maybelline #maybellinexmass ",
+      "textLanguage": "ro",
+      "createTime": 1796404188,
+      "createTimeISO": "2026-12-04T17:09:48.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ebba070005d8c2b883d736adc5cf860f/6b1dbd02/video/tos/no1a/tos-no1a-v-2370-no/osAiz2AliSB6aVAE34vAOzBAIYCELxr85Zw9K/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=amhkd3Q5cnFpZjMzbzU8NUBpamhkd3Q5cnFpZjMzbzU8NUBeamVwMmRrNDZhLS1kMTFzYSNeamVwMmRrNDZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715497226629384982"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7715497211366247702",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMAfXinxA9yIvBxZIP8CtNAxAaiCi1ZSwABSEv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=nKr73rK3bNh5eVMrkOxF6YMXhI8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261204170948-7715497211366247702-ron-RO.vtt?signature=xTrpQU2jT1APezbj0pst",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3607ed80ebe4d4463e241e126583bc09/6b200ba2/video/tos/useast5/tos-useast5-v-0068c799-tx/ba67801f40c74b2f97699bbc5655ded1/?a=1988&bti=ODszNWYuMDE6&&bt=1223&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=Mzd4aWo5cnBpZjMzbzczNUBpMzd4aWo5cnBpZjMzbzczNUA0M3JuMmRjNDZhLS1kMTFzYSM0M3JuMmRjNDZhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMAfXinxA9yIvBxZIP8CtNAxAaiCi1ZSwABSEv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=nKr73rK3bNh5eVMrkOxF6YMXhI8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1137,
+      "shareCount": 31,
+      "playCount": 460700,
+      "collectCount": 111,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectmaybelline",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "maybelline",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "maybellinexmass",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715148619527015702",
+      "text": "Anastasia a intrat în spiritul Crăciunului cu o singură dorință: să aibă bradul ei, în camera ei. 💚 Eu am venit cu bradul, ea cu vibe-ul de Grinch, iar la capitolul decorațiuni am ajuns la un compromis: alb și auriu. 😂🤍\n\nAm găsit bradul perfect la @bradacasa.ro , producător autohton de brazi artificiali din România, cu peste 120 de modele din care puteți alege și reduceri de până la 40%.\n\nȘi partea bună? Livrarea este într-o zi, două în toată România.\n\nCrăciunul poate să înceapă! 🎄",
+      "textLanguage": "ro",
+      "createTime": 1796323023,
+      "createTimeISO": "2026-12-03T18:37:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/330e006c1e0110b9b1d54006fea061d8/6b1dbd37/video/tos/no1a/tos-no1a-v-2370-no/o0EKRi1kNAAuCjBPEfIpAyAwistqji0pzAtBEt/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=amhpZG45cm51ZjMzbzU8NUBpamhpZG45cm51ZjMzbzU8NUBlNGhmMmRzYTVhLS1kMTFzYSNlNGhmMmRzYTVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715148640695896854"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7715148619527015702",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 92,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oorQIRQEABiIjgp03tXBfit8fFkcEI3DRaEN2B~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=n1FyBdEVMmMVF4OMox%2Bzxs8RQY4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261203183703-7715148619527015702-ron-RO.vtt?signature=1bnVXR2Xf9hdpzwaBcM7c",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/14b8b1605fc000174b7b882c8e15103b/6b200bd7/video/tos/useast5/tos-useast5-v-0068c799-tx/243b4d47449e4b4db79bf6cdd6ba924e/?a=1988&bti=ODszNWYuMDE6&&bt=1839&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=ampwd3Y5cjV0ZjMzbzczNUBpampwd3Y5cjV0ZjMzbzczNUBvM20uMmRjczVhLS1kMTFzYSNvM20uMmRjczVhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oorQIRQEABiIjgp03tXBfit8fFkcEI3DRaEN2B~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=n1FyBdEVMmMVF4OMox%2Bzxs8RQY4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 8621,
+      "shareCount": 98,
+      "playCount": 154700,
+      "collectCount": 433,
+      "commentCount": 39,
+      "repostCount": 0,
+      "mentions": [
+        "@bradacasa.ro"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7550981856583156768",
+          "name": "bradacasa.ro",
+          "nickName": "bradacasa.ro",
+          "profileUrl": "https://www.tiktok.com/@7550981856583156768"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714414627710373142",
+      "text": "Încă nu m-am desprins de INFINIT.",
+      "textLanguage": "ro",
+      "createTime": 1796152128,
+      "createTimeISO": "2026-12-01T19:08:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a36232b4f04277ae774530d4a256e9c3/6b1dbcf9/video/tos/no1a/tos-no1a-v-2370-no/o0AKEABGhA4f2AouP7DsyNhiAmziEK1KCEwB0T/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M21ydW05cmprZjMzbzU8NUBpM21ydW05cmprZjMzbzU8NUBnaDJxMmRzajRhLS1kMTFzYSNnaDJxMmRzajRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714414628029827862"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7714414627710373142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEDPAIAeIFMHAEEFzfjGI61LDZETjAdfAqAAFW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6WnPVnm9%2FU%2Bo%2Fby2ymF83Bo8jl4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEDPAIAeIFMHAEEFzfjGI61LDZETjAdfAqAAFW~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6WnPVnm9%2FU%2Bo%2Fby2ymF83Bo8jl4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 784,
+      "shareCount": 2,
+      "playCount": 10300,
+      "collectCount": 29,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712766412217011478",
+      "text": "La mulți ani lumii mele întregi! 5 ani de Anastasia, 5 ani de cea mai frumoasă iubire pe care am cunoscut-o vreodată. ❤️\n\nEști exact așa cum te-am visat și infinit mai mult. Ai venit cu o lumină a ta și ai făcut ca tot ce ne înconjoară să fie mai frumos. \n\nSă fii sănătoasă, să râzi cu tot sufletul și să nu pierzi niciodată lumina pe care o porți în tine. \n\nTe iubesc infinit, mami! ❤️",
+      "textLanguage": "ro",
+      "createTime": 1795768382,
+      "createTimeISO": "2026-11-27T08:33:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Lottie Bounds",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/aaa13c24998cfe6d670b98d2cb2d6f51/6b1dbcee/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/8e61b8f439df49718409b679824066dc/?a=1233&bti=ODszNWYuMDE6&&bt=106&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mp4&rc=aml3NjU6ZjVkODMzNzU8M0Bpaml3NjU6ZjVkODMzNzU8M0BucG9ocjQwYi1gLS1kMTZzYSNucG9ocjQwYi1gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0d3ecda5886b558a2df9b0d33d72efc6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8af790e9&x-expires=1797260400&x-signature=5FEpoXuI6or89KknbZdaKQFXHQs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0d3ecda5886b558a2df9b0d33d72efc6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8af790e9&x-expires=1797260400&x-signature=5FEpoXuI6or89KknbZdaKQFXHQs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7007784434715855621"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7712766412217011478",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQAA5lW6IEEmkPjp5YaiBJBpDxitBAwXPAQAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zyj5dOmuoxo2R2%2BWNqroBVyqMBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQAA5lW6IEEmkPjp5YaiBJBpDxitBAwXPAQAA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=zyj5dOmuoxo2R2%2BWNqroBVyqMBQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 15500,
+      "shareCount": 99,
+      "playCount": 268100,
+      "collectCount": 262,
+      "commentCount": 82,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712411485137390870",
+      "text": "Prima ținută purtată pe scena Sălii Palatului a fost o creație @lupater_ 🤍✨\n\nM-am bucurat să descopăr un brand românesc care pune atât de mult preț pe naturalețea materialelor și pe frumusețea detaliilor. Am fost impresionată de grija cu care a fost gândit și realizat fiecare element și de cât suflet se află în spatele acestui brand.\n\nMă bucur că am avut ocazia să ne întâlnim creativ și să dăm împreună formă acestei ținute, pentru o seară atât de importantă pentru mine.\n\nLook-ul a fost completat de bijuteriile superbe de la prietenii mei @STIL Diamonds ✨🤍",
+      "textLanguage": "ro",
+      "createTime": 1795685741,
+      "createTimeISO": "2026-11-26T09:35:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9e46f0ffde2164c838e4b4d1d4ebe409/6b1dbd03/video/tos/no1a/tos-no1a-v-2370-no/oY8qHecUACAxAJcSgIFMrTkDofHwdlCEFUBFYI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M3I7M3I5cmQ1ZDMzbzU8NUBpM3I7M3I5cmQ1ZDMzbzU8NUAwcXFzMmQ0YmphLS1kMTFzYSMwcXFzMmQ0YmphLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7686561697204538134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7712411485137390870",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/71f5b89f544c46da9b3c11037e9a8de6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0JlKcwf%2F4ilfxTxzqr5s1MKDFUI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/71f5b89f544c46da9b3c11037e9a8de6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0JlKcwf%2F4ilfxTxzqr5s1MKDFUI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 628,
+      "shareCount": 4,
+      "playCount": 12100,
+      "collectCount": 24,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [
+        "@lupater_",
+        "@STIL Diamonds"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7405926064176268321",
+          "name": "lupater_",
+          "nickName": "lupater_",
+          "profileUrl": "https://www.tiktok.com/@7405926064176268321"
+        },
+        {
+          "id": "7051799613603677189",
+          "name": "stil.diamonds",
+          "nickName": "STIL Diamonds",
+          "profileUrl": "https://www.tiktok.com/@7051799613603677189"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/71f5b89f544c46da9b3c11037e9a8de6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0JlKcwf%2F4ilfxTxzqr5s1MKDFUI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/71f5b89f544c46da9b3c11037e9a8de6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0JlKcwf%2F4ilfxTxzqr5s1MKDFUI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/24b5f30718a7495dbaf25f7ecf3a5b6a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=dMd%2FPWCo5%2BoplZbqLuTpwbUcq6Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/24b5f30718a7495dbaf25f7ecf3a5b6a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=dMd%2FPWCo5%2BoplZbqLuTpwbUcq6Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/930c55883f7549e1bab420e522156d74~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=KsVBGudBvSOyuGQ%2Bj%2BGF3pNMECQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/930c55883f7549e1bab420e522156d74~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=KsVBGudBvSOyuGQ%2Bj%2BGF3pNMECQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dee50e05ae1e4071a40d1e47887a0a21~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=A917ydywe5odGLxqvYa0Hg6EHIM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dee50e05ae1e4071a40d1e47887a0a21~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=A917ydywe5odGLxqvYa0Hg6EHIM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc7417fca8a44d22b9643b299b0d17da~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=GosB%2Bea0I3Pmd4cr8wzMkHSPJiM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc7417fca8a44d22b9643b299b0d17da~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=GosB%2Bea0I3Pmd4cr8wzMkHSPJiM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/5955870b827b43609143decc0933f972~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=zN%2FQ%2Bc9WstegnMYtQ%2BccR3q0nO4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/5955870b827b43609143decc0933f972~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=zN%2FQ%2Bc9WstegnMYtQ%2BccR3q0nO4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ad0bf98d567946d8b4911a5a724cf881~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=yqWaULb1BwCJ57TB2ZBr18IfYoI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ad0bf98d567946d8b4911a5a724cf881~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=yqWaULb1BwCJ57TB2ZBr18IfYoI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fffc5f2bb3b14064b4ba805764370d68~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=ZYYCWCDzYpmHaTlXnFcCSzZjgoQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fffc5f2bb3b14064b4ba805764370d68~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=ZYYCWCDzYpmHaTlXnFcCSzZjgoQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712203355036110083",
+      "text": "Sunt încă acolo, în seara de 24 noiembrie, cu sufletul plin și cu emoția aceea pe care nu știu dacă voi reuși vreodată să o cuprind în cuvinte.\n\nINFINIT a fost o întâlnire cu mine însămi, cu tot ce am devenit și cu tot ce încă descopăr prin muzică. Am lăsat pe scena Sălii Palatului o parte din sufletul meu și am primit înapoi o emoție care mă va însoți toată viața.\n\nMaria Tănase a fost sufletul acestei călătorii. Prin muzica și povestea ei am descoperit noi sensuri, noi emoții și, într-un fel, noi părți din mine.\n\nSunt recunoscătoare pentru fiecare om, fiecare întâlnire și fiecare suflet care a făcut posibil acest vis.\n\nOamenii nu pleacă niciodată cu adevărat atunci când lasă ceva atât de profund în urma lor. Unele povești trec dincolo de timp. Devin INFINIT.\n\nVă mulțumesc că ați fost parte din povestea mea. ❤️",
+      "textLanguage": "ro",
+      "createTime": 1795637275,
+      "createTimeISO": "2026-11-25T20:07:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/626a43cd349fdd892bb4156d909b0ad3/6b1dbd07/video/tos/no1a/tos-no1a-v-2370-no/okBtAi6AAEQgOi0KFy1fARkB5cA4AEw5H1E6BC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=Mzg4dXQ5cjpuZjMzbzU8NUBpMzg4dXQ5cjpuZjMzbzU8NUBwbF5wMmRjLTBhLS1kMTFzYSNwbF5wMmRjLTBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712203347163384598"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7712203355036110083",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 44,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEIAOWTIeFoAQAjVf8QAALILAgGYGDANDeEzDI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=XFBY9zEeIJR96fonAHVV1izxcRk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261125200755-7712203355036110083-ron-RO.vtt?signature=1JPhyABBXrFYIZODwC44A",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7e28145ad60ce4ad09a5c43843a32fa8/6b200ba7/video/tos/useast5/tos-useast5-v-0068c799-tx/dbe1f6611c7e42dda04127ed71b5981a/?a=1988&bti=ODszNWYuMDE6&&bt=1733&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=anRkdXA5cjhuZjMzbzczNUBpanRkdXA5cjhuZjMzbzczNUBmNTRfMmRrLTBhLS1kMTFzYSNmNTRfMmRrLTBhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261125200755-7712203355036110083-eng-US.vtt?signature=FIwplfIplJ7fkiGIXCzz",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ccc697c062cfbbb9f8d73b72fcb60b7a/6b200ba7/video/tos/useast5/tos-useast5-v-0068c799-tx/11c272355d0b420aabde843bfa4c3bc6/?a=1988&bti=ODszNWYuMDE6&&bt=1733&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=anRkdXA5cjhuZjMzbzczNUBpanRkdXA5cjhuZjMzbzczNUBmNTRfMmRrLTBhLS1kMTFzYSNmNTRfMmRrLTBhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEIAOWTIeFoAQAjVf8QAALILAgGYGDANDeEzDI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=XFBY9zEeIJR96fonAHVV1izxcRk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1284,
+      "shareCount": 10,
+      "playCount": 17600,
+      "collectCount": 31,
+      "commentCount": 42,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711438973263957270",
+      "text": "Va multumesc pentru sustinere si pentru ca si voi credeti in visul meu! INFINIT este SOLD OUT! Ne vedem maine la primul meu concert de la Sala Palatului! ♾️❤️",
+      "textLanguage": "ro",
+      "createTime": 1795459306,
+      "createTimeISO": "2026-11-23T18:41:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4d83aaa740b1b19958bced21769684ba/6b1dbcff/video/tos/no1a/tos-no1a-v-2370-no/owrIO8gyVEAv6ABrCMAkEiEEfjUA2BFkCDfJBF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=MzVxM3k5cnQ7ZjMzbzU8NUBpMzVxM3k5cnQ7ZjMzbzU8NUAzbF5xMmRzZS9hLS1kMTFzYSMzbF5xMmRzZS9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7711438989321718550"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7711438973263957270",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 36,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMAjEkEDAqfFRtiAirIEEFxIOAF3kRABeoCWgg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9kYvIACMHwfKgQ4%2BxlQL4qsHOHI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261123184146-7711438973263957270-ron-RO.vtt?signature=5enHTpt7F96K33cd52n0",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/870c96771b233e3d5577b63797a0534e/6b200b9f/video/tos/useast5/tos-useast5-v-0068c799-tx/580629ff8cdf485b8d8bdcbad7625131/?a=1988&bti=ODszNWYuMDE6&&bt=1040&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=amZoZXM5cnI7ZjMzbzczNUBpamZoZXM5cnI7ZjMzbzczNUA0c2JwMmRzZS9hLS1kMTFzYSM0c2JwMmRzZS9hLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMAjEkEDAqfFRtiAirIEEFxIOAF3kRABeoCWgg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9kYvIACMHwfKgQ4%2BxlQL4qsHOHI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 786,
+      "shareCount": 9,
+      "playCount": 14100,
+      "collectCount": 40,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710306696236715286",
+      "text": "Mai sunt 4 zile până la prima mea întâlnire cu scena Sălii Palatului. ❤️\n\nNu cred că realizez încă pe deplin ce urmează să se întâmple pe 24 noiembrie. Știu doar că repetăm, muncim, trăim fiecare moment la intensitate maximă.\n\nEu, între timp, fac tot ce pot să-mi protejez vocea. 😂 Așa că vă rog să-mi țineți pumnii și să vă rugați să fie la fel de puternică precum emoțiile mele.\n\nNe vedem la INFINIT!",
+      "textLanguage": "ro",
+      "createTime": 1795195675,
+      "createTimeISO": "2026-11-20T17:27:55.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/61edad33113747a2580c68aa5547b3e4/6b1dbd0a/video/tos/no1a/tos-no1a-v-2370-no/okxAE1AqgAriKgAbCBEAA8GfOU0w1iEBAAyAEE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=MzNqZHY5cjo7ZjMzbzU8NUBpMzNqZHY5cjo7ZjMzbzU8NUAvLW5pMmRjMy1hLS1kMTFzYSMvLW5pMmRjMy1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7710306699915135766"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7710306696236715286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 47,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogACAi7LGgWxBgQnIfiAE1C9wyisCoCIL1buIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=90mNpNm9wbuSnUxhCMolqqdGRA4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261120172755-7710306696236715286-ron-RO.vtt?signature=1hUBqjqMsPQ1hCSkohcLc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/81e0308e9e1a9c733f6c7c23fc589c6d/6b200baa/video/tos/useast5/tos-useast5-v-0068c799-tx/c7fedcaf00214c87bacaa8a0143c0e35/?a=1988&bti=ODszNWYuMDE6&&bt=1994&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=M2V1O3c5cjg7ZjMzbzczNUBpM2V1O3c5cjg7ZjMzbzczNUBramlfMmRzMy1hLS1kMTFzYSNramlfMmRzMy1hLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogACAi7LGgWxBgQnIfiAE1C9wyisCoCIL1buIu~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=90mNpNm9wbuSnUxhCMolqqdGRA4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 382,
+      "shareCount": 8,
+      "playCount": 8722,
+      "collectCount": 10,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710275724174707990",
+      "text": "Oscarurile din portfard: 3 câștigătoare Maybelline, un singur discurs: nu știu ce mă făceam fără ele. 🏆😂\n\n#paidprojectbymaybelline #maybelline #worththehype ",
+      "textLanguage": "ro",
+      "createTime": 1795188465,
+      "createTimeISO": "2026-11-20T15:27:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Swipe Up, It's Maybelline",
+        "musicAuthor": "Nicole Cherry",
+        "musicOriginal": false,
+        "musicAlbum": "Swipe Up, It's Maybelline",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8BUguAW6XVVQcaIaOiiW11as9M8vILAPrY1V",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocWtBtrQMECVuA1etGVV1fAvFgEyrBDCoEcZAF~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ocWtBtrQMECVuA1etGVV1fAvFgEyrBDCoEcZAF~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7545027874772781057"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7710275724174707990",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cabbea05203744cc88c91e39c15b446a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=z6SO8E0OmjJxd2vnjEGhc%2Ffy8js%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cabbea05203744cc88c91e39c15b446a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=z6SO8E0OmjJxd2vnjEGhc%2Ffy8js%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 144,
+      "shareCount": 1,
+      "playCount": 5041,
+      "collectCount": 7,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectbymaybelline",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "maybelline",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "worththehype",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cabbea05203744cc88c91e39c15b446a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=z6SO8E0OmjJxd2vnjEGhc%2Ffy8js%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cabbea05203744cc88c91e39c15b446a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=z6SO8E0OmjJxd2vnjEGhc%2Ffy8js%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fe7a20fa4bd94bdca6085abc95b0bfb7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0LZufNrFFS19tLiV2woorD9ylmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fe7a20fa4bd94bdca6085abc95b0bfb7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0LZufNrFFS19tLiV2woorD9ylmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/eae5849d536543a1acbbad4a960a407d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=kA9LxhPsyZV2T9YSg9XeL7A4Wa4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/eae5849d536543a1acbbad4a960a407d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=kA9LxhPsyZV2T9YSg9XeL7A4Wa4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6d8d330f5fbe452ea6cf9c85c1f18b80~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=PO2eROJL3nbRkAAJpK9xIULvULM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6d8d330f5fbe452ea6cf9c85c1f18b80~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=PO2eROJL3nbRkAAJpK9xIULvULM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/aa31bbd2b2e34a6284e3559f0c6a289d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=G7LKu14x4dQnk7CnB%2Bcp0hMKCSA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/aa31bbd2b2e34a6284e3559f0c6a289d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=G7LKu14x4dQnk7CnB%2Bcp0hMKCSA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7f77e6c6cff74cb9888ddca8e79ab133~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=InKq7kGkc2y5lW2Rrc78tf1%2FwCk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7f77e6c6cff74cb9888ddca8e79ab133~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=InKq7kGkc2y5lW2Rrc78tf1%2FwCk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7089895838cf43a984f853ec1f8c04fb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=YHXx68M67Z8PUMypIvsQfG0UQY8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7089895838cf43a984f853ec1f8c04fb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=YHXx68M67Z8PUMypIvsQfG0UQY8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709549237079428374",
+      "text": "rutina de skincare inainte de Protevelion 😂 @Adonis Enache ",
+      "textLanguage": "ro",
+      "createTime": 1795019318,
+      "createTimeISO": "2026-11-18T16:28:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Comedy Scenes - Comical, stupid, odd, lovely (Drumless)(1441321)",
+        "musicAuthor": "Ponetto",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ooBoowwTXhAaACbyBLQjMGIlN1W1hAAo6zDsMf",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/4f0144d1eee94b6092c785219ffa5d2e~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/4f0144d1eee94b6092c785219ffa5d2e~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7234217459228985345"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7709549237079428374",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 130,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ok3ABpXbEiB96DkSkSSijANIEAa0YAGBPr8v6~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=bwITQ%2FOlSWPsktW4sL3mw4s4GUY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261118162838-7709549237079428374-ron-RO.vtt?signature=16st1AcBsIPTC2qGKeQoK",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/06a6fbe0f0d54893d0983200d1c1cd11/6b200bfd/video/tos/useast5/tos-useast5-v-0068c799-tx/18903cab0e2d433294acfca4da9b491b/?a=1988&bti=ODszNWYuMDE6&&bt=2358&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=MzNyZHY5cnd3ZTMzbzczNUBpMzNyZHY5cnd3ZTMzbzczNUAuYnNpMmRzMHJhLS1kMTFzYSMuYnNpMmRzMHJhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ok3ABpXbEiB96DkSkSSijANIEAa0YAGBPr8v6~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=bwITQ%2FOlSWPsktW4sL3mw4s4GUY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1054,
+      "shareCount": 99,
+      "playCount": 26100,
+      "collectCount": 32,
+      "commentCount": 27,
+      "repostCount": 0,
+      "mentions": [
+        "@Adonis Enache"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6787433573748605958",
+          "name": "adonis.enache",
+          "nickName": "Adonis Enache",
+          "profileUrl": "https://www.tiktok.com/@6787433573748605958"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706111520144395542",
+      "text": "Habar n-ai tu♾️♥️",
+      "textLanguage": "ro",
+      "createTime": 1794218917,
+      "createTimeISO": "2026-11-09T10:08:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9e46f0ffde2164c838e4b4d1d4ebe409/6b1dbd03/video/tos/no1a/tos-no1a-v-2370-no/oY8qHecUACAxAJcSgIFMrTkDofHwdlCEFUBFYI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M3I7M3I5cmQ1ZDMzbzU8NUBpM3I7M3I5cmQ1ZDMzbzU8NUAwcXFzMmQ0YmphLS1kMTFzYSMwcXFzMmQ0YmphLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7686561697204538134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7706111520144395542",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6d3def8243d3440c93363ad50d660d3a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=ja%2FY9TvX349CGeq6ZDAZuHWig0o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6d3def8243d3440c93363ad50d660d3a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=ja%2FY9TvX349CGeq6ZDAZuHWig0o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 9372,
+      "shareCount": 34,
+      "playCount": 78200,
+      "collectCount": 137,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6d3def8243d3440c93363ad50d660d3a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=ja%2FY9TvX349CGeq6ZDAZuHWig0o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6d3def8243d3440c93363ad50d660d3a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=ja%2FY9TvX349CGeq6ZDAZuHWig0o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/866c3b2989784370b25dcc49d98c04e5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=odyC%2FiJK%2Fth2mkrTaXOyEY7urLg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/866c3b2989784370b25dcc49d98c04e5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=odyC%2FiJK%2Fth2mkrTaXOyEY7urLg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705735020404821251",
+      "text": "Ne vedem pe 24 noiembrie la Sala Palatului, INFINIT♥️",
+      "textLanguage": "ro",
+      "createTime": 1794131254,
+      "createTimeISO": "2026-11-08T09:47:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ed1df372e752c169f662df9612044654/6b1dbced/video/tos/no1a/tos-no1a-v-2370-no/oIAA9fIIILAVvV4efiLIguHa6mpT9oEDGDITAC/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=ang5aWo5cmc3ZTMzbzU8NUBpang5aWo5cmc3ZTMzbzU8NUBybnFkMmRzXmxhLS1kMTFzYSNybnFkMmRzXmxhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7705735027727846166"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7705735020404821251",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 18,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAD4IEpIGlmpIFRmAIeTAQAAiLfxAVLIXMejkw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=7Ew2BcRdONiDHAF2PKgkZuJcCmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAD4IEpIGlmpIFRmAIeTAQAAiLfxAVLIXMejkw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=7Ew2BcRdONiDHAF2PKgkZuJcCmE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5132,
+      "shareCount": 13,
+      "playCount": 151500,
+      "collectCount": 200,
+      "commentCount": 29,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703217988249455894",
+      "text": "Duminică de studiu. Ascult, învăț, repet și încerc să descopăr cât mai mult din povestea fiecărei piese. Toate pentru întâlnirea noastră de pe 24 noiembrie, la Sala Palatului. ❤️",
+      "textLanguage": "ro",
+      "createTime": 1793545209,
+      "createTimeISO": "2026-11-01T15:00:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7a5d9961751a75df2e6d66e2ae95c84f/6b1dbd1e/video/tos/no1a/tos-no1a-v-2370-no/ooJHkF8dCiAIsAfqw1kFEP75IBFfhAzO3gDpUK/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M3B1ams5cnlvZTMzbzU8NUBpM3B1ams5cnlvZTMzbzU8NUBgb2kvMmQ0NGdhLS1kMTFzYSNgb2kvMmQ0NGdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7703218007534766870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7703217988249455894",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocKamAfDk5QEgpRHEHgkQoFER1bxzqOfDrF1By~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kgjpPhzs7Z7aZip1W4QBH6cmoMM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocKamAfDk5QEgpRHEHgkQoFER1bxzqOfDrF1By~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kgjpPhzs7Z7aZip1W4QBH6cmoMM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1015,
+      "shareCount": 6,
+      "playCount": 19300,
+      "collectCount": 45,
+      "commentCount": 45,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702507566105988374",
+      "text": "🤣🤣🤣",
+      "textLanguage": "un",
+      "createTime": 1793379802,
+      "createTimeISO": "2026-10-30T17:03:22.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Văleleu",
+        "musicAuthor": "Nicole Cherry",
+        "musicOriginal": false,
+        "musicAlbum": "Infinit",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4v1svaLrRA6WYUO0VqVU2brNivArB1iMId1b",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYA2EiymNrYJrbBAvUKa16WAAZ1VCMUsAEivz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYA2EiymNrYJrbBAvUKa16WAAZ1VCMUsAEivz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7689165711290091572"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7702507566105988374",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oc32uBkAEEBkiB2BADFrAIBkpYPAaONdAgizT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=md5mRIGhIOJ6ius9FVn4kWoG904%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oc32uBkAEEBkiB2BADFrAIBkpYPAaONdAgizT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=md5mRIGhIOJ6ius9FVn4kWoG904%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1080,
+      "shareCount": 11,
+      "playCount": 18600,
+      "collectCount": 39,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702153578240314647",
+      "text": "🤡🤡🤡",
+      "textLanguage": "un",
+      "createTime": 1793297382,
+      "createTimeISO": "2026-10-29T18:09:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Ramalama (Bang Bang)",
+        "musicAuthor": "Róisín Murphy",
+        "musicOriginal": false,
+        "musicAlbum": "Ruby Blue",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/osB5IlusAw6WW1OrKrtytJAUi0avPyYkKiXMW",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oses6FfPZgAJSIESB9LeDCAVFyOAWMEqzAGgaF~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oses6FfPZgAJSIESB9LeDCAVFyOAWMEqzAGgaF~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6919100601457215489"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7702153578240314647",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocqE0HF4iID1lrAAvUAgfjEJqHQXRtDFkAe4FC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=c1oj51afxn343sXhdp4pkjg6TW8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocqE0HF4iID1lrAAvUAgfjEJqHQXRtDFkAe4FC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=c1oj51afxn343sXhdp4pkjg6TW8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1265,
+      "shareCount": 11,
+      "playCount": 19800,
+      "collectCount": 38,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702103985032875286",
+      "text": "La filme și seriale, gusturile nu se discută…deși eu aș avea câteva comentarii. 😂 Dar la un lucru sigur cădem de acord: pe 24 noiembrie ne vedem la Sala Palatului! ❤️",
+      "textLanguage": "ro",
+      "createTime": 1793285835,
+      "createTimeISO": "2026-10-29T14:57:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4ce971b711515f979f541e52dd50c49a/6b1dbd26/video/tos/no1a/tos-no1a-v-2370-no/o0vAXazycACiD7lEAE3A1AB51Iews1VABKEjiD/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=am9pM285cm1vZTMzbzU8NUBpam9pM285cm1vZTMzbzU8NUBmYy0xMmRrcWVhLS1kMTFzYSNmYy0xMmRrcWVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702104014241958678"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7702103985032875286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 75,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQIR7kqA1T4UqK1jDFEfJ4FD5AACogfjEXEAVs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=CLPXbCM4GyRUhuPyuh968QtW5sM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261029145715-7702103985032875286-eng-US.vtt?signature=SC0Kh4LsGgajUdcOZxhs",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0d796a65d3faa0d81adc892c8ed2beef/6b200bc6/video/tos/useast5/tos-useast5-v-0068c799-tx/12e150342a064eaa88565750ac78ee72/?a=1988&bti=ODszNWYuMDE6&&bt=2107&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=amQ0OHU5cmtvZTMzbzczNUBpamQ0OHU5cmtvZTMzbzczNUBoYTIxMmRjcWVhLS1kMTFzYSNoYTIxMmRjcWVhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261029145715-7702103985032875286-ron-RO.vtt?signature=1uG8yHYJaJdqD6krkTbP8",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f4a1a01a803bf20f8906d40af8f5cc05/6b200bc6/video/tos/useast5/tos-useast5-v-0068c799-tx/3e0a75cf1fd445b2a0356089e5b6323e/?a=1988&bti=ODszNWYuMDE6&&bt=2107&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=amQ0OHU5cmtvZTMzbzczNUBpamQ0OHU5cmtvZTMzbzczNUBoYTIxMmRjcWVhLS1kMTFzYSNoYTIxMmRjcWVhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQIR7kqA1T4UqK1jDFEfJ4FD5AACogfjEXEAVs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=CLPXbCM4GyRUhuPyuh968QtW5sM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 784,
+      "shareCount": 26,
+      "playCount": 20600,
+      "collectCount": 242,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701753999698971926",
+      "text": "Peek-a-boo. 🤡 \n\nSpecial thanks \n💄@Ana Cucuta \n👩🏽‍🦰@belher.ro \n🍴@Route31Diner \n✨Aleha Toncea",
+      "textLanguage": "en",
+      "createTime": 1793204348,
+      "createTimeISO": "2026-10-28T16:19:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Kathryn Denny",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9dbd054d171a7c297f3d81e8c3ef7266/6b1dbd16/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/f28a78b619394d1586363323f310ac83/?a=1233&bti=ODszNWYuMDE6&&bt=122&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mp4&rc=ajRqM2tlbXV5eDMzMzU8M0BpajRqM2tlbXV5eDMzMzU8M0BzcDNnM2ouNWBfLS0wMTRzYSNzcDNnM2ouNWBfLS0wMTRzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c4a560ed916729728a5d1b2c52c26d0a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8a87f4b7&x-expires=1797260400&x-signature=QK8s9p9SVroCWkQV%2FXSwI2SAj90%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c4a560ed916729728a5d1b2c52c26d0a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=8a87f4b7&x-expires=1797260400&x-signature=QK8s9p9SVroCWkQV%2FXSwI2SAj90%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "6888805804963678978"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7701753999698971926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oU4i9dAiAFI7AIsE4Bi1AIDBwDSkACIHfRcCG6~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BLa%2Bx34V4fs6TDNB1YNItKG3k1k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261028161908-7701753999698971926-eng-US.vtt?signature=1usw1zhhHGzBdJKGTeqP6",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f67a217228dd1e470f9a3dddc0347e05/6b200b95/video/tos/useast5/tos-useast5-v-0068c799-tx/b56611a960c94b3a80f82115368f9b17/?a=1988&bti=ODszNWYuMDE6&&bt=1972&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=M3lycm85cnQ1ZTMzbzczNUBpM3lycm85cnQ1ZTMzbzczNUAuMG5fMmRzLWVhLS1kMTFzYSMuMG5fMmRzLWVhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oU4i9dAiAFI7AIsE4Bi1AIDBwDSkACIHfRcCG6~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BLa%2Bx34V4fs6TDNB1YNItKG3k1k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1697,
+      "shareCount": 29,
+      "playCount": 22800,
+      "collectCount": 36,
+      "commentCount": 42,
+      "repostCount": 0,
+      "mentions": [
+        "@Ana Cucuta",
+        "@belher.ro",
+        "@Route31Diner"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6723932226026193925",
+          "name": "anamcucuta",
+          "nickName": "Ana Cucuta",
+          "profileUrl": "https://www.tiktok.com/@6723932226026193925"
+        },
+        {
+          "id": "6732797035923293189",
+          "name": "belher.ro",
+          "nickName": "belher.ro",
+          "profileUrl": "https://www.tiktok.com/@6732797035923293189"
+        },
+        {
+          "id": "7512418804481688598",
+          "name": "hatzdiner.route31",
+          "nickName": "Route31Diner",
+          "profileUrl": "https://www.tiktok.com/@7512418804481688598"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701353396304923926",
+      "text": "Pe 24 noiembrie, la Sala Palatului, o să mă vedeți într-o ipostază în care nu m-ați mai văzut până acum, alături de Frații Cazanoi și taraful. ❤️ O premieră pentru mine și o experiență pe care abia aștept să o împărtășesc cu voi! ✨",
+      "textLanguage": "ro",
+      "createTime": 1793111076,
+      "createTimeISO": "2026-10-27T14:24:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1e123a509ccffe22e7f38aa6be41e06e/6b1dbd01/video/tos/no1a/tos-no1a-v-2370-no/oouCUABEJkjfTQH2agAL4IA4ICFq30DeDnEFFB/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=ajRoZnQ5cjxlZTMzbzU8NUBpajRoZnQ5cjxlZTMzbzU8NUBhZ2MuMmRzNWRhLS1kMTFzYSNhZ2MuMmRzNWRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7701353409634503446"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7701353396304923926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIyCgAuoFSANJiI1DcifCBwpAt8AokEUIAB7CR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lRTwOBH4Stq8HZNK6wS0rYRwmFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261027142436-7701353396304923926-eng-US.vtt?signature=pop9yVh93YrClKxL6eOw",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bc09de79a9ece47adf2d60264e2e18ff/6b200ba1/video/tos/useast5/tos-useast5-v-0068c799-tx/4b1d80f3b7644efdb86ff01694bbe56b/?a=1988&bti=ODszNWYuMDE6&&bt=1304&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=and2O2w5cnNlZTMzbzczNUBpand2O2w5cnNlZTMzbzczNUBvNjAxMmRzNGRhLS1kMTFzYSNvNjAxMmRzNGRhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261027142436-7701353396304923926-ron-RO.vtt?signature=njRhHVIUtAd98ZqoWEw9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/10e968357d87651ef24bb306acc6eb22/6b200ba1/video/tos/useast5/tos-useast5-v-0068c799-tx/337c387de90f46558ff97edc21cc19d2/?a=1988&bti=ODszNWYuMDE6&&bt=1304&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=and2O2w5cnNlZTMzbzczNUBpand2O2w5cnNlZTMzbzczNUBvNjAxMmRzNGRhLS1kMTFzYSNvNjAxMmRzNGRhLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIyCgAuoFSANJiI1DcifCBwpAt8AokEUIAB7CR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lRTwOBH4Stq8HZNK6wS0rYRwmFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 533,
+      "shareCount": 4,
+      "playCount": 9706,
+      "collectCount": 29,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701020351156784406",
+      "text": "Anul acesta, parcă am observat toamna altfel, mi s-a părut mai frumoasă. 🍂 Poate și pentru că m-am apropiat mai mult de Bucureștiul de altădată, prin tot ce am descoperit în pregătirea concertului de la Sala Palatului.\n\n„Asta e toamna mea” să fie următoarea piesă? Cine știe… 🤣🙏🏼",
+      "textLanguage": "ro",
+      "createTime": 1793033529,
+      "createTimeISO": "2026-10-26T16:52:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e54e36d3370475becee7d489e7869c6d/6b1dbd17/video/tos/no1a/tos-no1a-v-2370-no/okJCuFDhCeAEdAAqBmkFEwIpEBWfQAOmKgDbU6/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=anc3OHg5cjM5ZDMzbzU8NUBpanc3OHg5cjM5ZDMzbzU8NUAtZGhxMmRzbGdhLS1kMTFzYSMtZGhxMmRzbGdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7684948556096080662"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7701020351156784406",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b9c05c3f02a94404ace350863b863a00~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Fy7rne%2F79Hrr31QARcVTklkg9hM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b9c05c3f02a94404ace350863b863a00~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Fy7rne%2F79Hrr31QARcVTklkg9hM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 671,
+      "shareCount": 3,
+      "playCount": 11300,
+      "collectCount": 14,
+      "commentCount": 32,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b9c05c3f02a94404ace350863b863a00~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Fy7rne%2F79Hrr31QARcVTklkg9hM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b9c05c3f02a94404ace350863b863a00~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Fy7rne%2F79Hrr31QARcVTklkg9hM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e0c90b5828bd40dc9577d2bed41bde29~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=FmOMgKMQcUG3bWlC9tfHDgdpv3w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e0c90b5828bd40dc9577d2bed41bde29~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=FmOMgKMQcUG3bWlC9tfHDgdpv3w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/026db5ec54ad44eeacba74574ffcab97~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=sibB%2FG1rD7X%2B9GnK7OoSbPoWb08%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/026db5ec54ad44eeacba74574ffcab97~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=sibB%2FG1rD7X%2B9GnK7OoSbPoWb08%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7700268166525553942",
+      "text": "Scuze pentru gene @grasuix 🤣🤣🫣",
+      "textLanguage": "ro",
+      "createTime": 1792858399,
+      "createTimeISO": "2026-10-24T16:13:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9e46f0ffde2164c838e4b4d1d4ebe409/6b1dbd03/video/tos/no1a/tos-no1a-v-2370-no/oY8qHecUACAxAJcSgIFMrTkDofHwdlCEFUBFYI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=M3I7M3I5cmQ1ZDMzbzU8NUBpM3I7M3I5cmQ1ZDMzbzU8NUAwcXFzMmQ0YmphLS1kMTFzYSMwcXFzMmQ0YmphLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7686561697204538134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7700268166525553942",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 29,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okvR33EzXGfZGckSEGka22gIDfAQFFE2WBVqNI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VEzYWoeRo76fUUH%2B8BnyfcQDB8o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okvR33EzXGfZGckSEGka22gIDfAQFFE2WBVqNI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VEzYWoeRo76fUUH%2B8BnyfcQDB8o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3335,
+      "shareCount": 28,
+      "playCount": 49600,
+      "collectCount": 102,
+      "commentCount": 44,
+      "repostCount": 0,
+      "mentions": [
+        "@grasuix"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6820091276174083078",
+          "name": "grasuxxloficial",
+          "nickName": "grasuix",
+          "profileUrl": "https://www.tiktok.com/@6820091276174083078"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7700206069355777302",
+      "text": "La Gala @Fain & Simplu , am avut bucuria să cânt „Cine iubește și lasă”, alături de band-ul meu și Orchestra Operei Naționale București, sub bagheta maestrului @Daniel Jinga , avându-l ca invitat special pe maestrul Cezar Cazanoi \n\nUn moment aparte, dedicat muzicii Mariei Tănase, pe care îl puteți urmări acum pe canalul meu de YouTube.\n\nPe 24 noiembrie, la Sala Palatului, continui această călătorie muzicală în spectacolul INFINIT, unde îi voi avea alături de mine pe @FratiiCazanoi \n\nVă aștept să descoperim împreună universul INFINIT! Biletele sunt disponibile pe @iaBilet .ro✨",
+      "textLanguage": "ro",
+      "createTime": 1792843946,
+      "createTimeISO": "2026-10-24T12:12:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "nicolecherry",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6aae14d29e9099d5c00dfb625adf4fa6/6b1dbcfc/video/tos/no1a/tos-no1a-v-2370-no/o0OfKFCOCVVJyDosYEQFsCdkOeEU3qTkgQB5Qn/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThC5YcVXq8Zmo&mime_type=audio_mpeg&rc=ODo0ZTo1Z2k0NTw6aTs4OkBpM3A7bm45cmVkZTMzbzU8NUA1NmEyXjVjNjMxMDJhM18vYSMuaXItMmQ0LmJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212153002A472AA999B114D7300CD&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/bff66b791b7a6eba08e33023591cbd3e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=90d19274&x-expires=1797260400&x-signature=f8R8y4N1wavK1iVhY2XGm2HkbcI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7700206108127890198"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7700206069355777302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 33,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIYApYDBIotigiEBzQ4iEvGPgBqArqyAKacsA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=a2xW7i9KysfgnRnRU%2B4LmtOubKA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIYApYDBIotigiEBzQ4iEvGPgBqArqyAKacsA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=a2xW7i9KysfgnRnRU%2B4LmtOubKA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 532,
+      "shareCount": 11,
+      "playCount": 9826,
+      "collectCount": 25,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [
+        "@Fain & Simplu",
+        "@Daniel Jinga",
+        "@FratiiCazanoi",
+        "@iaBilet"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6969494757237556230",
+          "name": "fainsisimplu",
+          "nickName": "Fain & Simplu",
+          "profileUrl": "https://www.tiktok.com/@6969494757237556230"
+        },
+        {
+          "id": "7255566723590620186",
+          "name": "daniel.jinga",
+          "nickName": "Daniel Jinga",
+          "profileUrl": "https://www.tiktok.com/@7255566723590620186"
+        },
+        {
+          "id": "7045627532020958214",
+          "name": "fratiicazanoi",
+          "nickName": "FratiiCazanoi",
+          "profileUrl": "https://www.tiktok.com/@7045627532020958214"
+        },
+        {
+          "id": "7078725666606482437",
+          "name": "iabilet",
+          "nickName": "iaBilet",
+          "profileUrl": "https://www.tiktok.com/@7078725666606482437"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7699161403302661398",
+      "text": "Dacă nu ai încă bilet la primul meu concert de la Sala Palatului, îți dau 5 motive să fii parte din experiența “Infinit”. Ne vedem pe 24 noiembrie? ♾️❤️",
+      "textLanguage": "ro",
+      "createTime": 1792600712,
+      "createTimeISO": "2026-10-21T16:38:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Habar n-ai tu",
+        "musicAuthor": "Nicole Cherry & Grasu XXL",
+        "musicOriginal": false,
+        "musicAlbum": "Habar n-ai tu",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oIuAaYBWi1VeWb1wjsjkBAIW2wlIMoOvw1rqqi",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oMEA1VmaoCtAqAzfe5EFCLIDrbGtiaABWeghXg~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oMEA1VmaoCtAqAzfe5EFCLIDrbGtiaABWeghXg~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7689166441035401222"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7699161403302661398",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b32d47c6dfb8442281c486a1a194e889~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pQ3IbNn7OIQ%2B0w6WnsKGtU2CqKs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b32d47c6dfb8442281c486a1a194e889~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pQ3IbNn7OIQ%2B0w6WnsKGtU2CqKs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 360,
+      "shareCount": 5,
+      "playCount": 9037,
+      "collectCount": 24,
+      "commentCount": 27,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b32d47c6dfb8442281c486a1a194e889~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pQ3IbNn7OIQ%2B0w6WnsKGtU2CqKs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b32d47c6dfb8442281c486a1a194e889~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pQ3IbNn7OIQ%2B0w6WnsKGtU2CqKs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c487031c16594cc89936f74cafc273fb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=cxtj11s8pIeEPRMCHMEXFbMAqsY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c487031c16594cc89936f74cafc273fb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=cxtj11s8pIeEPRMCHMEXFbMAqsY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b9fbe8db465b44e7b6ee32fd8d370d03~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=r6u%2FkZaVEOUxHoRFYUAGfxRwjNU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b9fbe8db465b44e7b6ee32fd8d370d03~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=r6u%2FkZaVEOUxHoRFYUAGfxRwjNU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d68fc758c67845c2a3f24c6cda82dde6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=p5NfGIp22DtBbe6pcBZCZkegF1M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d68fc758c67845c2a3f24c6cda82dde6~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=p5NfGIp22DtBbe6pcBZCZkegF1M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/25034c7501e14743b2bbe11725c78993~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=slRDTn6IR3Fq%2BsXg8vrnUHqsoAA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/25034c7501e14743b2bbe11725c78993~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=slRDTn6IR3Fq%2BsXg8vrnUHqsoAA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e54234a9943446e9ea74092b5ceea5f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pDGWO%2FhO5bIKwpXfPUBgdGXkC58%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8e54234a9943446e9ea74092b5ceea5f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=pDGWO%2FhO5bIKwpXfPUBgdGXkC58%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f5d98f503dfd43c987a1eed300affa58~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=%2BBVjjwVKZxrrG1S8JsnpyRXvbIs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f5d98f503dfd43c987a1eed300affa58~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=%2BBVjjwVKZxrrG1S8JsnpyRXvbIs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7699038651589676310",
+      "text": "Nu suportă să o ating, dar mă iubeste…🤣🫶",
+      "textLanguage": "ro",
+      "createTime": 1792572133,
+      "createTimeISO": "2026-10-21T08:42:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Văleleu",
+        "musicAuthor": "Nicole Cherry",
+        "musicOriginal": false,
+        "musicAlbum": "Infinit",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4v1svaLrRA6WYUO0VqVU2brNivArB1iMId1b",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYA2EiymNrYJrbBAvUKa16WAAZ1VCMUsAEivz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYA2EiymNrYJrbBAvUKa16WAAZ1VCMUsAEivz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7689165711290091572"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7699038651589676310",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owEi8kIgkDAFkEHeGRRA72fsArDXFCAQpAuqcw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FwW41E4pDN2dRqnCl5dYQpjn9q8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owEi8kIgkDAFkEHeGRRA72fsArDXFCAQpAuqcw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FwW41E4pDN2dRqnCl5dYQpjn9q8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2934,
+      "shareCount": 80,
+      "playCount": 40300,
+      "collectCount": 96,
+      "commentCount": 44,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698411026018012438",
+      "text": "bine ati venit in bucataria mea 😂👩‍🍳",
+      "textLanguage": "ro",
+      "createTime": 1792426002,
+      "createTimeISO": "2026-10-19T16:06:42.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Funny Walk",
+        "musicAuthor": "Partners In Rhyme, Inc.",
+        "musicOriginal": false,
+        "musicAlbum": "The Lighter Side (PS69)",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/oI623FBZCDnCXstnEgAcCMfwIfo5ukAEJMIAQA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2eacdbd8&x-expires=1797109200&x-signature=xUOcxBBVEAmjnWLiYxsTp6db53Y%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/oI623FBZCDnCXstnEgAcCMfwIfo5ukAEJMIAQA~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2eacdbd8&x-expires=1797109200&x-signature=xUOcxBBVEAmjnWLiYxsTp6db53Y%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7448104777278113804"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7698411026018012438",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 64,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A1Df4REELkQCgADAqgFC5sIeRkAApoGFKATc~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mkkNNnAo1yQAHftjwG%2FoNDqusOE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261019160642-7698411026018012438-eng-US.vtt?signature=BzRjNNH6MwK8RhgAjnyy",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4822064082d2ef4057a759056d8118f2/6b200bbb/video/tos/useast5/tos-useast5-v-0068c799-tx/bd7e37a30b104c4f888481712d749422/?a=1988&bti=ODszNWYuMDE6&&bt=3114&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=MzZmeG05cjk2ZTMzbzczNUBpMzZmeG05cjk2ZTMzbzczNUBtcTE0MmRrc19hLS1kMTFzYSNtcTE0MmRrc19hLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261019160642-7698411026018012438-ron-RO.vtt?signature=1tZxlQK0TtZwZPvqp4fc9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bc0f34ecb15df3e232380e919fe0d88f/6b200bbb/video/tos/useast5/tos-useast5-v-0068c799-tx/90a50efc16ee40beae8cd3f25610bf1a/?a=1988&bti=ODszNWYuMDE6&&bt=3114&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=MzZmeG05cjk2ZTMzbzczNUBpMzZmeG05cjk2ZTMzbzczNUBtcTE0MmRrc19hLS1kMTFzYSNtcTE0MmRrc19hLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8A1Df4REELkQCgADAqgFC5sIeRkAApoGFKATc~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mkkNNnAo1yQAHftjwG%2FoNDqusOE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1418,
+      "shareCount": 2,
+      "playCount": 28900,
+      "collectCount": 32,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698064083785895190",
+      "text": "foarte entuziasmata pentru Halloween 😂 voi? 🎃",
+      "textLanguage": "ro",
+      "createTime": 1792345221,
+      "createTimeISO": "2026-10-18T17:40:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6644484347729330181",
+        "name": "nicolecherry",
+        "profileUrl": "https://www.tiktok.com/@nicolecherry",
+        "nickName": "nicolecherry",
+        "verified": true,
+        "signature": "🍒",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1547385372,
+        "hasActiveStory": false,
+        "following": 203,
+        "friends": 128,
+        "fans": 1300000,
+        "heart": 26100000,
+        "video": 1167,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Văleleu",
+        "musicAuthor": "Nicole Cherry",
+        "musicOriginal": false,
+        "musicAlbum": "Infinit",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4v1svaLrRA6WYUO0VqVU2brNivArB1iMId1b",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYA2EiymNrYJrbBAvUKa16WAAZ1VCMUsAEivz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYA2EiymNrYJrbBAvUKa16WAAZ1VCMUsAEivz~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7689165711290091572"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@nicolecherry/video/7698064083785895190",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIASEk6GEDAIBjATAQFvFRqADE3geC51InfgVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ELxaH62Ubn6YhUF%2BagMhFCZzv9Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261018174021-7698064083785895190-eng-US.vtt?signature=OwU2PyjLEhXsz2hI9yhK",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/20e38b4febbc9936273738591b50f17f/6b200b8a/video/tos/useast5/tos-useast5-v-0068c799-tx/f9a017591be34d34a383630746678439/?a=1988&bti=ODszNWYuMDE6&&bt=4963&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=M2xnZG45cnZqZTMzbzczNUBpM2xnZG45cnZqZTMzbzczNUAtaGReMmRrL15hLS1kMTFzYSMtaGReMmRrL15hLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0TdapVeggxMf2I4Ac/records/subtitle-nicolecher-20261018174021-7698064083785895190-ron-RO.vtt?signature=VQmO7gLsQb1NfCOOJ37P",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4f0e244808312808dab30a8bbb5f0136/6b200b8a/video/tos/useast5/tos-useast5-v-0068c799-tx/deccbd016f5e4e229aa28d245c8b4552/?a=1988&bti=ODszNWYuMDE6&&bt=4963&ft=4KLMeMzm8Zmo0tLKEC4jVRhjdpWrKsd.&mime_type=video_mp4&rc=M2xnZG45cnZqZTMzbzczNUBpM2xnZG45cnZqZTMzbzczNUAtaGReMmRrL15hLS1kMTFzYSMtaGReMmRrL15hLS1kMTFzcw%3D%3D&l=20261212153002A472AA999B114D7300CD&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIASEk6GEDAIBjATAQFvFRqADE3geC51InfgVE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=ELxaH62Ubn6YhUF%2BagMhFCZzv9Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 12900,
+      "shareCount": 54,
+      "playCount": 285000,
+      "collectCount": 286,
+      "commentCount": 88,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "1512175724",
+          "name": "🧢",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "4862422752",
+          "name": "no filter soft",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "nicolecherry",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}
