@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:andra-viorela-teodoru",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Andra Viorela Teodoru\nInternal id: talent:andra-viorela-teodoru\nAgency (Global Talent United) profile: Content Creator. Andra Teodoru is a dynamic content creator and media personality, known for her vibrant presence on social media and television. With a keen eye for fashion and lifestyle trends, she captivates her audience with engaging content that blends style, beauty, and everyday inspiration. Andra’s charisma and creativity have earned her a strong following, making her a prominent figure in the online influencer community. Beyond her digital presence, she also showcases her talents in TV appearances, where her energetic and personable approach continues to resonate with viewers.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/andrateodoru\n- tiktok: https://www.tiktok.com/@andraateodoru (Andra Teodoru), followers 66300\n\nFind this person's OWN official account on each of these platforms: youtube, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@andraateodoru\", \"url\": \"https://www.youtube.com/@andraateodoru\", \"display_name\": \"Andra Teodoru\", \"followers\": 442, \"verified_badge\": false, \"confidence\": \"high\", \"evidence\": \"Official YouTube channel with handle @andraateodoru, display name Andra Teodoru, and 442 subscribers. It matches her confirmed TikTok handle (@andraateodoru) and posts the same #pestrăzileBrăilei short video series. Her YouTube video descriptions cross-link her Instagram, TikTok, and email andra@ribbond.ro, and her official Linktree (https://linktr.ee/andraateodoru) explicitly links to her YouTube.\", \"sources\": [\"https://www.youtube.com/@andraateodoru\", \"https://linktr.ee/andraateodoru\"]}, {\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"medium\", \"evidence\": \"No official public Facebook page was found in search results, and neither her official Linktree (https://linktr.ee/andraateodoru), her Global Talent United agency profile, nor her YouTube video descriptions list a Facebook account.\", \"sources\": [\"https://linktr.ee/andraateodoru\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 32,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1414
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1420
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1414,
+  "total_output_tokens": 1420,
+  "total_thought_tokens": 3581,
+  "total_tokens": 6415,
+  "total_tool_use_tokens": 0
+ }
+}

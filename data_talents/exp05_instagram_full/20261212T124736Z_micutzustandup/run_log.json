@@ -1,0 +1,35 @@
+{
+  "handle": "micutzustandup",
+  "started_at": "2026-12-12T12:47:36.960097+00:00",
+  "since": "2025-12-12",
+  "budget": 0.83,
+  "monthly_usage_before": 0.9224763065536259,
+  "steps": [
+    {
+      "step": "profile",
+      "run_id": "tL1vyacvbCLEcDnL5",
+      "status": "SUCCEEDED",
+      "items": 1,
+      "errors": 0,
+      "spent_so_far_usd": 0.0
+    },
+    {
+      "step": "posts",
+      "run_id": "ihqgl6Br6oLuB0NtX",
+      "status": "SUCCEEDED",
+      "items": 211,
+      "errors": 0,
+      "spent_so_far_usd": 0.6291
+    },
+    {
+      "step": "tagged",
+      "run_id": "PkTXRIwN06DREAetj",
+      "status": "SUCCEEDED",
+      "items": 21,
+      "errors": 0,
+      "spent_so_far_usd": 0.6292
+    }
+  ],
+  "monthly_usage_after": 1.551648740125513,
+  "spent_usd": 0.6292
+}

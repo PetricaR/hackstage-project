@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:bakeoliv",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Bakeoliv\nInternal id: talent:bakeoliv\nAgency (Global Talent United) profile: lifestyle. With a strong passion for gastronomy and nutrition, Olivia, known as Bakeoliv, has cultivated a thriving online community, where she shares nutritious recipes and valuable advice. Certified in nutrition and a dedicated entrepreneur, she launched the “Bakeoliv platform,” an encompassing digital fitness hub featuring recipes, workouts, and insightful articles. Olivia infuses every piece of content she produces with her passion and diligence, always emphasizing impeccable quality.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/bakeoliv\n- facebook: https://www.facebook.com/bakeoliv\n\nFind this person's OWN official account on each of these platforms: youtube, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCV7EC62Dq7eLiprhW8iVGZA [review; followers=2240; name on profile=Olivia Nutriție; user (manual handle) + channels.list forHandle; mapping to Bakeoliv confirmed by user 2026]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- tiktok: https://www.tiktok.com/@bakeoliv [not_found; followers=?; name on profile=?; gtu_site_link (agency-provided, not checked by a person); stale count on GTU page: 248.2K ]  [the link we have no longer resolves on the platform]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@olivia.nutritie\",\"url\":\"https://www.youtube.com/@olivia.nutritie\",\"display_name\":\"Olivia Nutriție\",\"followers\":2240,\"verified_badge\":false,\"confidence\":\"high\",\"evidence\":\"Olivia Niță (Bakeoliv) rebranded her online presence from Bakeoliv to Olivia Nutriție. Channel UCV7EC62Dq7eLiprhW8iVGZA (@olivia.nutritie, 2.24K subscribers) publishes videos directly promoting Bakeoliv programs ('Programul de nutriție Bakeoliv' and 'Programul de slăbire & tonifiere Bakeoliv') and is cross-linked as her official YouTube alongside her @olivia.nutritie Instagram, @olivia_nutritie TikTok, and olivianutritie.com website.\",\"sources\":[\"https://www.youtube.com/channel/UCV7EC62Dq7eLiprhW8iVGZA\",\"https://www.youtube.com/@olivia.nutritie\",\"https://www.olivianutritie.com\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"@olivia_nutritie\",\"url\":\"https://www.tiktok.com/@olivia_nutritie\",\"display_name\":\"olivia_nutritie\",\"followers\":264500,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Olivia Niță (Bakeoliv) renamed her @bakeoliv TikTok account to @olivia_nutritie; the account retains her original recipe videos dating back to December 2020, includes captions citing 'ig:bakeoliv' and promo code 'bakeoliv', has ~265K followers matching growth from the agency's older 248.2K figure, and is officially cross-linked alongside her @olivia.nutritie Instagram/YouTube and olivianutritie.com website.\",\"sources\":[\"https://www.tiktok.com/@olivia_nutritie\",\"https://likeloop.io/ro/creator/olivia-nutritie-tiktok/\",\"https://www.olivianutritie.com\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 14,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1513
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1199
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1513,
+  "total_output_tokens": 1199,
+  "total_thought_tokens": 3097,
+  "total_tokens": 5809,
+  "total_tool_use_tokens": 0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:povesti-din-bucuresti-by-evelyne-vilcu",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Povesti din Bucuresti by Evelyne Vilcu\nInternal id: talent:povesti-din-bucuresti-by-evelyne-vilcu\nAgency (Global Talent United) profile: Content creators. Welcome to “Povesti din Bucuresti” by Evelyne Vîlcu – a vibrant social media platform where the hidden gems and the lively spirit of Bucharest are unveiled through captivating stories. As your dedicated story hunter, our mission is to map and curate the city’s most exciting events, sumptuous food & and beverage locales, and engaging activities, becoming your ultimate guide for inspiration and exploration. Our community thrives on discovering the unseen and extraordinary aspects of Bucharest, creating a space where both locals and tourists can find unique experiences to cherish. By partnering w\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/pov_estidinbucuresti/\n\nFind this person's OWN official account on each of these platforms: youtube, facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@pov.bucharest\", \"url\": \"https://www.youtube.com/@pov.bucharest\", \"display_name\": \"POV.bucharest\", \"followers\": 1, \"verified_badge\": false, \"confidence\": \"high\", \"evidence\": \"Povești din București by Evelyne Vîlcu rebranded to POV.Bucharest / POV City Guide (bucharest.povcityguide.com, operated by Povesti Din Bucuresti SRL / admin@povestidinbucuresti.com). The YouTube channel @pov.bucharest (POV.bucharest) hosts the 16 official videos for its Harta Vie a Sectorului 2 project (including Scoala Centrala, Farmacia Hotăranu, CASA PANDELE - PLAN PATRU, Casa Melik, and Sera Eden & BUN Restaurant), directly matching the articles on bucharest.povcityguide.com and posts on @povbucharest TikTok.\", \"sources\": [\"https://www.youtube.com/@pov.bucharest\", \"https://bucharest.povcityguide.com/\", \"https://bucharest-tickets.povcityguide.com/ro\"]}, {\"platform\": \"facebook\", \"status\": \"not_found\", \"handle\": null, \"url\": null, \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"No official Facebook page was found for Povești din București by Evelyne Vîlcu or its rebranded identity POV.Bucharest / POV City Guide. Her Global Talent United profile lists only Instagram and TikTok, and bucharest.povcityguide.com does not link to a Facebook page.\", \"sources\": [\"https://bucharest.povcityguide.com/\", \"https://www.instagram.com/pov_estidinbucuresti/\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 50,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1403
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 2721
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1403,
+  "total_output_tokens": 2721,
+  "total_thought_tokens": 3250,
+  "total_tokens": 7374,
+  "total_tool_use_tokens": 0
+ }
+}

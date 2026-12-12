@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:andreea-litescu",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Andreea Litescu\nInternal id: talent:andreea-litescu\nAgency (Global Talent United) profile: Pilot. Andreea has been in love with flying since she was a child and her passion managed to turn her in a short time into „First Officer Andreea Lițescu”. She is the first female commander at Wizz Air, being a premiere when a female pilot occupies this position in Romania. Andreea graduated from the Higher School of Civil Aviation and attended the courses of the Faculty of Aerospace Engineering. She practices sports from childhood, her great passion being mountaineering. Dependent on height and adrenaline, during that period she climbed the peak of Mont Blanc, one of the highest in the Alps. Andreea\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/andreea.litescu/\n\nFind this person's OWN official account on each of these platforms: youtube, facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"No official personal YouTube channel was found for Andreea Litescu; YouTube results only show third-party interviews and TV appearances, and neither her Global Talent United agency page, her MOCAPP influencer profile, nor podcast guest bios list a YouTube channel.\",\"sources\":[\"https://www.youtube.com/watch?v=XSZ-5o3jiZE\",\"https://podnews.net/podcast/iz1pw\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"andreea.litescu\",\"url\":\"https://www.facebook.com/andreea.litescu\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"medium\",\"evidence\":\"Directly linked as her official Facebook alongside her confirmed Instagram (https://www.instagram.com/andreea.litescu/) in the episode description of Maria Vigheciu's Unboxing podcast Episode 8 featuring Andreea Litescu, matching her confirmed handle and her LIFE.ro interview statement that she receives messages on Instagram and Facebook; direct page metadata could not be scraped.\",\"sources\":[\"https://podnews.net/podcast/iz1pw\",\"https://youtube.com/@Anaisbaby\"]},{\"platform\":\"tiktok\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"No official TikTok account was found for Andreea Litescu across web searches; her Global Talent United agency page, MOCAPP profile, eJobs interview description, and Unboxing podcast guest links (which list TikTok for other hosts/guests but not for her) do not include a TikTok profile.\",\"sources\":[\"https://podnews.net/podcast/iz1pw\",\"https://www.youtube.com/watch?v=XSZ-5o3jiZE\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 33,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1410
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1751
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1410,
+  "total_output_tokens": 1751,
+  "total_thought_tokens": 3485,
+  "total_tokens": 6646,
+  "total_tool_use_tokens": 0
+ }
+}

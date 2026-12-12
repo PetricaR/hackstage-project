@@ -1,0 +1,832 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "https://www.instagram.com/p/Dee2OOYuveT/",
+      "https://www.instagram.com/p/DerjFRBu5RW/",
+      "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "https://www.instagram.com/p/Dgxkg3HIygD/"
+    ],
+    "resultsLimit": 100
+  },
+  "run_id": "hlHfXiGoSKlKk9ocj",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 15
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18143195488653573",
+      "text": "😍😍😍😍😍😍",
+      "timestamp": "2026-12-12T10:06:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18084644630382926",
+      "text": "The most beautiful woman from Romania is Antonia ❤️❤️❤️❤️⭐️⭐️⭐️⭐️🌟🌟🌟",
+      "timestamp": "2026-12-12T09:53:31.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "17921350845494529",
+      "text": "❤️❤️❤️❤️❤️",
+      "timestamp": "2026-12-11T19:50:32.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18155167003563623",
+      "text": "Am poza cu tine!!!!! Mă mai ții minte de la video-ul  TE IUBESC!!!",
+      "timestamp": "2026-12-11T19:14:52.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18083728040723148",
+      "text": "❤️",
+      "timestamp": "2026-12-11T17:53:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "17963295933015399",
+      "text": "AMAZING ❤️😍❤️",
+      "timestamp": "2026-12-11T14:25:02.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18237786499335011",
+      "text": "Sempre bela 😍. Como faz para nascer tão linda assim?",
+      "timestamp": "2026-12-11T12:52:06.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18133928557863100",
+      "text": "Is that kpop??? Bro where is speking korean",
+      "timestamp": "2026-12-11T12:13:01.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18032005112697134",
+      "text": "👩‍🦰👋",
+      "timestamp": "2026-12-11T09:51:09.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18120777335024768",
+      "text": "😍😍😍",
+      "timestamp": "2026-12-11T08:49:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18123350201048387",
+      "text": "💋👑♥️",
+      "timestamp": "2026-12-11T08:16:17.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18208291048381075",
+      "text": "💋",
+      "timestamp": "2026-12-11T08:16:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18378411262212861",
+      "text": "Doar Antonia are curaj să se posteze complet nearanjată sau nemachiată 😁",
+      "timestamp": "2026-12-11T08:10:29.000Z",
+      "likes": 9,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18145949791628700",
+      "text": "❤️❤️❤️❤️❤️",
+      "timestamp": "2026-12-11T07:51:26.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgxkg3HIygD/",
+      "comment_id": "18021387359747723",
+      "text": "🔥",
+      "timestamp": "2026-12-11T05:48:14.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18104200484421478",
+      "text": "❤️",
+      "timestamp": "2026-12-03T08:07:33.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18123861215603427",
+      "text": "🙌🙌😍",
+      "timestamp": "2026-11-29T00:24:25.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "17997766719060344",
+      "text": "🙌",
+      "timestamp": "2026-11-28T00:35:32.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18135490243826044",
+      "text": "Cool mom.",
+      "timestamp": "2026-11-27T16:43:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "17999398338025617",
+      "text": "❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-27T14:43:33.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "17878007022649958",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-11-27T10:39:58.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18104748341455310",
+      "text": "Doar tu poți face aspiratul să arate ca o ședință foto 😍 La mine curățenia arată cu totul altfel 😅",
+      "timestamp": "2026-11-27T09:27:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18195913849422890",
+      "text": "🔥🔥🔥🔥🔥",
+      "timestamp": "2026-11-27T07:53:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18215214997366590",
+      "text": "❤️❤️❤️❤️",
+      "timestamp": "2026-11-27T07:08:43.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18082522826739598",
+      "text": "😍😍😍😍😍",
+      "timestamp": "2026-11-27T00:43:06.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18062996423717244",
+      "text": "🥰🥰🥰🥰🥰🥰🔥🔥🔥🎉🎉🎉",
+      "timestamp": "2026-10-19T07:17:18.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18135049615638857",
+      "text": "❤️🙏❤️🔥🔥🔥",
+      "timestamp": "2026-10-18T02:53:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "17907097617568948",
+      "text": "🙌🙌🙌",
+      "timestamp": "2026-10-17T18:00:41.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18098081936651772",
+      "text": "You are so special.\nSuper!!!❤️💯❤️",
+      "timestamp": "2026-10-15T16:12:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18110834423186490",
+      "text": "😍😍😍😍😍",
+      "timestamp": "2026-10-15T12:19:04.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18354838111220169",
+      "text": "You are beautiful",
+      "timestamp": "2026-10-15T11:14:17.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18485977504128081",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-10-15T09:46:40.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "17971933083156880",
+      "text": "❤️😍😍😍😍😍",
+      "timestamp": "2026-10-15T07:29:14.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18573285502065504",
+      "text": "✌️🇺🇦",
+      "timestamp": "2026-03-19T23:00:48.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18073962542396532",
+      "text": "Frumusete 🥰",
+      "timestamp": "2026-03-19T09:39:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "17983083615157225",
+      "text": "Easy fry Infra Red Tefal air fryer recipe from Antonia from Bucuresti, Antonia",
+      "timestamp": "2026-11-30T06:21:48.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18150263803601631",
+      "text": "Тя казва easy fry, easy quick and yummy; she says pine Proteine a little bit crunchy",
+      "timestamp": "2026-11-30T06:20:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18186652438422920",
+      "text": "Chef life",
+      "timestamp": "2026-10-27T23:05:24.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18092250935224966",
+      "text": "Ultimul care termina spala vasele ! Adica pune vasele in masina de spalat vase ! 😂🤣😂🥰",
+      "timestamp": "2026-10-27T07:06:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18112959479141395",
+      "text": "W meal❤️❤️❤️",
+      "timestamp": "2026-10-24T22:53:07.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "17896769229679349",
+      "text": "🙌🙌",
+      "timestamp": "2026-10-24T15:19:29.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18042435770836535",
+      "text": "You are to be admired!!!❤️💯",
+      "timestamp": "2026-10-22T18:05:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18130079878762699",
+      "text": "Hello from Spain! I considered buying one. Can you please provide me of more information about it in a private message? Thank you. ❤️",
+      "timestamp": "2026-10-22T08:22:20.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18103630067346086",
+      "text": "😍",
+      "timestamp": "2026-10-21T19:43:24.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "17992627122103477",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-10-21T15:00:14.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "17968740585227832",
+      "text": "🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🔥🔥🔥🔥🔥🎉🎉🎉🎉🎉",
+      "timestamp": "2026-11-26T21:25:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18027332189713967",
+      "text": "😍😍😍😍😍😍",
+      "timestamp": "2026-11-26T18:27:46.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18136664935761088",
+      "text": "❤️❤️",
+      "timestamp": "2026-11-26T18:23:16.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18104277035548601",
+      "text": "Ești o superbă! ❤️❤️❤️",
+      "timestamp": "2026-11-26T18:22:45.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgNuZKfIXdq/",
+      "comment_id": "18108236051381909",
+      "text": "😍😍😍",
+      "timestamp": "2026-11-26T18:21:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18170549356394346",
+      "text": "❤️",
+      "timestamp": "2026-03-17T10:32:28.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "17884516341468020",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-03-17T10:32:16.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18115813627566376",
+      "text": "",
+      "timestamp": "2026-03-17T02:52:53.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18007449821696536",
+      "text": "🔥",
+      "timestamp": "2026-03-17T02:52:47.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "17938530588017697",
+      "text": "@antonia buna ,ce parere ai de baietii stau shirtless pe strada dar doar vara ?",
+      "timestamp": "2026-03-16T18:52:52.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "17881091616494939",
+      "text": "Inima mea❤️",
+      "timestamp": "2026-03-16T18:35:41.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "17971331465859267",
+      "text": "Super sexi",
+      "timestamp": "2026-03-16T17:39:53.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "17970525119867475",
+      "text": "Nu iteleg c'è este atit de senzual a vedea buzele negre ?! 🤢",
+      "timestamp": "2026-03-16T13:52:06.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18137988607496661",
+      "text": "",
+      "timestamp": "2026-03-16T13:51:14.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18335034016171001",
+      "text": "Hola guapa",
+      "timestamp": "2026-03-15T14:45:38.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18098683352454241",
+      "text": "❤️",
+      "timestamp": "2026-10-20T01:25:08.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18113380184037593",
+      "text": "❤️AMEN",
+      "timestamp": "2026-10-20T01:24:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18026791412868532",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️💋💋💋💋💋💋💋💋💋💋💋💋",
+      "timestamp": "2026-10-19T19:53:25.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "18120893215945034",
+      "text": "💋💋💋💋",
+      "timestamp": "2026-10-19T18:55:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DerjFRBu5RW/",
+      "comment_id": "17954713245039319",
+      "text": "Ce frumos vorbesti, ai un glas minunat 🤍",
+      "timestamp": "2026-10-19T18:44:30.000Z",
+      "likes": 11,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18115544308650280",
+      "text": "💕💕💕💕💕",
+      "timestamp": "2026-03-15T12:16:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "18179898331373163",
+      "text": "Frumoasa",
+      "timestamp": "2026-03-15T10:24:47.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DV347zLiJ9Z/",
+      "comment_id": "17894293995424503",
+      "text": "😍❤️😍",
+      "timestamp": "2026-03-15T05:40:04.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18117228983611317",
+      "text": "My name is Antonia, I've just hidden my real name.",
+      "timestamp": "2026-11-12T21:55:49.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18131979421794447",
+      "text": "❤️",
+      "timestamp": "2026-11-05T21:24:08.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18113009771463959",
+      "text": "❤️",
+      "timestamp": "2026-11-05T05:42:21.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18124963621934300",
+      "text": "Buuuuuuuna sexoaso 🔥🔥🔥❤️❤️",
+      "timestamp": "2026-11-05T05:42:19.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18099846335401163",
+      "text": "❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-05T00:41:36.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18134728540673168",
+      "text": "@mardale.beauty",
+      "timestamp": "2026-11-05T00:41:23.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18131806330830230",
+      "text": "Felicitări frumoasă familie mai ales tu Dumnezeu să vă binecuvânteze",
+      "timestamp": "2026-11-04T20:43:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18111690944228667",
+      "text": "Antoniaaaaaaaaaaaaa!!!❤️❤️❤️",
+      "timestamp": "2026-11-04T20:05:04.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18334646674278982",
+      "text": "Te iubesc iubi 💋💋💋💋💋💋💋💋💋💋",
+      "timestamp": "2026-10-15T00:39:24.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "17969557709962328",
+      "text": "Folosesc de 2 ani 😍",
+      "timestamp": "2026-10-14T18:29:01.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18132095197825329",
+      "text": "👏🤗😘👉",
+      "timestamp": "2026-10-14T18:15:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18284150290290470",
+      "text": "CAT DE FRUMOASA SA FII ????????? ❤️❤️",
+      "timestamp": "2026-10-14T17:53:35.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "17983772565084082",
+      "text": "❤️❤️❤️❤️❤️🔥🔥🔥🔥🔥❤️❤️❤️❤️",
+      "timestamp": "2026-10-14T17:25:31.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "18095951312355068",
+      "text": "❤️❤️❤️❤️❤️",
+      "timestamp": "2026-10-14T17:09:04.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dee2OOYuveT/",
+      "comment_id": "17983053383905920",
+      "text": "❤️",
+      "timestamp": "2026-10-14T17:06:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18431253478147392",
+      "text": "❤️❤️",
+      "timestamp": "2026-11-04T17:11:35.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18003251567812203",
+      "text": "🥰🥰🥰🥰🥰🥰🥰🔥🔥🔥🎉🎉🎉",
+      "timestamp": "2026-11-04T16:26:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "17898458697420745",
+      "text": "A vorbit regina!!!! ❤️🔥",
+      "timestamp": "2026-11-04T16:24:33.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "17887497783502424",
+      "text": "Greeting from Poland beautiful Goddess Antonia ;-)",
+      "timestamp": "2026-11-04T15:40:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18132007489755871",
+      "text": "😍😍😍😍😍😍",
+      "timestamp": "2026-11-04T14:24:53.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18224939038338578",
+      "text": "🔥😍🔥",
+      "timestamp": "2026-11-04T14:24:05.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DfUXBsWuRQ_/",
+      "comment_id": "18188015233419719",
+      "text": "❤️",
+      "timestamp": "2026-11-04T13:25:17.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

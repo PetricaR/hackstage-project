@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:irinassw",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: @irinassw\nInternal id: talent:irinassw\nThe name above is a social media handle; the person's real name may differ.\nNote: same person as talent:irina-deaconescu\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- facebook: https://www.facebook.com/deaconescu.irina [review; followers=?; name on profile=?; digital creator profile links IG irinassw; duplicate of talent:irina-deaconescu]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- tiktok: https://www.tiktok.com/@irinassw [review; followers=1036; name on profile=Irina Deaconescu🕊️; TikTok profile Irina Deaconescu lists IG irinassw (older YouTube descriptions cite TikTok ]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"irinasswofficial\",\"url\":\"https://www.facebook.com/irinasswofficial\",\"display_name\":\"Irina Manea\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Confirmed as Irina Manea's official Facebook Page in eMAG's February 2024 official contest regulations for a Facebook Collab campaign alongside her confirmed Instagram https://www.instagram.com/irinassw/. Her official YouTube channel Irina Manea (@IrinaDeaconescu) also links her legacy numeric Facebook Page URL facebook.com/Irina-Deaconescu-1955084581424435, and Romanian press/agency sources note roughly 92,000-93,000 Facebook followers; the earlier candidate facebook.com/deaconescu.irina appears to be a separate/older profile used in 2020.\",\"sources\":[\"https://www.facebook.com/irinasswofficial\",\"https://www.youtube.com/@IrinaDeaconescu\",\"https://www.facebook.com/Irina-Deaconescu-1955084581424435\",\"https://www.facebook.com/deaconescu.irina/videos/3303195503066207/\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"irinadeaco\",\"url\":\"https://www.tiktok.com/@irinadeaco\",\"display_name\":\"Irina Manea 𝜗𝜚˚⋆\",\"followers\":761000,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Directly cross-linked from her official YouTube channel Irina Manea (@IrinaDeaconescu) in both the channel Links section (tiktok.com/@irinadeaco) and her November 2025 video description ('on tiktok @irinadeaco'). Confirmed as @irinassw's TikTok account by HypeAuditor (762K followers, November 2026), Heepsy (761K followers, December 2026), active TikTok posts under display name 'Irina Manea 𝜗𝜚˚⋆', and Digital Divas Awards 2023. The candidate tiktok.com/@irinassw (~1,036 followers) is not her official main TikTok account.\",\"sources\":[\"https://www.tiktok.com/@irinadeaco\",\"https://www.youtube.com/@IrinaDeaconescu\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 56,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1415
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 2504
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1415,
+  "total_output_tokens": 2504,
+  "total_thought_tokens": 8596,
+  "total_tokens": 12515,
+  "total_tool_use_tokens": 0
+ }
+}

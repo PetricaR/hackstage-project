@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:diana-bart",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Diana Bart\nInternal id: talent:diana-bart\nAgency (Global Talent United) profile: TV Presenter. Professional TV anchor with almost 20 years of experience, Diana Bart is one of the most dedicated and involved women in the industry. Besides her television career, Diana is known for hosting some of the most relevant celebrity events and she is also the winner of a plenty of awards: “Femeie de Succes“ in 2014, the award for the best TV couple at Gala Performantei si Excelentei in 2018 and others. Despite her successful career, Diana Bart, manages to be a wonderful wife and mother to her husband and daughter. This is how she discovered a great passion for cooking and launched an online blog c\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/dianabart.ro/\n- facebook: https://www.facebook.com/DianaBartOfficial/\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UC0UslOx9EYxnk_4SFSHj8hA [review; followers=1440000; name on profile=DIANA B ; YouTube API search; title 'DIANA B ' matches name; 1440000 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@BartOfLiving\", \"url\": \"https://www.youtube.com/@BartOfLiving\", \"display_name\": \"Diana Bart\", \"followers\": 3990, \"verified_badge\": false, \"confidence\": \"high\", \"evidence\": \"Official YouTube channel titled Diana Bart (@BartOfLiving) with 3.99K subscribers and 137 videos featuring her B'art of Cooking recipes, B'art of Living podcast, TV, and interior design playlists. The channel links directly to her official B'art of Cooking e-book at dianabart.gumroad.com/l/smgwup, which is promoted on her official website dianabart.ro. The earlier candidate UC0UslOx9EYxnk_4SFSHj8hA belongs to unrelated Kenyan creator Diana Bahati (@Diana_Bahati).\", \"sources\": [\"https://www.youtube.com/@BartOfLiving\", \"https://dianabart.ro/\", \"https://dianabart.gumroad.com/l/smgwup\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 14,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1494
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 742
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1494,
+  "total_output_tokens": 742,
+  "total_thought_tokens": 1851,
+  "total_tokens": 4087,
+  "total_tool_use_tokens": 0
+ }
+}

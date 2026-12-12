@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:dianabart-ro",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: @dianabart.ro\nInternal id: talent:dianabart-ro\nThe name above is a social media handle; the person's real name may differ.\nNote: IG handle of talent:diana-bart\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: youtube, facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@BartOfLiving\",\"url\":\"https://www.youtube.com/@BartOfLiving\",\"display_name\":\"Diana Bart\",\"followers\":3990,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Official YouTube channel named Diana Bart (@BartOfLiving, 3.99K subscribers) featuring her B'art Of Living podcast and B'art of Cooking recipe series, and linking to her Gumroad eBook (dianabart.gumroad.com/l/smgwup) also promoted on dianabart.ro.\",\"sources\":[\"https://www.youtube.com/@BartOfLiving\",\"https://dianabart.ro/\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"DianaBartOfficial\",\"url\":\"https://www.facebook.com/DianaBartOfficial\",\"display_name\":\"Diana Bart\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"low\",\"evidence\":\"Her official site dianabart.ro and talent agency Global Talent United confirm she has an official Facebook page (29K fans reported on the agency profile), and a 2014 Click.ro article about her TV show credits facebook.com/DianaBartOfficial; however, the live Facebook page could not be directly accessed to confirm the URL has not changed.\",\"sources\":[\"https://www.facebook.com/DianaBartOfficial\",\"https://dianabart.ro/\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"@dianabart.ro\",\"url\":\"https://www.tiktok.com/@dianabart.ro\",\"display_name\":\"dianabart.ro\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Active TikTok account @dianabart.ro matching her Instagram handle and official website dianabart.ro, posting her cooking and lifestyle videos with hashtags #bartofcooking and #bartofliving.\",\"sources\":[\"https://www.tiktok.com/@dianabart.ro\",\"https://dianabart.ro/\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 55,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1293
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 2078
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1293,
+  "total_output_tokens": 2078,
+  "total_thought_tokens": 6284,
+  "total_tokens": 9655,
+  "total_tool_use_tokens": 0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:nicu-banea",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Nicu Banea\nInternal id: talent:nicu-banea\nAgency (Global Talent United) profile: Actor. Nicu Banea is a talented Romanian actor and comedian widely recognized for his engaging performances in hit TV series such as Mangalița and Spy/Master . A graduate in acting, Nicu has gained acclaim for his versatility and ability to bring characters to life with authenticity and humor. Beyond his success on screen, he has cultivated a strong presence on social media platforms like TikTok, where he showcases his creativity and comedic charm to connect with a diverse audience. With his growing popularity and dedication to his craft, Nicu continues to establish himself as one of Romania’s bright\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/nicubanea/\n- tiktok: https://www.tiktok.com/@nicu_banea (Nicu Banea), followers 29700\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCNLEhhTd9Gz34aS5ycptrvQ [review; followers=?; name on profile=?; linked from tiktok @nicu_banea (confirmed_gtu_link)]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"youtube\", \"status\": \"found\", \"handle\": \"@NicuBanea\", \"url\": \"https://www.youtube.com/@NicuBanea\", \"display_name\": \"Nicu Banea\", \"followers\": 41400, \"verified_badge\": false, \"confidence\": \"high\", \"evidence\": \"The candidate channel (channel/UCNLEhhTd9Gz34aS5ycptrvQ) resolves directly to Nicu Banea (@NicuBanea, 41.4K subscribers) and is linked from his confirmed TikTok account. Video descriptions on @NicuBanea cross-link to his confirmed Instagram (@nicubanea), and third-party interviews and podcasts confirm @NicuBanea (Cosmin's Vlog) as the official YouTube channel of actor and comedian Nicu Banea alongside his Instagram @nicubanea.\", \"sources\": [\"https://www.youtube.com/channel/UCNLEhhTd9Gz34aS5ycptrvQ\", \"https://www.youtube.com/@NicuBanea\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 11,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1467
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 693
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1467,
+  "total_output_tokens": 693,
+  "total_thought_tokens": 1671,
+  "total_tokens": 3831,
+  "total_tool_use_tokens": 0
+ }
+}

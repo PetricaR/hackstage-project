@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:majii",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Majii\nInternal id: talent:majii\nAgency (Global Talent United) profile: Artists. Majii is a project founded in 2018 that encourages entertainment and art in all of their diverse forms and colors. Majii does not limit himself to a single artistic expression or musical style, as his ultimate goal is to dissolve labels of any kind, accompanied by a complete audio-visual experience. The hope is that one day people will be able to enjoy any type of music without prejudice. Throughout the years, Majii has experimented and gained expertise in songwriting, production, as well as scriptwriting and directing. The core of the project lies in the subjects addressed in their songs and \nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://instagram.com/majii.ro\n- youtube: https://www.youtube.com/@Majii_ro (Majii), followers 56200\n- tiktok: https://www.tiktok.com/@majii.ro (Majii), followers 384700\n\nFind this person's OWN official account on each of these platforms: facebook\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- facebook: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\": [{\"platform\": \"facebook\", \"status\": \"found\", \"handle\": \"majii.ro\", \"url\": \"https://www.facebook.com/majii.ro\", \"display_name\": null, \"followers\": null, \"verified_badge\": null, \"confidence\": \"high\", \"evidence\": \"Directly cross-linked as https://www.facebook.com/majii.ro alongside the confirmed Instagram and TikTok handles (majii.ro) in descriptions of videos on the confirmed official YouTube channel @Majii_ro, including the recent December 4, 2026 release and multiple 2023-2025 official videos. Soundcharts also confirms an active tracked Facebook page for Majii with approximately 2.6K likes.\", \"sources\": [\"https://www.youtube.com/@Majii_ro\", \"https://soundcharts.com/en/artist/b05f01d8-4d79-11e9-8604-e4434b16cb7a\"]}]}",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 30,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1424
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1591
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1424,
+  "total_output_tokens": 1591,
+  "total_thought_tokens": 2833,
+  "total_tokens": 5848,
+  "total_tool_use_tokens": 0
+ }
+}

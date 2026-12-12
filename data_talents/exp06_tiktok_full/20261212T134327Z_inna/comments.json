@@ -1,0 +1,2042 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "https://www.tiktok.com/@inna/video/7650457312271830294"
+    ],
+    "commentsPerPost": 50,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "OeWMwyUoLeTee6kcQ",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 4,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 150,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "4kav8XpAOmZPLtMh8"
+  ],
+  "posts_rescraped": 4,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651170592665961238",
+      "text": "I SAW Y'ALL. I WAS WORKING AT THE STATION AND I WAS SO CONFUSED",
+      "created": "2026-06-14T08:49:53.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652738539596284694",
+      "text": "Nice AI song",
+      "created": "2026-06-18T14:14:23.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651012559483716384",
+      "text": "If this ain’t Wizz air’s new boarding music I swear 👀🤎",
+      "created": "2026-06-13T22:36:56.000Z",
+      "likes": 18,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651685733405590294",
+      "text": "um Inna doing a video in budapest nyugati",
+      "created": "2026-06-15T18:08:50.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651152193349059350",
+      "text": "Ez BP, nyugati😅",
+      "created": "2026-06-14T07:38:31.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651175734929539873",
+      "text": "Budapest-Nyugati 😁",
+      "created": "2026-06-14T09:09:52.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651121045130478338",
+      "text": "If it comes to MÁV, you’re not going anywhere darling.",
+      "created": "2026-06-14T05:38:02.000Z",
+      "likes": 2463,
+      "replies": 8,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651114135741448982",
+      "text": "📍Budapest Nyugati Station 🚉",
+      "created": "2026-06-14T05:11:52.000Z",
+      "likes": 354,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650988519107937046",
+      "text": "Nyugati Pályaudvar kicked in😂",
+      "created": "2026-06-13T21:03:14.000Z",
+      "likes": 936,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651296309362787094",
+      "text": "Vitézy egész fasza reklámot intézett a MÁV-nak",
+      "created": "2026-06-14T16:57:48.000Z",
+      "likes": 346,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650910275088270102",
+      "text": "Sooo.. advertising coca cola some years ago and now Wizz!?",
+      "created": "2026-06-13T15:59:37.000Z",
+      "likes": 132,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651179785750446870",
+      "text": "Sorry ma'am, that luggage is too big, that will be 75 euros if you want to take it with you😂😂",
+      "created": "2026-06-14T09:25:36.000Z",
+      "likes": 253,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651037071851979542",
+      "text": "",
+      "created": "2026-06-14T00:12:15.000Z",
+      "likes": 385,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650921091821814560",
+      "text": "bills can't be that high😭",
+      "created": "2026-06-13T16:41:50.000Z",
+      "likes": 171,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651670736175989506",
+      "text": "bezzeg amikor én járok a nyugatiban, csak csövesek vannak",
+      "created": "2026-06-15T17:10:35.000Z",
+      "likes": 115,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651153316362437398",
+      "text": "Deja vu fesztivalra ment biztos a Napfeny ic vel",
+      "created": "2026-06-14T07:42:50.000Z",
+      "likes": 135,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650930331474412310",
+      "text": "nyugati Budapest😀😀i love Inna🥰🥰🥰",
+      "created": "2026-06-13T17:17:30.000Z",
+      "likes": 163,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651958422254076694",
+      "text": "HOLY NO.",
+      "created": "2026-06-16T11:47:03.000Z",
+      "likes": 72,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650929359606055682",
+      "text": "Semn de recesiune economica",
+      "created": "2026-06-13T17:13:54.000Z",
+      "likes": 77,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7653403346967970582",
+      "text": "Genuinely the worst song",
+      "created": "2026-06-20T09:14:08.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651744447465915158",
+      "text": "Ahh, szóval ezért volt nem rég lezárva a Nyugati!",
+      "created": "2026-06-15T21:56:42.000Z",
+      "likes": 8,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651280431811969814",
+      "text": "hugyosfecske a hatterben igazan autentikussa teszi",
+      "created": "2026-06-14T15:56:05.000Z",
+      "likes": 20,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650987141014618902",
+      "text": "✨Nyugati pályaudvar✨",
+      "created": "2026-06-13T20:57:53.000Z",
+      "likes": 79,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651396245160575766",
+      "text": "Bp nyugati",
+      "created": "2026-06-14T23:25:53.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651266502607454998",
+      "text": "Budapest",
+      "created": "2026-06-14T15:01:58.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652743800255316758",
+      "text": "Sponsored by Suno AI",
+      "created": "2026-06-18T14:34:43.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650970347092984598",
+      "text": "Metropolitan by České Dráhy on the left moment 👈☺️",
+      "created": "2026-06-13T19:52:44.000Z",
+      "likes": 39,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651313831319110402",
+      "text": "Nyugati??",
+      "created": "2026-06-14T18:05:37.000Z",
+      "likes": 12,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651904423141098262",
+      "text": "budapest",
+      "created": "2026-06-16T08:17:47.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651226570325590806",
+      "text": "",
+      "created": "2026-06-14T12:27:02.000Z",
+      "likes": 40,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652012206688862978",
+      "text": "Ia vezi Inna, incape?",
+      "created": "2026-06-16T15:15:48.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651172717668041494",
+      "text": "whos coming Budapest????",
+      "created": "2026-06-14T08:58:01.000Z",
+      "likes": 4,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651681563062928130",
+      "text": "The same country vid is taken",
+      "created": "2026-06-15T17:52:35.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652377506788475670",
+      "text": "They didn’t allow you to film your little TikTok on the airport, so u had to go to a railway station? 😅😅😅",
+      "created": "2026-06-17T14:53:23.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652089327636693780",
+      "text": "Budapest , Hungary 🇭🇺",
+      "created": "2026-06-16T20:15:16.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651677825850770198",
+      "text": "just imagine: filmarea asta în gara de nord🥲",
+      "created": "2026-06-15T17:38:12.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651338034528830229",
+      "text": "What’s the name of this song?",
+      "created": "2026-06-14T19:39:32.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650928582080463623",
+      "text": "Argentina ? 🇦🇷",
+      "created": "2026-06-13T17:10:35.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651228038000935702",
+      "text": "La inna forte múlt place in Budapesta cum stiu sí sa stabilit acolo",
+      "created": "2026-06-14T12:32:49.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650910205266723606",
+      "text": "INNA SEE YOU IN ALBA IULIA, DE ABIA AȘTEPT!!🫶🏻😩",
+      "created": "2026-06-13T15:59:31.000Z",
+      "likes": 19,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650910739524436758",
+      "text": "Supporting small creators",
+      "created": "2026-06-13T16:01:37.000Z",
+      "likes": 34,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650909918477140758",
+      "text": "Esrly",
+      "created": "2026-06-13T15:58:25.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653062864999891734",
+      "text": "Wizz away, Morenito .. The Queen of Summer is back ✨🩷",
+      "created": "2026-06-19T11:12:55.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653051013347361558",
+      "text": "The Queen is backk ! 😍🤍",
+      "created": "2026-06-19T10:26:51.000Z",
+      "likes": 31,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653218557416997653",
+      "text": "Ya salioooo???",
+      "created": "2026-06-19T21:17:10.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653153347339682582",
+      "text": "Has some Flamenco vibes",
+      "created": "2026-06-19T17:03:58.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653113924322165525",
+      "text": "Inna una vez más demostrando que ama el español porque siempre que hace una canción en español es un tremendo temazo",
+      "created": "2026-06-19T14:30:52.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653171893369242400",
+      "text": "EÎn ,Eu nu am Stăpàn❤️",
+      "created": "2026-06-19T18:15:59.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653060856380752662",
+      "text": "La cei 25 de ani ai ei.. arata incredibil 🔥🔥❤️",
+      "created": "2026-06-19T11:05:05.000Z",
+      "likes": 2,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653051486968464135",
+      "text": "lnna come back🥰🥰🥰",
+      "created": "2026-06-19T10:28:32.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653408556309938966",
+      "text": "Inna un temazooooo saludos desde España 🥰👍",
+      "created": "2026-06-20T09:34:22.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653053392809591574",
+      "text": "Summer Queen!💙💙💙",
+      "created": "2026-06-19T10:36:08.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653538530979250962",
+      "text": "Hermosaaaaa",
+      "created": "2026-06-20T17:58:32.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653128270654948117",
+      "text": "inna la reina del verano",
+      "created": "2026-06-19T15:26:37.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653052103712342806",
+      "text": "Bulgaria wheennnn??? 😫",
+      "created": "2026-06-19T10:31:16.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653051320538088213",
+      "text": "помогать?",
+      "created": "2026-06-19T10:27:57.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7655458260446872352",
+      "text": "",
+      "created": "2026-06-25T22:08:18.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653050918828688150",
+      "text": "la fixx loll",
+      "created": "2026-06-19T10:26:30.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653050794971497238",
+      "text": "E absolut wow💅🏼🎀🫶🏼",
+      "created": "2026-06-19T10:26:08.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653124351638651670",
+      "text": "azi e ziua 🥰❤️❤️ai lansat-o chiar de ziua mea ❤️ce tare 🫶🫶",
+      "created": "2026-06-19T15:11:31.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653070040380965654",
+      "text": "Our queen is queening 🤩🤩🤩🤩",
+      "created": "2026-06-19T11:40:54.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653050901972910870",
+      "text": "♥️♥️♥️from Constanta",
+      "created": "2026-06-19T10:26:31.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653057000523760406",
+      "text": "I'm in looove, an another summer anthem 💃🏼✨❤️",
+      "created": "2026-06-19T10:50:08.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653128591936946962",
+      "text": "This gal always doing a banger song🔥🔥 Bravo👏👏👏👏👏",
+      "created": "2026-06-19T15:27:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7659941009623499540",
+      "text": "Hasta hablando te adoraré,\npegaito ahí donde se mueve,\nen la fiesta tan envidiosa, bien envidiosa bailaba'.\"",
+      "created": "2026-07-08T00:03:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7657649012653474593",
+      "text": "That outfit thoe 🤩😳🥰😮‍💨🫠",
+      "created": "2026-07-01T19:49:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7667512939330683666",
+      "text": "🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰🥰 I love you ❤️",
+      "created": "2026-07-28T09:46:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7686476206863090453",
+      "text": "Gracias Polo videos grande☺️",
+      "created": "2026-09-17T12:13:40.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653050611082019606",
+      "text": "OMGGGGGGG",
+      "created": "2026-06-19T10:25:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652070692154000150",
+      "text": "is that....?😂",
+      "created": "2026-06-16T19:02:37.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7652801366193439490",
+      "text": "a taurus! ❤️",
+      "created": "2026-06-18T18:18:04.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7654249214645797654",
+      "text": "❤️💋❤️...INNA...❤️💋❤️",
+      "created": "2026-06-22T15:56:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651225922381366038",
+      "text": "shoutout to MÁV",
+      "created": "2026-06-14T12:24:29.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651965305661866774",
+      "text": "Nyugati pályaudvar",
+      "created": "2026-06-16T12:13:58.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7654249565260792598",
+      "text": "❤️💋❤️...INNA...❤️💋❤️",
+      "created": "2026-06-22T15:57:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653558564175577877",
+      "text": "frumosita🥰",
+      "created": "2026-06-20T19:16:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653185762938389269",
+      "text": "Супер🔥",
+      "created": "2026-06-19T19:09:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653160894109893398",
+      "text": "🥳🥳🥳 Perfecta!",
+      "created": "2026-06-19T17:33:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7655819494510986004",
+      "text": "gihjl😂😁😁😳😳😏gigante encrucijada efjggkbxg\ndjlñ",
+      "created": "2026-06-26T21:30:19.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653326327558456065",
+      "text": "Guapa. 💃💃💃🧑‍🩰🧑‍🩰 WEPA eeeee🎶🎶🎶🎶👏👏",
+      "created": "2026-06-20T04:15:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651160367820768022",
+      "text": "Inna the bills can't be this high",
+      "created": "2026-06-14T08:10:08.000Z",
+      "likes": 634,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651890538283942678",
+      "text": "My moms sister works at wizair",
+      "created": "2026-06-16T07:23:59.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7652415991360455426",
+      "text": "Are you singing in 2027 Eurovision songcontest?",
+      "created": "2026-06-17T17:22:36.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7653098534544016150",
+      "text": "Good to hear real artist and real human work in a world of AI 👌🫶 Keep going Inna, you are in my playlist since 2009",
+      "created": "2026-06-19T13:31:22.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650465127553368854",
+      "text": "The Queen of Europop! Summer has officially begun 🩷✈️",
+      "created": "2026-06-12T11:12:28.000Z",
+      "likes": 603,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651891963072135958",
+      "text": "Ferihegyen Airport?",
+      "created": "2026-06-16T07:29:19.000Z",
+      "likes": 5,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650634665385558800",
+      "text": "The best 😍🇻🇪🇻🇪🇻🇪🇻🇪🇻🇪",
+      "created": "2026-06-12T22:10:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650479058744935190",
+      "text": "Ryanair watching this 🤭",
+      "created": "2026-06-12T12:06:26.000Z",
+      "likes": 98,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7653283825032954646",
+      "text": "....jól sikerült videó, az más kérdés hogy INNA-e valami jó , finom kávét vagy hasonlót..😁😁🤭😉😅",
+      "created": "2026-06-20T01:31:39.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650458086121276182",
+      "text": "Minunată noua melodie.Îmi place mult🥰🥰",
+      "created": "2026-06-12T10:44:59.000Z",
+      "likes": 2,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651307247683519254",
+      "text": "",
+      "created": "2026-06-14T17:40:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7661773991837369096",
+      "text": "top Inna",
+      "created": "2026-07-12T22:36:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7653043185107976982",
+      "text": "inna bby what are we doing",
+      "created": "2026-06-19T09:56:41.000Z",
+      "likes": 29,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650548394214032149",
+      "text": "İ LOVE YOU İNNA FROM TÜRKİYE 🇹🇷",
+      "created": "2026-06-12T16:40:36.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650504784257073942",
+      "text": "The Queen of Summer 🥰",
+      "created": "2026-06-12T13:46:17.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650528249882034958",
+      "text": "Canción del verano ‼️🔥💘",
+      "created": "2026-06-12T15:17:37.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650458710422848278",
+      "text": "Appeler moi quand ça perse",
+      "created": "2026-06-12T10:47:30.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650602332959408918",
+      "text": "Avec cette musique, on pourra voyager de partout 🥰 Merci INNA",
+      "created": "2026-06-12T20:04:44.000Z",
+      "likes": 4,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650503712259212054",
+      "text": "Ryanair right now",
+      "created": "2026-06-12T13:42:03.000Z",
+      "likes": 754,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7652420517673403158",
+      "text": "",
+      "created": "2026-06-17T17:40:15.000Z",
+      "likes": 24,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651856660113261314",
+      "text": "When Inna is older than me, but looks 20 years younger 😅🫶🏻 such an inspiration 🥰😍",
+      "created": "2026-06-16T05:12:23.000Z",
+      "likes": 15,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7652428112911598358",
+      "text": "inna making wizair ads wasnt on my 2026 bingo",
+      "created": "2026-06-17T18:09:42.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7654037497127944978",
+      "text": "inna the kind of artist that don't have any bad song 😎",
+      "created": "2026-06-22T02:15:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650461058897806102",
+      "text": "It's a perfect anthem, summer is heeeere ✈️😍☀️",
+      "created": "2026-06-12T10:56:38.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650642541801177878",
+      "text": "She forgot the magic keywords: Wi-Fi and Starlink xD",
+      "created": "2026-06-12T22:40:58.000Z",
+      "likes": 39,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650457879183901462",
+      "text": "EARLYY TE IUBESC INNA TE-AM VAZUT ÎN TARGOVISTEE",
+      "created": "2026-06-12T10:44:24.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7652075378085200662",
+      "text": "My favourite Alicante bag song😂🔥",
+      "created": "2026-06-16T19:20:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650602538010510102",
+      "text": "The Queen of commercials",
+      "created": "2026-06-12T20:05:30.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7665062568122401558",
+      "text": "inna plis Ryanair",
+      "created": "2026-07-21T19:17:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650469426160026390",
+      "text": "LET’S GO 🔥🔥🔥",
+      "created": "2026-06-12T11:28:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650520894280680214",
+      "text": "Omfgggggggggf😍😍😍😍❤️❤️❤️😍😍",
+      "created": "2026-06-12T14:48:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653166953238037280",
+      "text": "Esti top in video, piesa e la fel 🔥dar ar trebui concediati cei care au facut videoclipul, nu se potrivesc deloc unele cadre cu piesa, mai ales la inceput",
+      "created": "2026-06-19T17:56:43.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7655962284233900822",
+      "text": "Daleeee INNA 😍🫠 te amo con todo mi corazón ♥️",
+      "created": "2026-06-27T06:44:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7650924440398267158",
+      "text": "I love this song",
+      "created": "2026-06-13T16:54:39.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651033466021610262",
+      "text": "holy nyugati",
+      "created": "2026-06-13T23:58:21.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650909707820993814",
+      "comment_id": "7651172284476605206",
+      "text": "Budapest 🇭🇺❤️",
+      "created": "2026-06-14T08:56:30.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651913656850547478",
+      "text": "",
+      "created": "2026-06-16T08:53:31.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650457698173469462",
+      "text": "first. 🇵🇱",
+      "created": "2026-06-12T10:43:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650459477741765398",
+      "text": "😍😍😍😍 let’s goooo!",
+      "created": "2026-06-12T10:50:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7715374250220389142",
+      "text": "🥰🥰❤️❤️🌟🌟👸👸",
+      "created": "2026-12-04T09:14:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653644851804029703",
+      "text": "amor tenía que durar como 5 minutos 🔥🔥🔥",
+      "created": "2026-06-21T00:51:12.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653079910500074260",
+      "text": "Inna @Enrique Erda @Carol Adriana @Gree Ruiz @Harold M MP @Stephanie Barboza Ro @Paul Montalvan @Tachi Love💚 @Gloria Ortiz 🫧 @HUGEL @David Guetta",
+      "created": "2026-06-19T12:18:56.000Z",
+      "likes": 7,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653111190998516497",
+      "text": "@INNA IS BACK 🔥 UN TEMA DIGNO PARA UNA REINNA, AQUI LOS MEXICANOS 🇲🇽 APOYANDO A LA REINNA MAS LATINNA",
+      "created": "2026-06-19T14:20:14.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653065318822413078",
+      "text": "@INNA Me tooo🥰",
+      "created": "2026-06-19T11:22:22.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7677522071484777237",
+      "text": "🥰",
+      "created": "2026-08-24T09:07:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7677522085027218196",
+      "text": "😂",
+      "created": "2026-08-24T09:07:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653567081636446997",
+      "text": "🔥❤️",
+      "created": "2026-06-20T19:49:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653552678446039830",
+      "text": "🥰🥰🥰",
+      "created": "2026-06-20T18:53:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653549804464112406",
+      "text": "@i don't care",
+      "created": "2026-06-20T18:42:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653517337018942209",
+      "text": "🥰🥰🥰",
+      "created": "2026-06-20T16:36:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653486021245436694",
+      "text": "✌️✌️👀",
+      "created": "2026-06-20T14:34:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653485386077307666",
+      "text": "👍👍👍",
+      "created": "2026-06-20T14:32:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653472610690843399",
+      "text": "🥰😍",
+      "created": "2026-06-20T13:42:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7653050459975945494",
+      "comment_id": "7653365190449103637",
+      "text": "🥰🥰🥰",
+      "created": "2026-06-20T06:46:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651817062134465302",
+      "text": "",
+      "created": "2026-06-16T02:40:13.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651627409238868758",
+      "text": "",
+      "created": "2026-06-15T14:22:39.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651813888212091670",
+      "text": "",
+      "created": "2026-06-16T02:27:55.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7652675755419517718",
+      "text": "Gyönyörű szép vagy édes ❤ Imádlak ❤🥰 puszika 💋💋🌹",
+      "created": "2026-06-18T10:10:45.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650474351447737111",
+      "text": "Love you Goddess ❤️❤️❤️❤️❤️❤️❤️",
+      "created": "2026-06-12T11:48:05.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650457724648866582",
+      "text": "Top 🔝",
+      "created": "2026-06-12T10:43:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7651664583715373846",
+      "text": "WIZZ >>>",
+      "created": "2026-06-15T16:46:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650810904052990742",
+      "text": "La fix,am ce melodie sa pun pe story pe 1 iulie cand zbor cu wizz spre spania❤️🇪🇸",
+      "created": "2026-06-13T09:34:04.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7653034387617563414",
+      "text": "Vampire 🧛😍😍😍",
+      "created": "2026-06-19T09:22:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7653026194833998614",
+      "text": "im a riz riz riz away ?",
+      "created": "2026-06-19T08:50:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7653025148791767811",
+      "text": "We flew by wizzair and it was amazing we even have the bear plush",
+      "created": "2026-06-19T08:46:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650467487775965974",
+      "text": "who play this tracks?",
+      "created": "2026-06-12T11:21:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650458259690128150",
+      "text": "Such a Beautiful Track🙌🔊🤩✈️👏🫶🌹",
+      "created": "2026-06-12T10:45:43.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650489793633682197",
+      "text": "inna sin duda eres una mujer muy talentosa 😍😍 todas tus músicas tienen un toque que nos enamora",
+      "created": "2026-06-12T12:47:54.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650578419747570454",
+      "text": "🥰😍🤗...INNA...🤗😍🥰",
+      "created": "2026-06-12T18:31:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7650457312271830294",
+      "comment_id": "7650582561219986198",
+      "text": "WoW👌💯🤩🤩🤩",
+      "created": "2026-06-12T18:48:00.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655261517316326146",
+      "text": "Katseye",
+      "created": "2026-06-25T09:24:48.000Z",
+      "likes": 15,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7665215192150229778",
+      "text": "el morenito",
+      "created": "2026-07-22T05:09:57.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654236517574034184",
+      "text": "anyone knows where the jeans are from? ❤️",
+      "created": "2026-06-22T15:07:04.000Z",
+      "likes": 12,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654738245650023175",
+      "text": "Your old songs better 😭",
+      "created": "2026-06-23T23:34:12.000Z",
+      "likes": 210,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7675244625334485780",
+      "text": "ınna🥰",
+      "created": "2026-08-18T05:49:20.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654245042122998550",
+      "text": "Inna, make this video again and your video will go viral.",
+      "created": "2026-06-22T15:40:16.000Z",
+      "likes": 22,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7675363778313388816",
+      "text": "I love this mood!",
+      "created": "2026-08-18T13:31:34.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654315674852786965",
+      "text": "INNA",
+      "created": "2026-06-22T20:14:32.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654108842553459476",
+      "text": "me encantaaa😍",
+      "created": "2026-06-22T06:51:53.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7662310748627141398",
+      "text": "wc",
+      "created": "2026-07-14T09:19:33.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7663374528672056078",
+      "text": "SONG OF THE SUMMER❤️",
+      "created": "2026-07-17T06:07:55.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7663861998593082119",
+      "text": "красоточка ♥️♥️♥️♥️♥️",
+      "created": "2026-07-18T13:38:48.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654544324756374294",
+      "text": "INNA espectacular woman beautiful love ♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️",
+      "created": "2026-06-23T11:01:48.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654125777331536662",
+      "text": "Minunat🥰",
+      "created": "2026-06-22T07:57:34.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655029567971689248",
+      "text": "Mega🥰🔥",
+      "created": "2026-06-24T18:24:45.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7666200094689297160",
+      "text": "very hot 😍",
+      "created": "2026-07-24T20:51:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655284509663675169",
+      "text": "Childhood crush",
+      "created": "2026-06-25T10:54:05.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654250224782148354",
+      "text": "❤️💋❤️...INNA...❤️💋❤️",
+      "created": "2026-06-22T16:00:28.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7657073898318316291",
+      "text": "wao",
+      "created": "2026-06-30T06:38:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654165247435473686",
+      "text": "Esti superbaaaa❤️😘😘😘",
+      "created": "2026-06-22T10:30:38.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655723995762279190",
+      "text": "How come Samsung is already better than Apple in everything?",
+      "created": "2026-06-26T15:19:31.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7659871260235875080",
+      "text": "perfekt woman 🥰🥰🥰🥰",
+      "created": "2026-07-07T19:32:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654302669671105302",
+      "text": "Thalia de Romania",
+      "created": "2026-06-22T19:23:53.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7661254980888003350",
+      "text": "Bună ziua surioara mea cea scumpă Ina Îți doresc multă sănătate fericire și tot ce îți dorești Ești foarte dulce scumpă și minunată fericită îți doresc fără tine frumoasă și o zi minunată felicitări Deci numărul😁",
+      "created": "2026-07-11T13:02:26.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654443737032196881",
+      "text": "i love the outfitss 😭",
+      "created": "2026-06-23T04:31:43.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654131881555051282",
+      "text": "Oh my😍😍😍",
+      "created": "2026-06-22T08:28:25.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7661238023128253206",
+      "text": "❤️superbă",
+      "created": "2026-07-11T11:56:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654315764173767445",
+      "text": "❤️❤️INNA",
+      "created": "2026-06-22T20:14:41.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654446864557785876",
+      "text": "Regreso.... 💚",
+      "created": "2026-06-23T04:43:36.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7657174465784808214",
+      "text": "el top de la del medio lo tiene manon",
+      "created": "2026-06-30T13:08:03.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655685638227264258",
+      "text": "todas las canciones de esta mujer me suenan igual",
+      "created": "2026-06-26T12:50:35.000Z",
+      "likes": 17,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654119580738765589",
+      "text": "La reinaaaaa del verano ✨ te amo Inna",
+      "created": "2026-06-22T07:33:23.000Z",
+      "likes": 33,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7669283136139772693",
+      "text": "😍waoooo me encantan super ❤️🇷🇴❤️🇲🇽🥰🌹😍🌹😍🌹🥰💞😘😘😘😘",
+      "created": "2026-08-02T04:15:44.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655305569855980291",
+      "text": "tu es trop fraîche",
+      "created": "2026-06-25T12:15:42.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655270392952996640",
+      "text": "",
+      "created": "2026-06-25T09:59:20.000Z",
+      "likes": 90,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7657165139041338134",
+      "text": "Perfecto Bravísimo 👍🔥",
+      "created": "2026-06-30T12:31:52.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7670940632663556882",
+      "text": "😳😳😳😳",
+      "created": "2026-08-06T15:27:31.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655457993551840022",
+      "text": "@lucky_6806: Nadie sabe dónde tengo los likes reales😅\n　　\n1h 　 Responder 　 　 　♡101,00mil",
+      "created": "2026-06-25T22:07:17.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7657168571315651350",
+      "text": "",
+      "created": "2026-06-30T12:45:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7656567280298918688",
+      "text": "Eif Aymen",
+      "created": "2026-06-28T21:52:04.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654562669484409620",
+      "text": "Ai fost genială la Kaleidoscop. Te-am așteptat cu sufletul plin de emoții. Am savurat fiecare piesă. Și dansurile fetelor au fost un detaliu ce a completat prezența scenică. Sper că vei mai reveni în Moldova. 🥰🧸💯🔥😘🌸🎉👏🏻🎶💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛💛",
+      "created": "2026-06-23T12:12:53.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7661682820431315734",
+      "text": "❤️💋❤️...INNA...❤️💋❤️",
+      "created": "2026-07-12T16:42:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654372690837537558",
+      "text": "",
+      "created": "2026-06-22T23:56:22.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7657010245676122901",
+      "text": "more love",
+      "created": "2026-06-30T02:30:51.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654102866521015062",
+      "text": "Firsttt💞",
+      "created": "2026-06-22T06:28:46.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654815753505424148",
+      "text": "como se llama la rubia?👀",
+      "created": "2026-06-24T04:34:51.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654765780109869845",
+      "text": "We loveeeeee 💃🥰",
+      "created": "2026-06-24T01:21:08.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7655610629555192584",
+      "text": "INNA is SHAKIRA",
+      "created": "2026-06-26T07:59:26.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654142329749570326",
+      "text": "Perfect!! I'm going to learn it 💃🏼✨",
+      "created": "2026-06-22T09:01:42.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@inna/video/7654102588161281283",
+      "comment_id": "7654252537985385234",
+      "text": "Ameee 😍😍😍 🇻🇪🇻🇪🇻🇪🇻🇪",
+      "created": "2026-06-22T16:09:11.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}
