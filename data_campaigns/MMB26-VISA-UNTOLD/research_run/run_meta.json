@@ -4,5 +4,45 @@
   "agent": "deep-research-preview-04-2026",
   "mode": "stream",
   "started_at": "2026-12-12T19:08:41+00:00",
-  "interaction_id": "v1_Chd1cHNkYTZPT0RMbTZrZFVQazg3bDRBTRIXdXBzZGE2T09ETG02a2RVUGs4N2w0QU0"
+  "interaction_id": "v1_Chd1cHNkYTZPT0RMbTZrZFVQazg3bDRBTRIXdXBzZGE2T09ETG02a2RVUGs4N2w0QU0",
+  "finished_at": "2026-12-12T19:47:57+00:00",
+  "elapsed_seconds": 2356.0,
+  "status": "completed",
+  "chars": 85393,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "youtube_videos": {
+    "ok": 9,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:untold-creators-by-visa-from-first-step-to-mainstage",
+    "ids_mapped": 6,
+    "rows_excluded": 61,
+    "confidence_downgraded": 1,
+    "graph_enrichments": 1,
+    "entities_added": 6,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
 }

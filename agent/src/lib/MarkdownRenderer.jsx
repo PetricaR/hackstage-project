@@ -7,6 +7,39 @@ import { normalizeSymbols } from './symbols.js';
 // ("~2.100 €/m² … ~2.300 €/m²"), and GFM's default struck out the text between.
 const REMARK_PLUGINS = [[remarkGfm, { singleTilde: false }]];
 
+const hastText = (node) => (node.type === 'text' ? node.value : (node.children || []).map(hastText).join(''));
+
+const childElements = (node, ...tags) => (node.children || []).filter((c) => tags.includes(c.tagName));
+
+/** Column count on the table and the column's header on each cell: the narrow card layout needs both. */
+function labelCells(table) {
+  const rows = childElements(table, 'thead', 'tbody').flatMap((section) => childElements(section, 'tr'));
+  const labels = rows.length ? childElements(rows[0], 'th').map((th) => hastText(th).trim()) : [];
+  table.properties = { ...table.properties, dataCols: Math.min(labels.length, 5) };
+  for (const row of rows) {
+    childElements(row, 'td').forEach((td, i) => {
+      if (labels[i]) td.properties = { ...td.properties, dataLabel: labels[i] };
+    });
+  }
+}
+
+/** Prepares tables, and turns the `<br>` Gemini writes inside cells into a line break (other HTML stays text). */
+function rehypeAnswer() {
+  const visit = (node) => {
+    if (node.tagName === 'table') labelCells(node);
+    node.children?.forEach((child, i) => {
+      if (child.type === 'raw' && /^<br\s*\/?>$/i.test(child.value.trim())) {
+        node.children[i] = { type: 'element', tagName: 'br', properties: {}, children: [] };
+      } else {
+        visit(child);
+      }
+    });
+  };
+  return visit;
+}
+
+const REHYPE_PLUGINS = [rehypeAnswer];
+
 function textOf(children) {
   return React.Children.toArray(children)
     .map((c) => {
@@ -22,8 +55,10 @@ function MdLink({ href, children }) {
   // Listing links must always expose the canonical imobiliare.ro offer URL.
   const showCanonical =
     external && /imobiliare\.ro\/oferta\//i.test(href) && label && !label.includes('imobiliare.ro');
+  // A bare URL may break anywhere; worded links wrap like the text around them.
+  const bareUrl = /^(https?:\/\/|www\.)\S+$/i.test(label);
   return (
-    <a href={href} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+    <a href={href} className={bareUrl ? 'break-all' : undefined} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
       {children}
       {showCanonical && (
         <>
@@ -38,10 +73,16 @@ function MdLink({ href, children }) {
 const BASE_COMPONENTS = {
   a: MdLink,
   // Wide tables and code scroll horizontally: make them keyboard-reachable.
-  table: ({ children }) => (
+  // In a narrow panel the rows become cards instead (see `.md-table` in index.css).
+  table: ({ node, ...props }) => (
     <div className="md-table" tabIndex={0} role="group" aria-label="Tabel">
-      <table>{children}</table>
+      <table {...props} />
     </div>
+  ),
+  td: ({ node, children, ...props }) => (
+    <td {...props}>
+      <div className="md-cell">{children}</div>
+    </td>
   ),
   th: ({ node, ...props }) => <th scope="col" {...props} />,
   pre: ({ node, ...props }) => <pre tabIndex={0} {...props} />,
@@ -94,7 +135,7 @@ export default memo(function MarkdownRenderer({ text, compact = false }) {
 
   return (
     <div className={compact ? 'md md-compact' : 'md'}>
-      <ReactMarkdown remarkPlugins={REMARK_PLUGINS} components={components}>
+      <ReactMarkdown remarkPlugins={REMARK_PLUGINS} rehypePlugins={REHYPE_PLUGINS} components={components}>
         {source}
       </ReactMarkdown>
     </div>

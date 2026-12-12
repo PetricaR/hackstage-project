@@ -233,6 +233,16 @@ describe('MarkdownRenderer', () => {
     expect(container.textContent).toBe('**Text** intact');
   });
 
+  it('labels table cells with their column for the narrow card layout', () => {
+    const md = '| Talent | **Scor** |\n| :--- | :---: |\n| Selly | 0.794<br>OK <script>x</script> |';
+    const { container } = render(<MarkdownRenderer text={md} />);
+    expect(container.querySelector('table').dataset.cols).toBe('2');
+    const cell = container.querySelectorAll('td')[1];
+    expect(cell.dataset.label).toBe('Scor');
+    expect(cell.querySelector('br')).not.toBeNull();
+    expect(cell.querySelector('script')).toBeNull();
+  });
+
   it('renders GFM tables, nested lists and safe links', () => {
     const md = [
       '| Zonă | Preț |',

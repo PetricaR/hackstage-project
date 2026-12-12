@@ -68,7 +68,7 @@ it("reports the user's selections in the graph", () => {
 
 it('plays the agent steps one after another, and hands the graph back when the user clicks', async () => {
   const { doc, win, onStage, update } = mount({ trace: { id: 't', live: true, steps: [] } });
-  expect(screen.getByRole('region', { name: 'Ce face agentul în graf' })).toHaveTextContent('Se gândește…');
+  expect(screen.getByRole('region', { name: 'Traseul agentului' })).toHaveTextContent('Se gândește…');
 
   // The call names Avon: it lights up while the tool runs.
   const running = step('a', { status: 'running', args: { brand: 'avon' } });
@@ -129,7 +129,7 @@ describe('the node in the steps panel', () => {
     expect(onStage()).toHaveLength(3); // turning a page completes the step on the graph
     wait(5000);
     expect(card('Lidl')).toBeInTheDocument(); // the tour does not take the page back
-    expect(screen.getByRole('region', { name: 'Ce face agentul în graf' })).toContainElement(card('Lidl'));
+    expect(screen.getByRole('region', { name: 'Traseul agentului' })).toContainElement(card('Lidl'));
   });
 
   it('opens at the first node, without the tour, in a reopened conversation', () => {

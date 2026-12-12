@@ -17,12 +17,12 @@ export function AgentTrace({ steps: all, live, currentId, note, onNote, onPlay, 
   const running = steps.some((s) => s.status === 'running');
   return (
     <section
-      aria-label="Ce face agentul în graf"
+      aria-label="Traseul agentului"
       className={cx('absolute flex w-[19rem] max-w-[calc(100%-5.25rem)] flex-col overflow-hidden rounded-xl border border-outline-variant/60 bg-surface shadow-elevation-2', className)}
     >
       <div className="flex h-9 shrink-0 items-center gap-2 pl-3 pr-1">
         <AiMark className="h-4 w-4 shrink-0" animated={live} />
-        <h2 className="min-w-0 flex-1 truncate text-label-lg text-on-surface">{live ? 'Agentul lucrează în graf' : 'Ce a făcut agentul în graf'}</h2>
+        <h2 className="min-w-0 flex-1 truncate text-label-lg text-on-surface">{live ? 'Agentul lucrează în graf' : 'Traseul agentului'}</h2>
         <IconButton size="sm" icon={X} label="Înapoi la tot graful" onClick={onClose} />
       </div>
       <ol className={cx('scroll-thin max-h-40 overflow-y-auto px-1.5 pb-1.5', note ? 'min-h-[3.5rem]' : 'min-h-0')}>

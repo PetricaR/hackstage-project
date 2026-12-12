@@ -4,5 +4,45 @@
   "agent": "deep-research-preview-04-2026",
   "mode": "stream",
   "started_at": "2026-12-12T19:08:47+00:00",
-  "interaction_id": "v1_Chd3SnNkYThuV0YtVDluc0VQZ3JtczJBVRIXd0pzZGE4bldGLVQ5bnNFUGdybXMyQVU"
+  "interaction_id": "v1_Chd3SnNkYThuV0YtVDluc0VQZ3JtczJBVRIXd0pzZGE4bldGLVQ5bnNFUGdybXMyQVU",
+  "finished_at": "2026-12-12T19:48:19+00:00",
+  "elapsed_seconds": 2371.9,
+  "status": "completed",
+  "chars": 77992,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "youtube_videos": {
+    "ok": 1,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:beatagora",
+    "ids_mapped": 1,
+    "rows_excluded": 5,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 0,
+    "entities_added": 1,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
 }
