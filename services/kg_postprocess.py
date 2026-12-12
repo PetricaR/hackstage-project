@@ -59,6 +59,8 @@ LEGAL_RE = re.compile(r"\b(s\.?\s?r\.?\s?l\.?|s\.?\s?a\.?|ltd\.?|llc|gmbh|inc\.?
 PROFILE_URL_RE = re.compile(
     r"youtube\.com/(channel/|c/|user/|@[^/?#]+/?$)|instagram\.com/[^/?#]+/?$|tiktok\.com/@[^/?#]+/?$|facebook\.com/[^/?#]+/?$",
     re.I)
+GALA_RE = re.compile(r"award|gala|ceremon|premii|awards show", re.I)
+SEARCH_URL_RE = re.compile(r"/search\?|/results\?search_query=|[?&]q=", re.I)
 TURNOVER_RE = re.compile(r"turnover|cifr[aă] de afaceri|net profit|profit net|revenue|venituri", re.I)
 
 # agent entity_type -> graph node types that may represent the same thing
@@ -377,7 +379,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             continue
         url_col = next((c for c in ("evidence_url", "source_url", "url") if t.col(c)), None)
         for r in t.rows:
-            tracker = r.get("evidence_type") == "third_party_tracker" or (url_col and _is_tracker(r.get(url_col, "")))
+            url = r.get(url_col, "") if url_col else ""
+            tracker = r.get("evidence_type") == "third_party_tracker" or _is_tracker(url) or bool(SEARCH_URL_RE.search(url))
             if tracker and r["confidence"] in ("CONFIRMED", "CORROBORATED"):
                 r["confidence"] = "UNVERIFIED"
                 rep.downgraded.append(f"{name}: {r.get(t.header[0])} ({r.get(url_col, '')[:60]})")
@@ -403,6 +406,10 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             "KPI sourced from a profile/channel page, not from the campaign")
     exclude("events.csv", lambda r: r.get("campaign_id") not in (campaign_id, *agent_campaign_ids),
             "event not part of this campaign (e.g. award gala)")
+    exclude("events.csv", lambda r: bool(GALA_RE.search(f"{r.get('event_type', '')} {r.get('name', '')}")),
+            "award show/gala, not a campaign event")
+    exclude("people.csv", lambda r: (r.get("campaign_role") or "").strip().lower() in ("none", "none known", "n/a"),
+            "person with no role in this campaign")
     exclude("content.csv", lambda r: _blank(r.get("content_url")), "content item without URL")
     exclude("content.csv", lambda r: bool(PROFILE_URL_RE.search(r.get("content_url") or "")),
             "profile/channel URL, not an individual content item")
