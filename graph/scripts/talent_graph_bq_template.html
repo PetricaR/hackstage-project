@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WBT Talent Network · BigQuery Graph</title>
+<meta name="claude:search" content="The WBT talent Instagram follow network rebuilt on BigQuery Graph: a clustered network map whose data, shortest routes, reach, brokerage, triangles and suggested introductions all come from GQL queries against a BigQuery property graph. Route finder, hop-distance matrix, sizing by graph centrality, and the GQL behind every panel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a printed social-network map with an analyst's tool around it - quiet, exact, airy.
+   IDEA: the same clustered network diagram, now answered by a graph database: every number has its GQL beside it.
+   PICTURE: the white canvas, clusters labelled in bold capitals, a title block top-left; a route drawn in ink across it.
+   COLOUR and TYPE: white paper, near-black ink, four tier hues from the Tier nodes; Titillium Web, JetBrains Mono for GQL.
+   LAYOUT: controls rail | canvas | inspector; inspector drops below the canvas under 1180px, one column on phones. */
+:root{color-scheme:light;--bg:#ffffff;--panel:#f7f7f4;--raise:#ffffff;--line:#e4e4de;--ink:#161616;--muted:#666a70;--soft:#9a9ea4;--cell:#f0f0ec;--code:#f1f1ec;--kw:#1f5fae;--lab:#9a5b00}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Titillium Web",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr) 360px;height:100vh;min-height:720px}
+.side{border-right:1px solid var(--line);background:var(--panel);padding:18px 16px;display:flex;flex-direction:column;gap:16px;overflow:auto}
+.fld{display:flex;flex-direction:column;gap:6px;border:0;padding:0;margin:0}
+.fld>span,.fld>legend{color:var(--muted);font-size:13px;font-weight:600;padding:0;display:flex;justify-content:space-between;width:100%}
+input[type=search],select{height:40px;border:1px solid var(--line);border-radius:8px;background:var(--raise);padding:0 12px;font-size:16px;width:100%}
+select{padding:0 8px;font-size:15px}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;padding:3px;background:var(--raise)}
+.seg button{border:0;background:none;border-radius:6px;min-height:34px;color:var(--muted);font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.chk,.grp{display:flex;align-items:center;gap:10px;min-height:34px;border-radius:8px;padding:0 8px;margin:0 -8px}
+.chk:hover,.grp:hover{background:#ecece6}
+.chk input{width:16px;height:16px;accent-color:#161616;margin:0}
+.chk b,.grp b{margin-left:auto;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.sw{width:22px;border-top:2px solid #777;flex:none}.sw.one{border-top:1.5px dashed #aaa}
+.grp{border:0;background:none;width:calc(100% + 16px);text-align:left}
+.grp i{width:13px;height:13px;border-radius:50%;border:1px solid #222;flex:none}
+.grp[aria-pressed=false]{opacity:.4}.grp[aria-pressed=false] i{background:transparent!important}
+input[type=range]{width:100%;accent-color:#161616;height:28px}
+.ghost{border:1px solid var(--line);background:var(--raise);border-radius:8px;min-height:40px;font-weight:600}
+.ghost:hover{border-color:var(--soft)}
+.route{border:1px solid var(--line);background:var(--raise);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.route .row{display:grid;grid-template-columns:minmax(0,1fr) 40px;gap:6px;align-items:end}
+.route label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted);font-weight:600}
+.route .ghost{min-height:40px;padding:0}
+#routeOut{font-size:13px;line-height:1.4;color:var(--muted)}
+#routeOut:empty{display:none}
+#routeOut .steps{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:2px 0 4px}
+#routeOut .steps .chip{padding-right:8px}
+#routeOut b{color:var(--ink)}
+.src{color:var(--muted);font-size:13px;margin:auto 0 0}
+.src code{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--ink)}
+.note{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:13px;line-height:1.4;margin:0}
+.dash{width:14px;height:14px;border-radius:50%;border:1.5px dashed #222;flex:none;margin-top:2px}
+.node.unchk .dot{stroke-dasharray:3 2.5;stroke-width:1.4}
+.canvas{position:relative;overflow:hidden;background:var(--bg)}
+.canvas>svg{position:absolute;inset:0;width:100%;height:100%}
+#svg{cursor:grab;touch-action:none}#svg:active{cursor:grabbing}
+.ttl{position:absolute;top:26px;left:30px;pointer-events:none;max-width:min(380px,60%)}
+.ttl h1{font:900 clamp(26px,3.2vw,40px)/.95 "Titillium Web",system-ui,sans-serif;margin:0;text-transform:uppercase}
+.ttl .rule{height:2px;width:min(240px,100%);margin:12px 0 10px;background:linear-gradient(90deg,#4fb8c2,#e5a50a)}
+.ttl p{margin:0;font-size:16px;line-height:1.35;color:#333}
+.ttl .eng{display:inline-flex;gap:6px;align-items:center;margin-top:8px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 10px;background:#fff}
+.ttl .eng i{width:8px;height:8px;border-radius:50%;background:#4285f4}
+.zoom{position:absolute;right:16px;bottom:16px;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--raise)}
+.zoom button{width:44px;height:40px;border:0;background:none;font-size:17px}.zoom button+button{border-top:1px solid var(--line)}.zoom button:hover{background:var(--panel)}
+.canvas>#key{inset:16px 16px auto auto;width:220px;height:150px;pointer-events:none}
+#key circle{fill:none;stroke:#888}#key line{stroke:#aaa;stroke-dasharray:2 3}#key text{fill:var(--muted);font-size:12px}#key .t{fill:var(--ink);font-weight:700}
+.edge{fill:none;stroke-linecap:round;transition:opacity .2s}
+.edge.mut{stroke-opacity:.42;stroke-width:1.1}
+.edge.one{stroke-opacity:.3;stroke-width:.9;stroke-dasharray:3 3}
+.edge.unk{stroke-opacity:.16}
+.edge.hl{stroke-opacity:.95;stroke-width:2}
+.hop{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+.hop-n{font:700 12px "Titillium Web",sans-serif;fill:#fff}
+.hop-c{fill:var(--ink)}
+.node{cursor:pointer;transition:opacity .2s}
+.node .dot{stroke:#1d1d1d;stroke-width:1.1}
+.node .halo{fill:none;stroke:var(--ink);stroke-width:2;opacity:0}
+.node.sel .halo,.node.onroute .halo{opacity:1}.node:focus{outline:none}.node:focus-visible .halo{opacity:1;stroke-dasharray:4 3}
+.lbl{font-size:12px;font-weight:600;fill:#2b2b2b;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.gl .s{font-size:15px;fill:#3a3a3a}.gl .b{font-size:21px;font-weight:700;fill:var(--ink);text-transform:uppercase}
+.gl text{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+.fade{opacity:.12}.off{display:none}
+.mx-l{font-size:13px;fill:var(--muted);cursor:pointer}.mx-l.on{fill:var(--ink);font-weight:700}.mx-l.unc{font-style:italic}.mx-h{font-size:13px;fill:var(--muted)}
+.mx-n{font-size:11px;font-weight:700;pointer-events:none;text-anchor:middle}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.1);border-radius:8px;padding:8px 10px;font-size:13px;max-width:290px;opacity:0;transition:opacity .12s;z-index:3}
+.tip .h{display:flex;gap:8px;align-items:center}.tip img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.tip b{display:block;font-size:15px;line-height:1.2}.tip span{color:var(--muted)}
+.insp{border-left:1px solid var(--line);background:var(--panel);padding:18px 18px 28px;overflow:auto}
+.insp h2{font-size:18px;font-weight:700;margin:0 0 10px;line-height:1.25;text-wrap:balance}
+.insp h3{font-size:13px;font-weight:600;color:var(--muted);margin:22px 0 8px;display:flex;justify-content:space-between;gap:8px}
+.insp h3.big{font-size:15px;color:var(--ink);font-weight:700;border-top:1px solid var(--line);padding-top:16px;margin-top:26px}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kp div{background:var(--raise);padding:9px 10px}.kp b{display:block;font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}.kp span{color:var(--muted);font-size:12px;line-height:1.25;display:block}
+.back{border:0;background:none;color:var(--muted);padding:0;min-height:32px;margin-bottom:6px;font-weight:600}.back:hover{color:var(--ink)}
+.prof{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.prof img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;border:1px solid #222}
+.prof .nm{font-size:20px;font-weight:700;line-height:1.15}
+.prof a{color:var(--muted);text-decoration:none}.prof a:hover{color:var(--ink);text-decoration:underline}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--raise);border-radius:99px;padding:1px 8px;margin-top:4px}
+.badge i{width:9px;height:9px;border-radius:50%;border:1px solid #222}
+.meta{color:var(--muted);font-size:13px;margin:10px 0 0}
+.acts{display:flex;gap:8px;margin-top:12px}.acts .ghost{flex:1;min-height:36px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--raise);border-radius:99px;padding:3px 10px 3px 3px;min-height:32px;font-size:13px}
+.chip:hover{border-color:var(--soft)}.chip i{width:22px;height:22px;border-radius:50%;border:1px solid #222;flex:none}
+.none{color:var(--muted);margin:0;font-size:13px}
+.ins{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.ins li{background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px}
+.rank{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.rank li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:13px}
+.rank li>b{font-size:15px;font-variant-numeric:tabular-nums}
+.rank .who{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.rank .via{grid-column:1/-1;color:var(--muted);font-size:12px;line-height:1.35}
+.lnk{border:0;background:none;padding:0;font-weight:700;text-align:left;display:inline-flex;align-items:center;gap:6px;min-height:26px}
+.lnk:hover{text-decoration:underline}.lnk i{width:10px;height:10px;border-radius:50%;border:1px solid #222;flex:none}
+.arrow{color:var(--soft)}
+.bar{grid-column:1/-1;height:4px;border-radius:2px;background:var(--cell);overflow:hidden}.bar span{display:block;height:100%;background:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+th{color:var(--muted);font-weight:600}th button{border:0;background:none;padding:0;color:inherit;font-weight:inherit;min-height:28px}
+th button[aria-sort]{color:var(--ink)}tbody tr{cursor:pointer}tbody tr:hover{background:#ecece6}
+td i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1px solid #222;margin-right:6px}
+.mix td{text-align:center;padding:5px 3px}.mix td:first-child,.mix th:first-child{text-align:left}.mix th{font-size:12px;text-align:center;white-space:normal;line-height:1.15}
+.mix tbody tr{cursor:default}.mix tbody tr:hover{background:none}
+.mix td.v{font-weight:700;border-radius:4px}
+.gql{margin-top:8px;border:1px solid var(--line);border-radius:10px;background:var(--raise)}
+.gql summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:6px 10px;font-size:12px;color:var(--muted);font-weight:600;min-height:34px}
+.gql summary::-webkit-details-marker{display:none}
+.gql summary::before{content:"›";font-size:15px;line-height:1;transition:transform .15s}.gql[open] summary::before{transform:rotate(90deg)}
+.gql summary .tag{font:600 11px/1 "JetBrains Mono",ui-monospace,monospace;color:#fff;background:var(--ink);border-radius:4px;padding:3px 5px;white-space:nowrap;flex:none}
+.gql summary .st{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:400;white-space:nowrap}
+.gql pre{margin:0;border-top:1px solid var(--line);background:var(--code);padding:10px 12px;font:12px/1.5 "JetBrains Mono",ui-monospace,monospace;overflow:auto;max-height:340px;white-space:pre;tab-size:2;font-variant-ligatures:none}
+.gql pre b{color:var(--kw);font-weight:600}.gql pre .lab{color:var(--lab);font-weight:600}
+.gql .qm{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:7px 10px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);line-height:1.35}
+.gql .qm code{font:11px "JetBrains Mono",ui-monospace,monospace;overflow-wrap:anywhere}
+.gql .cp{border:1px solid var(--line);background:#fff;border-radius:6px;font-size:12px;font-weight:600;min-height:28px;padding:0 8px;flex:none}
+.schema{display:block;width:100%;height:auto;background:var(--raise);border:1px solid var(--line);border-radius:10px}
+.schema text{font:600 13px "Titillium Web",sans-serif;fill:var(--ink)}.schema .e{font:600 11px "JetBrains Mono",monospace;fill:var(--muted)}
+.schema .c{font-size:12px;font-weight:400;fill:var(--muted)}
+.tables{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.45}.tables code{font:12px "JetBrains Mono",monospace;color:var(--ink)}
+@media(max-width:1180px){.app{grid-template-columns:236px minmax(0,1fr);height:auto}.canvas{height:100vh;min-height:620px}.insp{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.side{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.side .wide{grid-column:1/-1}.canvas{height:78vh}.canvas>#key{display:none}.ttl{top:14px;left:16px}.ttl p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.edge,.node,.tip,.gql summary::before{transition:none}}
+</style>
+</head>
+<body>
+<main class="app">
+  <aside class="side" aria-label="Controls">
+    <label class="fld wide"><span>Find a talent</span><input type="search" id="q" list="names" placeholder="Name or @handle" autocomplete="off"><datalist id="names"></datalist></label>
+    <div class="fld"><span>View</span><div class="seg"><button id="vGraph" aria-pressed="true">Network</button><button id="vMatrix" aria-pressed="false">Matrix</button></div></div>
+    <div class="fld" id="layoutFld"><span>Arrange by</span><div class="seg"><button id="lGroup" aria-pressed="true">Group</button><button id="lFree" aria-pressed="false">Ties</button></div></div>
+    <div class="fld" id="cellFld" style="display:none"><span>Cells show</span><div class="seg"><button id="cFollow" aria-pressed="true">Follows</button><button id="cHops" aria-pressed="false">Hops</button></div></div>
+    <label class="fld" id="sizeFld"><span>Circle size</span><select id="size"></select></label>
+    <fieldset class="fld wide"><legend>Route finder <span>shortest path</span></legend>
+      <div class="route">
+        <div class="row"><label>From<select id="rFrom"></select></label><button class="ghost" id="rSwap" aria-label="Swap from and to">⇅</button></div>
+        <div class="row"><label>To<select id="rTo"></select></label><button class="ghost" id="rClear" aria-label="Clear route">✕</button></div>
+        <div id="routeOut" aria-live="polite"></div>
+      </div>
+    </fieldset>
+    <fieldset class="fld wide"><legend>Tiers <span>click to filter</span></legend><div id="groups"></div></fieldset>
+    <fieldset class="fld"><legend>Links</legend>
+      <label class="chk"><input type="checkbox" id="showMut" checked><i class="sw"></i>Mutual<b id="cMut"></b></label>
+      <label class="chk"><input type="checkbox" id="showOne" checked><i class="sw one"></i>One-way<b id="cOne"></b></label>
+      <label class="chk"><input type="checkbox" id="showPics"><i class="sw" style="border:0"></i>Portraits</label>
+    </fieldset>
+    <p class="note wide" id="partial"></p>
+    <label class="fld wide"><span>Min. followers <output id="minOut">0</output></span><input type="range" id="min" min="0" value="0"></label>
+    <button class="ghost wide" id="reset">Reset view</button>
+    <p class="src wide" id="src"></p>
+  </aside>
+  <section class="canvas" id="fig" aria-label="Network canvas">
+    <svg id="svg" role="img" aria-labelledby="h1"></svg>
+    <svg id="mx" role="img" aria-label="Adjacency matrix" class="off"></svg>
+    <svg id="key" aria-hidden="true"></svg>
+    <div class="ttl"><h1 id="h1">WBT talent network</h1><div class="rule"></div><p id="sub"></p><span class="eng" id="eng"><i></i>BigQuery Graph</span></div>
+    <div class="zoom" id="zoomCtl"><button id="zIn" aria-label="Zoom in">+</button><button id="zOut" aria-label="Zoom out">−</button><button id="zFit" aria-label="Fit to screen">⤢</button></div>
+    <div class="tip" id="tip"></div>
+  </section>
+  <aside class="insp" id="insp" aria-live="polite"></aside>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'k' : String(n);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const kib = b => b >= 1048576 ? (b / 1048576).toFixed(1) + ' MiB' : b >= 1024 ? (b / 1024).toFixed(b < 10240 ? 1 : 0) + ' KiB' : (b || 0) + ' B';
+
+// ---------- data: everything below comes from GQL results ----------
+const GROUPS = (DATA.tiers || []).map(t => ({k: t.tier, s: t.short_label, b: t.label, c: t.color, d: t.description}));
+if (!GROUPS.some(g => g.k === 'UNKNOWN')) GROUPS.push({k: 'UNKNOWN', s: 'Other', b: 'Talents', c: '#b9bec4', d: 'No affiliation data'});
+const nodes = DATA.nodes.map(d => ({...d, m: d.m || {}, group: GROUPS.some(g => g.k === d.group) ? d.group : 'UNKNOWN'}));
+const byId = new Map(nodes.map(n => [n.id, n]));
+const groupOf = k => GROUPS.find(g => g.k === k);
+const present = GROUPS.filter(g => nodes.some(n => n.group === g.k));
+const edges = DATA.edges.filter(e => byId.has(e.source) && byId.has(e.target))
+  .map(e => ({source: byId.get(e.source), target: byId.get(e.target), mutual: !!e.mutual, unk: !e.mutual && e.reverse_checked === false}));
+const N = nodes.length, peers = N - 1;
+nodes.forEach(n => Object.assign(n, {inD: 0, outD: 0, mutD: 0, label: (n.name || n.id).trim(), checked: n.checked !== false}));
+const nChecked = nodes.filter(n => n.checked).length, partial = nChecked < nodes.length;
+edges.forEach(e => { e.source.outD++; e.target.inD++; if (e.mutual) e.source.mutD++; });
+nodes.forEach(n => { n.reach = n.m.reach_in_2 ?? 0; n.close = n.m.closeness_in ?? 0; n.broker = n.m.betweenness ?? 0; n.bPairs = n.m.broker_pairs ?? 0; n.tri = n.m.triangles ?? 0; });
+const links = [...edges.filter(e => e.mutual && e.source.id < e.target.id), ...edges.filter(e => !e.mutual)];
+const nMut = edges.filter(e => e.mutual).length / 2, nOne = edges.filter(e => !e.mutual && !e.unk).length, nUnk = edges.filter(e => e.unk).length;
+const fmax = d3.max(nodes, n => n.followers) || 1;
+const rel = (a, b) => edges.find(e => e.source === a && e.target === b);
+const fb = v => Number.isInteger(v) ? String(v) : v.toFixed(1);
+const list = a => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
+const PATHS = new Map((DATA.paths || []).map(([s, t, hops, route]) => [s + '|' + t, {hops, route}]));
+const INTROS = (DATA.intros || []).filter(x => byId.has(x.src) && byId.has(x.dst));
+const TRI = (DATA.triangles || []).filter(t => t.every(h => byId.has(h)));
+const Q = new Map((DATA.queries || []).map(q => [q.key, q]));
+const BQ = DATA.bq || {};
+const when = DATA.collected_at ? new Date(DATA.collected_at) : null;
+const hopsAll = [...PATHS.values()].map(p => p.hops);
+const diameter = d3.max(hopsAll) || 0, avgHops = hopsAll.length ? d3.mean(hopsAll) : 0;
+
+$('sub').textContent = `Who follows whom on Instagram among ${N} talents` + (when ? ` · ${when.toLocaleDateString(undefined, {month: 'long', year: 'numeric'})}` : '');
+$('eng').lastChild.textContent = `BigQuery Graph · ${BQ.graph ? BQ.graph.split('.').pop() : 'wbt_talent_graph'}`;
+const totalBytes = d3.sum(DATA.queries || [], q => q.bytes_processed), totalMs = d3.sum(DATA.queries || [], q => q.ms);
+$('src').innerHTML = `Source: property graph <code>${esc(BQ.graph || '')}</code>, ${Q.size} queries (${esc(kib(totalBytes))} processed, ${(totalMs / 1000).toFixed(1)} s)` +
+  (BQ.generated_at ? ` on ${esc(new Date(BQ.generated_at).toLocaleDateString(undefined, {day: 'numeric', month: 'short', year: 'numeric'}))}` : '') +
+  `. Follows collected from Instagram${when ? ' ' + esc(when.toLocaleDateString(undefined, {day: 'numeric', month: 'short', year: 'numeric'})) : ''}.` +
+  (DATA.unchecked_pairs ? ` ${DATA.unchecked_pairs} pairs could not be checked.` : '');
+
+// ---------- metrics for circle size ----------
+const METRICS = {
+  followers: {l: 'Instagram followers', o: 'Instagram followers', v: n => n.followers, f: fmt, max: 44},
+  reach: {l: 'Peer audience, 2 hops', o: 'Peer audience (2 hops)', v: n => n.reach, f: String, max: 34},
+  close: {l: 'Closeness (incoming)', o: 'Closeness', v: n => n.close, f: v => v.toFixed(2), max: 34},
+  broker: {l: 'Betweenness', o: 'Betweenness (broker)', v: n => n.broker, f: fb, max: 36},
+};
+$('size').innerHTML = Object.entries(METRICS).map(([k, m]) => `<option value="${k}">${esc(m.o)}</option>`).join('');
+
+// ---------- state & controls ----------
+const S = {view: 'graph', layout: 'group', cell: 'follows', size: 'followers', mut: true, one: true, off: new Set(), min: 0, sel: null, hover: null, pics: false, from: '', to: ''};
+const visible = n => !S.off.has(n.group) && n.followers >= S.min;
+const linkVis = e => visible(e.source) && visible(e.target) && (e.mutual ? S.mut : S.one);
+$('names').innerHTML = nodes.map(n => `<option value="${esc(n.label)}">@${esc(n.id)}</option>`).join('');
+$('cMut').textContent = nMut; $('cOne').textContent = nOne + nUnk;
+if (partial) $('partial').innerHTML = `<i class="dash"></i><span>Dashed outline: following list not checked (${nodes.length - nChecked} of ${nodes.length}). Their outgoing follows are missing, so routes, reach and introductions can only start from the ${nChecked} checked talents.</span>`;
+else $('partial').remove();
+$('groups').innerHTML = present.map(g => `<button class="grp" aria-pressed="true" data-k="${esc(g.k)}" title="${esc(g.d)}"><i style="background:${esc(g.c)}"></i>${esc(g.b)}<b>${nodes.filter(n => n.group === g.k).length}</b></button>`).join('');
+const minEl = $('min'); minEl.max = Math.ceil(fmax / 1e5) * 1e5; minEl.step = 5e4;
+const sorted = [...nodes].sort((a, b) => a.label.localeCompare(b.label));
+$('rFrom').innerHTML = '<option value="">Choose a talent</option>' + sorted.map(n => `<option value="${esc(n.id)}">${esc(n.label)}${n.checked ? '' : ' (not checked)'}</option>`).join('');
+$('rTo').innerHTML = '<option value="">Choose a talent</option>' + sorted.map(n => `<option value="${esc(n.id)}">${esc(n.label)}</option>`).join('');
+
+// ---------- svg scaffolding ----------
+const fig = $('fig'), svg = d3.select('#svg'), tip = $('tip');
+const defs = svg.append('defs');
+defs.append('marker').attr('id', 'arr').attr('viewBox', '0 0 10 10').attr('refX', 9).attr('refY', 5)
+  .attr('markerWidth', 6).attr('markerHeight', 6).attr('markerUnits', 'userSpaceOnUse').attr('orient', 'auto')
+  .append('path').attr('d', 'M0,1.5 L9,5 L0,8.5 z').attr('fill', 'context-stroke');
+defs.append('marker').attr('id', 'arrR').attr('viewBox', '0 0 10 10').attr('refX', 8).attr('refY', 5)
+  .attr('markerWidth', 11).attr('markerHeight', 11).attr('markerUnits', 'userSpaceOnUse').attr('orient', 'auto')
+  .append('path').attr('d', 'M0,1 L9,5 L0,9 z').attr('fill', '#161616');
+const clips = nodes.map((n, i) => { n.i = i; return defs.append('clipPath').attr('id', 'cp' + i).append('circle'); });
+const gZ = svg.append('g'), gE = gZ.append('g'), gR = gZ.append('g'), gN = gZ.append('g'), gG = gZ.append('g').attr('class', 'gl').attr('aria-hidden', 'true');
+const eSel = gE.selectAll('path').data(links).join('path').attr('class', e => 'edge ' + (e.mutual ? 'mut' : 'one') + (e.unk ? ' unk' : ''))
+  .attr('stroke', e => groupOf(e.source.group).c).attr('marker-end', e => e.mutual ? null : 'url(#arr)').attr('vector-effect', 'non-scaling-stroke');
+const gn = gN.selectAll('g').data(nodes).join('g').attr('class', n => 'node' + (n.checked ? '' : ' unchk')).attr('tabindex', 0).attr('role', 'button')
+  .attr('aria-label', n => `${n.label}, ${fmt(n.followers)} followers, ${groupOf(n.group).b}`);
+const halos = gn.append('circle').attr('class', 'halo');
+const dots = gn.append('circle').attr('class', 'dot').attr('fill', n => groupOf(n.group).c).attr('vector-effect', 'non-scaling-stroke');
+const imgs = gn.append('image').attr('href', n => n.pic || null).attr('preserveAspectRatio', 'xMidYMid slice').attr('clip-path', n => `url(#cp${n.i})`).style('display', 'none');
+const lbls = gn.append('text').attr('class', 'lbl').attr('text-anchor', 'middle').text(n => n.label);
+
+let R;
+const setRadii = () => {
+  const M = METRICS[S.size], mx = d3.max(nodes, M.v) || 1;
+  R = d3.scaleSqrt().domain([0, mx]).range([0, M.max]);
+  nodes.forEach(n => n.r = Math.max(5, R(M.v(n))));
+  clips.forEach((c, i) => c.attr('r', nodes[i].r));
+  halos.attr('r', n => n.r + 5); dots.attr('r', n => n.r); lbls.attr('y', n => n.r + 14);
+  imgs.attr('x', n => -n.r).attr('y', n => -n.r).attr('width', n => 2 * n.r).attr('height', n => 2 * n.r);
+};
+setRadii();
+
+// ---------- layouts ----------
+const centers = new Map();
+present.forEach((g, i) => { const a = -Math.PI * .75 + i * 2 * Math.PI / present.length, rr = present.length > 1 ? 400 : 0; centers.set(g.k, [rr * Math.cos(a), rr * Math.sin(a)]); });
+const solve = mode => {
+  nodes.forEach((n, i) => { const [cx, cy] = centers.get(n.group); const a = i * 2.4; n.x = cx + 40 * Math.cos(a); n.y = cy + 40 * Math.sin(a); delete n.vx; delete n.vy; });
+  const L = links.map(l => ({source: l.source, target: l.target, mutual: l.mutual}));
+  const sim = d3.forceSimulation(nodes).stop().force('collide', d3.forceCollide(n => n.r + 26).strength(1));
+  if (mode === 'group') sim.force('link', d3.forceLink(L).distance(120).strength(l => l.source.group === l.target.group ? .06 : .004))
+    .force('charge', d3.forceManyBody().strength(-260))
+    .force('x', d3.forceX(n => centers.get(n.group)[0]).strength(.22)).force('y', d3.forceY(n => centers.get(n.group)[1]).strength(.22));
+  else sim.force('link', d3.forceLink(L).distance(l => (l.mutual ? 90 : 160) + l.source.r + l.target.r).strength(l => l.mutual ? .4 : .05))
+    .force('charge', d3.forceManyBody().strength(-700)).force('x', d3.forceX(0).strength(.05)).force('y', d3.forceY(0).strength(.05));
+  sim.tick(600);
+  return new Map(nodes.map(n => [n, [n.x, n.y]]));
+};
+let POS;
+const solveAll = () => { const keep = nodes.map(n => [n.x, n.y]); POS = {group: solve('group'), free: solve('free')}; nodes.forEach((n, i) => [n.x, n.y] = keep[i]); };
+solveAll();
+const target = n => POS[S.layout].get(n);
+nodes.forEach(n => [n.x, n.y] = target(n));
+
+const curve = (a, b, padA, padB, bend = .16) => {
+  const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1;
+  const off = d * bend, mx = (a.x + b.x) / 2 - dy / d * off, my = (a.y + b.y) / 2 + dx / d * off;
+  const u = (x, y) => { const l = Math.hypot(x, y) || 1; return [x / l, y / l]; };
+  const [sx, sy] = u(mx - a.x, my - a.y), [tx, ty] = u(b.x - mx, b.y - my);
+  return {d: `M${a.x + sx * padA},${a.y + sy * padA}Q${mx},${my} ${b.x - tx * padB},${b.y - ty * padB}`, mx: (a.x + 2 * mx + b.x) / 4, my: (a.y + 2 * my + b.y) / 4};
+};
+const edgePath = e => curve(e.source, e.target, e.source.r + 2, e.target.r + (e.mutual ? 2 : 4)).d;
+const drawGroups = () => {
+  gG.selectAll('*').remove();
+  if (S.layout !== 'group' || present.length < 2) return;
+  const cx0 = d3.mean(nodes, n => n.x), cy0 = d3.mean(nodes, n => n.y);
+  for (const g of present) {
+    const ms = nodes.filter(n => n.group === g.k && visible(n)); if (!ms.length) continue;
+    const cx = d3.mean(ms, n => n.x), cy = d3.mean(ms, n => n.y);
+    const ext = d3.max(ms, n => Math.hypot(n.x - cx, n.y - cy) + n.r) + 26;
+    let ux = cx - cx0, uy = cy - cy0; const l = Math.hypot(ux, uy) || 1; ux /= l; uy /= l;
+    const x = cx + ux * ext, y = cy + uy * ext + (uy < -.5 ? -14 : uy > .5 ? 22 : 0);
+    const anchor = ux > .3 ? 'start' : ux < -.3 ? 'end' : 'middle';
+    const t = gG.append('text').attr('x', x).attr('y', y).attr('text-anchor', anchor);
+    t.append('tspan').attr('class', 's').attr('x', x).text(g.s);
+    t.append('tspan').attr('class', 'b').attr('x', x).attr('dy', 22).text(g.b);
+  }
+};
+
+// ---------- route (from the ANY SHORTEST table) ----------
+const routeNow = () => {
+  if (!S.from || !S.to || S.from === S.to) return null;
+  const p = PATHS.get(S.from + '|' + S.to);
+  return p ? {...p, nodes: p.route.map(h => byId.get(h)).filter(Boolean)} : {hops: 0, route: [], nodes: [], missing: true};
+};
+const drawRoute = () => {
+  gR.selectAll('*').remove();
+  const r = routeNow(); if (!r || r.missing || S.view !== 'graph') return;
+  for (let i = 0; i < r.nodes.length - 1; i++) {
+    const a = r.nodes[i], b = r.nodes[i + 1], c = curve(a, b, a.r + 3, b.r + 5, .12);
+    gR.append('path').attr('class', 'hop').attr('d', c.d).attr('marker-end', 'url(#arrR)').attr('vector-effect', 'non-scaling-stroke');
+    gR.append('circle').attr('class', 'hop-c').attr('cx', c.mx).attr('cy', c.my).attr('r', 9);
+    gR.append('text').attr('class', 'hop-n').attr('x', c.mx).attr('y', c.my + 4).attr('text-anchor', 'middle').text(i + 1);
+  }
+};
+const paint = () => { gn.attr('transform', n => `translate(${n.x},${n.y})`); eSel.attr('d', edgePath); drawGroups(); drawRoute(); };
+
+// ---------- zoom & key ----------
+let T = d3.zoomIdentity;
+const keySvg = d3.select('#key');
+const drawKey = () => {
+  keySvg.selectAll('*').remove();
+  const M = METRICS[S.size], mx = d3.max(nodes, M.v) || 0; if (!mx) return;
+  let vals;
+  if (S.size === 'followers') vals = (fmax > 2e6 ? [3e6, 1e6, 250e3] : [1e6, 250e3, 50e3]).filter(v => v <= fmax * 1.05);
+  else { const t = d3.ticks(0, mx, 4).filter(v => v > 0); vals = [...new Set([t.at(-1), t[Math.floor((t.length - 1) / 2)], t[0]])].filter(v => v != null); }
+  if (!vals.length) return;
+  const big = R(vals[0]) * T.k, bx = 4 + big, by = 146; if (big > 62) return;
+  keySvg.append('text').attr('class', 't').attr('x', 4).attr('y', by - 2 * big - 10).text(M.l);
+  let lastY = -1e9;
+  vals.forEach(v => { const r = R(v) * T.k, y = by - 2 * r;
+    keySvg.append('circle').attr('cx', bx).attr('cy', by - r).attr('r', r);
+    if (y - lastY < 14) return; lastY = y;
+    keySvg.append('line').attr('x1', bx).attr('x2', bx + big + 12).attr('y1', y).attr('y2', y);
+    keySvg.append('text').attr('x', bx + big + 16).attr('y', y + 4).text(M.f(v)); });
+};
+const hideTip = () => { tip.style.opacity = 0; };
+const zoom = d3.zoom().scaleExtent([.25, 5]).on('zoom', ev => { T = ev.transform; gZ.attr('transform', T); drawKey(); hideTip(); });
+svg.call(zoom).on('dblclick.zoom', null);
+const fit = (dur = 600) => {
+  const b = gZ.node().getBBox(); if (!b.width) return;
+  const W = fig.clientWidth, H = fig.clientHeight, top = W < 760 ? 110 : 150, pad = 24;
+  const k = Math.min((W - 2 * pad) / b.width, (H - top - pad) / b.height, 1.8);
+  const t = d3.zoomIdentity.translate(W / 2 - k * (b.x + b.width / 2), top + (H - top - pad) / 2 - k * (b.y + b.height / 2)).scale(k);
+  (dur && !reduce ? svg.transition().duration(dur) : svg).call(zoom.transform, t);
+};
+$('zIn').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.4);
+$('zOut').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.4);
+$('zFit').onclick = () => fit();
+
+// ---------- interaction ----------
+const showTip = (ev, html) => {
+  const b = fig.getBoundingClientRect(); tip.innerHTML = html; tip.style.opacity = 1;
+  let x = ev.clientX - b.left + 14, y = ev.clientY - b.top + 14;
+  if (x + tip.offsetWidth > b.width - 8) x = ev.clientX - b.left - tip.offsetWidth - 14;
+  if (y + tip.offsetHeight > b.height - 8) y = ev.clientY - b.top - tip.offsetHeight - 14;
+  tip.style.left = Math.max(6, x) + 'px'; tip.style.top = Math.max(6, y) + 'px';
+};
+const nodeTip = n => `<div class="h">${n.pic ? `<img src="${esc(n.pic)}" alt="">` : ''}<div><b>${esc(n.label)}</b><span>@${esc(n.id)} · ${esc(fmt(n.followers))} followers</span></div></div>` +
+  (n.checked ? `Followed by ${n.inD} · follows ${n.outD} · ${n.mutD} mutual (of ${peers})` : `Followed by ${n.inD} checked talents · own following list not checked`) +
+  `<br><span>2-hop audience ${n.reach} · betweenness ${fb(n.broker)}</span>`;
+const linkTip = e => e.mutual ? `<b>${esc(e.source.label)} ⇄ ${esc(e.target.label)}</b><span>Mutual follow</span>`
+  : `<b>${esc(e.source.label)} → ${esc(e.target.label)}</b><span>${e.unk ? 'Follow-back not checked' : 'Not followed back'}</span>`;
+const style = () => {
+  const r = routeNow(), onR = new Set(r && !r.missing ? r.nodes : []);
+  const f = S.hover || (onR.size ? null : S.sel);
+  const nb = new Set(f ? [f, ...edges.filter(e => linkVis(e) && (e.source === f || e.target === f)).flatMap(e => [e.source, e.target])] : []);
+  const fadeN = n => f ? !nb.has(n) : onR.size ? !onR.has(n) : false;
+  gn.classed('off', n => !visible(n)).classed('fade', fadeN).classed('sel', n => n === S.sel).classed('onroute', n => !f && onR.has(n));
+  eSel.classed('off', e => !linkVis(e)).classed('fade', e => f ? e.source !== f && e.target !== f : onR.size > 0).classed('hl', e => !!f && (e.source === f || e.target === f));
+  gR.style('opacity', f ? .15 : 1);
+  gG.style('opacity', f || onR.size ? .25 : 1);
+  if (S.view === 'matrix') drawMatrix();
+};
+gn.on('pointerenter', (ev, n) => { S.hover = n; style(); showTip(ev, nodeTip(n)); })
+  .on('pointermove', (ev, n) => showTip(ev, nodeTip(n)))
+  .on('pointerleave', () => { S.hover = null; style(); hideTip(); })
+  .on('click', (ev, n) => { ev.stopPropagation(); select(S.sel === n ? null : n); })
+  .on('keydown', (ev, n) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(S.sel === n ? null : n); } });
+eSel.on('pointerenter pointermove', (ev, e) => showTip(ev, linkTip(e))).on('pointerleave', hideTip);
+svg.on('click', ev => { if (ev.target === svg.node()) select(null); });
+gn.call(d3.drag().on('start', ev => ev.sourceEvent.stopPropagation())
+  .on('drag', (ev, n) => { n.x = ev.x; n.y = ev.y; POS[S.layout].set(n, [n.x, n.y]); paint(); hideTip(); }));
+const centerOn = n => {
+  const W = fig.clientWidth, H = fig.clientHeight, k = Math.max(T.k, 1.2);
+  (reduce ? svg : svg.transition().duration(500)).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - k * n.x, H / 2 - k * n.y).scale(k));
+};
+function select(n, center = false) {
+  S.sel = n; style(); renderInsp();
+  try { history.replaceState(null, '', n ? '#' + encodeURIComponent(n.id) : location.pathname + location.search); } catch (e) { /* sandboxed frame */ }
+  if (n && center && S.view === 'graph') centerOn(n);
+}
+const moveTo = after => {
+  const from = nodes.map(n => [n.x, n.y]), to = nodes.map(target);
+  gG.selectAll('*').remove(); gR.selectAll('*').remove();
+  if (reduce) { nodes.forEach((n, i) => [n.x, n.y] = to[i]); paint(); fit(0); after?.(); return; }
+  d3.transition().duration(750).ease(d3.easeCubicInOut).tween('layout', () => t => {
+    nodes.forEach((n, i) => { n.x = from[i][0] + (to[i][0] - from[i][0]) * t; n.y = from[i][1] + (to[i][1] - from[i][1]) * t; });
+    gn.attr('transform', n => `translate(${n.x},${n.y})`); eSel.attr('d', edgePath);
+  }).on('end', () => { paint(); fit(500); after?.(); });
+};
+const setLayout = l => { S.layout = l; $('lGroup').setAttribute('aria-pressed', l === 'group'); $('lFree').setAttribute('aria-pressed', l === 'free'); moveTo(); };
+$('lGroup').onclick = () => setLayout('group'); $('lFree').onclick = () => setLayout('free');
+$('size').onchange = e => { S.size = e.target.value; setRadii(); solveAll(); moveTo(); drawKey(); renderInsp(); };
+
+// ---------- route finder ----------
+const chip = n => `<button class="chip" data-id="${esc(n.id)}"><i style="background:${esc(groupOf(n.group).c)}"></i>${esc(n.label)}</button>`;
+const renderRoute = () => {
+  $('rFrom').value = S.from; $('rTo').value = S.to;
+  const out = $('routeOut'), r = routeNow();
+  if (!S.from || !S.to) { out.innerHTML = S.from || S.to ? 'Pick both ends to draw the shortest follow route.' : ''; return; }
+  if (S.from === S.to) { out.innerHTML = 'Pick two different talents.'; return; }
+  const a = byId.get(S.from), b = byId.get(S.to);
+  if (r.missing) {
+    const back = PATHS.get(S.to + '|' + S.from);
+    out.innerHTML = (a.checked ? `No follow route from <b>${esc(a.label)}</b> to <b>${esc(b.label)}</b> within ${BQ.max_hops || 6} hops.`
+      : `<b>${esc(a.label)}</b>'s following list was not checked, so routes starting there are unknown.`) +
+      (back ? ` The reverse exists: ${back.hops} hop${back.hops > 1 ? 's' : ''}. <button class="lnk" id="rRev">Show it</button>` : '');
+    return;
+  }
+  out.innerHTML = `<div class="steps">${r.nodes.map(chip).join('<span class="arrow">→</span>')}</div><b>${r.hops} hop${r.hops > 1 ? 's' : ''}</b> · ` +
+    (r.hops === 1 ? 'a direct follow.' : `${esc(a.label)} reaches ${esc(b.label)} through ${esc(list(r.nodes.slice(1, -1).map(x => x.label)))}.`);
+};
+const setRoute = (from, to) => { S.from = from ?? S.from; S.to = to ?? S.to; renderRoute(); drawRoute(); style(); };
+$('rFrom').onchange = e => setRoute(e.target.value, null);
+$('rTo').onchange = e => setRoute(null, e.target.value);
+$('rSwap').onclick = () => setRoute(S.to, S.from);
+$('rClear').onclick = () => setRoute('', '');
+$('routeOut').addEventListener('click', ev => {
+  if (ev.target.closest('#rRev')) { setRoute(S.to, S.from); return; }
+  const t = ev.target.closest('[data-id]'); if (t) select(byId.get(t.dataset.id));
+});
+
+// ---------- matrix ----------
+const mx = d3.select('#mx');
+function drawMatrix() {
+  const W = fig.clientWidth, H = fig.clientHeight, hops = S.cell === 'hops';
+  const order = nodes.filter(visible).sort((a, b) => GROUPS.indexOf(groupOf(a.group)) - GROUPS.indexOf(groupOf(b.group)) || b.followers - a.followers);
+  mx.selectAll('*').remove(); if (!order.length) return;
+  const n = order.length, lw = 150, th = 120, top = 170;
+  const c = Math.max(12, Math.min(34, (W - lw - 50) / n, (H - top - th - 50) / n));
+  const ox = Math.max(lw + 10, (W - c * n + lw) / 2 - 10), oy = top + th;
+  const f = S.sel || S.hover, pick = a => select(S.sel === a ? null : a);
+  const shade = h => ({1: .9, 2: .6, 3: .38, 4: .24})[h] ?? .14;
+  mx.append('text').attr('class', 'mx-h').attr('x', ox).attr('y', oy + c * n + 24)
+    .text(hops ? `Rows reach columns · number = hops on the shortest follow route (ANY SHORTEST) · italic rows: list not checked` : 'Rows follow columns · filled = mutual · outlined = one-way');
+  order.forEach((a, i) => {
+    const col = groupOf(a.group).c;
+    mx.append('text').attr('class', 'mx-l' + (a === f ? ' on' : '') + (a.checked ? '' : ' unc')).attr('x', ox - 18).attr('y', oy + i * c + c / 2 + 4).attr('text-anchor', 'end').text(a.label).on('click', () => pick(a));
+    mx.append('circle').attr('cx', ox - 8).attr('cy', oy + i * c + c / 2).attr('r', 4).attr('fill', col).attr('stroke', '#222');
+    mx.append('text').attr('class', 'mx-l' + (a === f ? ' on' : '')).attr('transform', `translate(${ox + i * c + c / 2 + 4},${oy - 10}) rotate(-55)`).text(a.label).on('click', () => pick(a));
+    order.forEach((b, j) => {
+      if (a === b) return;
+      const x = ox + j * c + 1.5, y = oy + i * c + 1.5, dim = f && a !== f && b !== f ? .2 : 1;
+      if (hops) {
+        const p = PATHS.get(a.id + '|' + b.id);
+        mx.append('rect').attr('x', x).attr('y', y).attr('width', c - 3).attr('height', c - 3).attr('rx', 3)
+          .attr('fill', p ? `rgba(22,22,22,${shade(p.hops)})` : 'var(--cell)').attr('opacity', dim)
+          .on('pointerenter pointermove', ev => showTip(ev, p ? `<b>${esc(a.label)} → ${esc(b.label)}: ${p.hops} hop${p.hops > 1 ? 's' : ''}</b><span>${esc(p.route.map(h => byId.get(h)?.label || h).join(' → '))}</span>`
+            : `<b>${esc(a.label)} → ${esc(b.label)}</b><span>${a.checked ? 'No route' : 'Following list not checked'}</span>`))
+          .on('pointerleave', hideTip).on('click', () => { if (p) { setRoute(a.id, b.id); setView('graph'); } else select(a); });
+        if (p && c >= 16) mx.append('text').attr('class', 'mx-n').attr('x', x + (c - 3) / 2).attr('y', y + (c - 3) / 2 + 4).attr('fill', p.hops <= 2 ? '#fff' : '#161616').attr('opacity', dim).text(p.hops);
+        return;
+      }
+      const e = rel(a, b), show = !!e && (e.mutual ? S.mut : S.one);
+      mx.append('rect').attr('x', x).attr('y', y).attr('width', c - 3).attr('height', c - 3).attr('rx', 3)
+        .attr('fill', show && e.mutual ? col : 'var(--cell)').attr('stroke', show && !e.mutual ? col : 'none').attr('stroke-width', 2).attr('opacity', dim)
+        .on('pointerenter pointermove', ev => showTip(ev, show ? linkTip(e) : `<b>${esc(a.label)} → ${esc(b.label)}</b><span>${a.checked ? 'Does not follow' : 'Not checked'}</span>`))
+        .on('pointerleave', hideTip).on('click', () => select(a));
+    });
+  });
+}
+const setView = v => {
+  S.view = v; $('vGraph').setAttribute('aria-pressed', v === 'graph'); $('vMatrix').setAttribute('aria-pressed', v === 'matrix');
+  $('svg').classList.toggle('off', v !== 'graph'); $('mx').classList.toggle('off', v !== 'matrix');
+  for (const id of ['zoomCtl', 'key', 'layoutFld', 'sizeFld']) $(id).style.display = v === 'graph' ? '' : 'none';
+  $('cellFld').style.display = v === 'matrix' ? '' : 'none';
+  hideTip(); drawRoute(); style();
+};
+$('vGraph').onclick = () => setView('graph'); $('vMatrix').onclick = () => setView('matrix');
+const setCell = c => { S.cell = c; $('cFollow').setAttribute('aria-pressed', c === 'follows'); $('cHops').setAttribute('aria-pressed', c === 'hops'); drawMatrix(); };
+$('cFollow').onclick = () => setCell('follows'); $('cHops').onclick = () => setCell('hops');
+
+// ---------- GQL panels ----------
+const KW = new Set(('GRAPH GRAPH_TABLE MATCH OPTIONAL RETURN WHERE LET ANY SHORTEST NOT EXISTS GROUP BY ORDER LIMIT DISTINCT SELECT FROM JOIN LEFT CROSS USING WITH AS ' +
+  'CREATE OR REPLACE TABLE PROPERTY NODE EDGE TABLES KEY SOURCE DESTINATION REFERENCES LABEL PROPERTIES ALL COLUMNS EXCEPT NO AND DESC COUNT COUNTIF ' +
+  'ARRAY_AGG ARRAY_CONCAT ARRAY_LENGTH TO_JSON UNNEST OFFSET IFNULL IF ROUND SUM TRUE FALSE').split(' '));
+const LABELS = new Set(['Talent', 'Tier', 'FOLLOWS', 'IN_TIER']);
+const hl = sql => esc(sql).replace(/(:?)\b([A-Za-z_][A-Za-z0-9_]*)\b/g, (m, colon, w) =>
+  colon && LABELS.has(w) ? `:<span class="lab">${w}</span>` : KW.has(w) ? `${colon}<b>${w}</b>` : m);
+const kind = sql => /^\s*GRAPH\s/.test(sql) ? 'GQL' : /GRAPH_TABLE/.test(sql) ? 'SQL + GQL' : /PROPERTY GRAPH/.test(sql) ? 'DDL' : 'SQL';
+const gql = (key, open = false) => {
+  const q = Q.get(key); if (!q) return '';
+  return `<details class="gql"${open ? ' open' : ''}><summary><span class="tag">${kind(q.sql)}</span>${esc(q.title)}<span class="st">${q.ms} ms · ${q.cache_hit ? 'cached' : esc(kib(q.bytes_processed))}</span></summary>
+    <pre>${hl(q.sql)}</pre><div class="qm"><span>${esc(q.about)} ${q.rows} row${q.rows === 1 ? '' : 's'}. Job <code>${esc(q.job_id || '')}</code></span><button class="cp" data-copy="${esc(key)}">Copy</button></div></details>`;
+};
+const schemaSvg = () => {
+  const nT = nodes.length, nTier = present.length;
+  return `<svg class="schema" viewBox="0 0 320 150" role="img" aria-label="Graph schema: Talent nodes linked by FOLLOWS edges, and to Tier nodes by IN_TIER edges">
+    <defs><marker id="sa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#161616"/></marker></defs>
+    <path d="M70,50 C30,0 130,0 96,46" fill="none" stroke="#161616" stroke-width="1.4" marker-end="url(#sa)"/>
+    <text class="e" x="40" y="14">FOLLOWS · ${edges.length}</text>
+    <line x1="120" y1="88" x2="214" y2="88" stroke="#161616" stroke-width="1.4" marker-end="url(#sa)"/>
+    <text class="e" x="167" y="80" text-anchor="middle">IN_TIER · ${nT}</text>
+    <circle cx="82" cy="88" r="36" fill="#e5a50a" stroke="#161616"/><text x="82" y="86" text-anchor="middle">Talent</text><text class="c" x="82" y="101" text-anchor="middle">${nT} nodes</text>
+    <circle cx="252" cy="88" r="36" fill="#4fb8c2" stroke="#161616"/><text x="252" y="86" text-anchor="middle">Tier</text><text class="c" x="252" y="101" text-anchor="middle">${nTier} nodes</text>
+    <text class="c" x="160" y="144" text-anchor="middle">${esc(BQ.graph || 'wbt_talent_graph')}</text></svg>`;
+};
+const ddlBox = () => DATA.graph_ddl ? `<details class="gql"><summary><span class="tag">DDL</span>CREATE PROPERTY GRAPH</summary><pre>${hl(DATA.graph_ddl)}</pre>
+  <div class="qm"><span>Node and edge tables carry PRIMARY KEY / FOREIGN KEY ... NOT ENFORCED; the graph maps them to labels.</span><button class="cp" data-copy="__ddl">Copy</button></div></details>` : '';
+const sampleBox = () => DATA.element_sample ? `<details class="gql"><summary><span class="tag">JSON</span>TO_JSON of one Talent node</summary><pre>${esc(JSON.stringify(DATA.element_sample, null, 2))}</pre></details>` : '';
+
+// ---------- inspector ----------
+const chips = arr => arr.length ? `<div class="chips">${arr.map(chip).join('')}</div>` : '<p class="none">None</p>';
+const lnk = n => `<button class="lnk" data-id="${esc(n.id)}"><i style="background:${esc(groupOf(n.group).c)}"></i>${esc(n.label)}</button>`;
+const names = hs => list(hs.map(h => byId.get(h)?.label || h));
+let sortKey = 'inD', sortDir = -1;
+const maxIn = d3.max(nodes, n => n.inD) || 0, hubs = nodes.filter(n => n.inD === maxIn && maxIn > 0).sort((a, b) => b.followers - a.followers);
+const known = edges.filter(e => !e.unk), recip = known.length ? Math.round(known.filter(e => e.mutual).length / known.length * 100) : 0;
+const pairsChecked = nodes.filter(n => n.checked).length * peers;
+const cross = links.filter(l => l.source.group !== l.target.group).length;
+const brokers = nodes.filter(n => n.broker > 0).sort((a, b) => b.broker - a.broker || b.reach - a.reach).slice(0, 5);
+const audience = [...nodes].sort((a, b) => b.reach - a.reach || b.close - a.close).slice(0, 5);
+const mixTable = () => {
+  const mix = DATA.tier_mix || [], tiers = present.map(g => g.k), mmax = d3.max(mix, r => r.follows) || 1;
+  const v = (a, b) => mix.find(r => r.from_tier === a && r.to_tier === b)?.follows || 0;
+  return `<table class="mix"><thead><tr><th>From \\ to</th>${tiers.map(t => `<th>${esc(groupOf(t).b)}</th>`).join('')}</tr></thead><tbody>` +
+    tiers.map(a => `<tr><td><i style="background:${esc(groupOf(a).c)}"></i>${esc(groupOf(a).b)}</td>${tiers.map(b => { const x = v(a, b);
+      return `<td class="v" style="background:rgba(22,22,22,${x ? .08 + .72 * x / mmax : 0});color:${x / mmax > .55 ? '#fff' : 'inherit'}">${x || '·'}</td>`; }).join('')}</tr>`).join('') + '</tbody></table>';
+};
+const introRow = x => { const a = byId.get(x.src), b = byId.get(x.dst);
+  return `<li><span class="who">${lnk(a)}<span class="arrow">→</span>${lnk(b)}</span><b>${x.bridges}</b><span class="via">already follows ${x.bridges} who follow${x.bridges === 1 ? 's' : ''} them: ${esc(names(x.via))}</span></li>`; };
+
+function renderInsp() {
+  const el = $('insp'), n = S.sel;
+  if (!n) {
+    const rows = [...nodes].sort((a, b) => sortDir * ((a[sortKey] > b[sortKey]) - (a[sortKey] < b[sortKey])) || b.followers - a.followers);
+    const th = (k, l, t) => `<th><button data-sort="${k}" title="${esc(t || '')}" ${k === sortKey ? `aria-sort="${sortDir < 0 ? 'descending' : 'ascending'}"` : ''}>${l}${k === sortKey ? (sortDir < 0 ? ' ↓' : ' ↑') : ''}</button></th>`;
+    const isolated = nodes.filter(x => x.checked && !x.inD && !x.outD);
+    const bmax = d3.max(brokers, b => b.broker) || 1, rmax = d3.max(audience, b => b.reach) || 1;
+    el.innerHTML = `<h2>${hubs.length ? `${esc(list(hubs.slice(0, 3).map(h => h.label)))} ${hubs.length > 1 ? 'are' : 'is'} the most-followed: ${maxIn} of the ${partial ? nChecked + ' talents checked' : peers + ' peers'}` : 'No follow ties found yet'}</h2>
+      <div class="kp"><div><b>${N}</b><span>talents</span></div><div><b>${edges.length}</b><span>follow links</span></div><div><b>${nMut}</b><span>mutual pairs</span></div>
+      <div><b>${Math.round(edges.filter(e => e.source.checked).length / Math.max(1, pairsChecked) * 100)}%</b><span>density${partial ? ' (checked lists)' : ''}</span></div><div><b>${recip}%</b><span>reciprocity</span></div><div><b>${links.length ? Math.round(cross / links.length * 100) : 0}%</b><span>ties across tiers</span></div>
+      <div><b>${TRI.length}</b><span>mutual triangles</span></div><div><b>${avgHops.toFixed(1)}</b><span>avg. hops on a route</span></div><div><b>${diameter}</b><span>longest shortest route</span></div></div>
+      <ul class="ins">${present.map(g => { const ms = nodes.filter(x => x.group === g.k), inner = links.filter(l => l.source.group === g.k && l.target.group === g.k).length;
+        return `<li><b>${esc(g.b)}</b>: ${ms.length} talent${ms.length === 1 ? '' : 's'}, ${inner} tie${inner === 1 ? '' : 's'} inside the tier</li>`; }).join('')}
+      ${partial ? `<li><b>Partial data</b>: following lists checked for ${nChecked} of ${N} talents; follows made by the other ${N - nChecked} are not in the graph.</li>` : ''}
+      ${isolated.length ? `<li><b>${esc(list(isolated.map(x => x.label)))}</b> ${isolated.length === 1 ? 'has' : 'have'} no follow ties with the others.</li>` : ''}</ul>
+
+      <h3 class="big">Graph answers</h3>
+      <h3>Brokers <span>betweenness centrality</span></h3>
+      ${brokers.length ? `<ol class="rank">${brokers.map(b => `<li><span class="who">${lnk(b)}</span><b>${fb(b.broker)}</b><span class="bar"><span style="width:${b.broker / bmax * 100}%"></span></span><span class="via">on a shortest route for ${b.bPairs} pair${b.bPairs === 1 ? '' : 's'} of talents</span></li>`).join('')}</ol>` : '<p class="none">No talent sits between two others.</p>'}
+      <h3>Widest peer audience <span>reached in ≤ 2 hops</span></h3>
+      <ol class="rank">${audience.map(b => `<li><span class="who">${lnk(b)}</span><b>${b.reach}</b><span class="bar"><span style="width:${b.reach / rmax * 100}%"></span></span><span class="via">closeness ${b.close.toFixed(2)} · followed directly by ${b.inD}</span></li>`).join('')}</ol>
+      ${gql('metrics')}
+      <h3>Suggested introductions <span>${INTROS.length} found</span></h3>
+      ${INTROS.length ? `<ol class="rank">${INTROS.slice(0, 6).map(introRow).join('')}</ol>` : '<p class="none">None</p>'}
+      ${gql('intros')}
+      <h3>Follows between tiers</h3>
+      ${mixTable()}
+      ${gql('tier_mix')}
+      <h3>Mutual triangles <span>${TRI.length}</span></h3>
+      ${TRI.length ? `<ol class="rank">${TRI.slice(0, 5).map(t => `<li><span class="who">${t.map(h => lnk(byId.get(h))).join('<span class="arrow">·</span>')}</span></li>`).join('')}</ol>` : '<p class="none">No three talents all follow each other.</p>'}
+      ${gql('triangles')}
+
+      <h3 class="big">All talents <span>click a row</span></h3>
+      <table><thead><tr>${th('label', 'Talent')}${th('followers', 'Followers')}${th('inD', 'In', 'Peers following them')}${th('outD', 'Out', 'Peers they follow')}${th('reach', '2-hop', 'Peer audience within 2 hops')}${th('broker', 'Btw.', 'Betweenness: share of shortest routes passing through them')}</tr></thead>
+      <tbody>${rows.map(r => `<tr data-id="${esc(r.id)}"><td><i style="background:${esc(groupOf(r.group).c)}"></i>${esc(r.label)}</td><td>${esc(fmt(r.followers))}</td><td>${r.inD}</td><td>${r.checked ? r.outD : '—'}</td><td>${r.reach}</td><td>${fb(r.broker)}</td></tr>`).join('')}</tbody></table>
+
+      <h3 class="big">How this is built</h3>
+      ${schemaSvg()}
+      <p class="tables">Tables in <code>${esc(BQ.dataset || '')}</code>: <code>wbt_talent</code>, <code>wbt_tier</code>, <code>wbt_talent_follows</code>; results stored in <code>wbt_talent_shortest_paths</code> and <code>wbt_talent_graph_metrics</code>.</p>
+      ${ddlBox()}${gql('paths')}${gql('talents')}${gql('follows')}${gql('tiers')}${sampleBox()}`;
+    return;
+  }
+  const g = groupOf(n.group);
+  const mutual = edges.filter(e => e.source === n && e.mutual).map(e => e.target);
+  const follows = edges.filter(e => e.source === n && !e.mutual).map(e => e.target);
+  const followedBy = edges.filter(e => e.target === n && !e.mutual).map(e => e.source);
+  const mine = INTROS.filter(x => x.src === n.id).slice(0, 5), toMe = INTROS.filter(x => x.dst === n.id).slice(0, 5);
+  const myTri = TRI.filter(t => t.includes(n.id)).map(t => t.filter(h => h !== n.id));
+  el.innerHTML = `<button class="back" id="back">← Network overview</button>
+    <div class="prof">${n.pic ? `<img src="${esc(n.pic)}" alt="">` : ''}<div><div class="nm">${esc(n.label)}</div>
+      <a href="https://www.instagram.com/${encodeURIComponent(n.id)}/" target="_blank" rel="noopener">@${esc(n.id)} ↗</a>
+      <div><span class="badge" title="${esc(g.d)}"><i style="background:${esc(g.c)}"></i>${esc(g.b)}</span></div></div></div>
+    <div class="kp"><div><b>${esc(fmt(n.followers))}</b><span>followers</span></div><div><b>${n.inD}</b><span>peers follow them</span></div><div><b>${n.checked ? n.outD : '—'}</b><span>peers they follow</span></div>
+      <div><b>${n.checked ? n.mutD : '—'}</b><span>mutual ties</span></div><div><b>${n.reach}</b><span>peer audience, 2 hops</span></div><div><b>${n.close.toFixed(2)}</b><span>closeness (in)</span></div>
+      <div><b>${fb(n.broker)}</b><span>betweenness</span></div><div><b>${n.tri}</b><span>mutual triangles</span></div><div><b>${n.checked ? n.m.reach_out_2 ?? '—' : '—'}</b><span>they reach in 2 hops</span></div></div>
+    <p class="meta">${esc([n.talent_id, n.talent_type, n.niche].filter(Boolean).join(' · '))}${n.match_confidence && n.match_confidence !== 'HIGH' ? ` · handle match: ${esc(n.match_confidence.toLowerCase())} confidence` : ''}</p>
+    <div class="acts"><button class="ghost" data-route="from"${n.checked ? '' : ' disabled title="Following list not checked"'}>Route from here</button><button class="ghost" data-route="to">Route to here</button></div>
+    ${n.checked ? `<h3>Mutual <span>${mutual.length}</span></h3>${chips(mutual)}
+    <h3>Follows, not followed back <span>${follows.length}</span></h3>${chips(follows)}
+    <h3>Followed by, not following back <span>${followedBy.length}</span></h3>${chips(followedBy)}`
+    : `<p class="meta"><b>Following list not checked.</b> Only follows from the ${nChecked} checked talents are known.</p>
+    <h3>Followed by <span>${edges.filter(e => e.target === n).length}</span></h3>${chips(edges.filter(e => e.target === n).map(e => e.source))}`}
+    ${n.checked ? `<h3>Could follow next <span>friend of friend</span></h3>${mine.length ? `<ol class="rank">${mine.map(introRow).join('')}</ol>` : '<p class="none">No suggestions.</p>'}` : ''}
+    <h3>Not yet followed by <span>but close</span></h3>${toMe.length ? `<ol class="rank">${toMe.map(introRow).join('')}</ol>` : '<p class="none">No suggestions.</p>'}
+    ${gql('intros')}
+    <h3>Mutual triangles <span>${myTri.length}</span></h3>${myTri.length ? `<ol class="rank">${myTri.map(p => `<li><span class="who">${p.map(h => lnk(byId.get(h))).join('<span class="arrow">·</span>')}</span></li>`).join('')}</ol>` : '<p class="none">None.</p>'}
+    ${gql('triangles')}`;
+}
+$('insp').addEventListener('click', ev => {
+  const cp = ev.target.closest('[data-copy]');
+  if (cp) { const k = cp.dataset.copy, txt = k === '__ddl' ? DATA.graph_ddl : Q.get(k)?.sql || '';
+    navigator.clipboard?.writeText(txt).then(() => { cp.textContent = 'Copied'; setTimeout(() => cp.textContent = 'Copy', 1200); }, () => {}); return; }
+  const s = ev.target.closest('[data-sort]');
+  if (s) { const k = s.dataset.sort; sortDir = k === sortKey ? -sortDir : (k === 'label' ? 1 : -1); sortKey = k; renderInsp(); return; }
+  const rt = ev.target.closest('[data-route]');
+  if (rt && S.sel) { rt.dataset.route === 'from' ? setRoute(S.sel.id, S.to === S.sel.id ? '' : null) : setRoute(S.from === S.sel.id ? '' : null, S.sel.id); return; }
+  const t = ev.target.closest('[data-id]'); if (t) { select(byId.get(t.dataset.id), true); return; }
+  if (ev.target.closest('#back')) select(null);
+});
+
+// ---------- filters, search, keys ----------
+$('showMut').onchange = e => { S.mut = e.target.checked; style(); };
+$('showOne').onchange = e => { S.one = e.target.checked; style(); };
+$('showPics').onchange = e => { S.pics = e.target.checked; imgs.style('display', S.pics ? null : 'none'); };
+$('groups').addEventListener('click', ev => {
+  const b = ev.target.closest('.grp'); if (!b) return;
+  const k = b.dataset.k; S.off.has(k) ? S.off.delete(k) : S.off.add(k);
+  b.setAttribute('aria-pressed', !S.off.has(k)); if (S.sel && !visible(S.sel)) select(null); style(); drawGroups();
+});
+minEl.oninput = () => { S.min = +minEl.value; $('minOut').textContent = S.min ? fmt(S.min) + '+' : '0'; if (S.sel && !visible(S.sel)) select(null); style(); drawGroups(); };
+const find = q => { q = q.trim().toLowerCase().replace(/^@/, ''); if (!q) return null;
+  return nodes.find(n => n.label.toLowerCase() === q || n.id === q) || nodes.find(n => n.label.toLowerCase().startsWith(q) || n.id.startsWith(q)) || nodes.find(n => n.label.toLowerCase().includes(q)); };
+const go = v => { const n = find(v); if (!n) return; if (!visible(n)) $('reset').click(); select(n, true); };
+$('q').addEventListener('change', e => go(e.target.value));
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') go(e.target.value); });
+$('reset').onclick = () => {
+  S.off.clear(); S.min = 0; S.mut = S.one = true; minEl.value = 0; $('minOut').textContent = '0';
+  $('showMut').checked = $('showOne').checked = true; document.querySelectorAll('.grp').forEach(b => b.setAttribute('aria-pressed', true));
+  $('q').value = ''; S.from = S.to = ''; renderRoute(); select(null);
+  if (S.size !== 'followers') { S.size = 'followers'; $('size').value = 'followers'; setRadii(); solveAll(); drawKey(); }
+  if (S.view === 'graph') { S.layout = 'group'; $('lGroup').setAttribute('aria-pressed', true); $('lFree').setAttribute('aria-pressed', false); moveTo(); } else style();
+};
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input, select')) { if (e.key === 'Escape') e.target.blur(); return; }
+  if (e.key === '/') { e.preventDefault(); $('q').focus(); }
+  else if (e.key === 'Escape') { if (S.sel) select(null); else setRoute('', ''); }
+  else if (e.key === 'f' && S.view === 'graph') fit();
+});
+
+// ---------- boot ----------
+paint(); style(); renderInsp(); renderRoute(); fit(0); drawKey();
+const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); if (h === 'matrix') setView('matrix'); else if (byId.has(h)) select(byId.get(h)); };
+fromHash(); addEventListener('hashchange', fromHash);
+let lastSize = '';
+const ro = new ResizeObserver(() => { const s = fig.clientWidth + 'x' + fig.clientHeight; if (s === lastSize) return; lastSize = s; if (S.view === 'graph') fit(0); else drawMatrix(); });
+ro.observe(fig);
+}
+</script>
+</body>
+</html>

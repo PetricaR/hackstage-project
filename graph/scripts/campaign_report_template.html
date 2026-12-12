@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raport de campanie · prototip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a report an account manager sends a brand: confident, factual, every number traceable.
+   LAYOUT: one centred column; KPIs, the campaign, each piece of content with its benchmark, talents, amplification.
+   Internal notes for the agency stay hidden until toggled and never print. */
+:root{color-scheme:light;--bg:#fff;--panel:#f6f6f2;--line:#e3e3dc;--ink:#161616;--muted:#62666c;--soft:#9a9ea4;--acc:#0f7c86;--good:#2e7d32;--low:#b26a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Titillium Web",system-ui,sans-serif}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 28px 64px}
+header{display:flex;gap:24px;align-items:flex-start;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:22px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.proto{border:1px solid var(--low);color:var(--low);border-radius:99px;padding:0 9px;font-size:11px;letter-spacing:.06em}
+h1{font:900 clamp(32px,5vw,52px)/1 "Titillium Web",system-ui,sans-serif;margin:10px 0 12px;text-transform:uppercase;letter-spacing:-.01em}
+.sub{margin:0;max-width:640px;font-size:17px;color:#333}
+.tog{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:10px;min-height:40px;padding:0 14px;font-weight:600;font-size:14px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.tog[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+h2{font-size:22px;line-height:1.2;margin:44px 0 6px;font-weight:700}
+.lead{margin:0 0 18px;color:var(--muted);max-width:720px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:28px}
+.kpis div{background:#fff;padding:16px 18px}
+.kpis b{display:block;font-size:32px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}
+.kpis span{display:block;font-size:14px;color:var(--muted);line-height:1.35;margin-top:4px}
+.camp{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;border:1px solid var(--line);border-radius:14px;padding:22px 24px;background:var(--panel)}
+.camp h3{margin:0 0 4px;font-size:20px}
+.camp .meta{color:var(--muted);font-size:14px;margin:0 0 14px}
+.camp dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:15px}
+.camp dt{color:var(--muted);font-weight:600}
+.camp dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:2px 10px 2px 3px;font-size:14px;font-weight:600}
+.chip.plain{padding:2px 10px}
+.av{width:24px;height:24px;border-radius:50%;object-fit:cover;flex:none;background:#e5a50a;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:1px solid #222}
+.awards{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.awards li{display:flex;gap:10px;align-items:baseline;font-size:15px}
+.awards li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--acc);flex:none;transform:translateY(-1px)}
+.items{display:flex;flex-direction:column;gap:12px}
+.item{display:grid;grid-template-columns:176px minmax(0,1fr) 250px;gap:18px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:14px}
+.th{width:176px;aspect-ratio:16/9;border-radius:9px;object-fit:cover;background:var(--panel);display:flex;align-items:center;justify-content:center;color:var(--soft);font-weight:700;font-size:13px;text-decoration:none;border:1px solid var(--line)}
+.th.ig{background:linear-gradient(135deg,#f6f0e8,#efe9f3)}
+.it-who{display:flex;gap:8px;align-items:center;font-weight:700}
+.it-title{margin:4px 0 6px;font-size:15px;line-height:1.4}
+.it-title a{text-decoration:none}.it-title a:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.tag{border:1px solid var(--line);border-radius:99px;padding:0 8px;color:var(--muted);font-weight:600}
+.tag.acc{border-color:var(--acc);color:var(--acc)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:right}
+.nums b{display:block;font-size:20px;font-variant-numeric:tabular-nums;line-height:1.15}
+.nums span{font-size:12px;color:var(--muted)}
+.bench{margin-top:10px;font-size:13px}
+.bench .row{display:grid;grid-template-columns:86px minmax(0,1fr) 64px;gap:8px;align-items:center;margin-top:3px;color:var(--muted)}
+.bench .bar{height:8px;border-radius:4px;background:var(--panel);overflow:hidden}
+.bench .bar span{display:block;height:100%;border-radius:4px;background:var(--soft)}
+.bench .bar.me span{background:var(--ink)}
+.bench .row b{color:var(--ink);text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.verdict{margin-top:6px;font-weight:700;font-size:14px}
+.verdict.up{color:var(--good)}.verdict.down{color:var(--low)}
+.pending{color:var(--muted);font-size:14px;text-align:right}
+.manual{display:none;margin-top:8px;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.manual label{font-size:11px;color:var(--muted);display:flex;flex-direction:column;text-align:left}
+.manual input{border:1px solid var(--line);border-radius:7px;height:32px;padding:0 8px;font-size:14px;width:100%;background:#fffdf3}
+body.internal .manual{display:grid}
+.tal{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:12px}
+.tc{border:1px solid var(--line);border-radius:14px;padding:14px}
+.tc .top{display:flex;gap:10px;align-items:center}
+.tc .av{width:44px;height:44px;font-size:15px}
+.tc .nm{font-weight:700;font-size:16px;line-height:1.2}
+.tc .role{font-size:13px;color:var(--muted)}
+.tc dl{margin:12px 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;font-size:14px}
+.tc dt{color:var(--muted)}.tc dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.amp{margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.amp li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:12px;padding:10px 14px;font-size:15px;align-items:baseline}
+.amp li+li{border-top:1px solid var(--line)}
+.amp time{color:var(--muted);font-size:14px}
+.amp a{font-size:14px;color:var(--acc);font-weight:600;white-space:nowrap}
+.notes{display:none;margin-top:44px;border:2px dashed var(--low);border-radius:14px;padding:6px 22px 18px;background:#fffaf0}
+body.internal .notes{display:block}
+.notes h2{margin-top:16px;color:var(--low)}
+.notes ul{margin:0;padding-left:20px}.notes li{margin:6px 0}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted);line-height:1.55}
+footer p{margin:0 0 6px}
+@media(max-width:820px){.item{grid-template-columns:120px minmax(0,1fr)}.item .right{grid-column:1/-1}.th{width:120px}.camp{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}header{flex-direction:column}}
+@media print{.tog,.manual,.notes{display:none!important}.wrap{padding:0}.item,.tc,.camp{break-inside:avoid}a{text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+{
+const D = __DATA__;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe = u => /^https?:\/\//i.test(u || '') ? u : null;
+const nf = new Intl.NumberFormat('ro-RO');
+const num = n => n == null ? '—' : nf.format(n);
+const big = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toLocaleString('ro-RO', {maximumFractionDigits: 1}) + ' mil.' : n >= 1e4 ? Math.round(n / 1e3) + ' mii' : nf.format(n);
+const pct = x => x == null || !isFinite(x) ? '—' : (x * 100).toLocaleString('ro-RO', {maximumFractionDigits: 1}) + '%';
+const dt = s => { if (!s) return ''; const d = new Date(s); return isNaN(d) ? esc(s) : d.toLocaleDateString('ro-RO', {day: 'numeric', month: 'long', year: 'numeric'}); };
+const plural = (n, one, many) => `${nf.format(n)} ${n === 1 ? one : many}`;
+const initials = s => (s || '?').replace(/[^\p{L}\p{N} ]/gu, '').split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase() || '?';
+
+const T = new Map(D.talents.map(t => [t.id, t]));
+const av = (t, cls = 'av') => t?.pic ? `<img class="${cls}" src="${esc(t.pic)}" alt="">` : `<span class="${cls}" aria-hidden="true">${esc(initials(t?.name))}</span>`;
+const ev = D.evidence, brand = D.brand;
+const camps = D.campaigns;
+const cname = id => camps.find(c => c.id === id)?.name || '';
+const kind = r => { const et = (r.evidence_type || '').toLowerCase();
+  return et.startsWith('agency_instagram') ? 'agency' : (['award_or_press', 'award_credits', 'brand_site'].includes(et) || ['credited', 'source'].includes(r.evidence_level)) ? 'press' : 'talent'; };
+
+// ---------- manual Instagram numbers (internal mode), kept in this browser ----------
+const KEY = 'campaign-report:' + brand.id;
+let manual = {}; try { manual = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { manual = {}; }
+const saveManual = () => { try { localStorage.setItem(KEY, JSON.stringify(manual)); } catch (e) { /* storage off */ } };
+const metrics = c => c.platform === 'YouTube' ? {views: c.views, likes: c.likes, comments: c.comments, manual: false}
+  : {views: manual[c.content_id]?.views ?? null, likes: manual[c.content_id]?.likes ?? null, comments: manual[c.content_id]?.comments ?? null, manual: true};
+
+// ---------- derived facts ----------
+const content = [...D.content].sort((a, b) => String(b.published || b.year).localeCompare(String(a.published || a.year)));
+const involved = new Set([...ev.filter(r => r.subject_type === 'talent').map(r => r.subject_id)]);
+const talents = D.talents.filter(t => involved.has(t.id));
+const linkedTalents = new Set(content.map(c => c.talent_id));
+const agencyPosts = [...new Map(ev.filter(r => kind(r) === 'agency' && r.predicate !== 'CLIENT_OF' && safe(r.source_url))
+  .map(r => [r.source_url, r])).values()];
+const agencyByUrl = new Map(); ev.filter(r => kind(r) === 'agency' && r.predicate !== 'CLIENT_OF').forEach(r => { const a = agencyByUrl.get(r.source_url) || new Set(); if (r.subject_type === 'talent') a.add(r.subject_id); agencyByUrl.set(r.source_url, a); });
+const cleanNote = s => (s || '').replace(/^WBTIG-\d+\s*\w*:\s*/, '').replace(/\s*(Also in|As above|Student event).*$/, '').replace(/^"|"$/g, '').trim();
+
+function totals() {
+  let views = 0, likes = 0, comments = 0, nViews = 0, igFilled = 0;
+  for (const c of content) { const m = metrics(c);
+    if (m.views != null) { views += m.views; nViews++; if (m.manual) igFilled++; }
+    if (m.likes != null) likes += m.likes; if (m.comments != null) comments += m.comments; }
+  return {views, likes, comments, nViews, igFilled};
+}
+
+// ---------- sections ----------
+function kpis() {
+  const t = totals(), yt = content.filter(c => c.platform === 'YouTube'), ig = content.filter(c => c.platform !== 'YouTube');
+  const aud = d3sum(talents, x => (x.ig_followers || 0) + (x.youtube_subscribers || 0) + (x.tiktok_followers || 0));
+  const awards = camps.flatMap(c => (c.recognition || '').split(';').map(s => s.trim()).filter(s => s && s !== 'none'));
+  const er = t.views ? (t.likes + t.comments) / t.views : null;
+  return `<div class="kpis">
+    <div><b>${talents.length}</b><span>talente WBT implicate</span></div>
+    <div><b>${content.length}</b><span>materiale publicate de talente (${yt.length} YouTube, ${ig.length} Instagram)</span></div>
+    <div><b>${big(t.views)}</b><span>vizualizări${t.igFilled ? ' (YouTube + Instagram introduse)' : ' pe YouTube'}, ${plural(t.nViews, 'material', 'materiale')} cu cifre</span></div>
+    <div><b>${pct(er)}</b><span>rata de interacțiune (like-uri${t.comments ? ' și comentarii' : ''} / vizualizări)</span></div>
+    <div><b>${big(aud)}</b><span>audiența cumulată a talentelor pe Instagram și YouTube (urmăritori, nu reach)</span></div>
+    <div><b>${awards.length}</b><span>premii și nominalizări pentru campanie</span></div></div>`;
+}
+const d3sum = (a, f) => a.reduce((s, x) => s + (f(x) || 0), 0);
+
+function campaignBlock(c) {
+  const fest = ev.filter(r => r.predicate === 'ACTIVATED_AT' && r.subject_id === c.id);
+  const period = fest.find(r => r.as_of)?.as_of;
+  const [p0, p1] = (period || '').split('..');
+  const mech = fest.find(r => r.role)?.role;
+  const parts = [...new Set(ev.filter(r => r.predicate === 'PARTICIPATED_IN' && r.object_id === c.id).map(r => r.subject_id))].map(id => T.get(id)).filter(Boolean);
+  const credits = [...new Set(ev.filter(r => r.predicate === 'CREDITED_ON' && r.object_id === c.id).map(r => r.subject))];
+  const awards = (c.recognition || '').split(';').map(s => s.trim()).filter(s => s && s !== 'none');
+  const press = [...new Set(ev.filter(r => (r.object_id === c.id || r.subject_id === c.id) && r.evidence_type === 'award_or_press').map(r => r.source_url).filter(safe))];
+  const brandSite = fest.map(r => r.source_url).find(safe);
+  return `<div class="camp">
+    <div><h3>${esc(c.name)}</h3><p class="meta">${p0 ? `${dt(p0)} – ${dt(p1)}` : esc(c.period || c.year || '')}</p>
+      <dl>
+        ${c.format ? `<dt>Format</dt><dd>${esc(c.format)}</dd>` : ''}
+        ${mech ? `<dt>Mecanică</dt><dd>${esc(mech)}${brandSite ? ` · <a href="${esc(brandSite)}" target="_blank" rel="noopener">regulament ↗</a>` : ''}</dd>` : ''}
+        ${fest.length ? `<dt>Festivaluri</dt><dd><div class="chips">${fest.map(r => `<span class="chip plain">${esc(r.object)}</span>`).join('')}</div></dd>` : ''}
+        ${parts.length ? `<dt>Talente WBT</dt><dd><div class="chips">${parts.map(t => `<span class="chip">${av(t)}${esc(t.name)}</span>`).join('')}</div></dd>` : ''}
+        ${credits.length ? `<dt>Parteneri</dt><dd>${esc(credits.join(', '))}</dd>` : ''}
+      </dl></div>
+    <div>${awards.length ? `<h3 style="font-size:16px;margin-bottom:10px">Recunoaștere</h3><ul class="awards">${awards.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : ''}
+      ${press.length ? `<p class="meta" style="margin-top:12px">Sursă: ${press.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, ''))} ↗</a>`).join(', ')}</p>` : ''}</div>
+  </div>`;
+}
+
+function itemBlock(c) {
+  const t = T.get(c.talent_id), m = metrics(c), url = safe(c.url);
+  const fmt = c.platform === 'YouTube' ? (c.is_short ? 'YouTube Short' : 'Video YouTube') : 'Postare Instagram';
+  const er = m.views ? ((m.likes || 0) + (m.comments || 0)) / m.views : null;
+  const disc = (c.evidence || []).some(e => /disclosure|#ad/i.test((e.evidence_type || '') + ' ' + (e.role || '') + ' ' + (e.note || '')));
+  const thumbHtml = c.thumb ? `<a href="${esc(url)}" target="_blank" rel="noopener"><img class="th" src="${esc(c.thumb)}" alt=""></a>`
+    : `<a class="th ig" href="${esc(url)}" target="_blank" rel="noopener">Instagram ↗</a>`;
+  let right;
+  if (c.platform === 'YouTube') {
+    const base = c.baseline_median_views, idx = base ? c.views / base : null, mx = Math.max(c.views || 0, base || 0) || 1;
+    right = `<div class="nums"><div><b>${big(c.views)}</b><span>vizualizări</span></div><div><b>${big(c.likes)}</b><span>like-uri</span></div><div><b>${pct(er)}</b><span>interacțiune</span></div></div>
+      ${base ? `<div class="bench"><div class="row"><span>Acest ${c.is_short ? 'Short' : 'video'}</span><span class="bar me"><span style="width:${(c.views / mx * 100).toFixed(1)}%"></span></span><b>${big(c.views)}</b></div>
+        <div class="row"><span>De obicei</span><span class="bar"><span style="width:${(base / mx * 100).toFixed(1)}%"></span></span><b>${big(base)}</b></div>
+        <div class="verdict ${idx >= 1.15 ? 'up' : idx < 0.85 ? 'down' : ''}">${idx >= 1.15 ? `×${idx.toLocaleString('ro-RO', {maximumFractionDigits: 1})} peste media canalului` : idx < 0.85 ? `${Math.round(idx * 100)}% din media canalului` : 'La nivelul mediei canalului'}</div></div>` : ''}`;
+  } else {
+    right = `<div class="nums"><div><b>${big(m.views)}</b><span>vizualizări</span></div><div><b>${big(m.likes)}</b><span>like-uri</span></div><div><b>${pct(er)}</b><span>interacțiune</span></div></div>
+      ${m.views == null ? '<p class="pending">Cifrele Instagram se adaugă din Insights-ul talentului.</p>' : '<p class="pending">Cifre introduse de echipă.</p>'}
+      <div class="manual">${['views', 'likes', 'comments'].map(k => `<label>${{views: 'Vizualizări', likes: 'Like-uri', comments: 'Comentarii'}[k]}<input type="number" min="0" inputmode="numeric" data-c="${esc(c.content_id)}" data-k="${k}" value="${manual[c.content_id]?.[k] ?? ''}"></label>`).join('')}</div>`;
+  }
+  return `<article class="item">${thumbHtml}
+    <div><div class="it-who">${av(t)}${esc(t?.name || c.talent_id)}</div>
+      <p class="it-title">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(c.title || 'Postare pe Instagram')}</a>` : esc(c.title || '')}</p>
+      <div class="tags"><span class="tag">${esc(fmt)}</span>${c.published ? `<span class="tag">${dt(c.published)}</span>` : c.year ? `<span class="tag">${esc(c.year)}</span>` : ''}${c.campaign_id ? `<span class="tag acc">${esc(cname(c.campaign_id))}</span>` : ''}${disc ? '<span class="tag">marcat #ad</span>' : ''}</div></div>
+    <div class="right">${right}</div></article>`;
+}
+
+function talentCards() {
+  return `<div class="tal">${talents.map(t => {
+    const mine = content.filter(c => c.talent_id === t.id), v = d3sum(mine, c => metrics(c).views);
+    const inCamp = camps.filter(c => ev.some(r => r.predicate === 'PARTICIPATED_IN' && r.subject_id === t.id && r.object_id === c.id)).map(c => c.name);
+    const direct = ev.some(r => r.predicate === 'WORKED_WITH' && r.subject_id === t.id);
+    return `<div class="tc"><div class="top">${av(t)}<div><div class="nm">${esc(t.name)}</div><div class="role">${esc([inCamp.length ? inCamp.join(', ') : '', direct && !inCamp.length ? 'colaborare directă' : ''].filter(Boolean).join(' · ') || 'colaborare')}</div></div></div>
+      <dl><dt>Urmăritori Instagram</dt><dd>${big(t.ig_followers)}</dd><dt>Abonați YouTube</dt><dd>${big(t.youtube_subscribers)}</dd>
+      <dt>Materiale în raport</dt><dd>${mine.length}</dd>${v ? `<dt>Vizualizări</dt><dd>${big(v)}</dd>` : ''}</dl></div>`; }).join('')}</div>`;
+}
+
+function amplification() {
+  if (!agencyPosts.length) return '';
+  return `<h2>Amplificare pe canalele WBT</h2><p class="lead">Postările agenției care au prezentat colaborările.</p>
+    <ul class="amp">${agencyPosts.sort((a, b) => String(b.as_of).localeCompare(String(a.as_of))).map(r => {
+      const who = [...(agencyByUrl.get(r.source_url) || [])].map(id => T.get(id)?.name).filter(Boolean);
+      return `<li><time>${r.as_of ? dt(r.as_of) : esc(r.year || '')}</time><span>${esc(who.length ? who.join(', ') : cleanNote(r.note))}</span><a href="${esc(r.source_url)}" target="_blank" rel="noopener">Instagram WBT ↗</a></li>`; }).join('')}</ul>`;
+}
+
+function notes() {
+  const ig = content.filter(c => c.platform !== 'YouTube');
+  const noLink = talents.filter(t => !linkedTalents.has(t.id));
+  const noAud = talents.filter(t => t.ig_followers == null && t.youtube_subscribers == null);
+  const below = content.filter(c => c.baseline_median_views && c.views / c.baseline_median_views < 0.85);
+  return `<section class="notes" aria-label="Note interne"><h2>Note interne (nu apar în versiunea pentru client)</h2><ul>
+    ${ig.length ? `<li><b>${plural(ig.length, 'postare Instagram', 'postări Instagram')} fără cifre.</b> Cere-le talentului din Insights (sau conectează contul) și completează câmpurile de mai sus; cifrele se salvează doar în acest browser.</li>` : ''}
+    ${noLink.length ? `<li><b>Fără link la conținut:</b> ${esc(noLink.map(t => t.name).join(', '))}. Colaborarea apare doar în postările WBT sau pe pagina premiilor; adaugă link-urile la postările lor ca să intre în cifre.</li>` : ''}
+    ${noAud.length ? `<li><b>Fără cifre de audiență:</b> ${esc(noAud.map(t => t.name).join(', '))}.</li>` : ''}
+    ${below.length ? `<li><b>Sub media canalului:</b> ${esc(below.map(c => T.get(c.talent_id)?.name).join(', '))}. Merită o explicație pentru client (format, durată, moment) sau un material suplimentar.</li>` : ''}
+    <li><b>Comentariile</b> nu sunt citite din pagina publică YouTube; cu o cheie YouTube Data API (variabila YOUTUBE_API_KEY) intră automat.</li>
+    <li><b>Media canalului</b> = mediana vizualizărilor ultimelor ${esc(Math.max(...content.map(c => c.baseline_n || 0)))} încărcări de același format (Shorts cu Shorts), din feed-ul public al canalului. Clipurile foarte noi au avut mai puțin timp să strângă vizualizări.</li>
+  </ul></section>`;
+}
+
+function render() {
+  const yrs = [...new Set(content.map(c => (c.published || '').slice(0, 4) || c.year).filter(Boolean))].sort();
+  const span = yrs.length ? (yrs[0] === yrs.at(-1) ? yrs[0] : `${yrs[0]}–${yrs.at(-1)}`) : `${D.since}+`;
+  document.getElementById('app').innerHTML = `
+    <header><div><div class="eyebrow">Raport de campanie <span class="proto">Prototip</span></div>
+      <h1>${esc(brand.name)} × talente WBT</h1>
+      <p class="sub">Ce au publicat talentele WBT pentru ${esc(brand.name)} în ${esc(span)}, cu cifrele publice la ${dt(D.generated_at)}.</p></div>
+      <button class="tog" id="tog" aria-pressed="${document.body.classList.contains('internal')}">Note interne</button></header>
+    ${kpis()}
+    ${camps.length ? `<h2>Campania</h2><p class="lead">${camps.length === 1 ? 'Campania' : 'Campaniile'} ${esc(brand.name)} în care au fost implicate talente WBT.</p>${camps.map(campaignBlock).join('')}` : ''}
+    <h2>Conținut publicat de talente</h2><p class="lead">Fiecare material, cu cifrele lui și cu media obișnuită a canalului pentru același format, ca reper.</p>
+    <div class="items">${content.map(itemBlock).join('')}</div>
+    <h2>Talentele</h2><p class="lead">Cine a lucrat cu ${esc(brand.name)} și ce audiență aduce.</p>
+    ${talentCards()}
+    ${amplification()}
+    ${notes()}
+    <footer><p><b>Surse.</b> Colaborări, campanii și premii: graful de cunoștințe WBT (BigQuery, <code>${esc(D.dataset)}.talent_knowledge_graph</code>), fiecare cu link la sursa publică. Cifre YouTube: ${esc(D.youtube_source)}, citite la ${dt(D.generated_at)}; se actualizează la fiecare rulare.</p>
+      <p><b>Metodă.</b> Rata de interacțiune = (like-uri + comentarii) / vizualizări. Audiența cumulată adună urmăritorii conturilor, nu persoane unice și nu reach.</p></footer>`;
+  document.getElementById('tog').onclick = e => { const on = document.body.classList.toggle('internal'); e.currentTarget.setAttribute('aria-pressed', on); };
+}
+document.getElementById('app').addEventListener('change', e => {
+  const i = e.target.closest('input[data-c]'); if (!i) return;
+  const v = i.value === '' ? null : Math.max(0, Math.round(+i.value));
+  manual[i.dataset.c] = {...(manual[i.dataset.c] || {}), [i.dataset.k]: v}; saveManual();
+  const y = scrollY; render(); scrollTo(0, y);
+});
+render();
+}
+</script>
+</body>
+</html>

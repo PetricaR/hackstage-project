@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WBT Talent Knowledge Graph · BigQuery Graph</title>
+<meta name="claude:search" content="The WBT talent knowledge graph on BigQuery Graph: talents, brands, campaigns, agencies, companies and festivals as typed nodes, joined by evidence-backed relations and weighted brand ties. Clustered network map with relation-type filters, an evidence inspector with sources, findings, and the GQL behind each panel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a printed knowledge map with an analyst's tool around it - quiet, exact, airy; evidence always one click away.
+   IDEA: typed entities clustered like continents, relations as fine lines whose colour says what kind of tie it is.
+   PICTURE: white canvas, bold capital cluster names, a title block top-left; a selected entity lights its neighbourhood.
+   COLOUR and TYPE: white paper, near-black ink, one hue per entity type, four muted hues for relation families;
+                    Titillium Web, JetBrains Mono for GQL.
+   LAYOUT: controls rail | canvas | inspector; inspector drops below the canvas under 1180px, one column on phones. */
+:root{color-scheme:light;--bg:#fff;--panel:#f7f7f4;--raise:#fff;--line:#e4e4de;--ink:#161616;--muted:#666a70;--soft:#9a9ea4;--cell:#f0f0ec;--code:#f1f1ec;--kw:#1f5fae;--lab:#9a5b00}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Titillium Web",system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.app{display:grid;grid-template-columns:260px minmax(0,1fr) 380px;height:100vh;min-height:720px}
+.side{border-right:1px solid var(--line);background:var(--panel);padding:18px 16px;display:flex;flex-direction:column;gap:16px;overflow:auto}
+.fld{display:flex;flex-direction:column;gap:4px;border:0;padding:0;margin:0}
+.fld>span,.fld>legend{color:var(--muted);font-size:13px;font-weight:600;padding:0;display:flex;justify-content:space-between;width:100%}
+input[type=search]{height:40px;border:1px solid var(--line);border-radius:8px;background:var(--raise);padding:0 12px;font-size:16px;width:100%}
+.chk,.grp{display:flex;align-items:center;gap:10px;min-height:32px;border-radius:8px;padding:0 8px;margin:0 -8px}
+.chk:hover,.grp:hover{background:#ecece6}
+.chk input{width:16px;height:16px;accent-color:#161616;margin:0;flex:none}
+.chk b,.grp b{margin-left:auto;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.chk small{color:var(--soft);font-size:12px}
+.sw{width:22px;border-top:2px solid #777;flex:none}.sw.dash{border-top-style:dashed}
+.grp{border:0;background:none;width:calc(100% + 16px);text-align:left}
+.grp i{width:13px;height:13px;border-radius:50%;border:1px solid #222;flex:none}
+.grp[aria-pressed=false]{opacity:.4}.grp[aria-pressed=false] i{background:transparent!important}
+.fam{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:8px 0 0}
+input[type=range]{width:100%;accent-color:#161616;height:28px}
+.ghost{border:1px solid var(--line);background:var(--raise);border-radius:8px;min-height:40px;font-weight:600}
+.ghost:hover{border-color:var(--soft)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.src{color:var(--muted);font-size:13px;margin:auto 0 0}
+.src code{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--ink);overflow-wrap:anywhere}
+.note{color:var(--muted);font-size:13px;line-height:1.4;margin:0}
+.canvas{position:relative;overflow:hidden;background:var(--bg)}
+.canvas>svg{position:absolute;inset:0;width:100%;height:100%}
+#svg{cursor:grab;touch-action:none}#svg:active{cursor:grabbing}
+.ttl{position:absolute;top:26px;left:30px;pointer-events:none;max-width:min(400px,60%)}
+.ttl h1{font:900 clamp(26px,3.2vw,40px)/.95 "Titillium Web",system-ui,sans-serif;margin:0;text-transform:uppercase}
+.ttl .rule{height:2px;width:min(240px,100%);margin:12px 0 10px;background:linear-gradient(90deg,#4fb8c2,#e5a50a)}
+.ttl p{margin:0;font-size:16px;line-height:1.35;color:#333}
+.ttl .eng{display:inline-flex;gap:6px;align-items:center;margin-top:8px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 10px;background:#fff}
+.ttl .eng i{width:8px;height:8px;border-radius:50%;background:#4285f4}
+.zoom{position:absolute;right:16px;bottom:16px;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--raise)}
+.zoom button{width:44px;height:40px;border:0;background:none;font-size:17px}.zoom button+button{border-top:1px solid var(--line)}.zoom button:hover{background:var(--panel)}
+.edge{stroke-linecap:round;fill:none;stroke-opacity:.32;transition:opacity .2s}
+.edge.dash{stroke-dasharray:3 3}
+.edge.hl{stroke-opacity:.95}
+.node{cursor:pointer;transition:opacity .2s}
+.node .dot{stroke:#1d1d1d;stroke-width:1}
+.node .halo{fill:none;stroke:var(--ink);stroke-width:2;opacity:0}
+.node.sel .halo{opacity:1}.node:focus{outline:none}.node:focus-visible .halo{opacity:1;stroke-dasharray:4 3}
+.lbl{font-weight:600;fill:#2b2b2b;paint-order:stroke;stroke:#fff;stroke-linejoin:round;pointer-events:none}
+.node.sel .lbl{font-weight:700}
+.gl text{paint-order:stroke;stroke:#fff;stroke-linejoin:round;pointer-events:none}
+.gl .s{fill:#3a3a3a}.gl .b{font-weight:700;fill:var(--ink);text-transform:uppercase}
+.fade{opacity:.08}.off{display:none}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.1);border-radius:8px;padding:8px 10px;font-size:13px;max-width:300px;opacity:0;transition:opacity .12s;z-index:3}
+.tip b{display:block;font-size:15px;line-height:1.2}.tip span{color:var(--muted)}
+.insp{border-left:1px solid var(--line);background:var(--panel);padding:18px 18px 28px;overflow:auto}
+.insp h2{font-size:18px;font-weight:700;margin:0 0 10px;line-height:1.25;text-wrap:balance}
+.insp h3{font-size:13px;font-weight:600;color:var(--muted);margin:22px 0 8px;display:flex;justify-content:space-between;gap:8px}
+.insp h3.big{font-size:15px;color:var(--ink);font-weight:700;border-top:1px solid var(--line);padding-top:16px;margin-top:26px}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kp div{background:var(--raise);padding:9px 10px}.kp b{display:block;font-size:19px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2;overflow-wrap:anywhere}.kp span{color:var(--muted);font-size:12px;line-height:1.25;display:block}
+.back{border:0;background:none;color:var(--muted);padding:0;min-height:32px;margin-bottom:6px;font-weight:600}.back:hover{color:var(--ink)}
+.prof{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.prof img,.prof .ph{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:1px solid #222}
+.prof .nm{font-size:20px;font-weight:700;line-height:1.15}
+.prof code{font:12px "JetBrains Mono",ui-monospace,monospace;color:var(--muted);overflow-wrap:anywhere}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--raise);border-radius:99px;padding:1px 8px;margin:4px 4px 0 0}
+.badge i{width:9px;height:9px;border-radius:50%;border:1px solid #222}
+.meta{color:var(--muted);font-size:13px;margin:10px 0 0;line-height:1.45}
+.meta b{color:var(--ink);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.links a{font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--raise);border-radius:99px;padding:3px 10px}
+.links a:hover{border-color:var(--soft)}
+.links a small{color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--raise);border-radius:99px;padding:2px 10px 2px 3px;min-height:28px;font-size:13px;font-weight:600;text-align:left}
+.chip:hover{border-color:var(--soft)}.chip i{width:18px;height:18px;border-radius:50%;border:1px solid #222;flex:none}
+.none{color:var(--muted);margin:0;font-size:13px}
+.ins{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.ins li{background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px;line-height:1.45}
+.rank,.rels{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.rank li,.rels li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:center;background:var(--raise);border:1px solid var(--line);border-radius:10px;padding:7px 10px;font-size:13px}
+.rank li>b,.rels li>b{font-size:15px;font-variant-numeric:tabular-nums}
+.via{grid-column:1/-1;color:var(--muted);font-size:12px;line-height:1.4}
+.lnk{border:0;background:none;padding:0;font-weight:700;text-align:left;display:inline-flex;align-items:center;gap:6px;min-height:26px}
+.lnk:hover{text-decoration:underline}.lnk i{width:10px;height:10px;border-radius:50%;border:1px solid #222;flex:none}
+.bar{grid-column:1/-1;height:4px;border-radius:2px;background:var(--cell);overflow:hidden}.bar span{display:block;height:100%;background:var(--ink)}
+.more{border:1px dashed var(--line);background:none;border-radius:10px;min-height:34px;color:var(--muted);font-weight:600;font-size:13px}
+.more:hover{color:var(--ink);border-color:var(--soft)}
+.ev{grid-column:1/-1}
+.ev summary{cursor:pointer;color:var(--muted);font-size:12px;font-weight:600;list-style:none;min-height:24px;display:flex;align-items:center;gap:6px}
+.ev summary::-webkit-details-marker{display:none}.ev summary::before{content:"›";transition:transform .15s}.ev[open] summary::before{transform:rotate(90deg)}
+.ev ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.ev li{display:block;background:var(--panel);border:0;border-radius:8px;padding:6px 8px;font-size:12px;line-height:1.45;color:#333}
+.ev li b{font-size:12px}
+.ev a{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}
+td code{font:12px "JetBrains Mono",ui-monospace,monospace}
+.gql{margin-top:8px;border:1px solid var(--line);border-radius:10px;background:var(--raise)}
+.gql summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:6px 10px;font-size:12px;color:var(--muted);font-weight:600;min-height:34px}
+.gql summary::-webkit-details-marker{display:none}
+.gql summary::before{content:"›";font-size:15px;line-height:1;transition:transform .15s}.gql[open] summary::before{transform:rotate(90deg)}
+.gql summary .tag{font:600 11px/1 "JetBrains Mono",ui-monospace,monospace;color:#fff;background:var(--ink);border-radius:4px;padding:3px 5px;white-space:nowrap;flex:none}
+.gql summary .st{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:400;white-space:nowrap}
+.gql pre{margin:0;border-top:1px solid var(--line);background:var(--code);padding:10px 12px;font:12px/1.5 "JetBrains Mono",ui-monospace,monospace;overflow:auto;max-height:340px;white-space:pre;tab-size:2;font-variant-ligatures:none}
+.gql pre b{color:var(--kw);font-weight:600}.gql pre .lab{color:var(--lab);font-weight:600}
+.gql .qm{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:7px 10px;font-size:12px;color:var(--muted);border-top:1px solid var(--line);line-height:1.35}
+.gql .qm code{font:11px "JetBrains Mono",ui-monospace,monospace;overflow-wrap:anywhere}
+.gql .cp{border:1px solid var(--line);background:#fff;border-radius:6px;font-size:12px;font-weight:600;min-height:28px;padding:0 8px;flex:none}
+.tables{font-size:13px;color:var(--muted);margin:8px 0 0;line-height:1.45}.tables code{font:12px "JetBrains Mono",monospace;color:var(--ink)}
+.views{position:absolute;top:16px;right:16px;z-index:5;display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--raise)}
+.views button{border:0;background:none;min-height:36px;padding:0 14px;font-weight:600;font-size:14px;color:var(--muted)}
+.views button+button{border-left:1px solid var(--line)}
+.views button[aria-pressed=true]{background:var(--ink);color:#fff}
+.cols{position:absolute;inset:0;overflow:auto;background:var(--bg);overscroll-behavior:contain}
+.canvas[data-view=cols] #svg,.canvas[data-view=cols] .ttl,.canvas[data-view=cols] .zoom{display:none}
+.canvas[data-view=map] .cols{display:none}
+.chead{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding:18px 24px 0}
+.ctitle{padding-right:210px}
+.ctitle h2{font:900 clamp(22px,2.4vw,30px)/1 "Titillium Web",system-ui,sans-serif;margin:0;text-transform:uppercase}
+.ctitle p{margin:6px 0 0;font-size:14px;line-height:1.35;color:#333;max-width:760px}
+.cheads{position:relative;height:58px}
+.chd{position:absolute;bottom:8px;white-space:nowrap;line-height:1.15}
+.chd b{display:flex;align-items:center;gap:7px;font-size:18px;font-weight:700;text-transform:uppercase}
+.chd b i{width:12px;height:12px;border-radius:50%;border:1px solid #222}
+.chd span{font-size:12px;color:var(--muted)}
+.chd.r{transform:translateX(-100%);text-align:right}.chd.r b{justify-content:flex-end}
+#csvg{display:block}
+.clbl{font-size:12.5px;font-weight:600;fill:#2b2b2b;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.cnode .hit{fill:transparent}
+.cnode.sel .clbl{font-weight:700;font-size:13.5px}
+.cnode.fade{opacity:.2}
+.cdiv text{font-size:12px;font-weight:700;fill:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.cdiv line{stroke:var(--line);stroke-dasharray:4 4}
+@media(max-width:1180px){.app{grid-template-columns:250px minmax(0,1fr);height:auto}.canvas{height:100vh;min-height:620px}.insp{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.side{border-right:0;border-bottom:1px solid var(--line)}.canvas{height:78vh}.ttl{top:14px;left:16px}.ttl p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.edge,.node,.tip,.gql summary::before,.ev summary::before{transition:none}}
+</style>
+</head>
+<body>
+<main class="app">
+  <aside class="side" aria-label="Controls">
+    <label class="fld"><span>Find an entity</span><input type="search" id="q" list="names" placeholder="Talent, brand, campaign…" autocomplete="off"><datalist id="names"></datalist></label>
+    <fieldset class="fld"><legend>Entities <span>click to filter</span></legend><div id="types"></div></fieldset>
+    <fieldset class="fld"><legend>Relations</legend><div id="preds"></div></fieldset>
+    <label class="fld"><span>Brand-tie weight at least <output id="wOut">0</output></span><input type="range" id="minW" min="0" max="1" step="0.05" value="0"></label>
+    <fieldset class="fld"><legend>Show</legend>
+      <label class="chk"><input type="checkbox" id="current">Current evidence only <small>2025+</small></label>
+      <label class="chk"><input type="checkbox" id="hideIso">Map: hide entities with no shown relation</label>
+      <label class="chk"><input type="checkbox" id="pics">Portraits</label>
+    </fieldset>
+    <div class="row2"><button class="ghost" id="relayout" title="Lay out again using the relations shown now">Re-arrange</button><button class="ghost" id="reset">Reset</button></div>
+    <p class="note" id="hint"></p>
+    <p class="src" id="src"></p>
+  </aside>
+  <section class="canvas" id="fig" aria-label="Knowledge graph canvas" data-view="cols">
+    <div class="views" role="group" aria-label="View"><button data-v="cols" aria-pressed="true">Columns</button><button data-v="map" aria-pressed="false">Map</button></div>
+    <div class="cols" id="cols"><div class="chead"><div class="ctitle"><h2>Talents, campaigns and brands</h2><p id="csub"></p></div><div class="cheads" id="cheads"></div></div><svg id="csvg" role="img" aria-label="Every talent, campaign and brand with the relations between them"></svg></div>
+    <svg id="svg" role="img" aria-labelledby="h1"></svg>
+    <div class="ttl"><h1 id="h1">WBT talent knowledge graph</h1><div class="rule"></div><p id="sub"></p><span class="eng" id="eng"><i></i>BigQuery Graph</span></div>
+    <div class="zoom"><button id="zIn" aria-label="Zoom in">+</button><button id="zOut" aria-label="Zoom out">−</button><button id="zFit" aria-label="Fit to screen">⤢</button></div>
+    <div class="tip" id="tip"></div>
+  </section>
+  <aside class="insp" id="insp" aria-live="polite"></aside>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const DATA = __DATA__;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n == null ? '—' : n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e3 ? Math.round(n / 1e3) + 'k' : String(n);
+const plural = (n, w, p = w + 's') => `${n} ${n === 1 ? w : p}`;
+const list = a => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const kib = b => b >= 1048576 ? (b / 1048576).toFixed(1) + ' MiB' : b >= 1024 ? (b / 1024).toFixed(b < 10240 ? 1 : 0) + ' KiB' : (b || 0) + ' B';
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : null;
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'source'; } };
+
+// ---------- vocabulary ----------
+const TYPES = [
+  {k: 'talent', s: 'Talents', b: 'Talents', c: '#e5a50a', at: [0, 0]},
+  {k: 'brand', s: 'Brands', b: 'Brands', c: '#4fb8c2', at: [560, 60]},
+  {k: 'campaign', s: 'Campaigns', b: 'Campaigns', c: '#a9b443', at: [200, -420]},
+  {k: 'agency', s: 'Agencies', b: 'Agencies', c: '#7dbd8c', at: [-520, -200]},
+  {k: 'company', s: 'Companies', b: 'Companies', c: '#8a7fc4', at: [-500, 260]},
+  {k: 'festival', s: 'Festivals', b: 'Festivals', c: '#e07a8b', at: [320, 430]},
+  {k: 'brand_group', s: 'Brand groups', b: 'Owner groups', c: '#3d6fb6', at: [930, -330]},
+  {k: 'unclear', s: 'Unclassified', b: 'Unclear', c: '#b9bec4', at: [-160, 470]}];
+const typeOf = k => TYPES.find(t => t.k === k) || TYPES.at(-1);
+const FAM = {Commercial: '#0f7c86', Credits: '#6d7d12', Roster: '#a57400', Social: '#6f62a8', Other: '#888'};
+// [family, out phrase, in phrase, on by default, why hidden]
+const PRED = {
+  BRAND_TIE: ['Commercial', 'Brand ties', 'Talents tied to this brand', true],
+  WORKED_WITH: ['Commercial', 'Worked with', 'Worked with talents', false, 'folded into brand ties'],
+  PARTICIPATED_IN: ['Commercial', 'Took part in', 'Participants', true],
+  FOR_BRAND: ['Commercial', 'For', 'Campaigns for it', true],
+  CLIENT_OF: ['Commercial', 'Client of', 'Clients', true],
+  OWNED_BY: ['Commercial', 'Owned by', 'Owns', true],
+  IN_GROUP: ['Commercial', 'Owner group', 'Brands in group', true],
+  SAME_AS: ['Other', 'Duplicate of', 'Duplicates', true],
+  CREDITED_ON: ['Credits', 'Credited on', 'Credited', true],
+  ACTIVATED_AT: ['Credits', 'Activated at', 'Activations', true],
+  APPEARED_AT: ['Credits', 'Appeared at', 'Appearances', true],
+  REPRESENTED_BY: ['Roster', 'Represented by', 'Represents', false, 'one agency hub'],
+  SIGNED_TO: ['Roster', 'Signed to', 'Signed talents', false, 'one label hub'],
+  IN_POOL_OF: ['Roster', 'In the pool of', 'Pool', true],
+  PART_OF: ['Roster', 'Part of', 'Divisions', true],
+  FOLLOWS_ON_INSTAGRAM: ['Social', 'Follows on Instagram', 'Followed on Instagram by', false, 'social layer']};
+const predOf = k => PRED[k] || ['Other', k, k + ' (in)', true];
+const PORDER = Object.keys(PRED);
+
+// ---------- data ----------
+const nodes = DATA.nodes.map(n => ({...n, p: n.p || {}, label: n.name || n.id, pic: (DATA.pics || {})[n.id] || '', acc: (DATA.accounts || {})[n.id] || []}));
+const byId = new Map(nodes.map(n => [n.id, n]));
+const edges = DATA.edges.filter(e => byId.has(e.s) && byId.has(e.o))
+  .map(e => ({source: byId.get(e.s), target: byId.get(e.o), pred: e.pred, p: e.p || {}, fid: `${e.s}|${e.pred}|${e.o}`}));
+const EV = DATA.evidence || {};
+const Q = new Map((DATA.queries || []).map(q => [q.key, q]));
+const BQ = DATA.bq || {}, RES = DATA.results || {};
+const predCount = d3.rollup(edges, v => v.length, e => e.pred);
+const presentPreds = [...predCount.keys()].sort((a, b) => (PORDER.indexOf(a) + 1 || 99) - (PORDER.indexOf(b) + 1 || 99));
+const presentTypes = TYPES.filter(t => nodes.some(n => n.type === t.k));
+nodes.forEach(n => { n.deg = 0; n.out = []; n.inn = []; });
+edges.forEach(e => { e.source.out.push(e); e.target.inn.push(e); if (e.pred !== 'BRAND_TIE' && e.pred !== 'FOLLOWS_ON_INSTAGRAM') { e.source.deg++; e.target.deg++; } });
+const isolated = nodes.filter(n => !n.out.length && !n.inn.length);
+const facts = edges.filter(e => e.pred !== 'BRAND_TIE' && e.pred !== 'FOLLOWS_ON_INSTAGRAM');
+const nEvidence = Object.values(EV).reduce((s, v) => s + v.length, 0);
+
+// ---------- state & controls ----------
+const S = {types: new Set(presentTypes.map(t => t.k)), preds: new Set(presentPreds.filter(k => predOf(k)[3])), minW: 0, current: false, hideIso: false, pics: false, view: 'cols', colsReady: false, sel: null, hover: null, more: new Set()};
+const edgeVis = e => S.types.has(e.source.type) && S.types.has(e.target.type) && S.preds.has(e.pred) &&
+  (e.pred !== 'BRAND_TIE' || (e.p.weight ?? 0) >= S.minW - 1e-9) && (!S.current || !('recency' in e.p) || e.p.recency === 'current');
+let visDeg = new Map();
+const nodeVis = n => S.types.has(n.type) && (!S.hideIso || (visDeg.get(n) || 0) > 0 || n === S.sel);
+$('names').innerHTML = nodes.map(n => `<option value="${esc(n.label)}">${esc(typeOf(n.type).s.replace(/s$/, ''))} · ${esc(n.id)}</option>`).join('');
+$('types').innerHTML = presentTypes.map(t => `<button class="grp" aria-pressed="true" data-k="${t.k}"><i style="background:${t.c}"></i>${t.s}<b>${nodes.filter(n => n.type === t.k).length}</b></button>`).join('');
+let lastFam = '';
+$('preds').innerHTML = presentPreds.map(k => { const [fam, out, , , why] = predOf(k); const head = fam !== lastFam ? `<p class="fam">${fam}</p>` : ''; lastFam = fam;
+  return head + `<label class="chk" title="${esc(k + (why ? ' · hidden at first: ' + why : ''))}"><input type="checkbox" data-p="${esc(k)}" ${S.preds.has(k) ? 'checked' : ''}><i class="sw${k === 'BRAND_TIE' ? '' : k === 'WORKED_WITH' ? ' dash' : ''}" style="border-color:${FAM[fam]}"></i>${esc(out)}<b>${predCount.get(k)}</b></label>`; }).join('');
+const hiddenNote = presentPreds.filter(k => !predOf(k)[3]).map(k => `${predOf(k)[1].toLowerCase()} (${predCount.get(k)})`);
+$('hint').textContent = hiddenNote.length ? `Hidden at first so hubs don't swamp the map: ${list(hiddenNote)}. Tick them to add them, then Re-arrange.` : '';
+$('sub').textContent = `${nodes.length} entities and ${facts.length} evidence-backed relations: talents, brands, campaigns, agencies`;
+$('eng').lastChild.textContent = `BigQuery Graph · ${(BQ.graph || 'talent_knowledge_graph').split('.').pop()}`;
+const totalBytes = d3.sum(DATA.queries || [], q => q.bytes_processed), totalMs = d3.sum(DATA.queries || [], q => q.ms);
+$('src').innerHTML = `Source: property graph <code>${esc(BQ.graph || '')}</code>, ${Q.size} queries (${esc(kib(totalBytes))} processed, ${(totalMs / 1000).toFixed(1)} s)` +
+  (BQ.generated_at ? ` on ${esc(new Date(BQ.generated_at).toLocaleDateString(undefined, {day: 'numeric', month: 'short', year: 'numeric'}))}` : '') +
+  `. Built from ${nEvidence} evidence rows; circle area = number of relations.`;
+
+// ---------- svg ----------
+const fig = $('fig'), svg = d3.select('#svg'), tip = $('tip');
+const defs = svg.append('defs');
+const gZ = svg.append('g'), gG = gZ.append('g').attr('class', 'gl').attr('aria-hidden', 'true'), gE = gZ.append('g'), gN = gZ.append('g');
+const cap = Math.max(8, d3.quantile(nodes.map(n => n.deg).sort(d3.ascending), .985) || 8);
+nodes.forEach((n, i) => { n.i = i; n.r = 4 + 20 * Math.sqrt(Math.min(n.deg, cap) / cap); });
+const eSel = gE.selectAll('line').data(edges).join('line').attr('class', e => 'edge' + (e.pred === 'WORKED_WITH' || (e.pred === 'BRAND_TIE' && !e.p.direct) || (e.pred === 'FOLLOWS_ON_INSTAGRAM' && !e.p.is_mutual) ? ' dash' : ''))
+  .attr('stroke', e => FAM[predOf(e.pred)[0]]).attr('stroke-width', e => e.pred === 'BRAND_TIE' ? .7 + 2.6 * (e.p.weight || 0) : 1).attr('vector-effect', 'non-scaling-stroke');
+const gn = gN.selectAll('g').data(nodes).join('g').attr('class', 'node').attr('tabindex', 0).attr('role', 'button')
+  .attr('aria-label', n => `${n.label}, ${typeOf(n.type).s.replace(/s$/, '').toLowerCase()}, ${plural(n.deg, 'relation')}`);
+gn.append('circle').attr('class', 'halo').attr('r', n => n.r + 4);
+gn.append('circle').attr('class', 'dot').attr('r', n => n.r).attr('fill', n => typeOf(n.type).c).attr('vector-effect', 'non-scaling-stroke');
+nodes.filter(n => n.pic).forEach(n => defs.append('clipPath').attr('id', 'cp' + n.i).append('circle').attr('r', n.r));
+const imgs = gn.filter(n => !!n.pic).append('image').attr('href', n => n.pic).attr('x', n => -n.r).attr('y', n => -n.r).attr('width', n => 2 * n.r).attr('height', n => 2 * n.r)
+  .attr('preserveAspectRatio', 'xMidYMid slice').attr('clip-path', n => `url(#cp${n.i})`).style('display', 'none');
+const lbls = gn.append('text').attr('class', 'lbl').attr('text-anchor', 'middle').attr('y', n => n.r + 12).text(n => n.label.length > 28 ? n.label.slice(0, 26) + '…' : n.label);
+
+// ---------- layout ----------
+const centers = new Map(TYPES.map(t => [t.k, [t.at[0] * 1.5, t.at[1] * 1.5]]));
+const seed = n => { const [cx, cy] = centers.get(n.type) || [0, 0]; const a = n.i * 2.399, rr = 20 + 9 * Math.sqrt(n.i % 97); n.x = cx + rr * Math.cos(a); n.y = cy + rr * Math.sin(a); };
+nodes.forEach(seed);
+const layout = () => {
+  const pool = nodes.filter(n => n.vis), set = new Set(pool);
+  const L = edges.filter(e => e.vis && set.has(e.source) && set.has(e.target))
+    .map(e => ({source: e.source, target: e.target, w: e.pred === 'BRAND_TIE' ? .3 + (e.p.weight || 0) : 1}));
+  pool.forEach(n => { seed(n); delete n.vx; delete n.vy; });
+  d3.forceSimulation(pool).stop()
+    .force('link', d3.forceLink(L).distance(60).strength(l => .025 * l.w))
+    .force('charge', d3.forceManyBody().strength(-30).distanceMax(260))
+    .force('collide', d3.forceCollide(n => n.r + 2.5).strength(.9))
+    .force('x', d3.forceX(n => centers.get(n.type)[0]).strength(.16)).force('y', d3.forceY(n => centers.get(n.type)[1]).strength(.16))
+    .tick(360);
+};
+const drawGroups = () => {
+  gG.selectAll('*').remove();
+  const vis = nodes.filter(n => n.vis);
+  const cy0 = d3.mean(vis, n => n.y) || 0;
+  for (const t of presentTypes) {
+    const ms = vis.filter(n => n.type === t.k); if (!ms.length) continue;
+    const x0 = d3.min(ms, n => n.x - n.r), x1 = d3.max(ms, n => n.x + n.r), y0 = d3.min(ms, n => n.y - n.r), y1 = d3.max(ms, n => n.y + n.r);
+    const k = T.k, above = (y0 + y1) / 2 <= cy0, x = (x0 + x1) / 2, y = above ? y0 - 40 / k : y1 + 22 / k;
+    const t2 = gG.append('text').attr('x', x).attr('y', y).attr('text-anchor', 'middle').attr('stroke-width', 5 / k);
+    t2.append('tspan').attr('class', 's').attr('x', x).attr('font-size', 13 / k).text(`${ms.length} shown`);
+    t2.append('tspan').attr('class', 'b').attr('x', x).attr('dy', 20 / k).attr('font-size', 18 / k).text(t.b);
+  }
+};
+const paint = () => {
+  gn.attr('transform', n => `translate(${n.x},${n.y})`);
+  eSel.attr('x1', e => e.source.x).attr('y1', e => e.source.y).attr('x2', e => e.target.x).attr('y2', e => e.target.y);
+};
+
+// ---------- zoom ----------
+let T = d3.zoomIdentity, raf = 0;
+const hideTip = () => { tip.style.opacity = 0; };
+const zoom = d3.zoom().scaleExtent([.15, 6]).on('zoom', ev => { T = ev.transform; gZ.attr('transform', T); hideTip(); if (!raf) raf = requestAnimationFrame(() => { raf = 0; labels(); if (!S.anim) drawGroups(); }); });
+svg.call(zoom).on('dblclick.zoom', null);
+const fit = (dur = 600) => {
+  const vis = nodes.filter(n => n.vis); if (!vis.length) return;
+  const x0 = d3.min(vis, n => n.x - n.r), x1 = d3.max(vis, n => n.x + n.r), y0 = d3.min(vis, n => n.y - n.r), y1 = d3.max(vis, n => n.y + n.r + 14);
+  const W = fig.clientWidth, H = fig.clientHeight, top = W < 760 ? 120 : 160, pad = 40;
+  const k = Math.min((W - 2 * pad) / Math.max(1, x1 - x0), (H - top - pad) / Math.max(1, y1 - y0), 2.2);
+  const t = d3.zoomIdentity.translate(W / 2 - k * (x0 + x1) / 2, top + (H - top - pad) / 2 - k * (y0 + y1) / 2).scale(k);
+  (dur && !reduce ? svg.transition().duration(dur) : svg).call(zoom.transform, t);
+};
+$('zIn').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.4);
+$('zOut').onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.4);
+$('zFit').onclick = () => fit();
+
+// ---------- styling ----------
+let NB = new Set();
+function labels() {
+  const f = S.hover || S.sel, k = T.k, placed = [];
+  const W = fig.clientWidth, H = fig.clientHeight;
+  const cand = nodes.filter(n => n.vis && (n === f || (f ? NB.has(n) : n.r * k >= 6.5)))
+    .sort((a, b) => (b === f) - (a === f) || b.r - a.r);
+  const show = new Set();
+  for (const n of cand) {
+    const sx = T.applyX(n.x), sy = T.applyY(n.y) + n.r * k + 4;
+    if (sx < -50 || sx > W + 50 || sy < -20 || sy > H + 20) continue;
+    const txt = n.label.length > 28 ? 28 : n.label.length, w = txt * (n === f ? 7.4 : 6.2), b = [sx - w / 2, sy, sx + w / 2, sy + 13];
+    if (n !== f && placed.some(o => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue;
+    placed.push(b); show.add(n);
+  }
+  lbls.style('display', n => show.has(n) ? null : 'none')
+    .filter(n => show.has(n)).attr('font-size', n => (n === S.sel ? 13 : 11) / k).attr('stroke-width', 3.5 / k).attr('y', n => n.r + 12 / k);
+}
+function style() {
+  edges.forEach(e => e.vis = edgeVis(e));
+  visDeg = new Map(); edges.forEach(e => { if (e.vis) { visDeg.set(e.source, (visDeg.get(e.source) || 0) + 1); visDeg.set(e.target, (visDeg.get(e.target) || 0) + 1); } });
+  nodes.forEach(n => n.vis = nodeVis(n));
+  edges.forEach(e => e.vis = e.vis && e.source.vis && e.target.vis);
+  const f = S.hover || S.sel;
+  NB = new Set(f ? [f, ...edges.filter(e => e.vis && (e.source === f || e.target === f)).flatMap(e => [e.source, e.target])] : []);
+  gn.classed('off', n => !n.vis).classed('fade', n => !!f && !NB.has(n)).classed('sel', n => n === S.sel);
+  eSel.classed('off', e => !e.vis).classed('fade', e => !!f && e.source !== f && e.target !== f).classed('hl', e => !!f && (e.source === f || e.target === f));
+  gG.style('opacity', f ? .25 : 1);
+  labels();
+  if (S.colsReady) colStyle(f);
+}
+
+// ---------- tooltips & interaction ----------
+const showTip = (ev, html) => {
+  const b = fig.getBoundingClientRect(); tip.innerHTML = html; tip.style.opacity = 1;
+  let x = ev.clientX - b.left + 14, y = ev.clientY - b.top + 14;
+  if (x + tip.offsetWidth > b.width - 8) x = ev.clientX - b.left - tip.offsetWidth - 14;
+  if (y + tip.offsetHeight > b.height - 8) y = ev.clientY - b.top - tip.offsetHeight - 14;
+  tip.style.left = Math.max(6, x) + 'px'; tip.style.top = Math.max(6, y) + 'px';
+};
+const yrs = p => p.year_min ? (p.year_min === p.year_max ? String(p.year_min) : `${p.year_min}–${p.year_max}`) : '';
+const evSum = e => {
+  const p = e.p;
+  if (e.pred === 'BRAND_TIE') return [`weight ${(p.weight ?? 0).toFixed(2)}`, p.routes, p.year_min ? span(p.year_min, p.year_max) : '', p.direct_tier ? `direct L${p.direct_tier}` : '', p.campaigns?.length ? plural(p.campaigns.length, 'campaign') + (p.min_campaign_size ? ` (smallest: ${plural(p.min_campaign_size, 'talent')})` : '') : ''].filter(Boolean).join(' · ');
+  if (e.pred === 'FOLLOWS_ON_INSTAGRAM') return p.is_mutual ? 'mutual follow' : 'one-way follow';
+  return [(p.evidence_levels || []).join(', '), yrs(p), p.recency === 'past' ? 'past' : '', p.n_sources ? plural(p.n_sources, 'source') : '', (p.roles || [])[0] || ''].filter(Boolean).join(' · ');
+};
+const nodeTip = n => `<b>${esc(n.label)}</b><span>${esc(typeOf(n.type).s.replace(/s$/, ''))}${n.p.subcategory ? ' · ' + esc(n.p.category === 'Unknown' ? 'category unknown' : n.p.subcategory) : ''} · ${plural(n.deg, 'relation')}${n.p.ig_followers ? ` · ${fmt(n.p.ig_followers)} Instagram followers` : ''}</span>`;
+const edgeTip = e => `<b>${esc(e.source.label)} → ${esc(e.target.label)}</b><span>${esc(predOf(e.pred)[1])}: ${esc(evSum(e))}</span>`;
+gn.on('pointerenter', (ev, n) => { S.hover = n; style(); showTip(ev, nodeTip(n)); })
+  .on('pointermove', (ev, n) => showTip(ev, nodeTip(n)))
+  .on('pointerleave', () => { S.hover = null; style(); hideTip(); })
+  .on('click', (ev, n) => { ev.stopPropagation(); select(S.sel === n ? null : n); })
+  .on('keydown', (ev, n) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(S.sel === n ? null : n); } });
+eSel.on('pointerenter pointermove', (ev, e) => showTip(ev, edgeTip(e))).on('pointerleave', hideTip);
+svg.on('click', ev => { if (ev.target === svg.node()) select(null); });
+gn.call(d3.drag().on('start', ev => ev.sourceEvent.stopPropagation()).on('drag', (ev, n) => { n.x = ev.x; n.y = ev.y; paint(); hideTip(); }));
+const centerOn = n => {
+  const W = fig.clientWidth, H = fig.clientHeight, k = Math.max(T.k, 1.3);
+  (reduce ? svg : svg.transition().duration(500)).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - k * n.x, H / 2 - k * n.y).scale(k));
+};
+function select(n, center = false) {
+  S.sel = n; S.more.clear(); style(); renderInsp(); $('insp').scrollTop = 0;
+  try { history.replaceState(null, '', n ? '#' + encodeURIComponent(n.id) : location.pathname + location.search); } catch (e) { /* sandboxed frame */ }
+  if (n && center) {
+    if (!n.vis) { S.types.add(n.type); syncTypes(); style(); }
+    if (S.view === 'cols' && !COLT.includes(n.type)) setView('map');
+    S.view === 'cols' ? scrollToCol(n) : centerOn(n);
+  }
+}
+const animateTo = () => {
+  const from = nodes.map(n => [n.x, n.y]); layout(); const to = nodes.map(n => [n.x, n.y]);
+  if (reduce) { paint(); drawGroups(); fit(0); return; }
+  gG.selectAll('*').remove(); S.anim = true;
+  d3.transition().duration(800).ease(d3.easeCubicInOut).tween('layout', () => t => {
+    nodes.forEach((n, i) => { n.x = from[i][0] + (to[i][0] - from[i][0]) * t; n.y = from[i][1] + (to[i][1] - from[i][1]) * t; }); paint();
+  }).on('end', () => { S.anim = false; drawGroups(); fit(500); });
+};
+
+// ---------- GQL panels ----------
+const KW = new Set(('GRAPH GRAPH_TABLE MATCH OPTIONAL RETURN WHERE LET ANY SHORTEST NOT EXISTS GROUP BY ORDER LIMIT DISTINCT SELECT FROM JOIN LEFT CROSS USING WITH AS ON ' +
+  'CREATE OR REPLACE TABLE PROPERTY NODE EDGE TABLES KEY SOURCE DESTINATION REFERENCES LABEL PROPERTIES ALL COLUMNS EXCEPT NO AND IS NULL DESC COUNT COUNTIF ' +
+  'ARRAY_AGG ARRAY_CONCAT ARRAY_LENGTH TO_JSON UNNEST OFFSET IFNULL IF ROUND SUM LABELS TRUE FALSE IN').split(' '));
+const LABELS = new Set(['Entity', 'Talent', 'Brand', 'Campaign', 'Agency', 'Company', 'Festival', 'Unclear', 'Account', ...presentPreds, 'HAS_ACCOUNT']);
+const hl = sql => esc(sql).replace(/(:?)\b([A-Za-z_][A-Za-z0-9_]*)\b/g, (m, colon, w) =>
+  colon && LABELS.has(w) ? `:<span class="lab">${w}</span>` : KW.has(w) ? `${colon}<b>${w}</b>` : m);
+const kind = sql => /^\s*GRAPH\s/.test(sql) ? 'GQL' : /GRAPH_TABLE/.test(sql) ? 'SQL + GQL' : /PROPERTY GRAPH/.test(sql) ? 'DDL' : 'SQL';
+const gql = key => {
+  const q = Q.get(key); if (!q) return '';
+  return `<details class="gql"><summary><span class="tag">${kind(q.sql)}</span>${esc(q.title)}<span class="st">${q.ms} ms · ${q.cache_hit ? 'cached' : esc(kib(q.bytes_processed))}</span></summary>
+    <pre>${hl(q.sql)}</pre><div class="qm"><span>${esc(q.about)} ${plural(q.rows, 'row')}. Job <code>${esc(q.job_id || '')}</code></span><button class="cp" data-copy="${esc(key)}">Copy</button></div></details>`;
+};
+
+// ---------- inspector ----------
+const lnk = n => n ? `<button class="lnk" data-id="${esc(n.id)}"><i style="background:${typeOf(n.type).c}"></i>${esc(n.label)}</button>` : '';
+const lnkId = (id, name) => byId.has(id) ? lnk(byId.get(id)) : `<b>${esc(name || id)}</b>`;
+const evRows = e => {
+  const rows = EV[e.fid] || []; if (!rows.length) return '';
+  return `<details class="ev"><summary>${plural(rows.length, 'evidence row')}</summary><ul>${rows.map(r => {
+    const u = safeUrl(r.source_url);
+    return `<li><b>${esc(r.evidence_level || '')}</b> ${esc(r.evidence_type || '')}${r.year ? ' · ' + esc(r.year) : r.as_of ? ' · ' + esc(r.as_of) : ''}${r.role ? ' · ' + esc(r.role) : ''}${r.platform ? ' · ' + esc(r.platform) : ''}` +
+      `${r.note ? `<br>${esc(r.note)}` : ''}${u ? `<br><a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))} ↗</a>` : ''}${r.checked_at ? ` <span style="color:var(--soft)">checked ${esc(r.checked_at)}</span>` : ''}</li>`; }).join('')}</ul></details>`;
+};
+const relGroups = n => {
+  const groups = new Map();
+  for (const e of n.out) { const k = e.pred + '|out'; (groups.get(k) || groups.set(k, []).get(k)).push([e, e.target]); }
+  for (const e of n.inn) { const k = e.pred + '|in'; (groups.get(k) || groups.set(k, []).get(k)).push([e, e.source]); }
+  return [...groups.entries()].sort(([a], [b]) => (PORDER.indexOf(a.split('|')[0]) + 1 || 99) - (PORDER.indexOf(b.split('|')[0]) + 1 || 99) || a.localeCompare(b));
+};
+const relList = (key, items) => {
+  const [pred, dir] = key.split('|'), P = predOf(pred);
+  items.sort((a, b) => (b[0].p.weight ?? 0) - (a[0].p.weight ?? 0) || (b[0].p.n_sources ?? 0) - (a[0].p.n_sources ?? 0) || a[1].label.localeCompare(b[1].label));
+  const lim = S.more.has(key) ? items.length : 12;
+  return `<h3><span><span style="color:${FAM[P[0]]}">■</span> ${esc(dir === 'out' ? P[1] : P[2])}</span><span>${items.length}</span></h3><ul class="rels">${items.slice(0, lim).map(([e, o]) =>
+    `<li><span>${lnk(o)}</span>${e.pred === 'BRAND_TIE' ? `<b>${(e.p.weight ?? 0).toFixed(2)}</b>` : ''}<span class="via">${esc(evSum(e))}</span>${evRows(e)}</li>`).join('')}</ul>` +
+    (items.length > lim ? `<button class="more" data-more="${esc(key)}">Show all ${items.length}</button>` : '');
+};
+const tiles = n => {
+  const out = p => n.out.filter(e => e.pred === p), inn = p => n.inn.filter(e => e.pred === p);
+  const p = n.p, T2 = [];
+  if (n.type === 'talent') {
+    const ties = out('BRAND_TIE'), rep = out('REPRESENTED_BY')[0];
+    T2.push([ties.length, 'brand ties'], [d3.sum(ties, e => e.p.weight || 0).toFixed(1), 'weighted ties'], [out('PARTICIPATED_IN').length, 'campaigns'],
+      [rep ? (rep.p.recency === 'past' ? 'Past' : 'Current') : '—', rep ? `on ${rep.target.label} roster` : 'no roster link'],
+      [p.ig_followers ? fmt(p.ig_followers) : '—', 'Instagram followers'], [p.youtube_subscribers ? fmt(p.youtube_subscribers) : '—', 'YouTube subscribers']);
+  } else if (n.type === 'brand') {
+    const ties = inn('BRAND_TIE');
+    T2.push([ties.length, 'talents tied'], [d3.sum(ties, e => e.p.weight || 0).toFixed(1), 'weighted'], [ties.filter(e => e.p.direct).length, 'direct deals'],
+      [inn('FOR_BRAND').length, 'campaigns'], [out('CLIENT_OF').length, 'agencies used'], [p.last_activity_year || '—', 'last activity']);
+  } else if (n.type === 'campaign') {
+    T2.push([p.n_participants ?? inn('PARTICIPATED_IN').length, 'talents'], [p.n_brands ?? out('FOR_BRAND').length, 'brands'], [p.year || '—', 'year'],
+      [inn('CREDITED_ON').length, 'credited'], [out('ACTIVATED_AT').length, 'activations'], [p.is_group_campaign ? 'Yes' : 'No', 'group campaign']);
+  } else if (n.type === 'brand_group') {
+    const bs = inn('IN_GROUP').map(e => e.source), ties = bs.flatMap(b => b.inn.filter(e => e.pred === 'BRAND_TIE'));
+    T2.push([bs.length, 'brands'], [new Set(ties.map(e => e.source)).size, 'talents tied'], [d3.sum(ties, e => e.p.weight || 0).toFixed(1), 'weighted ties'],
+      [ties.filter(e => e.p.direct).length, 'direct deals'], [new Set(bs.map(b => b.p.subcategory).filter(Boolean)).size, 'subcategories'], [bs.filter(b => b.out.some(e => e.pred === 'CLIENT_OF')).length, 'agency clients']);
+  } else {
+    T2.push([inn('REPRESENTED_BY').length + inn('SIGNED_TO').length + inn('IN_POOL_OF').length, 'talents'], [out('CREDITED_ON').length, 'campaigns credited'],
+      [inn('CLIENT_OF').length, 'brand clients'], [n.out.length + n.inn.length, 'relations'], [n.inn.filter(e => e.pred === 'PART_OF').length, 'divisions'], [out('ACTIVATED_AT').length + inn('ACTIVATED_AT').length, 'activations']);
+  }
+  return `<div class="kp">${T2.map(([v, l]) => `<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>`;
+};
+const metaFor = n => {
+  const p = n.p, bits = [];
+  if (p.gtu_categories?.length) bits.push(`<b>GTU categories</b> ${esc(p.gtu_categories.join(', '))}`);
+  if (p.position_label) bits.push(`<b>Position</b> ${esc(p.position_label)}`);
+  if (p.category) bits.push(`<b>Category</b> ${esc(p.category === 'Unknown' ? 'unknown' : p.category + ' · ' + p.subcategory)}`);
+  if (p.parent_group) bits.push(`<b>Owner group</b> ${byId.has(p.group_id) ? lnk(byId.get(p.group_id)) : esc(p.parent_group)}`);
+  if (p.same_as_brand_id) bits.push(`<b>Duplicate of</b> ${byId.has(p.same_as_brand_id) ? lnk(byId.get(p.same_as_brand_id)) : esc(p.same_as_brand_id)}`);
+  if (p.classification_source) bits.push(`<b>Classified from</b> ${esc(p.classification_source)}, ${esc(p.classification_confidence)} confidence${p.classification_needs_review ? ' · <span class="badge">to review</span>' : ''}`);
+  if (p.industry) bits.push(`<b>Industry in source</b> ${esc(p.industry)}`);
+  if (p.aliases?.length) bits.push(`<b>Also</b> ${esc(p.aliases.join(', '))}`);
+  if (p.format) bits.push(`<b>Format</b> ${esc(p.format)}`);
+  if (p.period && p.period !== 'not stated') bits.push(`<b>Period</b> ${esc(p.period)}`);
+  if (p.recognition && p.recognition !== 'none') bits.push(`<b>Recognition</b> ${esc(p.recognition)}`);
+  if (p.ecosystem_credit) bits.push(`<b>Ecosystem credit</b> ${esc(p.ecosystem_credit)}`);
+  if (p.description) bits.push(esc(p.description));
+  if (p.youtube_topics?.length) bits.push(`<b>YouTube topics</b> ${esc(p.youtube_topics.join(', '))}`);
+  const bio = p.bio_gtu || p.bio_youtube;
+  return (bits.length ? `<p class="meta">${bits.join('<br>')}</p>` : '') + (bio ? `<details class="ev" style="margin-top:8px"><summary>Bio${p.bio_as_of ? ' · ' + esc(p.bio_as_of) : ''}</summary><ul><li>${esc(bio)}</li></ul></details>` : '');
+};
+const linksFor = n => {
+  const L = [];
+  const g = safeUrl(n.p.gtu_url); if (g) L.push(`<a href="${esc(g)}" target="_blank" rel="noopener">GTU profile ↗</a>`);
+  for (const a of n.acc) { const u = safeUrl(a.url); if (u) L.push(`<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(a.source || '')}">${esc(a.platform)} ${esc(a.handle)} ${a.human_verified ? '✓' : '<small>unchecked</small>'} ↗</a>`); }
+  return L.length ? `<div class="links">${L.join('')}</div>` : '';
+};
+
+// overview numbers
+const ties = edges.filter(e => e.pred === 'BRAND_TIE');
+const brandStats = d3.rollups(ties, v => ({raw: v.length, w: d3.sum(v, e => e.p.weight || 0)}), e => e.target).sort((a, b) => (b[1].raw - b[1].w) - (a[1].raw - a[1].w));
+const gap = brandStats[0];
+const campOnly = ties.filter(e => !e.p.direct).length;
+const groups = RES.groups || [];
+const tiersRows = RES.tiers || [], ww = d3.sum(tiersRows, r => r.facts), disclosed = d3.sum(tiersRows.filter(r => r.tier >= 3), r => r.facts), tier1 = d3.sum(tiersRows.filter(r => r.tier === 1), r => r.facts), multi = d3.sum(tiersRows, r => r.multi_source);
+const rec = RES.recency || [], hubName = rec[0]?.agency || 'WBT', cur = d3.sum(rec.filter(r => r.recency === 'current'), r => r.talents), past = d3.sum(rec.filter(r => r.recency !== 'current'), r => r.talents);
+const talents = nodes.filter(n => n.type === 'talent');
+const withBrand = talents.filter(n => n.out.some(e => e.pred === 'BRAND_TIE' || e.pred === 'PARTICIPATED_IN')).length;
+const withAcc = talents.filter(n => n.acc.length).length;
+const ov = RES.overlap || [], ovF = ov.find(r => r.follows), ovN = ov.find(r => !r.follows);
+const unclear = nodes.filter(n => n.type === 'unclear');
+const linked = talents.filter(n => n.p.ig_network_handle).length;
+const multiFacts = facts.filter(e => (e.p.n_sources || 0) > 1).length;
+const conflictTalents = new Set((RES.conflicts || []).map(c => c.talent_id));
+const STRENGTH = {'both direct': 'Both deals direct', 'one direct': 'One deal direct, one through a campaign', 'campaigns only': 'Both through campaigns'};
+const gapTarget = id => byId.get(id) || byId.get(String(id).split('|')[0]);
+const TIMING = {overlapping: 'Same period: check the contracts', unknown: 'Timing unknown', separate: 'Different periods: probably fine'};
+const span = (a, b) => a == null ? 'year ?' : a === b ? String(a) : `${a}–${b}`;
+const conflictsHtml = () => {
+  const rows = RES.conflicts || []; if (!rows.length) return '<p class="none">None found.</p>';
+  const order = ['overlapping', 'unknown', 'separate'];
+  return d3.groups(rows, r => r.timing).sort((a, b) => order.indexOf(a[0]) - order.indexOf(b[0])).map(([k, v]) => {
+    const list = `<ol class="rank">${v.map(r =>
+      `<li><span>${lnkId(r.talent_id, r.talent)}</span><b style="font-size:12px;font-weight:600;color:var(--muted)">${esc(r.subcategory)}</b><span class="via">${lnkId(r.brand_1_id, r.brand_1)} <small>${esc(r.route_1)} ${esc(span(r.from_1, r.to_1))}</small> vs ${lnkId(r.brand_2_id, r.brand_2)} <small>${esc(r.route_2)} ${esc(span(r.from_2, r.to_2))}</small>${r.years_apart ? ` · ${plural(r.years_apart, 'year')} apart` : ''}</span></li>`).join('')}</ol>`;
+    return k === 'separate'
+      ? `<details class="ev" style="margin-top:14px"><summary>${esc(TIMING[k])} · ${v.length}</summary>${list}</details>`
+      : `<h3>${esc(TIMING[k] || k)} <span>${v.length}</span></h3>${list}`;
+  }).join('');
+};
+const gapsHtml = () => {
+  const rows = RES.gaps || []; if (!rows.length) return '<p class="none">None.</p>';
+  const P = {1: 'Blocks an analysis', 2: 'Weakens an analysis', 3: 'Nice to have'};
+  return d3.groups(rows, r => r.priority).map(([pr, v]) => `<h3>${esc(P[pr] || 'Priority ' + pr)} <span>${d3.sum(v, r => r.n)}</span></h3><ol class="rank">${v.map(r =>
+    `<li><span><b>${esc(r.gap)}</b> <small style="color:var(--muted)">${esc(r.entity_type)}</small></span><b>${r.n}</b><details class="ev"><summary>List</summary><ul>${(r.items || []).map(it => {
+      const t = gapTarget(it.entity_id); return `<li>${t ? lnk(t) : esc(it.name)}${it.detail ? ` <span style="color:var(--muted)">${esc(it.detail)}</span>` : ''}${r.entity_type === 'fact' ? ` <span style="color:var(--muted)">${esc(it.name)}</span>` : ''}</li>`; }).join('')}</ul></details></li>`).join('')}</ol>`).join('');
+};
+
+function renderInsp() {
+  const el = $('insp'), n = S.sel;
+  if (!n) {
+    const bmax = d3.max(RES.brands || [], r => r.weighted) || 1, tmax = d3.max(RES.talents || [], r => r.weighted) || 1;
+    el.innerHTML = `<h2>${esc(hubName)} is the hub: ${cur + past} of ${talents.length} talents are on its roster, but brand or campaign evidence exists for only ${withBrand}</h2>
+      <div class="kp"><div><b>${nodes.length}</b><span>entities</span></div><div><b>${facts.length}</b><span>relations (facts)</span></div><div><b>${nEvidence}</b><span>evidence rows</span></div>
+      <div><b>${nodes.filter(x => x.type === 'brand').length}</b><span>brands</span></div><div><b>${nodes.filter(x => x.type === 'campaign').length}</b><span>campaigns</span></div><div><b>${Math.round(multiFacts / Math.max(1, facts.length) * 100)}%</b><span>facts with 2+ sources</span></div>
+      <div><b>${disclosed}/${ww}</b><span>collaborations disclosed (L3+)</span></div><div><b>${groups.length}</b><span>group campaigns</span></div><div><b>${linked}</b><span>talents in the Instagram network</span></div></div>
+      <ul class="ins">
+        <li><b>One agency, one hub.</b> ${esc(hubName)} represents ${cur + past} talents (${cur} current, ${past} with evidence only before 2025). Those links are hidden at first; tick <i>Represented by</i> to see the hub.</li>
+        ${groups.length && gap ? `<li><b>Group campaigns inflate brand reach.</b> ${esc(list(groups.map(g => g.campaign)))} put ${plural(d3.max(groups, g => g.participants), 'talent')} next to up to ${plural(d3.max(groups, g => g.brands || 0), 'sponsor')} at once, creating ${campOnly} campaign-only ties. Weighted, ${esc(gap[0].label)} counts ${gap[1].w.toFixed(1)} instead of ${gap[1].raw} talents.</li>` : ''}
+        ${ww ? `<li><b>Evidence is mixed.</b> Of ${ww} direct collaborations, ${disclosed} carry disclosure or paid-partnership evidence (L3-L4), ${tier1} rest on agency posts alone (L1), and ${multi} have more than one source.</li>` : ''}
+        <li><b>Coverage is thin beyond the roster.</b> ${withBrand} of ${talents.length} talents have any brand or campaign evidence; ${withAcc} have mapped social accounts.</li>
+        ${ovF && ovN ? `<li><b>Followers share brands.</b> Talents who follow each other on Instagram share a brand in ${(ovF.rate * 100).toFixed(1)}% of pairs, against ${(ovN.rate * 100).toFixed(1)}% for pairs that don't (${linked} linked talents only, so a hint, not a finding).</li>` : ''}
+        ${(RES.conflicts || []).length ? (() => { const all = RES.conflicts, ov = all.filter(c => c.timing === 'overlapping'), ot = new Set(ov.map(c => c.talent_id)), sep = all.filter(c => c.timing === 'separate');
+          return `<li><b>Exclusivity: ${plural(ov.length, 'pair')} to check.</b> ${plural(ot.size, 'talent')} worked with competing brands (same subcategory, different owner group) in the same period: ${esc(list([...ot].map(id => byId.get(id)?.label || id)))}. Another ${sep.length} ${sep.length === 1 ? 'pair is' : 'pairs are'} years apart and probably fine.</li>`; })() : ''}
+        <li><b>Open items.</b> ${plural(unclear.length, 'unclassified name')} credited on campaigns, ${plural((DATA.unresolved || []).length, 'unresolved question')}${isolated.length ? `, and ${esc(list(isolated.map(x => x.label)))} with no relations` : ''}.</li></ul>
+
+      <h3 class="big">Graph answers</h3>
+      <h3>Brands by weighted ties <span>raw talents in grey</span></h3>
+      <ol class="rank">${(RES.brands || []).map(r => `<li><span>${lnkId(r.brand_id, r.brand)}</span><b>${r.weighted.toFixed(1)}</b><span class="bar"><span style="width:${r.weighted / bmax * 100}%"></span></span><span class="via">${plural(r.talents, 'talent')} linked · ${r.direct} direct · ${r.disclosed} disclosed</span></li>`).join('')}</ol>
+      ${gql('brands')}
+      <h3>Talents by weighted brand ties</h3>
+      <ol class="rank">${(RES.talents || []).map(r => `<li><span>${lnkId(r.talent_id, r.talent)}</span><b>${r.weighted.toFixed(1)}</b><span class="bar"><span style="width:${r.weighted / tmax * 100}%"></span></span><span class="via">${plural(r.brands, 'brand')} · ${r.disclosed} disclosed</span></li>`).join('')}</ol>
+      ${gql('talents')}
+      <h3>Group campaigns <span>8+ talents</span></h3>
+      ${groups.length ? `<ol class="rank">${groups.map(g => `<li><span>${lnkId(g.campaign_id, g.campaign)}</span><b>${g.participants}</b><span class="via">${g.year || 'undated'} · ${plural(g.participants, 'talent')} · ${plural(g.brands || 0, 'brand')}</span></li>`).join('')}</ol>` : '<p class="none">None</p>'}
+      ${gql('groups')}
+      <h3>Evidence behind direct collaborations</h3>
+      <table><thead><tr><th>Highest tier</th><th>Facts</th><th>2+ sources</th></tr></thead><tbody>${tiersRows.map(r => `<tr><td>${r.tier ? 'L' + r.tier : 'none'}</td><td>${r.facts}</td><td>${r.multi_source}</td></tr>`).join('')}</tbody></table>
+      ${gql('tiers')}
+      <h3>Who gets campaign credit</h3>
+      <ol class="rank">${(RES.credits || []).map(r => `<li><span>${lnkId(r.who_id, r.who)}</span><b>${r.campaigns}</b><span class="via">${esc(r.kind)}</span></li>`).join('')}</ol>
+      ${gql('credits')}
+      <h3>Following and shared brands</h3>
+      <table><thead><tr><th>Pair</th><th>Pairs</th><th>Share a brand</th><th>Rate</th></tr></thead><tbody>${ov.map(r => `<tr><td>${r.follows ? 'follows' : 'does not follow'}</td><td>${r.pairs}</td><td>${r.share_brand}</td><td>${(r.rate * 100).toFixed(1)}%</td></tr>`).join('')}</tbody></table>
+      ${gql('overlap')}
+      <h3>Open questions <span>${(DATA.unresolved || []).length}</span></h3>
+      <ol class="rank">${(DATA.unresolved || []).map(u => `<li><span>${esc(u.name)}</span><span class="via">${u.context_entity_id && byId.has(u.context_entity_id) ? lnk(byId.get(u.context_entity_id)) + ' · ' : esc(u.context) + ' · '}${esc(u.reason)}</span></li>`).join('')}</ol>
+      ${gql('unresolved')}
+
+      <h3 class="big">Possible exclusivity conflicts</h3>
+      <p class="tables">One talent, two brands in the same subcategory, different owner groups; the years of the two ties decide whether they overlap. Categories and owner groups come from <code>kg_brand_category</code>; most were assigned from general knowledge and are marked for review.</p>
+      ${conflictsHtml()}
+      ${gql('conflicts')}
+      <h3>Owner groups by talent ties</h3>
+      <ol class="rank">${(RES.owners || []).map(r => `<li><span>${lnkId(r.group_id, r.grp)}</span><b>${r.weighted.toFixed(1)}</b><span class="via">${plural(r.talents, 'talent')} · ${esc((r.brand_names || []).join(', '))}</span></li>`).join('')}</ol>
+      ${gql('owners')}
+
+      <h3 class="big">Data gaps <span>${d3.sum(RES.gaps || [], r => r.n)}</span></h3>
+      <p class="tables">From <code>kg_data_gaps</code>: what to collect next. Open a list to jump to each entity.</p>
+      ${gapsHtml()}
+      ${gql('gaps')}
+
+      <h3 class="big">How this is built</h3>
+      <table><thead><tr><th>Edge label</th><th>From → to</th><th>Edges</th></tr></thead><tbody>${d3.rollups(edges, v => v.length, e => e.pred, e => e.source.type + ' → ' + e.target.type)
+        .sort((a, b) => (PORDER.indexOf(a[0]) + 1 || 99) - (PORDER.indexOf(b[0]) + 1 || 99)).flatMap(([p, rows]) => rows.map(([ft, c]) => `<tr><td><code>${esc(p)}</code></td><td>${esc(ft)}</td><td>${c}</td></tr>`)).join('')}</tbody></table>
+      <p class="tables">Tables in <code>${esc(BQ.dataset || '')}</code>: <code>kg_entity</code>, <code>kg_fact</code> (one row per fact), <code>kg_evidence</code> (one row per source), <code>kg_talent_brand</code>, <code>kg_account</code>, <code>kg_unresolved</code>, <code>kg_wbt_link</code>, <code>kg_brand_category</code> (from <code>data/wbt/kg_seed/brand_category.csv</code>), <code>kg_brand_group</code>, <code>kg_data_gaps</code>; raw copies in <code>kg_*_raw</code>. BigQuery has no dynamic labels, so each node type and relation pattern is a thin view (<code>kg_n_*</code>, <code>kg_e_*</code>) carrying its own label; every node also has the shared label <code>Entity</code>.</p>
+      ${DATA.ddl ? `<details class="gql"><summary><span class="tag">DDL</span>CREATE PROPERTY GRAPH</summary><pre>${hl(DATA.ddl)}</pre><div class="qm"><span>From INFORMATION_SCHEMA.PROPERTY_GRAPHS.</span><button class="cp" data-copy="__ddl">Copy</button></div></details>` : ''}
+      ${gql('nodes')}${gql('edges')}${gql('evidence')}${gql('accounts')}
+      ${DATA.sample?.edge ? `<details class="gql"><summary><span class="tag">JSON</span>TO_JSON of one BRAND_TIE edge</summary><pre>${esc(JSON.stringify(DATA.sample.edge, null, 2))}</pre></details>` : ''}`;
+    return;
+  }
+  const t = typeOf(n.type);
+  const hiddenOut = relGroups(n).filter(([k]) => !S.preds.has(k.split('|')[0])).map(([k, v]) => `${predOf(k.split('|')[0])[k.endsWith('|out') ? 1 : 2].toLowerCase()} (${v.length})`);
+  el.innerHTML = `<button class="back" id="back">← Overview</button>
+    <div class="prof">${n.pic ? `<img src="${esc(n.pic)}" alt="">` : `<span class="ph" style="background:${t.c}"></span>`}<div><div class="nm">${esc(n.label)}</div>
+      <code>${esc(n.id)}</code><div><span class="badge"><i style="background:${t.c}"></i>${esc(t.s.replace(/s$/, ''))}</span>${n.p.is_group_campaign ? '<span class="badge">group campaign</span>' : ''}${n.p.ig_network_handle ? `<span class="badge">in Instagram network · @${esc(n.p.ig_network_handle)}</span>` : ''}</div></div></div>
+    ${tiles(n)}${linksFor(n)}${metaFor(n)}
+    ${relGroups(n).map(([k, v]) => relList(k, v)).join('') || '<p class="meta">No relations.</p>'}
+    ${hiddenOut.length ? `<p class="meta">Listed here but hidden on the map: ${esc(list(hiddenOut))}.</p>` : ''}`;
+}
+$('insp').addEventListener('click', ev => {
+  const cp = ev.target.closest('[data-copy]');
+  if (cp) { const k = cp.dataset.copy, txt = k === '__ddl' ? DATA.ddl : Q.get(k)?.sql || '';
+    navigator.clipboard?.writeText(txt).then(() => { cp.textContent = 'Copied'; setTimeout(() => cp.textContent = 'Copy', 1200); }, () => {}); return; }
+  const m = ev.target.closest('[data-more]'); if (m) { S.more.add(m.dataset.more); const y = $('insp').scrollTop; renderInsp(); $('insp').scrollTop = y; return; }
+  const t = ev.target.closest('[data-id]'); if (t && byId.has(t.dataset.id)) { select(byId.get(t.dataset.id), true); return; }
+  if (ev.target.closest('#back')) select(null);
+});
+
+// ---------- controls ----------
+const syncTypes = () => document.querySelectorAll('#types .grp').forEach(b => b.setAttribute('aria-pressed', S.types.has(b.dataset.k)));
+$('types').addEventListener('click', ev => { const b = ev.target.closest('.grp'); if (!b) return; const k = b.dataset.k; S.types.has(k) ? S.types.delete(k) : S.types.add(k); syncTypes(); if (S.sel && !S.types.has(S.sel.type)) select(null); style(); drawGroups(); });
+$('preds').addEventListener('change', ev => { const k = ev.target.dataset.p; if (!k) return; ev.target.checked ? S.preds.add(k) : S.preds.delete(k); style(); drawGroups(); if (S.sel) renderInsp(); });
+$('minW').oninput = e => { S.minW = +e.target.value; $('wOut').textContent = S.minW.toFixed(2); style(); drawGroups(); };
+$('current').onchange = e => { S.current = e.target.checked; style(); drawGroups(); };
+$('hideIso').onchange = e => { S.hideIso = e.target.checked; style(); drawGroups(); fit(); };
+$('pics').onchange = e => { S.pics = e.target.checked; imgs.style('display', S.pics ? null : 'none'); };
+$('relayout').onclick = () => animateTo();
+const find = q => { q = q.trim().toLowerCase(); if (!q) return null;
+  return nodes.find(n => n.label.toLowerCase() === q || n.id === q) || nodes.find(n => n.label.toLowerCase().startsWith(q)) || nodes.find(n => n.label.toLowerCase().includes(q) || n.id.includes(q)); };
+const go = v => { const n = find(v); if (n) select(n, true); };
+$('q').addEventListener('change', e => go(e.target.value));
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') go(e.target.value); });
+$('reset').onclick = () => {
+  S.types = new Set(presentTypes.map(t => t.k)); S.preds = new Set(presentPreds.filter(k => predOf(k)[3])); S.minW = 0; S.current = false; S.hideIso = false;
+  syncTypes(); document.querySelectorAll('#preds input').forEach(i => i.checked = S.preds.has(i.dataset.p));
+  $('minW').value = 0; $('wOut').textContent = '0'; $('current').checked = false; $('hideIso').checked = false; $('q').value = '';
+  select(null); style(); layout(); paint(); style(); drawGroups(); fit();
+};
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input')) { if (e.key === 'Escape') e.target.blur(); return; }
+  if (e.key === '/') { e.preventDefault(); $('q').focus(); }
+  else if (e.key === 'Escape') select(null);
+  else if (e.key === 'f' && S.view === 'map') fit();
+});
+
+// ---------- columns view: every talent, campaign and brand by name ----------
+const COLT = ['talent', 'campaign', 'brand'];
+const CPRED = new Set(['PARTICIPATED_IN', 'FOR_BRAND', 'BRAND_TIE', 'WORKED_WITH']);
+const cols = $('cols'), csvg = d3.select('#csvg');
+const CE = edges.filter(e => CPRED.has(e.pred) && COLT.includes(e.source.type) && COLT.includes(e.target.type));
+const cnb = new Map(nodes.map(n => [n, new Set()]));
+CE.forEach(e => { cnb.get(e.source).add(e.target); cnb.get(e.target).add(e.source); });
+const strength = n => d3.sum([...n.out, ...n.inn], e => e.pred === 'BRAND_TIE' ? (e.p.weight || 0) : e.pred === 'PARTICIPATED_IN' || e.pred === 'FOR_BRAND' ? .2 : 0);
+const CN = {}, CU = {};
+for (const t of COLT) {
+  const all = nodes.filter(n => n.type === t);
+  CN[t] = all.filter(n => cnb.get(n).size).sort((a, b) => strength(b) - strength(a) || a.label.localeCompare(b.label));
+  CU[t] = all.filter(n => !cnb.get(n).size).sort((a, b) => a.label.localeCompare(b.label));
+}
+// barycentre sweeps: order each column by the mean position of its partners, so lines stay short
+const rank = new Map(), setRank = t => CN[t].forEach((n, i) => rank.set(n, CN[t].length > 1 ? i / (CN[t].length - 1) : .5));
+COLT.forEach(setRank);
+for (let it = 0; it < 10; it++) for (const t of ['campaign', 'brand', 'talent']) {
+  const bc = new Map(CN[t].map(n => [n, d3.mean([...cnb.get(n)], m => rank.get(m))]));
+  CN[t].sort((a, b) => bc.get(a) - bc.get(b) || strength(b) - strength(a)); setRank(t);
+}
+const ROW = 19, TOP = 26;
+CN.talent.forEach((n, i) => n.cy = TOP + i * ROW);
+const spread = (list, target) => {
+  const s = list.map(n => [n, target(n)]).sort((a, b) => a[1] - b[1]);
+  let last = -Infinity; s.forEach(([n, t]) => { n.cy = Math.max(t, last + ROW, TOP); last = n.cy; });
+  for (let i = s.length - 2; i >= 0; i--) { const n = s[i][0], nx = s[i + 1][0]; n.cy = Math.max(TOP + i * ROW, Math.min(n.cy, nx.cy - ROW, s[i][1] > n.cy ? n.cy : Math.max(s[i][1], n.cy - ROW * 3))); }
+  list.sort((a, b) => a.cy - b.cy);
+};
+const meanY = (n, types) => d3.mean([...cnb.get(n)].filter(m => types.includes(m.type) && m.cy != null), m => m.cy);
+const talentSpan = TOP + Math.max(0, CN.talent.length - 1) * ROW;
+spread(CN.campaign, n => meanY(n, ['talent']) ?? TOP + rank.get(n) * (talentSpan - TOP));
+spread(CN.brand, n => meanY(n, ['talent', 'campaign']) ?? TOP + rank.get(n) * (talentSpan - TOP));
+const linkedEnd = d3.max(COLT, t => d3.max(CN[t], n => n.cy) ?? TOP);
+const UTOP = linkedEnd + 70;
+COLT.forEach(t => CU[t].forEach((n, i) => n.cy = UTOP + i * ROW));
+const CH = d3.max(COLT, t => CU[t].length ? UTOP + (CU[t].length - 1) * ROW : linkedEnd) + 40;
+const CNODES = COLT.flatMap(t => [...CN[t], ...CU[t]]);
+CNODES.forEach(n => { const d = cnb.get(n).size; n.cr = 3.2 + 3.6 * Math.sqrt(Math.min(d, 14) / 14); });
+const gCE = csvg.append('g'), gCD = csvg.append('g').attr('class', 'cdiv').attr('aria-hidden', 'true'), gCN = csvg.append('g');
+const cE = gCE.selectAll('path').data(CE).join('path')
+  .attr('class', e => 'edge' + (e.pred === 'WORKED_WITH' || (e.pred === 'BRAND_TIE' && !e.p.direct) ? ' dash' : ''))
+  .attr('stroke', e => FAM[predOf(e.pred)[0]]).attr('stroke-width', e => e.pred === 'BRAND_TIE' ? .6 + 2.4 * (e.p.weight || 0) : 1);
+const cN = gCN.selectAll('g').data(CNODES).join('g').attr('class', 'node cnode').attr('tabindex', 0).attr('role', 'button')
+  .attr('aria-label', n => `${n.label}, ${typeOf(n.type).s.replace(/s$/, '').toLowerCase()}, ${plural(cnb.get(n).size, 'link')}`);
+cN.append('rect').attr('class', 'hit').attr('height', ROW).attr('y', -ROW / 2);
+cN.append('circle').attr('class', 'halo').attr('r', n => n.cr + 3);
+cN.append('circle').attr('class', 'dot').attr('r', n => n.cr).attr('fill', n => typeOf(n.type).c);
+const cL = cN.append('text').attr('class', 'clbl').attr('dy', '.35em');
+const COLINFO = {
+  talent: ['Talents', `${CN.talent.length} with brand or campaign evidence`],
+  campaign: ['Campaigns', `${CN.campaign.length} linked to talents or brands`],
+  brand: ['Brands', `${CN.brand.length} linked to talents or campaigns`]};
+const UNINFO = {talent: 'No brand or campaign evidence', campaign: 'No talent or brand link', brand: 'No talent or campaign link'};
+$('csub').textContent = `All ${nodes.filter(n => n.type === 'talent').length} talents, ${nodes.filter(n => n.type === 'campaign').length} campaigns and ${nodes.filter(n => n.type === 'brand').length} brands, each by name. ` +
+  `Lines: took part in, campaign for brand, and brand ties (thicker = stronger; dashed = only through a campaign). Unlinked entities are listed at the bottom. Agencies, companies and festivals are on the Map.`;
+let CX = {};
+function drawCols() {
+  const W = Math.max(480, cols.clientWidth);
+  CX = W < 760 ? {talent: W * .34, campaign: W * .56, brand: W * .78} : {talent: W * .28, campaign: W * .53, brand: W * .78};
+  const room = {talent: CX.talent - 22, campaign: CX.brand - CX.campaign - 26, brand: W - CX.brand - 20};
+  csvg.attr('width', W).attr('height', CH);
+  CNODES.forEach(n => n.cx = CX[n.type]);
+  cN.attr('transform', n => `translate(${n.cx},${n.cy})`);
+  cN.select('.hit').attr('x', n => n.type === 'talent' ? -room.talent - 12 : -10).attr('width', n => room[n.type] + 22);
+  cL.attr('x', n => n.type === 'talent' ? -(n.cr + 6) : n.cr + 6).attr('text-anchor', n => n.type === 'talent' ? 'end' : 'start')
+    .text(n => { const m = Math.max(8, Math.floor(room[n.type] / 6.6)); return n.label.length > m ? n.label.slice(0, m - 1) + '…' : n.label; });
+  cE.attr('d', e => { const a = e.source, b = e.target, mx = (a.cx + b.cx) / 2; return `M${a.cx},${a.cy}C${mx},${a.cy} ${mx},${b.cy} ${b.cx},${b.cy}`; });
+  gCD.selectAll('*').remove();
+  gCD.append('line').attr('x1', 16).attr('x2', W - 16).attr('y1', UTOP - 38).attr('y2', UTOP - 38);
+  for (const t of COLT) if (CU[t].length) gCD.append('text').attr('x', t === 'talent' ? CX[t] + 7 : CX[t] - 7).attr('y', UTOP - 18)
+    .attr('text-anchor', t === 'talent' ? 'end' : 'start').text(`${UNINFO[t]} · ${CU[t].length}`);
+  $('cheads').innerHTML = COLT.map(t => `<div class="chd${t === 'talent' ? ' r' : ''}" style="left:${t === 'talent' ? CX[t] + 7 : CX[t] - 7}px"><b>${t === 'talent' ? '' : `<i style="background:${typeOf(t).c}"></i>`}${nodes.filter(n => n.type === t).length} ${COLINFO[t][0]}${t === 'talent' ? `<i style="background:${typeOf(t).c}"></i>` : ''}</b><span>${esc(COLINFO[t][1])}</span></div>`).join('');
+}
+function colStyle(f) {
+  cN.classed('off', n => !S.types.has(n.type)).classed('fade', n => !!f && !NB.has(n)).classed('sel', n => n === S.sel);
+  cE.classed('off', e => !e.vis).classed('fade', e => !!f && e.source !== f && e.target !== f).classed('hl', e => !!f && (e.source === f || e.target === f));
+}
+const scrollToCol = n => {
+  if (n.cy == null) return;
+  const head = cols.querySelector('.chead').offsetHeight;
+  cols.scrollTo({top: Math.max(0, n.cy + head - (cols.clientHeight + head) / 2), behavior: reduce ? 'auto' : 'smooth'});
+};
+cN.on('pointerenter', (ev, n) => { S.hover = n; style(); showTip(ev, nodeTip(n)); })
+  .on('pointermove', (ev, n) => showTip(ev, nodeTip(n)))
+  .on('pointerleave', () => { S.hover = null; style(); hideTip(); })
+  .on('click', (ev, n) => { ev.stopPropagation(); select(S.sel === n ? null : n); })
+  .on('keydown', (ev, n) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(S.sel === n ? null : n); } });
+cE.on('pointerenter pointermove', (ev, e) => showTip(ev, edgeTip(e))).on('pointerleave', hideTip);
+csvg.on('click', ev => { if (ev.target === csvg.node()) select(null); });
+cols.addEventListener('scroll', hideTip, {passive: true});
+function setView(v) {
+  S.view = v; fig.dataset.view = v; hideTip();
+  document.querySelectorAll('.views button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+  $('relayout').disabled = v !== 'map';
+  if (v === 'cols') { drawCols(); if (S.sel && COLT.includes(S.sel.type)) scrollToCol(S.sel); }
+  else { labels(); drawGroups(); S.sel ? centerOn(S.sel) : fit(0); }
+}
+document.querySelector('.views').addEventListener('click', ev => { const b = ev.target.closest('[data-v]'); if (b) setView(b.dataset.v); });
+drawCols(); S.colsReady = true; $('relayout').disabled = true;
+
+// ---------- boot ----------
+style(); layout(); paint(); drawGroups(); renderInsp(); fit(0);
+const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); if (byId.has(h)) select(byId.get(h), true); };
+fromHash(); addEventListener('hashchange', fromHash);
+let lastSize = fig.clientWidth + 'x' + fig.clientHeight;
+new ResizeObserver(() => { const s = fig.clientWidth + 'x' + fig.clientHeight; if (s !== lastSize) { lastSize = s; if (S.view === 'cols') drawCols(); else S.sel ? centerOn(S.sel) : fit(0); } }).observe(fig);
+}
+</script>
+</body>
+</html>
