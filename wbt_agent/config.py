@@ -28,8 +28,8 @@ WEB_MODEL = os.environ.get("WBT_WEB_MODEL", "gemini-3.8-flash")  # Google Search
 THINKING = os.environ.get("WBT_THINKING", "LOW")  # LOW | MEDIUM | HIGH: more thinking, slower steps
 MAX_LLM_CALLS = int(os.environ.get("WBT_MAX_LLM_CALLS", "30"))
 
-GRAPH_PAGE = Path(os.environ.get("WBT_GRAPH_PAGE", ROOT / "graph/data/wbt/kg_bq/index.html"))
-KG_PATH = Path(os.environ.get("WBT_KG_PATH", ROOT / "graph/data/wbt/kg_bq/kg_graph.json"))
+GRAPH_PAGE = Path(os.environ.get("WBT_GRAPH_PAGE", ROOT / "graph3/data/wbt/kg_bq/index.html"))
+KG_PATH = Path(os.environ.get("WBT_KG_PATH", ROOT / "graph3/data/wbt/kg_bq/kg_graph.json"))
 SOCIAL_CSV = ROOT / "graph/data/wbt/wbt_talent_social.csv"
 CAMPAIGNS_DIR = Path(os.environ.get("WBT_CAMPAIGNS_DIR", ROOT / "data_campaigns"))
 SESSIONS_DIR = Path(os.environ.get("WBT_SESSIONS_DIR", ROOT / "data_sessions"))

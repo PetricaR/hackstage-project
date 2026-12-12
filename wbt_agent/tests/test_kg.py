@@ -45,7 +45,7 @@ def test_match_talents_explains_and_excludes_conflicts():
 
 def test_missing_audience_renormalizes_weights():
     kg = get_kg()
-    res = kg.match_talents(brand="Coca-Cola", k=10)
+    res = kg.match_talents(brand="Lidl", k=100, roster="all")
     no_aud = [t for t in res["talents"] if not t["audience"]]
     assert no_aud, "expected at least one talent without audience data"
     for t in no_aud:
@@ -55,8 +55,26 @@ def test_missing_audience_renormalizes_weights():
 
 def test_ui_payload_has_no_pictures():
     p = get_kg().ui_payload()
-    assert len(p["nodes"]) == 490 and len(p["edges"]) == 1061
+    kg = get_kg()
+    assert len(p["nodes"]) == len(kg.nodes) > 2000 and len(p["edges"]) == len(kg.edges) > 6000
     assert "pics" not in p
+
+
+def test_reference_year_ignores_future_awards():
+    kg = get_kg()
+    assert any((e["p"].get("year_max") or 0) > kg.ref_year for e in kg.edges if e["pred"] == "WON_AWARD")
+    assert kg.ref_year == int(kg.meta["as_of"][:4])
+
+
+def test_pagerank_is_read_from_the_nodes():
+    kg = get_kg()
+    assert kg.talent_profile("Selly")["pagerank"] > 0
+    assert any(t["components"]["pagerank"] > 0 for t in kg.match_talents(brand="Coca-Cola")["talents"])
+
+
+def test_audit_does_not_list_people_as_agencies():
+    kg = get_kg()
+    assert all(not a["id"].startswith("person:") for a in kg.audit_brand("Coca-Cola")["agencies"])
 
 
 def test_category_names_are_matched_loosely_and_never_crash():

@@ -22,14 +22,14 @@ The agent follows a seven-step workflow. It can also run a single step, such as 
 
 **Talent matching is computed in code, not by the model.** The score combines category fit (50%), PageRank in the graph (25%), recency (15%) and Instagram audience (10%). Talents who worked with a competitor in the same subcategory this year or last year are removed and listed separately with the reason.
 
-The graph in the screenshot has 490 entities (255 talents, 119 brands, 45 campaigns, plus agencies, festivals and owner groups) and 1,061 relations.
+The agent uses the v3 graph in [`graph3/`](graph3): 2,082 entities (555 talents, 141 brands, 51 campaigns, 32 agencies, plus posts, deals, events, people and topics) and 6,008 relations. The screenshot shows the earlier, smaller version.
 
 ## How it works
 
 ```mermaid
 flowchart LR
     R[Campaign deep research<br/>services/] --> D[(Campaign datasets<br/>data_campaigns/)]
-    G[BigQuery property graph<br/>graph/scripts/] --> K[(Graph export<br/>kg_graph.json)]
+    G[Offline graph build<br/>graph3/scripts/] --> K[(Graph export<br/>kg_graph.json)]
     K --> A[Agent API<br/>wbt_agent/]
     D --> A
     A <--> M[Gemini]
@@ -71,7 +71,8 @@ cd agent && npm test
 | [`wbt_agent/`](wbt_agent) | Agent backend. Start with [`agent.py`](wbt_agent/agent.py), [`workflow.py`](wbt_agent/workflow.py) and [`kg.py`](wbt_agent/kg.py) |
 | [`agent/`](agent) | React UI |
 | [`prompts/`](prompts) | Prompts for the agent and for campaign research |
-| [`graph/`](graph) | Knowledge graph: data, BigQuery scripts and [data model](graph/docs/talent_knowledge_graph_model.md) (Romanian) |
+| [`graph3/`](graph3) | The knowledge graph the agent and the UI use: data, build script and page |
+| [`graph/`](graph), [`graph2/`](graph2) | Earlier versions. `graph/` still holds the BigQuery scripts and the [data model](graph/docs/talent_knowledge_graph_model.md) (Romanian) |
 | [`services/`](services), [`run_campaign_research.py`](run_campaign_research.py) | Campaign research pipeline and its command line |
 | [`data_campaigns/`](data_campaigns) | Nine researched campaigns: reports, CSV tables and sources ([example](data_campaigns/MMB26-COKE-TOUR/report/report.md)) |
 | [`ig_scraper/`](ig_scraper) | Instagram scraper packaged as a Cloud Run job |
@@ -79,7 +80,7 @@ cd agent && npm test
 
 ## Known limits
 
-- The graph records years, not months, so exclusivity checks are approximate. Confirm them against contracts.
+- Exclusivity checks compare years, not months, so they are approximate. Confirm them against contracts.
 - Audience data is missing for some talents. The score is then computed from the other factors.
 - The API has no authentication. It is meant to run locally.
 - Campaign datasets come from AI-assisted web research. Each one includes its sources and a list of gaps.

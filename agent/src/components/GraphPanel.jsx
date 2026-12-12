@@ -4,7 +4,7 @@ import { STAGE_CSS, createGraphStage, namedEntities } from '../lib/graphStage.js
 import { AgentTrace } from './AgentTrace.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
-// The talent knowledge-graph page (graph/data/wbt/kg_bq/index.html), served by the backend as is.
+// The talent knowledge-graph page (graph3/data/wbt/kg_bq/index.html), served by the backend as is.
 export const GRAPH_URL = '/graph/kg/';
 
 // The page is a three-column tool of its own. Beside the chat only the canvas stays in the layout; its

@@ -20,7 +20,7 @@ def test_info_and_graph(client):
     info = client.get("/api/agent/info").json()
     assert info["capabilities"]["memory_bank"] is False and info["onboarding"]["needed"] is False
     g = client.get("/api/graph")
-    assert g.status_code == 200 and len(g.content) < 1_000_000
+    assert g.status_code == 200 and len(g.content) < 2_000_000
     assert client.get("/api/graph/pic/talent:inna").headers["content-type"].startswith("image/")
     assert client.get("/api/graph/node/brand:nu-exista").status_code == 404
 

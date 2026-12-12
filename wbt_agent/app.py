@@ -435,10 +435,10 @@ async def graph_pic(node_id: str) -> Response:
 @router.get("/graph/kg", include_in_schema=False)
 @router.get("/graph/kg/", include_in_schema=False)
 async def graph_page() -> FileResponse:
-    """The knowledge-graph page exactly as graph/scripts/talent_kg_page.py renders it."""
+    """The knowledge-graph page exactly as graph3/scripts/build_kg3.py renders it."""
     page = config.GRAPH_PAGE
     if not page.is_file():
-        raise HTTPException(status_code=404, detail="Pagina grafului lipsește: rulează graph/scripts/talent_kg_page.py --render-only.")
+        raise HTTPException(status_code=404, detail="Pagina grafului lipsește: rulează graph3/scripts/build_kg3.py --render-only.")
     return FileResponse(page, media_type="text/html; charset=utf-8")
 
 
