@@ -1,0 +1,752 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "https://www.instagram.com/p/DVeK-c1jMht/",
+      "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "https://www.instagram.com/p/DY99xRxDAPd/",
+      "https://www.instagram.com/p/DaunERLsMKW/",
+      "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "https://www.instagram.com/p/DcBw6lbMFCr/"
+    ],
+    "resultsLimit": 70
+  },
+  "run_id": "GAtcKV1AVhv58LVMD",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 73
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18192402595374929",
+      "text": "❤️❤️",
+      "timestamp": "2026-05-12T15:41:15.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17885614983351724",
+      "text": "😍",
+      "timestamp": "2026-03-12T16:18:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18157233262429257",
+      "text": "🥹🥹🤍 soooo cute ✨",
+      "timestamp": "2026-03-12T07:12:21.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18094896014000914",
+      "text": "Hehe, e adorabil ❤️❤️❤️",
+      "timestamp": "2026-03-10T12:18:47.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17965794627043690",
+      "text": "O dulceață de copil 🥰",
+      "timestamp": "2026-03-10T11:01:40.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18196746196353342",
+      "text": "Carmen, ti-am lasat un mesaj legat de loosing baby weight, sper sa il citesti 🙏🏻🥰",
+      "timestamp": "2026-03-08T12:51:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18195153019350627",
+      "text": "Carmen, ai dm, simt ca o sa ajute:)",
+      "timestamp": "2026-03-07T20:56:42.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17941239360137043",
+      "text": "Ador mocutzele pe care le faci Kadri! Sper sa ti citeasca mica-ta commenturile noastre! Te pupa nasha",
+      "timestamp": "2026-03-07T18:00:43.000Z",
+      "likes": 8,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17869318539476538",
+      "text": "Cel mai fain reel❤️",
+      "timestamp": "2026-03-05T17:13:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18096078148800126",
+      "text": "Cel mai dragut reel",
+      "timestamp": "2026-03-05T15:37:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "17891369004539275",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-06-07T10:55:37.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18146005894507096",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-05-31T19:13:13.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18093879779226555",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-05-30T16:38:08.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18074568434303767",
+      "text": "🫠🫶🏻",
+      "timestamp": "2026-05-30T16:11:04.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18107885218938485",
+      "text": "❤️❤️",
+      "timestamp": "2026-05-30T15:59:52.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18010105115909074",
+      "text": "😍😍",
+      "timestamp": "2026-05-30T15:55:23.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18024241340656824",
+      "text": "Perfect lady 💜💜💜",
+      "timestamp": "2026-05-30T15:52:57.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18129145522607899",
+      "text": "Gorgeous momma",
+      "timestamp": "2026-05-30T15:46:15.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "17930895024296356",
+      "text": "🔥",
+      "timestamp": "2026-05-30T15:44:09.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "18138035704533512",
+      "text": "Cute!!🖤🔥",
+      "timestamp": "2026-05-30T15:42:47.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "17889747345374987",
+      "text": "Carmen is back 🔥🔥🔥",
+      "timestamp": "2026-05-26T13:20:27.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18047842325549440",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-05-26T00:26:44.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18527661490075416",
+      "text": "So cool 😎",
+      "timestamp": "2026-05-25T21:25:04.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "17890977630493540",
+      "text": "❤️‍🔥❤️‍🔥❤️‍🔥",
+      "timestamp": "2026-05-25T16:30:31.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18114915217801106",
+      "text": "❤️❤️",
+      "timestamp": "2026-05-25T16:07:06.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18085939085097349",
+      "text": "😍",
+      "timestamp": "2026-05-25T15:44:45.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18085112585258788",
+      "text": "Superbă 😍😍😍",
+      "timestamp": "2026-05-25T15:22:17.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18105822820777234",
+      "text": "❤️",
+      "timestamp": "2026-05-25T15:02:35.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "17956890072129377",
+      "text": "🥹💕",
+      "timestamp": "2026-05-25T14:08:49.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18098693582182219",
+      "text": "❤️",
+      "timestamp": "2026-05-25T14:07:55.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18096025730354237",
+      "text": "@coslllos, drept!  Am citit pe diagonala. Oricum, mai taie un \"like a\" si nu mai lua totul atat de personal, nimanui nu-i pasa (de tine)! There there...",
+      "timestamp": "2026-10-06T23:44:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18176699536455178",
+      "text": "Chiar asa de mari sunt facturile?",
+      "timestamp": "2026-10-06T23:04:49.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18109776983014438",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-08-23T17:24:09.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "17920889544202922",
+      "text": "❤️",
+      "timestamp": "2026-08-23T03:51:49.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "17889117867433886",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-08-23T03:13:47.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18060504122782424",
+      "text": "In prima faza am crezut ca este Alexandra Stan.Ea pozează mereu așa🔥",
+      "timestamp": "2026-08-21T21:07:46.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18615601687020042",
+      "text": "Te-ai facut ca o vacă",
+      "timestamp": "2026-08-16T19:42:42.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18209070763359967",
+      "text": "Uuuu🙌👏",
+      "timestamp": "2026-08-15T01:20:58.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18120526858667353",
+      "text": "🔥❤️🔥",
+      "timestamp": "2026-08-12T03:16:13.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "17865663771643484",
+      "text": "The mid section needs work. Abs darling",
+      "timestamp": "2026-08-11T16:23:16.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18036070205637202",
+      "text": "Sexy girl !!! 👍🏼👍🏼👍🏼",
+      "timestamp": "2026-08-11T11:31:53.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18613328752050760",
+      "text": "🌿☀️",
+      "timestamp": "2026-08-11T06:32:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18126286531757763",
+      "text": "😍❤️",
+      "timestamp": "2026-08-11T04:03:29.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18111946096768749",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-08-10T20:29:34.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db3FGBLDJLg/",
+      "comment_id": "18015066797865949",
+      "text": "You are a dream girl @grebenisancarmen❤️😍",
+      "timestamp": "2026-08-10T18:54:55.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18322250362281488",
+      "text": "😍😍😍mama looking good !",
+      "timestamp": "2026-05-25T13:58:05.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "17869905981654549",
+      "text": "O daaaa🫀🫀🫀🤍",
+      "timestamp": "2026-05-25T13:58:03.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18081718157432411",
+      "text": "Ton pe ton e crimă de modă… dar tu scapi basma curată! 😂💛",
+      "timestamp": "2026-05-25T13:47:45.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18094958687611642",
+      "text": "Ce mărime ai?💛",
+      "timestamp": "2026-05-25T13:38:41.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DYwr1DmjLGq/",
+      "comment_id": "18079510181336055",
+      "text": "Mi-ai furat galbenul 😂😂😂",
+      "timestamp": "2026-05-25T12:25:25.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18591194959008159",
+      "text": "Ce frumos ești domnule primar❤️",
+      "timestamp": "2026-03-05T15:27:27.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17848939677663015",
+      "text": "Ador❤️😂",
+      "timestamp": "2026-03-05T11:15:42.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "18102271660930447",
+      "text": "So cute 😍",
+      "timestamp": "2026-03-05T08:00:28.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17988141395951690",
+      "text": "😍😍😍",
+      "timestamp": "2026-03-05T07:36:59.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVeK-c1jMht/",
+      "comment_id": "17867703069485828",
+      "text": "10/10 😍😍",
+      "timestamp": "2026-03-05T06:40:46.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "17963864538043995",
+      "text": "LA FEL DE,FRUMOASA.🤗🤗🤗😘😘😘❤️❤️❤️",
+      "timestamp": "2026-03-03T11:22:02.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18070097336216087",
+      "text": "🤗🤗🤗😘😘😘❤️❤️❤️",
+      "timestamp": "2026-03-03T11:21:45.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18257724451292234",
+      "text": "Eu zic pt tine \"da\", to the gym, mai ales ca vrei sa faci reclame si sa ti se vada corpul",
+      "timestamp": "2026-03-03T07:59:15.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18040826399666015",
+      "text": "👏👏",
+      "timestamp": "2026-03-02T19:14:50.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "17883172638466320",
+      "text": "Ador 🔥❤️",
+      "timestamp": "2026-03-02T14:40:04.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18113763025729377",
+      "text": "Mi-am propus de azi, pentru ca clar nu reușesc la sală ca in vremuri, să fac MĂCAR 1 exercițiu acasă pe saltea absolut zilnic. Orice ar fi exercițiu respectiva 🥹",
+      "timestamp": "2026-03-02T14:22:43.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18109376887689054",
+      "text": "Arăți mega bine 😍🔝",
+      "timestamp": "2026-03-02T14:11:07.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18350583583225728",
+      "text": "🫶🔥",
+      "timestamp": "2026-03-02T14:05:13.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DVYnKVLDJQ1/",
+      "comment_id": "18093827843062871",
+      "text": "Maiii ce mamicaaaa",
+      "timestamp": "2026-03-02T13:59:24.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18356866534208359",
+      "text": "Frumusețe absolută",
+      "timestamp": "2026-07-13T16:16:48.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18082125887220641",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-07-13T13:48:06.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18609650254009388",
+      "text": "🤍🤍🤍👌",
+      "timestamp": "2026-07-13T10:16:55.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "17872498812548435",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-07-13T09:57:08.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18125472460676001",
+      "text": "💐💐💐💐💐🌸🌸🌸🌸💮💮💮🌷🌷🌷🌼🌼🌼🌼🌻🌻🌻🌻🌹🌹🌹🌹🌹🌹🥀🥀🥀🥀🥀🥀🌺🌺🌺🌺🌺🌺🌺🌺",
+      "timestamp": "2026-07-13T09:55:58.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18604733920047573",
+      "text": "Esti frumoasa 🥰🥰🥰🥰🥰🥰❤️❤️❤️❤️❤️❤️😘😘😘😘😘😘😘😘😘",
+      "timestamp": "2026-07-13T09:54:57.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18415591195197897",
+      "text": "Ador seturile😍",
+      "timestamp": "2026-07-13T09:42:22.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DaunERLsMKW/",
+      "comment_id": "18158911282474842",
+      "text": "Pilates princess 🫶🏼🌸",
+      "timestamp": "2026-07-13T09:40:30.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY99xRxDAPd/",
+      "comment_id": "17992752311971484",
+      "text": "😍🖤✨",
+      "timestamp": "2026-05-30T15:42:11.000Z",
+      "likes": 4,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18071665307447990",
+      "text": "Doar din cauza unora ca și voi se întâmplă multe lucruri aiurea iar asta se întoarce cu vârf și îndesat 🙌🏻",
+      "timestamp": "2026-08-24T05:43:58.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18119346161504781",
+      "text": "Câte reclame mai puteți face la cârpe, plasticuri și machiaje, unele testate pe bietele animale? 🤢\n\nEu mă îmbrac de 3 ani din Second Hand tocmai pentru că nu vreau să susțin această industrie a consumului fără limite. Haine aruncate în râuri, plastic peste tot, animale care rămân blocate în gunoaie, pești care înghit plasticul nostru… și voi continuați să cumpărați și să promovați de parcă planeta nu ar exista.\n\nNu vă gândiți că asta lăsați în urma voastră? Că într-o zi copiii voștri și generațiile care vin după noi vor trebui să trăiască în mizeria pe care o producem acum? Vă pasă doar de banii și like-urile de azi, dar de viitor vă doare undeva.\n\nLa început ați strâns și voi câteva gunoaie de ochii lumii, ca să vă faceți imagine și să strângeți like-uri. Acum vindeți la greu toate cârpele și toate plasticurile pe care le puteți promova.\n\nOare când o să văd și eu un influencer care folosește audiența pentru ceva cu adevărat bun? Pentru copii, bătrâni, animale sau pentru protejarea mediului?\n\nSocial media a ajuns o fabrică de consum și superficialitate. Rușine să vă fie. 🤮",
+      "timestamp": "2026-08-24T05:42:30.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18086479784653709",
+      "text": "Yasss💅🏼💗",
+      "timestamp": "2026-08-16T18:59:41.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18070265549468346",
+      "text": "❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-08-15T05:18:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18111119567069979",
+      "text": "🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥💐💐💐💐🌸🌸🌸🌺🌺🌺🌺🌺🌺🌺🌺",
+      "timestamp": "2026-08-14T17:42:20.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18172120285383702",
+      "text": "🥰🥰🥰🥰❤️❤️❤️❤️❤️❤️❤️👏👏👏👏👏😍😍😍😍😍😍😍",
+      "timestamp": "2026-08-14T17:41:58.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18112186772515041",
+      "text": "Acele topuri sunt absolut inutile pentru persoanele cu pieptul mare, cu sau fără implanturi",
+      "timestamp": "2026-08-14T17:23:07.000Z",
+      "likes": 7,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcBw6lbMFCr/",
+      "comment_id": "18224545999322484",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-08-14T16:45:53.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

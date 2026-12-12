@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:verona-training",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Verona Training\nInternal id: talent:verona-training\nAgency (Global Talent United) profile: Coaching. Founder Verona Training, Head Coach, Posturologist, Chiropractor From passion and perseverance to Purpose. Antonio is a dynamic and visionary entrepreneur who founded Verona Training and initiated the VT community. Alongside a dedicated team of coaches and nutritionists, he oversees body transformation programs, bringing an innovative perspective to the fitness world. His impressive and diverse background in sports, military service, wellness, and entrepreneurship inspired the vision necessary to establish the VT brand and community, recognized today for excellence in the fitness field and in \nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/verona.training\n\nFind this person's OWN official account on each of these platforms: youtube, facebook, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: none  [missing: nothing found]\n- facebook: none  [missing: nothing found]\n- tiktok: none  [missing: nothing found]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"medium\",\"evidence\":\"No official YouTube channel was found for Verona Training or founder Antonio Verona. His Global Talent United profile lists only Instagram, his official website does not list a YouTube channel, Influencers Club lists no other socials for @verona.training, and his guest interview on the PONT YouTube channel links only to his Instagram. Unrelated YouTube channels with similar names belong to a Russian modeling school (verona-training.ru), a US holistic coach (@coachverona), and Italian sports clubs.\",\"sources\":[\"https://www.veronatraining.ro/\"]},{\"platform\":\"facebook\",\"status\":\"found\",\"handle\":\"antonio.verona.7\",\"url\":\"https://www.facebook.com/antonio.verona.7\",\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"medium\",\"evidence\":\"Directly cross-linked as facebook_url (https://www.facebook.com/antonio.verona.7) in the user metadata of Antonio Verona's official GIPHY partner account (@veronatraining), alongside his confirmed Instagram (https://instagram.com/verona.training) and official website (http://veronatraining.ro). Confidence is medium because the Facebook page itself could not be opened directly to inspect current activity or metrics.\",\"sources\":[\"https://giphy.com/stickers/veronatraining-training-verona-DKioQrRug7hYNgxlV5\",\"https://giphy.com/veronatraining/\"]},{\"platform\":\"tiktok\",\"status\":\"not_found\",\"handle\":null,\"url\":null,\"display_name\":null,\"followers\":null,\"verified_badge\":null,\"confidence\":\"medium\",\"evidence\":\"No official TikTok account was found for Verona Training or Antonio Verona. Global Talent United lists only Instagram, Influencers Club lists no other socials, and searches on TikTok for @verona.training, @veronatraining, @veronatraining.events, and @antonioverona returned no profile pages, only third-party videos copying Instagram captions that mention those handles.\",\"sources\":[\"https://www.veronatraining.ro/\",\"https://giphy.com/stickers/veronatraining-training-verona-DKioQrRug7hYNgxlV5\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 56,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1381
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 3054
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1381,
+  "total_output_tokens": 3054,
+  "total_thought_tokens": 6276,
+  "total_tokens": 10711,
+  "total_tool_use_tokens": 0
+ }
+}

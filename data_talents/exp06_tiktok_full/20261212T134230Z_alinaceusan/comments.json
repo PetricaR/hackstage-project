@@ -1,0 +1,660 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "https://www.tiktok.com/@alinaceusan/video/7624447192123624726",
+      "https://www.tiktok.com/@alinaceusan/video/7661353369067343126",
+      "https://www.tiktok.com/@alinaceusan/video/7648076614336531734",
+      "https://www.tiktok.com/@alinaceusan/video/7604550454994832662",
+      "https://www.tiktok.com/@alinaceusan/video/7584566182796070166",
+      "https://www.tiktok.com/@alinaceusan/video/7584564239944158486",
+      "https://www.tiktok.com/@alinaceusan/video/7672738796970020118",
+      "https://www.tiktok.com/@alinaceusan/video/7673054899780848918",
+      "https://www.tiktok.com/@alinaceusan/video/7641515792000961814"
+    ],
+    "commentsPerPost": 50,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "KHshQQUosW1OPh6hd",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 12,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 61,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "emWE7RqgakFYcan7M"
+  ],
+  "posts_rescraped": 12,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584566182796070166",
+      "comment_id": "7645333978605765398",
+      "text": "😁😁😁",
+      "created": "2026-05-29T15:20:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7653151385517261590",
+      "text": "te urmăream in urma cu 5 ani, văd că stai super slab pe aprecieri. ce sa fie??",
+      "created": "2026-06-19T16:56:20.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7624443443624493846",
+      "text": "nici salutul nu mai este românesc ..hai gais...",
+      "created": "2026-04-03T08:14:55.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7651443259367572227",
+      "text": "🥰🥰🥰",
+      "created": "2026-06-15T02:29:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7622677253223006979",
+      "text": "Touch’up😍",
+      "created": "2026-03-29T14:01:03.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7624420370926027542",
+      "text": "Soooo beautiful!!! ❤️",
+      "created": "2026-04-03T06:45:29.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7624894789789467414",
+      "text": "🥰🥰",
+      "created": "2026-04-04T13:26:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7624131241433203478",
+      "text": "😘",
+      "created": "2026-04-02T12:03:23.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7621638824971554070",
+      "comment_id": "7621917374401807127",
+      "text": "❤️❤️❤️",
+      "created": "2026-03-27T12:52:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7648076614336531734",
+      "comment_id": "7657250060979667734",
+      "text": "Cea mai faină tu ești!!!!!!",
+      "created": "2026-06-30T18:01:17.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7648076614336531734",
+      "comment_id": "7648117381710103318",
+      "text": "weekend plăcut îți doresc",
+      "created": "2026-06-06T03:23:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7648076614336531734",
+      "comment_id": "7648171034415809302",
+      "text": "Angel in white 🤍",
+      "created": "2026-06-06T06:50:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7648076614336531734",
+      "comment_id": "7648616622038549270",
+      "text": "o drăguță",
+      "created": "2026-06-07T11:39:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7648076614336531734",
+      "comment_id": "7648077410684470038",
+      "text": "Ador ♥️♥️♥️",
+      "created": "2026-06-06T00:47:37.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7604550454994832662",
+      "comment_id": "7604553842008982294",
+      "text": "❤️❤️❤️",
+      "created": "2026-02-08T17:52:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7604550454994832662",
+      "comment_id": "7608287552450020118",
+      "text": "Banane",
+      "created": "2026-02-18T19:21:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7604550454994832662",
+      "comment_id": "7607042701918257942",
+      "text": "❤️❤️❤️❤️❤️",
+      "created": "2026-02-15T10:51:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7604550454994832662",
+      "comment_id": "7607756129355662102",
+      "text": "🥰",
+      "created": "2026-02-17T08:59:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7604550454994832662",
+      "comment_id": "7607772187047445270",
+      "text": "🥰",
+      "created": "2026-02-17T10:02:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584564239944158486",
+      "comment_id": "7584565344902972183",
+      "text": "❤️✨️",
+      "created": "2025-12-16T21:07:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584564239944158486",
+      "comment_id": "7584565579450188546",
+      "text": "Festive Goddess 🤍 Would love to see you in the pose again 🥰",
+      "created": "2025-12-16T21:08:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584564239944158486",
+      "comment_id": "7589789314621571862",
+      "text": "😅😅😅",
+      "created": "2025-12-30T22:59:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584564239944158486",
+      "comment_id": "7605515460750377750",
+      "text": "😁😁😁",
+      "created": "2026-02-11T08:04:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7624447192123624726",
+      "comment_id": "7624475231104959254",
+      "text": "The best romanian influencer 😻😻 U are amazing beautiful woman 💋🔥❤️",
+      "created": "2026-04-03T10:18:12.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7624447192123624726",
+      "comment_id": "7624458903499604759",
+      "text": "Cea mai reclama! 😎",
+      "created": "2026-04-03T09:14:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7624447192123624726",
+      "comment_id": "7628565743692956438",
+      "text": "like",
+      "created": "2026-04-14T10:51:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7624447192123624726",
+      "comment_id": "7653175796982678295",
+      "text": "Toate trențele din prezentare apar pe vinted la preț dublu!😂😂😂",
+      "created": "2026-06-19T18:31:00.000Z",
+      "likes": 7,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7624447192123624726",
+      "comment_id": "7653765461805433602",
+      "text": "curu cat casa dupa ce mananci asa ceva",
+      "created": "2026-06-21T08:39:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7661353369067343126",
+      "comment_id": "7668859861367309057",
+      "text": "you are the best",
+      "created": "2026-08-01T00:53:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7661353369067343126",
+      "comment_id": "7661550214222578454",
+      "text": "🤨😏 Asteptam ...",
+      "created": "2026-07-12T08:08:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7661353369067343126",
+      "comment_id": "7661631226700825366",
+      "text": "all the best",
+      "created": "2026-07-12T13:22:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7661353369067343126",
+      "comment_id": "7661358029582418710",
+      "text": "Ok",
+      "created": "2026-07-11T19:42:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7661353369067343126",
+      "comment_id": "7661713099041800982",
+      "text": "🧡",
+      "created": "2026-07-12T18:40:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7672738796970020118",
+      "comment_id": "7672824163791520534",
+      "text": "all the best",
+      "created": "2026-08-11T17:16:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7672738796970020118",
+      "comment_id": "7672771972111516433",
+      "text": "wow that's awesome",
+      "created": "2026-08-11T13:54:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7672738796970020118",
+      "comment_id": "7672772067804594960",
+      "text": "ai un suflet minunat",
+      "created": "2026-08-11T13:54:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584566182796070166",
+      "comment_id": "7645333932567790359",
+      "text": "🥰🥰🥰",
+      "created": "2026-05-29T15:20:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7673054899780848918",
+      "comment_id": "7673874898607489809",
+      "text": "weekend plăcut îți doresc",
+      "created": "2026-08-14T13:14:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7673054899780848918",
+      "comment_id": "7673216455245218592",
+      "text": "The sexy boots and your gorgeous pedicured toes are the best combination, Goddess! 😍🖤",
+      "created": "2026-08-12T18:39:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "comment_id": "7671259956793213718",
+      "text": "weekend plăcut îți doresc 🤗 prietena",
+      "created": "2026-08-07T12:07:05.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "comment_id": "7671278972940043025",
+      "text": "all the best",
+      "created": "2026-08-07T13:20:27.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "comment_id": "7672476942252032785",
+      "text": "o săptămână plăcută îți doresc",
+      "created": "2026-08-10T18:49:20.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "comment_id": "7672717585579180801",
+      "text": "mereu ești o persoană drăguță și elegantă",
+      "created": "2026-08-11T10:23:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "comment_id": "7672477065165308694",
+      "text": "🤍🤍🤍",
+      "created": "2026-08-10T18:49:46.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7671257447633259778",
+      "comment_id": "7671555998210114326",
+      "text": "🥰🥰🥰",
+      "created": "2026-08-08T07:16:13.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7641515792000961814",
+      "comment_id": "7678213627628700419",
+      "text": "Astăzi jkokkkbn",
+      "created": "2026-08-26T05:51:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7641515792000961814",
+      "comment_id": "7641818154649551638",
+      "text": "🤗🤗🤗🥰🥰🥰",
+      "created": "2026-05-20T03:58:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584566182796070166",
+      "comment_id": "7584688891342881558",
+      "text": "Magic !❤️Abea aștept să ne întoarcem din nou !🤍🌬️",
+      "created": "2025-12-17T05:07:39.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7584566182796070166",
+      "comment_id": "7584682538950542102",
+      "text": "Looks like magic ✨✨✨",
+      "created": "2025-12-17T04:42:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7589906903435756310",
+      "text": "Ești bestială cu nuanța asta de păr! Deci total altă femeie! ❤",
+      "created": "2025-12-31T06:36:05.000Z",
+      "likes": 21,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7609554464149046038",
+      "text": ",,pentru ca sincera sa fiu nu pot sa mi misc fruntea’’ trebuia sa zici",
+      "created": "2026-02-22T05:19:04.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7591441994950574870",
+      "text": "Îmi place mult body imi poți spune de unde este ?",
+      "created": "2026-01-04T09:52:17.000Z",
+      "likes": 2,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7591615677815964438",
+      "text": "Eu imi fac de 3 ani botox. 3 zone. Ador efectul. Am 36 si momentan o fac odata la 8-12 luni. Imi rezista tot mai mult. Mai aud pe unele la 45.. aa “inca nu” .. dar cand oare? De ce sa nu te bucuri de efectul bototxului mai repede?",
+      "created": "2026-01-04T21:06:13.000Z",
+      "likes": 5,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7591131348644741910",
+      "text": "Eu am făcut prima dată la 35 , personal nu cred ca ar trebui sa fie o vârstă anume ,do it when you feel you need it girl ..no matter the age ♥️",
+      "created": "2026-01-03T13:46:52.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7589846848296338198",
+      "text": "La 36 am pus pentru prima dată… totul la timpul lor❤️",
+      "created": "2025-12-31T02:43:05.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7589905820897657622",
+      "text": "Eu recomand cu cremă anestezică.:)) Nu suport durerea deloc și doar cu cremă mă bazez și pe această procedură. E ft light si nice asa. :)",
+      "created": "2025-12-31T06:31:35.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7591538864205398806",
+      "text": "Eu imi fac de vre o 5 ani botox. Love it",
+      "created": "2026-01-04T16:08:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7589779653160059651",
+      "text": "La 33 si eu ☺️acum 36 …. Si il ador 😍🥰 i look and i feel like i’m 25 🥳",
+      "created": "2025-12-30T22:21:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7589774235246494486",
+      "text": "Este adevărat ca după ce se duce efectul poți rămâne cu sprâncenele căzute? sau pleoapele ?",
+      "created": "2025-12-30T22:00:32.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7592714621750330134",
+      "text": "Oh yeah you needed it",
+      "created": "2026-01-07T20:10:45.000Z",
+      "likes": 4,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@alinaceusan/video/7589765822055222550",
+      "comment_id": "7590895885334561558",
+      "text": "Se foloseste si in vezica contra hiperactivitatii (cei/cele care merg ft des la toaleta)",
+      "created": "2026-01-02T22:33:12.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

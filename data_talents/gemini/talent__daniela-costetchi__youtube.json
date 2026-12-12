@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:daniela-costetchi",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Daniela Costetchi\nInternal id: talent:daniela-costetchi\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/costetchi_daniela97/\n- tiktok: https://www.tiktok.com/@danielacostetchi (Daniela Costetchi), followers 491100\n\nFind this person's OWN official account on each of these platforms: youtube\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UC-IXDMFk6XTwp9hQOA3q5jQ [review; followers=1730; name on profile=Costetchi Daniela; YouTube API search; title 'Costetchi Daniela' matches name; 1730 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@costetchidaniela720\",\"url\":\"https://www.youtube.com/@costetchidaniela720\",\"display_name\":\"Costetchi Daniela\",\"followers\":1730,\"verified_badge\":false,\"confidence\":\"medium\",\"evidence\":\"The candidate channel UC-IXDMFk6XTwp9hQOA3q5jQ corresponds to @costetchidaniela720 (display name 'Costetchi Daniela', 1.73K subscribers, 3 videos). It contains her original early 2016-2017 poetry and monologue videos from Moldova ('Costetchi Daniela-Adresare catre sateni', 'Costetchi Daniela-Moldova-floarea mea de dor', and 'Am devenit ce n-ar fi trebuit s-ajung vreo data # :3'), matching her known background as a Moldovan poet ('fata cu poezii') and appearing alongside her interviews in Daniela Costetchi poetry playlists. The channel has been inactive for about 9 years and is not cross-linked from her Linktree or interviews.\",\"sources\":[\"https://www.youtube.com/channel/UC-IXDMFk6XTwp9hQOA3q5jQ\",\"https://www.youtube.com/@costetchidaniela720\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 28,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1368
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1301
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1368,
+  "total_output_tokens": 1301,
+  "total_thought_tokens": 4078,
+  "total_tokens": 6747,
+  "total_tool_use_tokens": 0
+ }
+}

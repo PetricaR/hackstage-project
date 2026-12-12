@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:hugo",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Hugo\nInternal id: talent:hugo\nAgency (Global Talent United) profile: Artist. Finalist at the World and European Championships of Latin Sports Dances, Hugo has extended his career in acting, with roles in productions such as “LARA” (top 3 Netflix Romania) and “Masha and the 6 Shadows”. On the television stage, he impressed as a semifinalist at “Romanii au Talent” (2012), winner at “Danseaza toți” (Ukraine, 2016) and participant at “Next Star” (2017). Recently, as a member of the band BlindDate, he released his first track, adding music to his list of achievements.\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- instagram: https://www.instagram.com/hugofficial.m/profilecard/\n\nFind this person's OWN official account on each of these platforms: youtube, tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- youtube: https://www.youtube.com/channel/UCAcAnMF0OrCtUep3Y4M-ZPw [review; followers=3850000; name on profile=HugoDécrypte - Actus du jour; YouTube API search; title 'HugoDécrypte - Actus du jour' matches name; 3850000 subs]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n- tiktok: https://www.tiktok.com/@hugofficial.m [not_found; followers=?; name on profile=?; gtu_site_link (agency-provided, not checked by a person); stale count on GTU page: 476K fo]  [the link we have no longer resolves on the platform]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"youtube\",\"status\":\"found\",\"handle\":\"@hugo_adevarat\",\"url\":\"https://www.youtube.com/@hugo_adevarat\",\"display_name\":\"Hugo\",\"followers\":194000,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"Hugo (Mihai Ungureanu) renamed his accounts from @hugofficial.m to @hugo_adevarat. The YouTube channel Hugo (@hugo_adevarat) has 194,000 subscribers, uses his business email ungureanumihai2004@gmail.com, features videos about his band BlindDate and the series LARA, and is linked as his official YouTube in his December 2026 BANDSTAGE interview. The earlier candidate HugoDécrypte is an unrelated French creator.\",\"sources\":[\"https://www.youtube.com/@hugo_adevarat\",\"https://vidiq.com/youtube-stats/channel/@hugo_adevarat/\",\"https://www.youtube.com/watch?v=-0X7Nc-KaAc\"]},{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"@hugo_adevarat\",\"url\":\"https://www.tiktok.com/@hugo_adevarat\",\"display_name\":\"Hugo\",\"followers\":468000,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"His previous agency-listed handle @hugofficial.m (~476K followers) was renamed to @hugo_adevarat, which displays the name Hugo, has 468,000 followers on LikeLoop, posts content featuring his own music (Morena - Hugo), and is explicitly linked as Mihai Ungureanu (Hugo)'s official TikTok alongside his YouTube and Instagram (@hugo_adevarat) in his December 2026 BANDSTAGE interview.\",\"sources\":[\"https://www.tiktok.com/@hugo_adevarat\",\"https://likeloop.io/ro/creator/hugo-adevarat-tiktok/\",\"https://www.youtube.com/watch?v=-0X7Nc-KaAc\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 15,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1556
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1240
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1556,
+  "total_output_tokens": 1240,
+  "total_thought_tokens": 3129,
+  "total_tokens": 5925,
+  "total_tool_use_tokens": 0
+ }
+}

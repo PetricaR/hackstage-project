@@ -1,0 +1,31 @@
+{
+ "entity_id": "talent:sara-georgescu",
+ "prompt": "You are verifying the official social media accounts of a Romanian influencer / artist / content creator.\n\nPerson: Sara Georgescu\nInternal id: talent:sara-georgescu\n\nAccounts ALREADY CONFIRMED for this person (use them to make sure you have the right person; their bios,\nlink-in-bio pages and cross-links are the best evidence):\n- none\n\nFind this person's OWN official account on each of these platforms: tiktok\nCandidates found earlier (unconfirmed, may be wrong or dead):\n- tiktok: https://www.tiktok.com/@sara_feminitate_cu_clasa [review; followers=110200; name on profile=sara_feminitate_cu_clasa; same handle as IG, elegance/style videos]  [candidate not confirmed (no badge, no cross-link, or under 10K / name differs)]\n\nRules:\n- Use Google Search and open the profile pages / link-in-bio pages / official websites to check.\n- Only report an account if you are reasonably sure it belongs to THIS person (cross-link from a confirmed\n  account, verified badge, same name + same content/niche, linked from official site or agency page).\n- Ignore fan pages, parody accounts, namesakes, and accounts of other people with the same name.\n- If you cannot find an account, set status \"not_found\". Do not invent handles or URLs.\n- followers: an integer if you saw it (e.g. 1.2M -> 1200000), otherwise null.\n- confidence: \"high\" (cross-link / badge / official site), \"medium\" (strong name+niche match), \"low\".\n\nAnswer ONLY with JSON in this exact shape, one object per requested platform:\n{\"accounts\": [\n  {\"platform\": \"instagram|tiktok|facebook|youtube\",\n    \"status\": \"found|not_found\",\n    \"handle\": \"string or null\",\n    \"url\": \"full profile URL or null\",\n    \"display_name\": \"name shown on the profile or null\",\n    \"followers\": 12345,\n    \"verified_badge\": true,\n    \"confidence\": \"high|medium|low\",\n    \"evidence\": \"short reason, in English\",\n    \"sources\": [\"urls you used\"]}\n]}\n",
+ "response": "{\"accounts\":[{\"platform\":\"tiktok\",\"status\":\"found\",\"handle\":\"sara_feminitate_cu_clasa\",\"url\":\"https://www.tiktok.com/@sara_feminitate_cu_clasa\",\"display_name\":\"sara_feminitate_cu_clasa\",\"followers\":null,\"verified_badge\":null,\"confidence\":\"high\",\"evidence\":\"An August 2026 PRO TV interview identifies Sara Georgescu as the Romanian influencer known on social media under the pseudonym 'Sara, feminitate cu clasa', creating fashion, elegance, and etiquette content and moving to Paris in September 2026 to study at Istituto Marangoni. The TikTok account @sara_feminitate_cu_clasa (display name sara_feminitate_cu_clasa) posts matching Romanian elegance and etiquette videos and posted in November 2026 signing off as 'Cu drag, Sara' while tagging @Istituto Marangoni Official with #istitutomarangoni.\",\"sources\":[\"https://www.tiktok.com/@sara_feminitate_cu_clasa\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfhbf0zUXSCWrCqeH4lXK2-ROyB4RGg1vQOaY_6Kq8g2MJX3eFWzRc4gQ7okv2AxoDr4jkGhVl_7GpVCTqz4fMf94Y-UQcGltoiTwhG3k7dVavQrFmtAoIYO975OpVXq1SBz7FarMjTv-RvyQRfpbHrSoCp5bylFFOHlwTwKYlcz35k6-Fhwy5riKFME9_U9UZPywkaPiEZXp0WpOtlQ_7VjWWXegSZs2r1ExXTh0LKJ3i0gkkNx71mq6WRe6yAhae5jITwinU1v-7LeYuSI8xDeizDGozm7HsYm60pQ_yYEY56N9KrDmI_QmoY8j7WGGJwFWc2j0PUgqT8vsnJTSStWOpm9XpSw1JTQJNe8js7OaSJjdwxND3Wjgyl2kabe5eJw-eRQ4JK14VxORbR_ZvNyd57EBYIeou-ex4VqbBRNcw\",\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNWNgMxtOt4W82bwhjqtf1sk1Nq4g09B9JMh6tpB5n6qgeQfPj_nBUmr8M7Qdigq6VwwkQSBNB4qAMAdigSvsmsrQzCG5sTKVACwzjU5z5qNASRDgqqJYyJnLzEbiDfg==\"]}]} ",
+ "usage": {
+  "grounding_tool_count": [
+   {
+    "count": 16,
+    "type": "google_search"
+   }
+  ],
+  "input_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1305
+   }
+  ],
+  "output_tokens_by_modality": [
+   {
+    "modality": "text",
+    "tokens": 1369
+   }
+  ],
+  "total_cached_tokens": 0,
+  "total_input_tokens": 1305,
+  "total_output_tokens": 1369,
+  "total_thought_tokens": 1887,
+  "total_tokens": 4561,
+  "total_tool_use_tokens": 0
+ }
+}

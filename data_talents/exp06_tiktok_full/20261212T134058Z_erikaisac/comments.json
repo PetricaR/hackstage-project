@@ -1,0 +1,2185 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "https://www.tiktok.com/@erikaisac/video/7684964592551808278"
+    ],
+    "commentsPerPost": 50,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "RUtfsW47vAMYyQlEg",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 7,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 214,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "cM8EAIKSqBoOPPSkB"
+  ],
+  "posts_rescraped": 7,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634322421939913505",
+      "text": "",
+      "created": "2026-04-29T23:10:51.000Z",
+      "likes": 76,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7644447143457686294",
+      "text": "Am la fel",
+      "created": "2026-05-27T05:59:55.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7641933950420943638",
+      "text": "sus si jos stii tu",
+      "created": "2026-05-20T11:27:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7694628053465531158",
+      "text": "Un hg",
+      "created": "2026-10-09T11:27:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634223562761716502",
+      "text": "Primaaa❤️❤️❤️",
+      "created": "2026-04-29T16:46:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634223786028352278",
+      "text": "Bună ziuaaa",
+      "created": "2026-04-29T16:47:36.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7637170526029546262",
+      "text": "GRWM si la machiaj 🥰",
+      "created": "2026-05-07T15:22:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7644040696076714774",
+      "text": "❤️❤️❤️",
+      "created": "2026-05-26T03:43:19.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7640171074958197526",
+      "text": "😁😁😁",
+      "created": "2026-05-15T17:26:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7651909575742849814",
+      "text": "😁😁😁",
+      "created": "2026-06-16T08:37:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634480177327604503",
+      "text": "🥰🥰🥰🥰🥰🥰🥰😎",
+      "created": "2026-04-30T09:22:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7647859394525266710",
+      "text": "💕💕💕",
+      "created": "2026-06-05T10:40:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634223961107268374",
+      "text": "💕💕💕💕💕",
+      "created": "2026-04-29T16:48:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7663347549459514135",
+      "text": "❤️❤️❤️",
+      "created": "2026-07-17T04:24:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245784717542166",
+      "text": "AI UN CORP PERFEEECCCCTTTTT😩💗",
+      "created": "2026-04-21T16:11:23.000Z",
+      "likes": 153,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631471263646761731",
+      "text": "Te iubesc chiar aveam nevoie de asta",
+      "created": "2026-04-22T06:46:26.000Z",
+      "likes": 30,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631277024116146966",
+      "text": "I love this",
+      "created": "2026-04-21T18:12:36.000Z",
+      "likes": 70,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631291788430934786",
+      "text": "ur amazing",
+      "created": "2026-04-21T19:09:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631249632743981846",
+      "text": "frumoasa mea superba!!",
+      "created": "2026-04-21T16:26:18.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7642371583730270998",
+      "text": "DE CAND STA ERIKA ISAC LA CONSTANTA BA",
+      "created": "2026-05-21T15:45:12.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631246295738843926",
+      "text": "Ești frumoasă ori cum ! Te iubesc !🫶🏼 🥰🥰🥰",
+      "created": "2026-04-21T16:13:21.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631246014074471190",
+      "text": "Primaa💗💗💗",
+      "created": "2026-04-21T16:12:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631526173667296022",
+      "text": "Sufletul meu🥰😭",
+      "created": "2026-04-22T10:19:36.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631264932352443158",
+      "text": "",
+      "created": "2026-04-21T17:25:37.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245262032618262",
+      "text": "te rog poți să-mi dai urmarireeeeeee te adorrrr 🩷🩷🩷🩷",
+      "created": "2026-04-21T16:09:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7647071412389462806",
+      "text": "",
+      "created": "2026-06-03T07:43:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245967552267030",
+      "text": "Erika o colega de a mea te adora foarte mult daca imi poti raspunde sai trimit o poza are pana si un tablou plin cu poze cu tine❤️",
+      "created": "2026-04-21T16:12:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245549915996951",
+      "text": "❤️",
+      "created": "2026-04-21T16:10:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7646869589314634518",
+      "text": "Dafuq @HBO Max 🤣 cate fails mai dati pe partea de marketing?!",
+      "created": "2026-06-02T18:39:46.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631631737781994262",
+      "text": "Cum îndrăznești sa spui asta despre tine ESTi PERFECTĂ TE IUBESC 🥰",
+      "created": "2026-04-22T17:09:10.000Z",
+      "likes": 4,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631444545193263894",
+      "text": "avem aceasi pijamale",
+      "created": "2026-04-22T05:03:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245303962534688",
+      "text": "Te iubiiiim🥰🥰🥰😏😏😏😜",
+      "created": "2026-04-21T16:09:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7645424251765015318",
+      "text": "ești perfectă ❤️",
+      "created": "2026-05-29T21:11:10.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631246188039357187",
+      "text": "Ești minunată așa cum ești❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+      "created": "2026-04-21T16:12:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7637265748347634454",
+      "text": "@Ilinca Paun it s your voiceeeee 🥹",
+      "created": "2026-05-07T21:31:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7633184552240546582",
+      "text": "🥰🫠✌️✌️✌️👌",
+      "created": "2026-04-26T21:34:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631558552759698198",
+      "text": "❤️❤️❤️",
+      "created": "2026-04-22T12:25:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631487286018458390",
+      "text": "🥰🥰🥰😍😍🥰🥰🥰🥰😎😎💪💪",
+      "created": "2026-04-22T07:48:46.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631257638143443734",
+      "text": "😍😍😍",
+      "created": "2026-04-21T16:57:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245894620988182",
+      "text": "❤️❤️❤️",
+      "created": "2026-04-21T16:11:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7685096046981055254",
+      "text": "pai e sold out deja",
+      "created": "2026-09-13T18:58:03.000Z",
+      "likes": 19,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7684969051990868758",
+      "text": "Mulțumim, Erika 🥰",
+      "created": "2026-09-13T10:45:17.000Z",
+      "likes": 64,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7684965781557314326",
+      "text": "ilegal sa fiu aici asa devreme",
+      "created": "2026-09-13T10:32:29.000Z",
+      "likes": 13,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7685029566838129430",
+      "text": "queen cand lansezi piesaa?",
+      "created": "2026-09-13T14:40:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7685039594463806230",
+      "text": "bună te iub🥰🥰🥰🥰",
+      "created": "2026-09-13T15:19:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7689056591686353686",
+      "text": "@ The",
+      "created": "2026-09-24T11:07:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7684965195123147542",
+      "text": "a doua",
+      "created": "2026-09-13T10:30:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7684965033268740886",
+      "text": "primu",
+      "created": "2026-09-13T10:29:40.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7691877748969554710",
+      "text": "Ai probat si tu cateva , la mișto 😂💪",
+      "created": "2026-10-02T01:38:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7686487858479825686",
+      "text": "🥰🥰🥰",
+      "created": "2026-09-17T12:59:10.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7685032087359193878",
+      "text": "😘😘😘",
+      "created": "2026-09-13T14:49:50.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7684964592551808278",
+      "comment_id": "7699520585667773206",
+      "text": "❤️",
+      "created": "2026-10-22T15:52:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7663440242850235158",
+      "text": "eu când o văd pe Erika",
+      "created": "2026-07-17T10:22:21.000Z",
+      "likes": 8,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7670560473296700183",
+      "text": "heei unde ai disparut de pe lista de Untold? 😳😳😳😳",
+      "created": "2026-08-05T14:52:29.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7676547427789210390",
+      "text": "Da .lr",
+      "created": "2026-08-21T18:05:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7662048405204828950",
+      "text": "Erikaaa spune-mi te rog o melodie pt un edit??",
+      "created": "2026-07-13T16:21:30.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7669065020420702998",
+      "text": "am o intrebare te ai despărțit de mgl",
+      "created": "2026-08-01T14:09:21.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661686060251005704",
+      "text": "Absolut superbă!!!❤️❤️❤️",
+      "created": "2026-07-12T16:55:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660914987955897110",
+      "text": "A douaaaa♥️♥️♥️♥️♥️",
+      "created": "2026-07-10T15:03:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7666899482683998998",
+      "text": "Stimă și respect ! bravo ! 👌👌",
+      "created": "2026-07-26T18:05:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7666954748990128928",
+      "text": "Ești superbă❤️,dar nu știu de ce când te văd îmi amintesc de Alina Eremia în pariu cu viața",
+      "created": "2026-07-26T21:40:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660915143912227606",
+      "text": "3",
+      "created": "2026-07-10T15:03:46.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661552947894158102",
+      "text": "",
+      "created": "2026-07-12T08:18:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661116936407761686",
+      "text": "MDS",
+      "created": "2026-07-11T04:08:31.000Z",
+      "likes": 7,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660915899045577494",
+      "text": "Primaa❤️❤️❤️",
+      "created": "2026-07-10T15:06:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660916146675745559",
+      "text": "Primuuu",
+      "created": "2026-07-10T15:07:43.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660919319765926678",
+      "text": "",
+      "created": "2026-07-10T15:20:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660922835166872342",
+      "text": "daa",
+      "created": "2026-07-10T15:33:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660915120858465026",
+      "text": "[Sticker]",
+      "created": "2026-07-10T15:03:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7673501953025393440",
+      "text": "Dar Andreei îi place Pepsi 😞!!!!",
+      "created": "2026-08-13T13:07:15.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670954975090967318",
+      "text": "Esti o frumoasă .",
+      "created": "2026-08-06T16:23:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7671319116536693526",
+      "text": "awesome",
+      "created": "2026-08-07T15:56:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933843821724438",
+      "text": "Coca colaaa meerge pe căldură",
+      "created": "2026-08-06T15:01:22.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933510857802518",
+      "text": "o să mi iau din greșeală zero zahăr acum",
+      "created": "2026-08-06T15:00:12.000Z",
+      "likes": 85,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7687634934362129159",
+      "text": "",
+      "created": "2026-09-20T15:10:00.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670947679209882391",
+      "text": "Te iubiiiiii💕💕💕💕💕",
+      "created": "2026-08-06T15:55:12.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7680918416609624839",
+      "text": "Mai este împreună cu MGL?",
+      "created": "2026-09-02T12:46:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670974147850699542",
+      "text": "Doar 13?",
+      "created": "2026-08-06T17:38:30.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670955461311447830",
+      "text": "you’re glowing🥹",
+      "created": "2026-08-06T16:25:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670936946878153494",
+      "text": "imi place pepsi",
+      "created": "2026-08-06T15:13:33.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7673625372716237591",
+      "text": "ce parere ai de ultimul episod de la inchisi la domiciliu?",
+      "created": "2026-08-13T21:06:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7673441469039362838",
+      "text": "Sau zero zero zahăr",
+      "created": "2026-08-13T09:12:42.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933385295954690",
+      "text": "te ador 😍😍😍",
+      "created": "2026-08-06T14:59:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7676522527979569942",
+      "text": "Te rog sa postezi mai des ca sa vad si eu cum imi fac urmatoru model de unghii 😂🫶🏻",
+      "created": "2026-08-21T16:28:21.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933311204721430",
+      "text": "A doua",
+      "created": "2026-08-06T14:59:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7671672467019465474",
+      "text": "Numai e cu mgl?",
+      "created": "2026-08-08T14:47:40.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7675005106957992726",
+      "text": "Alooo Coca Cola o piesă nu ne mai dai și nouă ?😂❤️",
+      "created": "2026-08-17T14:20:01.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704443928171447073",
+      "text": "oare lumea îşi dă seama că este cea mai mare țeapa black Friday 😂😂😂😂😂",
+      "created": "2026-11-04T22:17:54.000Z",
+      "likes": 59,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704282678165865238",
+      "text": "Primu !!!",
+      "created": "2026-11-04T11:52:19.000Z",
+      "likes": 4,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704377006742176535",
+      "text": "poate o fi și mgl la emag ia vezi 😂",
+      "created": "2026-11-04T17:57:59.000Z",
+      "likes": 22,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704284092657320710",
+      "text": "Planurile mele s-au schimbat deja!",
+      "created": "2026-11-04T11:57:15.000Z",
+      "likes": 96,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704401502639588118",
+      "text": "Funny",
+      "created": "2026-11-04T19:33:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704286720730940163",
+      "text": "ACUM 17 MINUTE",
+      "created": "2026-11-04T12:08:19.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704529183607882518",
+      "text": "nu mai faceți reclama de B.F.. lucrez in curierat🤣🤣🤣",
+      "created": "2026-11-05T03:52:06.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704283077779063575",
+      "text": "a treia",
+      "created": "2026-11-04T11:53:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704283059345408790",
+      "text": "eu îs prima",
+      "created": "2026-11-04T11:54:13.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7705071217228727062",
+      "text": "Hai sa promavam consumerismul si sa cumparam produse de care nu avem neaparat nevoie sau produse cu preturi de 5-10 ori mai mari decat ai cumparat un produs de care isi face teapa. De exemplu de ce ai un aspirator \"dyson\" sau un \"iphone duo\" ? .. de aia suntem saraci si nu avem nimic",
+      "created": "2026-11-06T14:52:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704310662705251094",
+      "text": "[Ανθοδέσμη][Ανθοδέσμη][Ανθοδέσμη][Ανθοδέσμη]",
+      "created": "2026-11-04T13:40:36.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704282591328027414",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-04T11:52:42.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704867317636776726",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-06T01:42:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704380782537835286",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-04T18:12:36.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7714112489492300566",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-30T23:37:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704382048563708694",
+      "text": "😂😂😂",
+      "created": "2026-11-04T18:17:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7704571818006774550",
+      "text": "🥰🥰🥰",
+      "created": "2026-11-05T06:34:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7704282416965274902",
+      "comment_id": "7705882526321410838",
+      "text": "CÂND FACI UN LIVE PE TIKTOK TE ROOOOOOOOG?",
+      "created": "2026-11-08T19:20:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7631244700367719702",
+      "comment_id": "7631245400762041110",
+      "text": "❤️❤️❤️",
+      "created": "2026-04-21T16:09:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660915948234507010",
+      "text": "",
+      "created": "2026-07-10T15:06:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7664131193306252054",
+      "text": "😂",
+      "created": "2026-07-19T07:03:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7662049905087759126",
+      "text": "🥰🥰🥰🥰",
+      "created": "2026-07-13T16:27:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661634076768568086",
+      "text": "🥰🥰🥰",
+      "created": "2026-07-12T13:33:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634237753010815766",
+      "text": "ErikasClub15 pentru 15% reducere si lasa-le arăsa!",
+      "created": "2026-04-29T17:41:50.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7638243211667882774",
+      "text": "nu creddd mai devreme te a văzut mătușa mea că s a dus până în București 😱😱😱😱😱😱",
+      "created": "2026-05-10T12:44:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7636737266815419158",
+      "text": "Best rap, trap etc bravo sincere felicitări ! 👌🥰👌👌",
+      "created": "2026-05-06T11:21:15.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634627544855855894",
+      "text": "the cutestt",
+      "created": "2026-04-30T18:54:22.000Z",
+      "likes": 6,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634239212539757334",
+      "text": "Viețile meliii🤭🍀🥰",
+      "created": "2026-04-29T17:47:24.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634223576925553411",
+      "text": "prima",
+      "created": "2026-04-29T16:46:45.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634808937112797974",
+      "text": "“suntem machyyyyy,,😍❤️❤️",
+      "created": "2026-05-01T06:38:40.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7635596369538171651",
+      "text": "ești superba 🥰🥰",
+      "created": "2026-05-03T09:33:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634225001214346006",
+      "text": "🤗🤗🤗ești cea mai mișto",
+      "created": "2026-04-29T16:52:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634251832337171222",
+      "text": "prințesele meleee 💗",
+      "created": "2026-04-29T18:36:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7639055010995077910",
+      "text": "ce gagicuta",
+      "created": "2026-05-12T17:15:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634268341166867222",
+      "text": "",
+      "created": "2026-04-29T19:40:24.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7636432590274364182",
+      "text": "doua inimi❤️❤️❤️❤️❤️",
+      "created": "2026-05-05T15:38:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634223652859282198",
+      "text": "prima❤️❤️❤️",
+      "created": "2026-04-29T16:47:05.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933644090229526",
+      "text": "De ce nu ai cantat la Beach please party?",
+      "created": "2026-08-06T15:00:47.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7671991228997305090",
+      "text": "De ce nu canti iubita la untold?",
+      "created": "2026-08-09T11:24:38.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933209516999446",
+      "text": "Primuuuu",
+      "created": "2026-08-06T14:58:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670938529778205442",
+      "text": "abia așteptam sa mai postezi,mi-a fost dorrr",
+      "created": "2026-08-06T15:19:31.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670945061958222614",
+      "text": "12.841 de vizualizări și o inimă de la mine😳😳😳",
+      "created": "2026-08-06T15:44:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933647029322518",
+      "text": "și eu vreau cola 🥺",
+      "created": "2026-08-06T15:00:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660888771681256214",
+      "text": "MDS-ul suprem.",
+      "created": "2026-07-10T13:21:34.000Z",
+      "likes": 30,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660812768979731222",
+      "text": "Te adorrrr, sunt fana ta de multtt",
+      "created": "2026-07-10T08:26:38.000Z",
+      "likes": 19,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661636313783173910",
+      "text": "wc",
+      "created": "2026-07-12T13:42:11.000Z",
+      "likes": 8,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661328711135904534",
+      "text": "Cine mai e și asta?",
+      "created": "2026-07-11T17:48:32.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660875005563912982",
+      "text": "mds 😂",
+      "created": "2026-07-10T12:28:02.000Z",
+      "likes": 5,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660935627998872342",
+      "text": "Bună ziua “ la toată lumea “ 🫠😐 cânți cum te exprimi",
+      "created": "2026-07-10T16:23:09.000Z",
+      "likes": 15,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660861544880423702",
+      "text": "bangaranga",
+      "created": "2026-07-10T11:35:47.000Z",
+      "likes": 95,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660888328838152982",
+      "text": "ce obraznic arăți 😉👍",
+      "created": "2026-07-10T13:19:52.000Z",
+      "likes": 25,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661474365560865558",
+      "text": "marsssss",
+      "created": "2026-07-12T03:14:52.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661285760725058306",
+      "text": "mamai mai purta ace de siguranță 😂🤭",
+      "created": "2026-07-11T15:01:50.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660876723919946518",
+      "text": "Mwe",
+      "created": "2026-07-10T12:34:40.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660988098041709334",
+      "text": "mai e cu mgl?",
+      "created": "2026-07-10T19:46:46.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661142127827469078",
+      "text": "MDS",
+      "created": "2026-07-11T05:45:10.000Z",
+      "likes": 9,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660812327217988374",
+      "text": "sefaaaa",
+      "created": "2026-07-10T08:24:46.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661183787342398240",
+      "text": "",
+      "created": "2026-07-11T08:26:18.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661535425170211606",
+      "text": "Te iubi",
+      "created": "2026-07-12T07:11:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660812262408749846",
+      "text": "Prima❤️❤️❤️",
+      "created": "2026-07-10T08:24:47.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634808704243663638",
+      "text": "Vocea ei mă liniștește ❤️",
+      "created": "2026-05-01T06:37:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660815667608519446",
+      "text": "MDS",
+      "created": "2026-07-10T08:37:53.000Z",
+      "likes": 68,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660968225329464086",
+      "text": "Ai facut ditamai târtanul....",
+      "created": "2026-07-10T18:29:39.000Z",
+      "likes": 8,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660923061302936328",
+      "text": "Crush",
+      "created": "2026-07-10T15:34:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660989877979038486",
+      "text": "sa te pup dulce 😘😘😘😘",
+      "created": "2026-07-10T19:53:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660985916744827670",
+      "text": "mds promo",
+      "created": "2026-07-10T19:38:31.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661027997302686496",
+      "text": "Bună mds!!!😅😅😅",
+      "created": "2026-07-10T22:21:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661115250032624406",
+      "text": "Nam",
+      "created": "2026-07-11T04:01:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660877780784202518",
+      "text": "SHAORMA!!!!!",
+      "created": "2026-07-10T12:38:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661291807868519191",
+      "text": "Mds informativ",
+      "created": "2026-07-11T15:25:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660915050237149974",
+      "text": "",
+      "created": "2026-07-10T15:03:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660916413771301654",
+      "text": "@DARA de România ✨",
+      "created": "2026-07-10T15:08:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7662094337379730198",
+      "text": "🤗🤗🤗",
+      "created": "2026-07-13T19:19:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661243262520492802",
+      "text": "❤️❤️❤️",
+      "created": "2026-07-11T12:17:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661239160925799190",
+      "text": "🥰🥰",
+      "created": "2026-07-11T12:01:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7661022102996173590",
+      "text": "🥰🥰",
+      "created": "2026-07-10T21:58:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660931980196709142",
+      "text": "🥰",
+      "created": "2026-07-10T16:09:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660918040602854166",
+      "text": "😍😍",
+      "created": "2026-07-10T15:14:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660914551113846018",
+      "comment_id": "7660915468769182486",
+      "text": "💞💞💞💞💞",
+      "created": "2026-07-10T15:05:01.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7692207601472045846",
+      "text": "coca cola 007",
+      "created": "2026-10-02T22:55:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7673734283626496790",
+      "text": "🥰🥰🥰",
+      "created": "2026-08-14T04:09:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7671225763855205143",
+      "text": "🥰🥰🥰",
+      "created": "2026-08-07T09:54:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7671144893427401494",
+      "text": "🥰",
+      "created": "2026-08-07T04:41:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670993583230501635",
+      "text": "😎😎💪💪💪🥰🥰",
+      "created": "2026-08-06T18:53:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670952599420519190",
+      "text": "🥰🥰🥰",
+      "created": "2026-08-06T16:14:16.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933371177927446",
+      "text": "😍😍😍",
+      "created": "2026-08-06T14:59:32.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933289215312643",
+      "text": "❤️❤️❤️",
+      "created": "2026-08-06T14:59:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7671733329964221206",
+      "text": "CÂND FACI UN LIVE TE ROOOOOOOOG MULT?",
+      "created": "2026-08-08T18:43:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7637039367282918146",
+      "text": "vezi ca ai doua culori de piele",
+      "created": "2026-05-07T06:53:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7636152504351605526",
+      "text": "🥰🥰🥰",
+      "created": "2026-05-04T21:32:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7635239229461594903",
+      "text": "🥰🥰🥰",
+      "created": "2026-05-02T10:28:07.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634783327411176215",
+      "text": "🥰🥰🥰",
+      "created": "2026-05-01T05:00:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634267281429775137",
+      "text": "👏👏👏",
+      "created": "2026-04-29T19:36:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634239463547421462",
+      "text": "😘😘😘",
+      "created": "2026-04-29T17:48:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634236552068350742",
+      "text": "❤️❤️❤️❤️❤️",
+      "created": "2026-04-29T17:37:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634224007458145046",
+      "text": "🥰🥰🥰",
+      "created": "2026-04-29T16:48:28.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670958184148304662",
+      "text": "ce efecte speciale😜😜😜",
+      "created": "2026-08-06T16:35:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933396781482774",
+      "text": "😍😍😍",
+      "created": "2026-08-06T14:59:48.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670944281616696086",
+      "text": "🤗🤗🤗",
+      "created": "2026-08-06T15:41:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933578235183894",
+      "text": "❤️❤️❤️❤️",
+      "created": "2026-08-06T15:00:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7670932820797164822",
+      "comment_id": "7670933469774037782",
+      "text": "❤️❤️❤️",
+      "created": "2026-08-06T14:59:56.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660849732780327702",
+      "text": "",
+      "created": "2026-07-10T10:49:57.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660849711314109206",
+      "text": "",
+      "created": "2026-07-10T10:49:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660884867189703446",
+      "text": "",
+      "created": "2026-07-10T13:06:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660876776217920278",
+      "text": "",
+      "created": "2026-07-10T12:34:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660829849850741526",
+      "text": "mâncațiași siguranțele🥰🥰🥰🥰🥰😎😎😎😎🥰🥰🥰🥰🥰🥰😘😘😘",
+      "created": "2026-07-10T09:32:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661035037660693270",
+      "text": "Și bordelul când îl faceți?",
+      "created": "2026-07-10T22:49:14.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660820933217125142",
+      "text": "t.omberonul de obicei sta in colt",
+      "created": "2026-07-10T08:58:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7634496815509193494",
+      "text": "❤️❤️✨🤏🏻",
+      "created": "2026-04-30T10:27:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660822397490086678",
+      "text": "ne cunoastem?😂",
+      "created": "2026-07-10T09:03:52.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661089568456753942",
+      "text": "băi ce bună esti 🙈",
+      "created": "2026-07-11T02:22:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661031816614740768",
+      "text": "Wc 🚽",
+      "created": "2026-07-10T22:36:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661320987774108438",
+      "text": "vorba lu....tariful?",
+      "created": "2026-07-11T17:18:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661888085999403798",
+      "text": "Asta crek e pe rulota",
+      "created": "2026-07-13T05:59:52.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7662330510923793174",
+      "text": "Sa zica cine ce vrea dar uitati-va cum arata femeia asta 🤤🤤🤤🤤",
+      "created": "2026-07-14T10:35:58.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661845313234207510",
+      "text": "Băiatul acesta cine este?",
+      "created": "2026-07-13T03:15:12.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7634223138716339478",
+      "comment_id": "7637558843362968342",
+      "text": "😻",
+      "created": "2026-05-08T16:29:22.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661124848554803990",
+      "text": "Bangaranga, baga-mi ranga 😂",
+      "created": "2026-07-11T04:38:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661028654664123158",
+      "text": "😂😂",
+      "created": "2026-07-10T22:24:26.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661013529837650691",
+      "text": "👀👀👀",
+      "created": "2026-07-10T21:25:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661003467783324449",
+      "text": "🥰🥰🥰",
+      "created": "2026-07-10T20:46:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661315615106319126",
+      "text": "😳💋",
+      "created": "2026-07-11T16:57:51.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661003176728724246",
+      "text": "😘😘😘",
+      "created": "2026-07-10T20:45:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660907096577803029",
+      "text": "🥰🥰🥰",
+      "created": "2026-07-10T14:32:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7661793592796939030",
+      "text": "😎😉🥰",
+      "created": "2026-07-12T23:52:49.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660890660303782678",
+      "text": "❤️❤️❤️",
+      "created": "2026-07-10T13:28:40.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@erikaisac/video/7660811479473573142",
+      "comment_id": "7660812066240660246",
+      "text": "❤️✨",
+      "created": "2026-07-10T08:23:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}
