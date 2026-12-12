@@ -221,7 +221,7 @@ export function createSseParser(onEvent) {
  * Resolves when the stream ends; rejects on HTTP or network errors (including
  * an AbortError when `signal` is aborted).
  */
-export async function streamAgentTurn({ sessionId, userId, message, attachments, signal, onEvent }) {
+export async function streamAgentTurn({ sessionId, userId, message, attachments, graphSelection, signal, onEvent }) {
   const res = await fetch(`${API_BASE}/api/agent/stream`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'text/event-stream' },
@@ -230,6 +230,7 @@ export async function streamAgentTurn({ sessionId, userId, message, attachments,
       user_id: userId,
       message,
       attachments,
+      ...(graphSelection ? { graph_selection: graphSelection } : {}),
     }),
     signal,
   });

@@ -288,6 +288,8 @@ def main() -> None:
 
     # ── Talent brand history: other MMB 2026 entries of Irina Rimes ──
     H = T["talent_brand_history.csv"]
+    # Campaign dates, not the award year (checked in each campaign's own dataset).
+    period = {"brand:tuborg": ("2023-11-29", "2026-12-31"), "brand:avon": ("2024-07-05", "2024-08-31"), "brand:regina-maria": ("2024-07-29", "2024-08-29")}
     for b, bname, cat, sub, grp, camp, url in (
         ("brand:tuborg", "Tuborg", "Food & drink", "beer", "group:carlsberg-group", "Setting the Tone, Season After Season (MMB 2026 Bronze)", MMB),
         ("brand:avon", "Avon", "Beauty", "cosmetics", U, "Color-Up Your Summer Look (MMB 2026 Silver; with Oxygen)", MMB),
@@ -295,8 +297,8 @@ def main() -> None:
     ):
         drop(H, lambda r: r["talent_id"] == "talent:irina-rimes" and r["brand_id"] == b and r["campaign_name"] in (U, camp))
         H.rows.append(row(H, talent_id="talent:irina-rimes", brand_id=b, brand_name=bname, brand_category=cat, brand_subcategory=sub,
-                          parent_group_id=grp, partnership_type="campaign", campaign_name=camp, start_date="2026", end_date="2026",
-                          is_competitor_of_campaign_brand="no", overlaps_campaign_period="no", evidence_url=url,
+                          parent_group_id=grp, partnership_type="campaign", campaign_name=camp, start_date=period[b][0], end_date=period[b][1],
+                          is_competitor_of_campaign_brand="no", overlaps_campaign_period="yes" if b == "brand:tuborg" else "no", evidence_url=url,
                           evidence_type="award_credit", confidence="CONFIRMED"))
     if not any(r["entity_id"] == "brand:regina-maria" for r in E.rows):
         E.rows.append(row(E, entity_id="brand:regina-maria", name="Regina Maria", entity_type="Brand", category="Health",

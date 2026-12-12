@@ -235,6 +235,13 @@ Rules:
 
 **Relationships need direct evidence of that relationship.**
 - REPRESENTED_BY / SIGNED_TO: only when a source states management, booking or a record deal (roster page, label artist page, bio, press). Being credited on the same campaign is not evidence of representation.
+- Global Records is a record label: use `SIGNED_TO company:global-records`, never REPRESENTED_BY. Talent management is WBT (formerly Global Talent United): `REPRESENTED_BY agency:wbt`, only when a roster page says so.
+- The award year is not the campaign year. Date the campaign from its own launch (video publish date, press release), which may be 1-3 years before the award.
+- Songs and videos: use the upload on the artist's, label's or brand's own channel. Fan lyric videos, "Topic" re-releases by other names, covers and remixes are not the campaign asset. If a brand paid for the song, look for the artist's own post marked #ad.
+- One event listed on two ticketing sites is one event. Check date and venue before creating a second row.
+- WORKS_AT only for employees. Freelance crew in a video's credits get CREDITED_PERSON_ON only. A credit list published for another campaign of the same brand does not count.
+- A donation or sponsorship counts only when the source ties it to this campaign, not to another project of the same organisation.
+- KPIs and financials: only figures of this campaign and this edition. No proxy figures from other years and no rows without a value (put those in `gaps.csv`). A shortlist has no Gold/Silver/Bronze level.
 - CREDITED_PERSON_ON: only people who worked on the campaign. Award jury members, speakers and executives who were not involved are not campaign participants; record them in `people.csv` with `campaign_role` = `jury` or `none`, and do not link them to the campaign.
 - Keep every award, nomination and shortlist mentioned in the Campaign Input, even if you only confirm it from that source.
 

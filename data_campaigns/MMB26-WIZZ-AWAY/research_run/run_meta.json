@@ -4,5 +4,47 @@
   "agent": "deep-research-preview-04-2026",
   "mode": "stream",
   "started_at": "2026-12-12T14:41:35+00:00",
-  "interaction_id": "v1_ChdJbDBkYS1YTkdyVzV2ZElQbDdubXdRSRIXSWwwZGEtWE5Hclc1dmRJUGw3bm13UUk"
+  "interaction_id": "v1_ChdJbDBkYS1YTkdyVzV2ZElQbDdubXdRSRIXSWwwZGEtWE5Hclc1dmRJUGw3bm13UUk",
+  "finished_at": "2026-12-12T14:53:30+00:00",
+  "elapsed_seconds": 714.6,
+  "status": "completed",
+  "chars": 77377,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/ecosystem_diagram.png"
+  ],
+  "postprocess": {
+    "graph_campaign_id": "campaign:wizz-away-a-summer-anthem-with-a-boarding-pass",
+    "ids_mapped": 2,
+    "rows_excluded": 39,
+    "confidence_downgraded": 2,
+    "graph_enrichments": 6,
+    "entities_added": 4,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  },
+  "curation": {
+    "curated_at": "2026-12-12",
+    "data": "data/ = raw_tables -> services/kg_postprocess.py -> manual fixes in research_run/curate_data.py (web re-check of primary sources)",
+    "rebuild": "python data_campaigns/MMB26-WIZZ-AWAY/research_run/curate_data.py",
+    "quality_report": "research_run/quality_report.md",
+    "image_warning": "report/images/ecosystem_diagram.png shows Global Records as representative; representation is WBT"
+  }
 }

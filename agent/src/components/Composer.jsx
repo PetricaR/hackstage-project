@@ -1,5 +1,5 @@
 import React, { forwardRef, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
-import { ArrowUp, FileText, Image as ImageIcon, Mic, Paperclip, Square, X } from 'lucide-react';
+import { ArrowUp, FileText, Image as ImageIcon, Mic, Paperclip, Share2, Square, X } from 'lucide-react';
 import { formatBytes } from '../lib/format.js';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
@@ -45,6 +45,8 @@ export const Composer = forwardRef(function Composer(
     readingFiles = 0,
     onNotify,
     rootRef,
+    selection, // { id, label } of the entity selected in the graph
+    onClearSelection,
   },
   textareaRef
 ) {
@@ -170,11 +172,13 @@ export const Composer = forwardRef(function Composer(
     ? 'Agentul încă lucrează în altă conversație…'
     : recording
       ? 'Te ascult…'
-      : 'Întreabă agentul imobiliar';
+      : selection
+        ? `Întreabă despre ${selection.label}…`
+        : 'Întreabă despre un brand, un talent…';
 
   return (
-    <div ref={rootRef} className="shrink-0 bg-surface px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-1 sm:px-6">
-      <form aria-label="Compune mesajul" onSubmit={handleSubmit} className="mx-auto max-w-3xl">
+    <div ref={rootRef} className="shrink-0 bg-surface px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-1">
+      <form aria-label="Compune mesajul" onSubmit={handleSubmit}>
         <div
           {...dragProps}
           className={cx(
@@ -186,6 +190,24 @@ export const Composer = forwardRef(function Composer(
           {dragging && (
             <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center rounded-3xl bg-primary-container/90 text-title-sm text-on-primary-container">
               Plasează fișierele aici
+            </div>
+          )}
+
+          {selection && (
+            <div className="flex px-2 pb-1 pt-1">
+              <span className="inline-flex h-8 min-w-0 items-center gap-1.5 rounded-xl bg-secondary-container pl-2.5 pr-1 text-label-md text-on-secondary-container">
+                <Share2 aria-hidden="true" className="h-4 w-4 shrink-0" />
+                <span className="truncate">Din graf: {selection.label}</span>
+                <button
+                  type="button"
+                  onClick={onClearSelection}
+                  aria-label={`Nu mai întreba despre ${selection.label}`}
+                  data-tooltip="Scoate din mesaj"
+                  className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg hover:bg-on-secondary-container/10"
+                >
+                  <X aria-hidden="true" className="h-3.5 w-3.5" />
+                </button>
+              </span>
             </div>
           )}
 
@@ -262,7 +284,7 @@ export const Composer = forwardRef(function Composer(
           </div>
         </div>
         <p className="mt-2 px-4 text-center text-body-sm text-on-surface-variant">
-          Agentul poate greși. Verifică prețurile, actele și datele juridice înainte de a decide.
+          Agentul poate greși. Verifică exclusivitățile și bugetele.
         </p>
       </form>
     </div>

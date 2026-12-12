@@ -1,0 +1,111 @@
+# Quality report – MMB26-WIZZ-AWAY
+
+Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass`.
+
+## Tables in data/
+
+| Table | Rows |
+|---|---:|
+| `accounts.csv` | 4 |
+| `awards.csv` | 2 |
+| `competitor_campaigns.csv` | 2 |
+| `content.csv` | 2 |
+| `entities.csv` | 27 |
+| `events.csv` | 0 |
+| `financials.csv` | 0 |
+| `gaps.csv` | 3 |
+| `kpis.csv` | 2 |
+| `people.csv` | 5 |
+| `relationships.csv` | 30 |
+| `songs.csv` | 1 |
+| `sources.csv` | 5 |
+| `talent_brand_history.csv` | 5 |
+| `talents.csv` | 1 |
+| `timeline.csv` | 2 |
+
+## CSV repairs
+- none
+
+## IDs mapped to the existing graph (2)
+- `campaign:MMB26-WIZZ-AWAY` → `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass` (campaign_key)
+- `talent:rares` → `talent:rares-maris` (name/alias match)
+
+## Confidence downgraded to UNVERIFIED (third-party trackers) (5)
+- events.csv: event:midline-miami-2026 (https://www.tablelist.com/venues/midline-miami/events/7c027c)
+- kpis.csv: Official YouTube Video Views (https://music.youtube.com/search?q=Inna+Wizz+Away)
+- kpis.csv: YouTube Music Plays (https://music.youtube.com/search?q=Inna+Wizz+Away)
+- sources.csv: source:66 (https://music.youtube.com/search?q=Inna+Wizz+Away)
+- talent_brand_history.csv: talent:inna (https://bookingagentinfo.com/celebrity/inna/endorsements/)
+
+## Rows excluded (54) – full rows in excluded_rows.csv
+- financials.csv: company turnover/profit, not a campaign financial
+- events.csv: event not part of this campaign (e.g. award gala)
+- events.csv: event not part of this campaign (e.g. award gala)
+- events.csv: award show/gala, not a campaign event
+- people.csv: person with no role in this campaign
+- talents.csv: talent not part of this campaign (context only)
+- talents.csv: talent not part of this campaign (context only)
+- talents.csv: talent not part of this campaign (context only)
+- talents.csv: talent not part of this campaign (context only)
+- talents.csv: talent not part of this campaign (context only)
+- talents.csv: talent not part of this campaign (context only)
+- talents.csv: talent not part of this campaign (context only)
+- relationships.csv: edge of an excluded person/event/song/content item
+- relationships.csv: edge of an excluded person/event/song/content item
+- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: award not linked to this campaign or its brand/talents
+- relationships.csv: Global Records is the label, not the management agency
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+
+## Added from the graph (6)
+- account instagram:inna for talent:inna (+followers)
+- account tiktok:inna for talent:inna
+- account youtube:INNA for talent:inna
+- talent:inna REPRESENTED_BY agency:wbt
+- talent:inna WORKED_WITH brand:maybelline
+- talent:inna WORKED_WITH brand:wizz-air
+
+## Entities added for referenced IDs
+- brand:maybelline (from graph)
+- group:l-oreal (from graph)
+- group:schwarz-group (from graph)
+- group:the-coca-cola-company (from graph)
+
+## Referenced IDs not found anywhere (need a manual check)
+- none

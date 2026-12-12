@@ -19,29 +19,27 @@ import {
   applyAgentEvent,
   createAgentMessage,
   finalizeInterrupted,
-  mergeArtifacts,
-  mergeListings,
 } from './lib/events.js';
 import { inertProps, storage, useMediaQuery, useStableCallback, useTheme } from './lib/hooks.js';
 import { goTo } from './lib/navigation.js';
 import { cssSupports } from './lib/topLayer.js';
-import { Sidebar } from './components/Sidebar.jsx';
-import { TopBar } from './components/TopBar.jsx';
+import { AppBar } from './components/AppBar.jsx';
+import { ChatPanel, clampChatWidth } from './components/ChatPanel.jsx';
 import { WelcomeHero } from './components/WelcomeHero.jsx';
 import { MessageBubble } from './components/MessageBubble.jsx';
 import { Composer, ACCEPTED_FILES } from './components/Composer.jsx';
-import { InspectorDrawer } from './components/InspectorDrawer.jsx';
+import { GraphPanel } from './components/GraphPanel.jsx';
 import { Button, Dialog, EmptyState, Snackbar, TooltipLayer } from './components/ui.jsx';
 import { SwipeDrawer } from './components/SwipeDrawer.jsx';
 import { UserProfileModal } from './components/UserProfileModal.jsx';
 import { Onboarding } from './components/Onboarding.jsx';
 import { SignIn } from './components/SignIn.jsx';
 
-const STORAGE_SESSION_KEY = 'imobiliare_studio_session_id';
+const STORAGE_SESSION_KEY = 'wbt_studio_session_id';
 const DEFAULT_TITLE = 'Conversație nouă';
 const supportsInitialTarget = cssSupports('scroll-initial-target', 'nearest');
-const STORAGE_NAV_COLLAPSED = 'imobiliare_studio_nav_collapsed';
-const STORAGE_WORKSPACE_OPEN = 'imobiliare_studio_workspace_open';
+const STORAGE_CHAT_COLLAPSED = 'wbt_studio_chat_collapsed';
+const STORAGE_CHAT_WIDTH = 'wbt_studio_chat_px';
 
 // Files travel base64-encoded (+33%) inline to Gemini, whose request limit is
 // 20 MB, so limits are checked on the encoded size with headroom for the text.
@@ -108,7 +106,7 @@ const formatLei = (value) => `${new Intl.NumberFormat('ro-RO', { maximumFraction
 
 function ConversationSkeleton() {
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-8 px-4 pt-6 sm:px-6" aria-hidden="true">
+    <div className="w-full space-y-8 px-4 pt-6" aria-hidden="true">
       <div className="ml-auto h-11 w-2/5 animate-pulse rounded-3xl bg-surface-container-high" />
       <div className="flex gap-4">
         <div className="h-7 w-7 animate-pulse rounded-full bg-surface-container-high" />
@@ -124,7 +122,6 @@ function ConversationSkeleton() {
 
 export default function App() {
   const isDesktop = useMediaQuery('(min-width: 1024px)');
-  const isWide = useMediaQuery('(min-width: 1280px)');
   const { theme, cycleTheme } = useTheme();
 
   const [agentInfo, setAgentInfo] = useState(null);
@@ -135,20 +132,21 @@ export default function App() {
   const [sessionTitle, setSessionTitle] = useState('');
   const [messages, setMessages] = useState([]);
   const [loadingSession, setLoadingSession] = useState(false);
-  const [sessionArtifacts, setSessionArtifacts] = useState([]);
-  const [sessionListings, setSessionListings] = useState([]);
   const [composerText, setComposerText] = useState('');
   const [attachments, setAttachments] = useState([]);
   const [readingFiles, setReadingFiles] = useState(0); // attachments still being read
   const [streaming, setStreaming] = useState(null); // { sessionId, agentMsgId } of the in-flight turn
 
-  const [navOpen, setNavOpen] = useState(false); // modal drawer (small screens)
-  const [navCollapsed, setNavCollapsed] = useState(() => storage.get(STORAGE_NAV_COLLAPSED) === '1');
-  const [workspaceOpen, setWorkspaceOpen] = useState(
-    () => storage.get(STORAGE_WORKSPACE_OPEN) === '1' && typeof window.matchMedia === 'function' && window.matchMedia('(min-width: 1280px)').matches
-  );
-  const [workspaceTab, setWorkspaceTab] = useState('listings');
-  const [seenTotal, setSeenTotal] = useState(0);
+  const [chatCollapsed, setChatCollapsed] = useState(() => storage.get(STORAGE_CHAT_COLLAPSED) === '1');
+  const [chatWidth, setChatWidth] = useState(() => {
+    const saved = storage.get(STORAGE_CHAT_WIDTH);
+    return saved ? clampChatWidth(saved) : null; // null: a share of the window
+  });
+  const [historyOpen, setHistoryOpen] = useState(false); // past conversations, over the chat
+  const [graphSelection, setGraphSelection] = useState(null); // { id, label } clicked by the user in the graph
+  const [graphOpen, setGraphOpen] = useState(false); // graph drawer (small screens; always visible on desktop)
+  const [workflow, setWorkflow] = useState(null); // the seven steps, from brief to report
+  const [graphFocus, setGraphFocus] = useState(null); // { nodes, label, mode, seq } from the agent's last graph_focus
 
   const [snack, setSnack] = useState(null);
   const [dialog, setDialog] = useState(null); // { type: 'rename' | 'delete', session }
@@ -209,11 +207,11 @@ export default function App() {
   };
 
   const clearConversation = () => {
+    setGraphFocus(null);
+    setGraphSelection(null);
+    setWorkflow(null);
     setMessages([]);
-    setSessionArtifacts([]);
-    setSessionListings([]);
     setSessionTitle('');
-    setSeenTotal(0);
   };
 
   // A new conversation is a local draft until the first message is sent, so
@@ -241,23 +239,19 @@ export default function App() {
       const data = await fetchSessionDetails(sid, uidRef.current);
       if (seq !== loadSeqRef.current) return; // a newer selection won
       let msgs = data.messages || [];
-      let listings = data.listings || [];
-      let artifacts = data.artifacts || [];
       const live = (streamRef.current?.sessionId === sid ? streamRef.current : null) || liveAtStart;
       // The server persists a turn (ids `${turn_id}-u/-a`) just before `done`;
       // append the live copy only if this response does not already hold it.
       if (live && !(live.turnId && msgs.some((m) => m.id === `${live.turnId}-a`))) {
         msgs = [...msgs, live.user, live.agent];
-        listings = mergeListings(listings, live.agent.listings);
-        artifacts = mergeArtifacts(artifacts, live.agent.artifacts);
       }
       forceScrollRef.current = 'load';
       setViewKey((k) => k + 1);
       setMessages(msgs);
       setSessionTitle(withLocalTitle(data).title || '');
-      setSessionListings(listings);
-      setSessionArtifacts(artifacts);
-      setSeenTotal(listings.length + artifacts.length);
+      setWorkflow(data.workflow || null);
+      const lastFocus = [...msgs].reverse().find((m) => m.graph_focus)?.graph_focus;
+      setGraphFocus(lastFocus ? { ...lastFocus, seq: Date.now() } : null);
     } catch (err) {
       if (seq !== loadSeqRef.current) return;
       showSnack(err.message || 'Nu am putut deschide conversația.', {
@@ -355,28 +349,29 @@ export default function App() {
   }, [sessionTitle]);
 
   useEffect(() => {
-    if (isWide) storage.set(STORAGE_WORKSPACE_OPEN, workspaceOpen ? '1' : null);
-  }, [workspaceOpen, isWide]);
-
-  useEffect(() => {
-    if (isDesktop) setNavOpen(false);
+    if (isDesktop) setGraphOpen(false);
   }, [isDesktop]);
 
   useEffect(() => {
-    storage.set(STORAGE_NAV_COLLAPSED, navCollapsed ? '1' : null);
-  }, [navCollapsed]);
+    storage.set(STORAGE_CHAT_COLLAPSED, chatCollapsed ? '1' : null);
+  }, [chatCollapsed]);
 
-  const workspaceTotal = sessionListings.length + sessionArtifacts.length;
   useEffect(() => {
-    if (workspaceOpen) setSeenTotal(workspaceTotal);
-  }, [workspaceOpen, workspaceTotal]);
-  const workspaceBadge = workspaceOpen ? 0 : Math.max(0, workspaceTotal - seenTotal);
+    storage.set(STORAGE_CHAT_WIDTH, chatWidth);
+  }, [chatWidth]);
+
+  const toggleChat = () => {
+    setHistoryOpen(false);
+    setChatCollapsed((c) => !c);
+  };
 
   // Keyboard shortcut used by Google's AI apps for a new chat.
   useEffect(() => {
     const onKey = (e) => {
       if ((e.metaKey || e.ctrlKey) && e.shiftKey && e.key.toLowerCase() === 'o') {
         e.preventDefault();
+        setHistoryOpen(false);
+        setChatCollapsed(false);
         startDraft();
       }
     };
@@ -489,9 +484,10 @@ export default function App() {
     pushLive(live);
 
     const visible = activeSessionRef.current === live.sessionId;
-    if (evt.type === 'tool_result' && visible) {
-      if (evt.listings?.length) setSessionListings((prev) => mergeListings(prev, evt.listings));
-      if (evt.artifacts?.length) setSessionArtifacts((prev) => mergeArtifacts(prev, evt.artifacts));
+    if ((evt.type === 'workflow_state' || evt.type === 'done') && visible && evt.workflow) setWorkflow(evt.workflow);
+    if (evt.type === 'graph_focus' && visible && evt.focus) {
+      setGraphFocus({ ...evt.focus, seq: Date.now() });
+      return;
     }
     if (evt.type === 'done') {
       if (evt.account) setAgentInfo((prev) => (prev ? { ...prev, account: evt.account } : prev));
@@ -500,19 +496,16 @@ export default function App() {
         setSessions((prev) => prev.map((s) => (s.session_id === live.sessionId ? { ...s, title } : s)));
         if (visible) setSessionTitle(title);
       }
-      if (visible) {
-        setSessionListings((prev) => mergeListings(prev, evt.message?.listings));
-        setSessionArtifacts((prev) => mergeArtifacts(prev, evt.message?.artifacts));
-      }
       announce('Răspunsul agentului este gata.');
     }
     if (evt.type === 'error') announce('Agentul a întâmpinat o eroare.');
   };
 
-  const sendPrompt = useStableCallback(async (overrideText, { files: overrideFiles } = {}) => {
+  const sendPrompt = useStableCallback(async (overrideText, { files: overrideFiles, selection: overrideSelection } = {}) => {
     const fromComposer = overrideText === undefined;
     const text = String(fromComposer ? composerText : overrideText).trim();
     const files = fromComposer ? attachments : overrideFiles || [];
+    const selection = (fromComposer ? graphSelection : overrideSelection) || null;
     if (!text && files.length === 0) return;
     if (streamRef.current) {
       showSnack('Agentul încă lucrează la răspunsul anterior.');
@@ -534,6 +527,7 @@ export default function App() {
       role: 'user',
       text,
       attachments: files.map(({ name, mime_type }) => ({ name, mime_type })),
+      graph_selection: selection,
     };
     const viewAtSend = loadSeqRef.current; // changes when the user opens another view
     const live = {
@@ -543,7 +537,7 @@ export default function App() {
       controller: new AbortController(),
       reset: false,
     };
-    requestsRef.current.set(live.agent.id, { text, files });
+    requestsRef.current.set(live.agent.id, { text, files, selection });
     while (requestsRef.current.size > MAX_RETAINED_REQUESTS) {
       requestsRef.current.delete(requestsRef.current.keys().next().value);
     }
@@ -572,6 +566,7 @@ export default function App() {
         userId: uidRef.current,
         message: text,
         attachments: files.map(({ name, mime_type, data_base64 }) => ({ name, mime_type, data_base64 })),
+        graphSelection: selection?.id,
         signal: live.controller.signal,
         onEvent: (evt) => handleStreamEvent(live, evt),
       });
@@ -616,23 +611,17 @@ export default function App() {
     const idx = messages.findIndex((m) => m.id === agentMsgId);
     if (idx === -1) return;
     const prevUser = idx > 0 && messages[idx - 1].role === 'user' ? messages[idx - 1] : null;
-    const req = requestsRef.current.get(agentMsgId) || { text: prevUser?.text || '', files: [] };
+    const req = requestsRef.current.get(agentMsgId) || { text: prevUser?.text || '', files: [], selection: prevUser?.graph_selection };
     if (!req.text && req.files.length === 0) return;
     requestsRef.current.delete(agentMsgId);
     setMessages((prev) => prev.filter((m) => m.id !== agentMsgId && m.id !== prevUser?.id));
-    sendPrompt(req.text, { files: req.files });
+    sendPrompt(req.text, { files: req.files, selection: req.selection });
   });
 
   const handleAppraise = useStableCallback((idOrUrl) => {
-    if (!isWide) setWorkspaceOpen(false);
     sendPrompt(
       `Evaluează în detaliu proprietatea ${idOrUrl}, compar-o cu piața actuală și generează raportul PDF de evaluare.`
     );
-  });
-
-  const handleShowAllListings = useStableCallback(() => {
-    setWorkspaceTab('listings');
-    setWorkspaceOpen(true);
   });
 
   // ---------------------------------------------------------------------
@@ -908,16 +897,12 @@ export default function App() {
   // Layout
   // ---------------------------------------------------------------------
 
-  const navModalOpen = !isDesktop && navOpen;
-  const workspaceModalOpen = !isWide && workspaceOpen;
+  const graphModalOpen = !isDesktop && graphOpen;
   const streamingHere = Boolean(streaming) && streaming.sessionId === activeSessionId;
   const busyElsewhere = Boolean(streaming) && !streamingHere;
   const newChatDisabled = !activeSessionId && messages.length === 0 && !loadingSession;
 
-  const sidebarProps = {
-    collapsed: navCollapsed,
-    onToggleCollapsed: () => setNavCollapsed((c) => !c),
-    onClose: () => setNavOpen(false),
+  const historyProps = {
     sessions,
     activeSessionId,
     streamingSessionId: streaming?.sessionId,
@@ -931,19 +916,6 @@ export default function App() {
     onCycleTheme: cycleTheme,
     onBuyCredits: () => setCreditsOpen(true),
     onSignOut: handleSignOut,
-  };
-
-  const workspaceProps = {
-    open: workspaceOpen,
-    onClose: () => setWorkspaceOpen(false),
-    activeTab: workspaceTab,
-    onTabChange: setWorkspaceTab,
-    agentInfo,
-    artifacts: sessionArtifacts,
-    listings: sessionListings,
-    onAppraise: handleAppraise,
-    onAddMcp: handleAddMcp,
-    onRemoveMcp: handleRemoveMcp,
   };
 
   // Google Drive / Gmail tools: the operator's console only, not the public Studio.
@@ -974,7 +946,7 @@ export default function App() {
     );
   } else {
     content = (
-      <section className="mx-auto w-full max-w-3xl space-y-8 px-4 pb-8 pt-4 sm:px-6">
+      <section className="w-full space-y-6 px-4 pb-6 pt-5">
         <h2 id="conversation-heading" className="sr-only">
           Conversație
         </h2>
@@ -984,7 +956,6 @@ export default function App() {
             msg={msg}
             onAppraise={handleAppraise}
             onRetry={handleRetry}
-            onShowAllListings={handleShowAllListings}
           />
         ))}
         <div aria-hidden="true" className="[scroll-initial-target:nearest]" />
@@ -997,7 +968,7 @@ export default function App() {
   const packs = agentInfo?.account?.packs || [];
 
   return (
-    <div className="flex h-dvh w-full overflow-hidden bg-surface pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)] text-on-surface">
+    <div className="flex h-dvh w-full flex-col overflow-hidden bg-surface pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)] text-on-surface">
       <div className="contents" {...inertProps(onboardingOpen)}>
         <a
           href="#content"
@@ -1016,32 +987,30 @@ export default function App() {
           Sari la caseta de mesaj
         </a>
 
-        <div className="contents" {...inertProps(workspaceModalOpen)}>
-          {isDesktop ? (
-            <Sidebar mode="standard" {...sidebarProps} />
-          ) : (
-            <SwipeDrawer side="left" open={navOpen} onClose={() => setNavOpen(false)} label="Navigare" width="min(20rem, 85dvw)">
-              <Sidebar mode="modal" {...sidebarProps} />
-            </SwipeDrawer>
-          )}
-        </div>
-
-        <div className="relative flex min-w-0 flex-1 flex-col" {...inertProps(navModalOpen || workspaceModalOpen)}>
-          <TopBar
-            sessionTitle={sessionTitle}
+        <div className="contents" {...inertProps(graphModalOpen)}>
+          <AppBar
             agentInfo={agentInfo}
-            showNavButton={!isDesktop}
-            navOpen={navOpen}
-            onOpenNav={() => setNavOpen(true)}
-            workspaceOpen={workspaceOpen}
-            onToggleWorkspace={() => setWorkspaceOpen((o) => !o)}
-            workspaceBadge={workspaceBadge}
-            onConnectDrive={handleConnectDrive}
-            workspace={workspace}
-            onOpenProfile={() => setProfileOpen(true)}
-            activeFilterCount={agentInfo?.active_filter_count || 0}
+            theme={theme}
+            onCycleTheme={cycleTheme}
+            onOpenGraph={isDesktop ? undefined : () => setGraphOpen(true)}
           />
-
+        </div>
+        <div className="flex min-h-0 flex-1">
+        <div className="contents" {...inertProps(graphModalOpen)}>
+          <ChatPanel
+            docked={isDesktop}
+            collapsed={chatCollapsed}
+            onToggleCollapsed={toggleChat}
+            width={chatWidth}
+            onResize={setChatWidth}
+            title={sessionTitle}
+            workflow={workflow}
+            historyOpen={historyOpen}
+            onHistoryChange={setHistoryOpen}
+            onNewChat={startDraft}
+            newChatDisabled={newChatDisabled}
+            historyProps={historyProps}
+          >
           <main className="relative min-h-0 flex-1" aria-busy={booting || loadingSession || undefined}>
             <div
               key={viewKey}
@@ -1087,24 +1056,21 @@ export default function App() {
             busyElsewhere={busyElsewhere}
             readingFiles={readingFiles}
             onNotify={showSnack}
+            selection={graphSelection}
+            onClearSelection={() => setGraphSelection(null)}
           />
+          </ChatPanel>
         </div>
 
-        <div className="contents" {...inertProps(navModalOpen)}>
-          {isWide ? (
-            <InspectorDrawer mode="standard" {...workspaceProps} />
-          ) : (
-            <SwipeDrawer
-              side="right"
-              open={workspaceOpen}
-              onClose={() => setWorkspaceOpen(false)}
-              label="Spațiu de lucru"
-              width="min(24rem, 92dvw)"
-            >
-              <InspectorDrawer mode="modal" {...workspaceProps} />
-            </SwipeDrawer>
-          )}
+        {isDesktop && (
+          <GraphPanel mode="main" onSelect={setGraphSelection} focus={graphFocus} />
+        )}
         </div>
+        {!isDesktop && (
+<SwipeDrawer side="right" open={graphOpen} onClose={() => setGraphOpen(false)} label="Graful de cunoștințe" width="92dvw">
+            <GraphPanel mode="modal" onSelect={setGraphSelection} onClose={() => setGraphOpen(false)} focus={graphFocus} />
+          </SwipeDrawer>
+        )}
 
         <Dialog
           open={dialog?.type === 'rename'}

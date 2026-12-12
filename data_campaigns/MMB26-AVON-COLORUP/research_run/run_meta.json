@@ -1,0 +1,43 @@
+{
+  "campaign_id": "MMB26-AVON-COLORUP",
+  "campaign_title": "Color-Up Your Summer Look",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T17:22:30+00:00",
+  "interaction_id": "v1_ChcySUlkYThTZk9PcUV4TjhQdE43dWdBTRIXMklJZGE4U2ZPT3FFeE44UHRON3VnQU0",
+  "finished_at": "2026-12-12T17:33:32+00:00",
+  "elapsed_seconds": 661.8,
+  "status": "completed",
+  "chars": 87882,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/ecosystem_strategy.png"
+  ],
+  "postprocess": {
+    "graph_campaign_id": "campaign:color-up-your-summer-look",
+    "ids_mapped": 2,
+    "rows_excluded": 1,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 25,
+    "entities_added": 25,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

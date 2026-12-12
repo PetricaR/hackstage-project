@@ -10,13 +10,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 3 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 0 |
-| `entities.csv` | 44 |
+| `entities.csv` | 43 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 3 |
 | `kpis.csv` | 0 |
 | `people.csv` | 20 |
-| `relationships.csv` | 66 |
+| `relationships.csv` | 65 |
 | `songs.csv` | 0 |
 | `sources.csv` | 8 |
 | `talent_brand_history.csv` | 4 |
@@ -32,10 +32,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - `campaign:setting-the-tone` → `campaign:setting-the-tone-season-after-season` (name/alias match)
 - `campaign:avon-color-up` → `campaign:color-up-your-summer-look` (name/alias match)
 
-## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
-- none
+## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
+- songs.csv: song:rares-azi-pot-sa-mor-fericit youtube_url removed, not a valid link (https://www.youtube.com/channel/UC0fFhAcvNI5cRgZODXN_29Q?app)
 
-## Rows excluded (63) – full rows in excluded_rows.csv
+## Rows excluded (65) – full rows in excluded_rows.csv
 - financials.csv: money attached to a talent/person, not to the campaign
 - kpis.csv: KPI sourced from a profile/channel page, not from the campaign
 - events.csv: event not part of this campaign (e.g. award gala)
@@ -77,6 +77,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: talent not part of this campaign (context only)
 - relationships.csv: talent not part of this campaign (context only)
 - awards.csv: award not linked to this campaign or its brand/talents
+- relationships.csv: Global Records is the label, not the management agency
+- entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
