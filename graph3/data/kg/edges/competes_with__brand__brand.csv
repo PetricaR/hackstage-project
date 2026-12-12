@@ -1,6 +1,6 @@
 fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles,basis
 brand:avon|COMPETES_WITH|brand:maybelline,brand:avon,brand:maybelline,,,,2,1,CORROBORATED|analyst,"other|same subcategory, different group",medium,,,,,,cosmetics
-brand:banca-transilvania|COMPETES_WITH|brand:bcr,brand:banca-transilvania,brand:bcr,,,,2,1,CONFIRMED|analyst,"other|same subcategory, different group",high,,,,,,bank
+brand:banca-transilvania|COMPETES_WITH|brand:bcr,brand:banca-transilvania,brand:bcr,,,,3,2,CONFIRMED|analyst,"news|other|same subcategory, different group",high,,,,,,bank
 brand:bcr|COMPETES_WITH|brand:raiffeisen-bank,brand:bcr,brand:raiffeisen-bank,,,,2,1,CONFIRMED|analyst,"other|same subcategory, different group",high,,,,,,bank
 brand:bcr|COMPETES_WITH|brand:ing,brand:bcr,brand:ing,,,,3,2,CONFIRMED|analyst,"brand_site|other|same subcategory, different group",high,,,,,,bank
 brand:coca-cola|COMPETES_WITH|brand:pepsi,brand:coca-cola,brand:pepsi,,,,3,1,CONFIRMED|analyst,"other|same subcategory, different group",high,,,,,,soft drinks
@@ -10,6 +10,7 @@ brand:kaufland|COMPETES_WITH|brand:lidl,brand:kaufland,brand:lidl,,,,1,1,CONFIRM
 brand:daruieste-viata|COMPETES_WITH|brand:salvati-copiii-romania,brand:daruieste-viata,brand:salvati-copiii-romania,,,,2,1,CONFIRMED|analyst,"brand_site|same subcategory, different group",high,,,,,,NGO
 brand:medlife|COMPETES_WITH|brand:regina-maria,brand:medlife,brand:regina-maria,,,,2,1,CONFIRMED|analyst,"news|same subcategory, different group",high,,,,,,private clinics
 brand:samsung|COMPETES_WITH|brand:xiaomi,brand:samsung,brand:xiaomi,,,,2,1,CONFIRMED|analyst,"same subcategory, different group|trade_press",high,,,,,,smartphones
+brand:bcr|COMPETES_WITH|brand:unicredit-bank,brand:bcr,brand:unicredit-bank,,,,2,1,CONFIRMED|analyst,"brand_site|same subcategory, different group",high,,,,,,bank
 brand:esky|COMPETES_WITH|brand:vola-ro,brand:esky,brand:vola-ro,,,,2,1,CONFIRMED|analyst,"brand_site|same subcategory, different group",high,,,,,,travel booking
 brand:ryanair|COMPETES_WITH|brand:wizz-air,brand:ryanair,brand:wizz-air,,,,2,1,CONFIRMED|analyst,"news|same subcategory, different group",high,,,,,,airline
 brand:hisky|COMPETES_WITH|brand:wizz-air,brand:hisky,brand:wizz-air,,,,2,1,CONFIRMED|analyst,"news|same subcategory, different group",high,,,,,,airline
@@ -31,7 +32,6 @@ brand:banca-transilvania|COMPETES_WITH|brand:unicredit-bank,brand:banca-transilv
 brand:bcr|COMPETES_WITH|brand:brd,brand:bcr,brand:brd,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:bcr|COMPETES_WITH|brand:libra-bank,brand:bcr,brand:libra-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:bcr|COMPETES_WITH|brand:maib,brand:bcr,brand:maib,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
-brand:bcr|COMPETES_WITH|brand:unicredit-bank,brand:bcr,brand:unicredit-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:bioderma|COMPETES_WITH|brand:garnier,brand:bioderma,brand:garnier,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
 brand:bioderma|COMPETES_WITH|brand:dove,brand:bioderma,brand:dove,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
 brand:bioderma|COMPETES_WITH|brand:la-roche-posay,brand:bioderma,brand:la-roche-posay,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare

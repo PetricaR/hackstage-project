@@ -2,6 +2,8 @@ entity_id,entity_type,name,level,parent
 category:automotive,category,Automotive,1,
 category:automotive--car-services,category,car services,2,Automotive
 category:automotive--cars,category,cars,2,Automotive
+category:banking,category,Banking,1,
+category:banking--digital-banking,category,Digital Banking,2,Banking
 category:beauty-personal-care,category,Beauty & personal care,1,
 category:beauty-personal-care--cosmetics,category,cosmetics,2,Beauty & personal care
 category:beauty-personal-care--feminine-care,category,feminine care,2,Beauty & personal care
@@ -63,6 +65,7 @@ category:retail--grocery,category,grocery,2,Retail
 category:retail--pharmacy,category,pharmacy,2,Retail
 category:retail--phone-accessories,category,phone accessories,2,Retail
 category:retail--sporting-goods,category,sporting goods,2,Retail
+category:retail--supermarkets,category,Supermarkets,2,Retail
 category:retail--toy-retail,category,toy retail,2,Retail
 category:services,category,Services,1,
 category:services--construction-materials,category,construction materials,2,Services

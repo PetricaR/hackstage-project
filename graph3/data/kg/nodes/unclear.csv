@@ -1,9 +1,9 @@
-entity_id,entity_type,name,description,country,title,campaign_role,gdpr_basis,aliases,agency_type,city,external_ids,subtype
-unclear:4awl,unclear,4AWL,,,,,,,,,,
-unclear:dan-opris,unclear,Dan Opriș,Music producer,Romania,Music producer,producer,public professional role (press / award credits); no private contact data stored,,,,,
-unclear:grf,unclear,GRF+,"PR and corporate communication agency, listed on AeRO.",Romania,,,,Graffiti Plus S.A.,PR,Bucharest,cui:24980530,
-unclear:ironic-distors,unclear,iRonic Distors,Music producer,Romania,,,,Alin Iulian Sterian|Alin Sterian,,,,
-unclear:overground-music,unclear,Overground Music,"Performing arts, indie record label, and talent management agency",Romania,,,,OVERGROUND MUSIC S.R.L.,,Bucharest,cui:35691260,talent_management
-unclear:star-education-association,unclear,Star Education Association,,,,,,,,,,
-unclear:vama-veche,unclear,Vama Veche,Original band of the track 18 ani. Credited historically in award.,Romania,,,,,,,,band
-unclear:zbor,unclear,ZBOR,"BCR's national youth hub network, active in 9 cities.",Romania,,,,,,,,other
+entity_id,entity_type,name,description,country,title,campaign_role,gdpr_basis,aliases,agency_type,city,external_ids,website,subtype
+unclear:4awl,unclear,4AWL,,,,,,,,,,,
+unclear:dan-opris,unclear,Dan Opriș,Music producer,Romania,Music producer,producer,public professional role (press / award credits); no private contact data stored,,,,,,
+unclear:grf,unclear,GRF+,"PR and corporate communication agency, listed on AeRO.",Romania,,,,Graffiti Plus S.A.,PR,Bucharest,cui:24980530,,
+unclear:ironic-distors,unclear,iRonic Distors,Music producer,Romania,,,,Alin Iulian Sterian|Alin Sterian,,,,https://www.ironicdistors.com/,producer
+unclear:overground-music,unclear,Overground Music,"Performing arts, indie record label, and talent management agency",Romania,,,,OVERGROUND MUSIC S.R.L.,,Bucharest,cui:35691260,,talent_management
+unclear:star-education-association,unclear,Star Education Association,,,,,,,,,,,
+unclear:vama-veche,unclear,Vama Veche,Original band of the track 18 ani. Credited historically in award.,Romania,,,,,,,,,band
+unclear:zbor,unclear,ZBOR,"BCR's national youth hub network, active in 9 cities.",Romania,,,,ZBOR Romania|Zbor by BCR,,,,https://zborhub.ro,other

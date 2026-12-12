@@ -1,5 +1,6 @@
 fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
 festival:beach-please|PART_OF_CAMPAIGN|campaign:color-up-your-summer-look,festival:beach-please,campaign:color-up-your-summer-look,2024-07-01,2024-07-31,month,1,1,CONFIRMED,award_credit,high,,2024,2024,past,
+event:cojo-zbor-tour|PART_OF_CAMPAIGN|campaign:latent-giving-a-generation-its-own-voice,event:cojo-zbor-tour,campaign:latent-giving-a-generation-its-own-voice,2025-01-01,2025-11-01,day,1,1,CONFIRMED,news,high,,2025,2025,current,
 event:gust-obor-kickoff|PART_OF_CAMPAIGN|campaign:coca-cola-on-tour,event:gust-obor-kickoff,campaign:coca-cola-on-tour,2026-05-01,2026-05-31,month,1,1,CONFIRMED,agency_portfolio,high,,2026,2026,current,
 event:coke-on-tour-bus-tour|PART_OF_CAMPAIGN|campaign:coca-cola-on-tour,event:coke-on-tour-bus-tour,campaign:coca-cola-on-tour,2026-05-01,2026-07-31,month,2,2,CONFIRMED|CORROBORATED,agency_portfolio,high,,2026,2026,current,
 event:coke-on-tour-nibiru-hub|PART_OF_CAMPAIGN|campaign:coca-cola-on-tour,event:coke-on-tour-nibiru-hub,campaign:coca-cola-on-tour,2026-07-16,2026-08-23,day,1,1,CONFIRMED,brand_site,high,,2026,2026,current,
@@ -19,3 +20,6 @@ event:let-us-cook-launch|PART_OF_CAMPAIGN|campaign:let-us-cook,event:let-us-cook
 event:untold-2024|PART_OF_CAMPAIGN|campaign:how-are-you-feeling-untold-cum-te-simti-untold,event:untold-2024,campaign:how-are-you-feeling-untold-cum-te-simti-untold,2024-08-08,2024-08-11,day,1,1,CONFIRMED,news,high,,2024,2024,past,
 event:tuborg-christmas-brew-party-2026|PART_OF_CAMPAIGN|campaign:setting-the-tone-season-after-season,event:tuborg-christmas-brew-party-2026,campaign:setting-the-tone-season-after-season,2026-12-05,2026-12-05,day,1,1,CONFIRMED,news,high,,2026,2026,current,
 event:caravana-tuborg-christmas-brew-2026|PART_OF_CAMPAIGN|campaign:setting-the-tone-season-after-season,event:caravana-tuborg-christmas-brew-2026,campaign:setting-the-tone-season-after-season,2026-12-05,2026-12-05,day,1,1,CONFIRMED,news,high,,2026,2026,current,
+event:echoes-i-viscri|PART_OF_CAMPAIGN|campaign:echoes-a-drum-and-bass-writing-camp,event:echoes-i-viscri,campaign:echoes-a-drum-and-bass-writing-camp,2024-10-01,2024-10-31,day,1,1,CONFIRMED,brand_site,high,,2024,2024,past,
+event:echoes-ii-cobor|PART_OF_CAMPAIGN|campaign:echoes-a-drum-and-bass-writing-camp,event:echoes-ii-cobor,campaign:echoes-a-drum-and-bass-writing-camp,,,,1,1,CONFIRMED,brand_site,high,,,,,
+event:echoes-iii-breb|PART_OF_CAMPAIGN|campaign:echoes-a-drum-and-bass-writing-camp,event:echoes-iii-breb,campaign:echoes-a-drum-and-bass-writing-camp,2026-09-11,2026-09-18,day,1,1,CONFIRMED,brand_site,high,,2026,2026,current,
