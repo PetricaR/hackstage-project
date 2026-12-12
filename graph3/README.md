@@ -1,6 +1,6 @@
 # Talent knowledge graph v3
 
-Same data and model as `graph2/` (including the competing agencies from `data_talents/ig_agency_accounts_*.csv`),
+Same data and model as v2, the former `graph2/` folder, now only in git history (including the competing agencies from `data_talents/ig_agency_accounts_*.csv`),
 with a faster and more readable map:
 
 - clusters are sized by their content and pushed apart, with empty space between them;

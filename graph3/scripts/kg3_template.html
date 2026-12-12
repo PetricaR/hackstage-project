@@ -231,7 +231,7 @@ const TYPES = [
   {k: 'market', s: 'Markets', b: 'Markets', c: '#5f8f6f', at: [-860, 0], on: false},
   {k: 'unclear', s: 'Unclassified', b: 'Unclear', c: '#b9bec4', at: [-160, 470], on: true}];
 const typeOf = k => TYPES.find(t => t.k === k) || TYPES.at(-1);
-const FAM = {Commercial: '#0f7c86', Content: '#c2457a', Credits: '#6d7d12', Roster: '#a57400', People: '#5b6b7b', Taxonomy: '#3d6fb6', Social: '#6f62a8', Other: '#888'};
+const FAM = {Commercial: '#0f7c86', Competition: '#c0362c', Content: '#c2457a', Credits: '#6d7d12', Roster: '#a57400', People: '#5b6b7b', Taxonomy: '#3d6fb6', Social: '#6f62a8', Other: '#888'};
 // [family, out phrase, in phrase, on by default, why hidden]
 const PRED = {
   BRAND_TIE: ['Commercial', 'Brand ties', 'Talents tied to this brand', true],
@@ -241,11 +241,11 @@ const PRED = {
   PARTICIPATED_IN: ['Commercial', 'Took part in', 'Participants', true],
   FOR_BRAND: ['Commercial', 'For', 'Campaigns for it', true],
   CLIENT_OF: ['Commercial', 'Client of', 'Clients', true],
-  COMPETES_WITH: ['Commercial', 'Competes with', 'Competes with', false, 'derived from categories'],
   OWNED_BY: ['Commercial', 'Owned by', 'Owns', true],
   IN_GROUP: ['Commercial', 'Owner group', 'Brands in group', true],
   SAME_AS: ['Other', 'Duplicate of', 'Duplicates', true],
   RUN_BY: ['Commercial', 'Run by', 'Runs', true],
+  COMPETES_WITH: ['Competition', 'Competes with', 'Competes with', true],
   CREATED: ['Content', 'Created', 'Created by', true],
   PROMOTES: ['Content', 'Promotes', 'Promoted in', true],
   FEATURES: ['Content', 'Features', 'Featured in', true],

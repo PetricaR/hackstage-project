@@ -134,7 +134,10 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
     const style = doc.createElement('style');
     style.textContent = EMBED_CSS + STAGE_CSS;
     doc.head.append(style);
-    applyPanels(panels);
+    // Filters and "Compare agencies" start open when they fit beside the canvas, as on the page itself.
+    const initial = { ...panels, filters: panels.filters || frameRef.current.clientWidth >= 900 };
+    setPanels(initial);
+    applyPanels(initial);
     // The page records every selection with history.replaceState, which fires no event: listen there.
     const { history, location } = frameRef.current.contentWindow;
     const replaceState = history.replaceState.bind(history);

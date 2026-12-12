@@ -72,7 +72,7 @@ cd agent && npm test
 | [`agent/`](agent) | React UI |
 | [`prompts/`](prompts) | Prompts for the agent and for campaign research |
 | [`graph3/`](graph3) | The knowledge graph the agent and the UI use: data, build script and page |
-| [`graph/`](graph), [`graph2/`](graph2) | Earlier versions. `graph/` still holds the BigQuery scripts and the [data model](graph/docs/talent_knowledge_graph_model.md) (Romanian) |
+| [`graph/`](graph) | Earlier version. It still holds the BigQuery scripts and the [data model](graph/docs/talent_knowledge_graph_model.md) (Romanian) |
 | [`services/`](services), [`run_campaign_research.py`](run_campaign_research.py) | Campaign research pipeline and its command line |
 | [`data_campaigns/`](data_campaigns) | Nine researched campaigns: reports, CSV tables and sources ([example](data_campaigns/MMB26-COKE-TOUR/report/report.md)) |
 | [`ig_scraper/`](ig_scraper) | Instagram scraper packaged as a Cloud Run job |
