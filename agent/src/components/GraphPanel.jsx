@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ExternalLink, Info, SlidersHorizontal, UsersRound, X } from 'lucide-react';
+import { ExternalLink, Info, ListTree, SlidersHorizontal, X } from 'lucide-react';
 import { STAGE_CSS, createGraphStage, namedEntities } from '../lib/graphStage.js';
 import { AgentTrace } from './AgentTrace.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
@@ -30,8 +30,6 @@ html[data-trace][data-filters] .canvas{margin-left:640px}
 @media(max-width:600px){.ctitle{padding-right:170px}.ctitle p{display:none}.ttl p,.ttl .eng{display:none}.ttl{max-width:45%}}
 `;
 
-// Filters, steps panel and a usable map side by side need this much; with less, the filters make way for the steps.
-const ROOM_FOR_BOTH = 1240;
 const DWELL_MS = 2200; // at each node with a note: long enough to read the insight
 const HURRIED_MS = 1200; // the agent is already further ahead
 const MIN_STEP_MS = 900; // graph queries take milliseconds: hold each step long enough to be seen
@@ -40,7 +38,7 @@ const MIN_STEP_MS = 900; // graph queries take milliseconds: hold each step long
  * The knowledge graph: the main area on desktop, a drawer on small screens. `trace` is the agent's
  * last turn, { id, live, steps }: each step is played on the graph as it happens, one after another.
  */
-export function GraphPanel({ mode, onClose, trace, onSelect }) {
+export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, onOpenChannel, focusNode }) {
   const frameRef = useRef(null);
   const stageRef = useRef(null);
   const onSelectRef = useRef(onSelect);
@@ -50,11 +48,13 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
   const [currentId, setCurrentId] = useState('');
   const [note, setNote] = useState(null); // the node the agent is at: { step, id }
   const [traceHidden, setTraceHidden] = useState(false);
+  const [traceCollapsed, setTraceCollapsed] = useState(false); // folded to one line by the user
   const [panels, setPanels] = useState({ filters: false, overview: false });
   const [status, setStatus] = useState('loading'); // loading | ready | error
   const foldedRef = useRef(false); // the filters were closed to make room for the steps
   const isModal = mode === 'modal';
   const traceOpen = status === 'ready' && Boolean(trace) && !traceHidden && (trace.live || trace.steps.some((s) => s.graph_focus));
+  const traceShown = traceOpen && !traceCollapsed; // the band beside the map
 
   const stopPlaying = () => {
     clearTimeout(playRef.current.timer);
@@ -98,6 +98,21 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
     stopPlaying();
     play({ step, focus: step.graph_focus });
   };
+  // A talent from the agent's answer: on the map, on its own.
+  const showNode = (id) => {
+    stopPlaying();
+    stageRef.current.finish();
+    steeringRef.current = true;
+    stageRef.current.show({ nodes: [id], primary: [id] });
+    steeringRef.current = false;
+    setCurrentId('');
+    setNote(null);
+  };
+
+  // An entity clicked in the dossier: the same view as a talent from the answer.
+  useEffect(() => {
+    if (status === 'ready' && focusNode?.id) showNode(focusNode.id);
+  }, [status, focusNode?.n]);
 
   useEffect(() => {
     if (status !== 'ready') return;
@@ -114,6 +129,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
       p.seen = new Set();
       setNote(null);
       setTraceHidden(false);
+      setTraceCollapsed(false);
       if (!trace.live) {
         // A reopened conversation: only where the agent ended up, without the tour.
         trace.steps.forEach((s) => p.seen.add(`${s.id}:scan`).add(`${s.id}:done`));
@@ -144,23 +160,27 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
     root?.toggleAttribute('data-overview', next.overview);
   };
   const toggle = (key) => {
-    if (key === 'filters') foldedRef.current = false; // the user decides from here on
+    if (key === 'filters') {
+      foldedRef.current = false; // the user decides from here on
+      if (!panels.filters && traceShown) setTraceCollapsed(true); // one side card at a time
+    }
     const next = { ...panels, [key]: !panels[key] };
     setPanels(next);
     applyPanels(next);
   };
 
-  // The map keeps clear of the steps panel.
+  // The map keeps clear of the steps band, and one side card at a time: the filters make way while the
+  // agent's steps are shown, and come back after.
   useEffect(() => {
     if (status !== 'ready') return;
-    frameRef.current.contentDocument.documentElement.toggleAttribute('data-trace', traceOpen);
-    const fold = traceOpen && panels.filters && frameRef.current.clientWidth < ROOM_FOR_BOTH;
-    if (!fold && (traceOpen || !foldedRef.current)) return;
+    frameRef.current.contentDocument.documentElement.toggleAttribute('data-trace', traceShown);
+    const fold = traceShown && panels.filters;
+    if (!fold && (traceShown || !foldedRef.current)) return;
     foldedRef.current = fold;
     const next = { ...panels, filters: !fold };
     setPanels(next);
     applyPanels(next);
-  }, [traceOpen, status]);
+  }, [traceShown, status]);
 
   const handleLoad = () => {
     const doc = frameRef.current?.contentDocument;
@@ -207,11 +227,16 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
           {status === 'loading' ? 'Se încarcă graful…' : 'Graful nu s-a putut încărca. Verifică dacă backend-ul WBT rulează, apoi reîncarcă pagina.'}
         </div>
       )}
-      <div className="absolute bottom-4 left-4 flex flex-col gap-0.5 rounded-xl border border-outline-variant/60 bg-surface p-1 shadow-elevation-1">
+      <div
+        className={cx(
+          'absolute bottom-4 left-4 flex flex-col gap-0.5 rounded-xl border border-outline-variant/60 bg-surface p-1 shadow-elevation-1',
+          traceShown && '[@container(min-width:900px)]:left-[22rem]'
+        )}
+      >
         <IconButton
           size="sm"
           icon={SlidersHorizontal}
-          label="Caută și filtrează în graf"
+          label="Caută, filtrează și compară agențiile"
           aria-pressed={panels.filters}
           variant={panels.filters ? 'selected' : 'standard'}
           onClick={() => toggle('filters')}
@@ -236,17 +261,21 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
         </a>
         {isModal && <IconButton size="sm" icon={X} label="Închide graful" onClick={onClose} />}
       </div>
-      {status === 'ready' && !panels.filters && (
+      {traceOpen && traceCollapsed && (
         <button
           type="button"
-          onClick={() => toggle('filters')}
-          className="absolute bottom-4 left-[4.5rem] flex h-10 items-center gap-2 rounded-full border border-outline-variant/60 bg-surface px-4 text-label-lg text-primary shadow-elevation-1 hover:bg-surface-container"
+          onClick={() => setTraceCollapsed(false)}
+          className="absolute left-4 top-4 flex h-9 items-center gap-2 rounded-full border border-outline-variant/60 bg-surface px-3 text-label-lg text-on-surface shadow-elevation-1 hover:bg-surface-container"
         >
-          <UsersRound aria-hidden="true" className="h-[18px] w-[18px]" />
-          Compară agențiile
+          <ListTree aria-hidden="true" className="h-4 w-4 text-primary" />
+          {(() => {
+            const n = trace.steps.filter((x) => x.graph_focus || x.category !== 'workflow').length;
+            return n === 1 ? '1 pas' : `${n} pași`;
+          })()}{' '}
+          · Arată traseul
         </button>
       )}
-      {traceOpen && (
+      {traceShown && (
         <AgentTrace
           steps={trace.steps}
           live={trace.live}
@@ -259,11 +288,17 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
             stageRef.current.fitAll();
             setTraceHidden(true);
           }}
-          // Beside the map when there is room, under it when there is not.
+          onCollapse={() => setTraceCollapsed(true)}
+          talents={talents}
+          channels={radar?.candidates}
+          onTalent={showNode}
+          onChannel={onOpenChannel}
+          // A band beside the map when there is room (the map makes way), under it when there is not.
           className={cx(
             'bottom-4 left-[4.5rem] max-h-[44%]',
-            '[@container(min-width:900px)]:bottom-auto [@container(min-width:900px)]:top-4 [@container(min-width:900px)]:max-h-[calc(100%-10rem)]',
-            panels.filters ? '[@container(min-width:900px)]:left-[20rem]' : '[@container(min-width:900px)]:left-4'
+            '[@container(min-width:900px)]:inset-y-0 [@container(min-width:900px)]:left-0 [@container(min-width:900px)]:max-h-none',
+            '[@container(min-width:900px)]:w-[21rem] [@container(min-width:900px)]:max-w-none [@container(min-width:900px)]:rounded-none',
+            '[@container(min-width:900px)]:border-y-0 [@container(min-width:900px)]:border-l-0 [@container(min-width:900px)]:shadow-none'
           )}
         />
       )}

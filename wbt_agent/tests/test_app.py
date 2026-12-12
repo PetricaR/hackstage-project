@@ -112,3 +112,22 @@ def test_stream_tells_the_agent_what_is_selected_in_the_graph(client, monkeypatc
     users = [m for m in client.get(f"/api/agent/sessions/{sid}").json()["messages"] if m["role"] == "user"]
     assert users[0]["text"] == "E liber?" and users[0]["graph_selection"]["id"] == "talent:inna"
     assert users[1]["graph_selection"] is None
+
+
+def test_radar_routes_without_key(client, monkeypatch):
+    monkeypatch.delenv("YOUTUBE_API_KEY", raising=False)
+    meta = client.get("/api/radar/meta").json()
+    assert meta["key_configured"] is False and "nou" in meta["statuses"] and "Food & drink" in meta["categories"]
+    r = client.get("/api/radar/youtube", params={"category": "Food & drink"})
+    assert r.status_code == 503 and "YOUTUBE_API_KEY" in r.json()["detail"]
+
+
+def test_prospect_routes(client):
+    cid = "UCaaaaaaaaaaaaaaaaaaaaaa"
+    p = client.put(f"/api/prospects/{cid}", json={"status": "contactat", "note": "email trimis", "snapshot": {"name": "Gusturi", "evil": "x"}}).json()
+    assert p["status"] == "contactat" and p["name"] == "Gusturi" and "evil" not in p
+    assert client.put(f"/api/prospects/{cid}", json={"status": "inventat"}).status_code == 400
+    assert client.put("/api/prospects/nu-e-canal", json={"status": "nou"}).status_code == 400
+    assert client.get("/api/prospects").json()["prospects"][0]["channel_id"] == cid
+    csv_ = client.get("/api/prospects/export.csv")
+    assert csv_.status_code == 200 and "contactat" in csv_.text

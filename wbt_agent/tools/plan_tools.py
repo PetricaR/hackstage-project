@@ -314,15 +314,20 @@ def render_markdown(wf: dict[str, Any]) -> str:
                 f"- Competitori activi: {', '.join(c['name'] for c in a.get('competitors', [])) or '—'}",
                 "",
             ]
-        elif sid == "talents" and data.get("cards"):
-            lines += ["| Talent | Scor | Branduri | Exclusivitate |", "|---|---|---|---|"]
-            for c in data["cards"]:
+        elif sid == "talents" and (data.get("cards") or data.get("shortlist")):
+            if data.get("cards"):
+                lines += ["| Talent | Scor | Branduri | Exclusivitate |", "|---|---|---|---|"]
+            for c in data.get("cards", []):
                 ex = c.get("exclusivity", {})
                 lines.append(f"| {c['name']} | {c.get('score')} | {', '.join(c.get('brands', [])[:4])} | {ex.get('status')} |")
             for c in data.get("excluded", []):
                 lines.append(f"| ~~{c['name']}~~ | {c.get('score')} | {', '.join(c.get('brands', []))} | conflict |")
             if data.get("shortlist"):
-                lines += ["", f"**Shortlist:** {', '.join(kg.name(i) for i in data['shortlist'])}"]
+                ext = data.get("external") or {}
+                lines += ["", f"**Shortlist:** {', '.join(ext[i]['name'] + ' (YouTube, din afara rosterului, de contactat)' if i in ext else kg.name(i) for i in data['shortlist'])}"]
+                if ext:
+                    lines += ["", "_Talente externe găsite cu Radarul YouTube: scoruri calculate de WBT din date publice YouTube, nu de YouTube._",
+                              *[f"- [{x['name']}]({x['url']})" for x in ext.values()]]
             lines.append("")
         elif data and sid != "report":
             lines += [_md_value({k: v for k, v in data.items() if k not in ("kg",)}), ""]

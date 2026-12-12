@@ -256,24 +256,37 @@ def set_shortlist(talents: list[str], tool_context=None) -> dict[str, Any]:
     """Fixează lista finală de talente pentru strategie și campanie (după ce utilizatorul a ales).
 
     Args:
-        talents: Nume sau id-uri, în ordinea preferată.
+        talents: Nume sau id-uri, în ordinea preferată. Merg și canale din youtube_radar („youtube:UC…”):
+            intră ca talente externe, din afara rosterului, de contactat.
 
     Returns:
-        {"status", "shortlist": [{"id", "name"}], "not_found": [...]}.
+        {"status", "shortlist": [{"id", "name", "external"}], "not_found": [...]}.
     """
     kg = get_kg()
-    ids, missing = [], []
-    for t in talents:
-        tid = kg.resolve(t, "talent")
-        (ids.append(tid) if tid else missing.append(t))
     wf = get_workflow(tool_context)
     data = dict(wf["steps"]["talents"].get("data") or {})
+    radar_found = data.get("youtube_candidates") or {}
+    ids, missing, external = [], [], {}
+    for t in talents:
+        if t.startswith("youtube:") or t.startswith("UC"):
+            key = t if t.startswith("youtube:") else f"youtube:{t}"
+            if key in radar_found:
+                ids.append(key)
+                external[key] = radar_found[key]["name"]
+            else:
+                missing.append(t)
+            continue
+        tid = kg.resolve(t, "talent")
+        (ids.append(tid) if tid else missing.append(t))
+    name = lambda i: external.get(i) or kg.name(i)  # noqa: E731
     data["shortlist"] = ids
-    set_step(tool_context, "talents", status="done", summary=f"Shortlist final: {', '.join(kg.name(i) for i in ids)}", data=data, merge=False)
+    data["external"] = {i: {"name": n, "url": radar_found[i]["url"]} for i, n in external.items()}
+    set_step(tool_context, "talents", status="done", summary=f"Shortlist final: {', '.join(name(i) for i in ids)}", data=data, merge=False)
+    in_graph = [i for i in ids if i not in external]
     return {
         "status": "success",
-        "shortlist": [{"id": i, "name": kg.name(i)} for i in ids],
+        "shortlist": [{"id": i, "name": name(i), "external": i in external} for i in ids],
         "not_found": missing,
-        "_ui": {"graph_focus": focus([*([wf["brand_id"]] if wf.get("brand_id") else []), *ids], mode="talents", label="Shortlist final", primary=ids,
-                                      notes=graph_notes.shortlist_notes(kg, wf.get("brand_id"), ids))},
+        "_ui": {"graph_focus": focus([*([wf["brand_id"]] if wf.get("brand_id") else []), *in_graph], mode="talents", label="Shortlist final", primary=in_graph,
+                                      notes=graph_notes.shortlist_notes(kg, wf.get("brand_id"), in_graph))},
     }

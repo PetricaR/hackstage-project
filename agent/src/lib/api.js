@@ -250,3 +250,48 @@ export async function streamAgentTurn({ sessionId, userId, message, attachments,
   parser.push(decoder.decode());
   parser.flush();
 }
+
+// ── YouTube radar (scouting) ───────────────────────────────────────────────
+// A fresh search reads dozens of channels: allow minutes, not the default 20 s.
+const RADAR_TIMEOUT_MS = 240000;
+
+export function fetchRadarMeta() {
+  return request('/api/radar/meta', { errorLabel: 'Nu am putut încărca Radarul YouTube' });
+}
+
+export function searchRadar(params, { signal } = {}) {
+  const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== ''));
+  return request(`/api/radar/youtube?${qs}`, { errorLabel: 'Căutarea pe YouTube a eșuat', signal, timeoutMs: RADAR_TIMEOUT_MS });
+}
+
+export function fetchRosterAudit({ signal } = {}) {
+  return request('/api/radar/roster-audit', { errorLabel: 'Auditul rosterului a eșuat', signal, timeoutMs: RADAR_TIMEOUT_MS });
+}
+
+export function fetchRadarChanges() {
+  return request('/api/radar/changes', { errorLabel: 'Nu am putut încărca schimbările' });
+}
+
+export function runRadarWeekly() {
+  return request('/api/radar/weekly', { method: 'POST', errorLabel: 'Rescanarea a eșuat', timeoutMs: RADAR_TIMEOUT_MS });
+}
+
+export function fetchProspects() {
+  return request('/api/prospects', { errorLabel: 'Nu am putut încărca pipeline-ul' });
+}
+
+export function saveProspect(channelId, body) {
+  return request(`/api/prospects/${encodeURIComponent(channelId)}`, { method: 'PUT', body, errorLabel: 'Nu am putut salva prospectul' });
+}
+
+export const PROSPECTS_CSV_URL = `${API_BASE}/api/prospects/export.csv`;
+
+// A campaign's or a brand's dossier (kind: 'campaign' | 'brand').
+export function fetchDossier(kind, id, { signal } = {}) {
+  return request(`/api/dossier/${encodeURIComponent(kind)}/${encodeURIComponent(id)}`, { signal, errorLabel: 'Nu am putut încărca dosarul' });
+}
+
+export function dossierMarkdownUrl(kind, id) {
+  return `${API_BASE}/api/dossier/${encodeURIComponent(kind)}/${encodeURIComponent(id)}?format=md`;
+}
+

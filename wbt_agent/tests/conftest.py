@@ -31,3 +31,9 @@ def _tmp_dirs(tmp_path, monkeypatch):
 
     monkeypatch.setattr(config, "SESSIONS_DIR", tmp_path / "sessions")
     monkeypatch.setattr(config, "EXPORTS_DIR", tmp_path / "sessions" / "exports")
+    monkeypatch.setattr(config, "YT_CACHE_DIR", tmp_path / "youtube_cache")
+    monkeypatch.setattr(config, "PROSPECTS_DIR", tmp_path / "prospects")
+    monkeypatch.setattr(config, "FEEDBACK_DIR", tmp_path / "feedback")
+    monkeypatch.setattr(config, "BQ_CACHE_DIR", tmp_path / "bq_cache")
+    monkeypatch.setattr(config, "BQ_ENABLED", False)
+    monkeypatch.setattr(config, "TOKENS_DIR", tmp_path / "tokens")

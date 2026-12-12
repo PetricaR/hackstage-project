@@ -1,4 +1,19 @@
-entity_id,entity_type,name,country,subtype,iso,external_ids,aliases,description,city
-market:ro,market,Romania,Romania,country,RO,iso:RO,RO,Country,
-market:ro-bucharest,market,Bucharest,market:ro,city,RO-BUCHAREST,,,City,Bucharest
-market:ro-cluj-napoca,market,Cluj-Napoca,market:ro,city,RO-CLUJ-NAPOCA,,,,
+entity_id,entity_type,name,subtype,iso,description,country,city,external_ids,aliases
+market:fr,market,France,country,FR,,,,,
+market:md,market,Moldova,country,MD,Country of Moldova,MD,,,
+market:md-chisinau,market,Chisinau,city,MD-CHISINAU,Capital city of Moldova,MD,Chisinau,,
+market:ro,market,Romania,country,RO,Country,Romania,,iso:RO,RO
+market:ro-alba-iulia,market,Alba Iulia,city,RO-ALBA-IULIA,,market:ro,,,
+market:ro-baia-mare,market,Baia Mare,,RO-BAIA-MARE,,Romania,Baia Mare,,
+market:ro-brasov,market,Brașov,,RO-BRASOV,,Romania,Brașov,,
+market:ro-breb,market,Breb,city,RO-BREB,"Breb, Romania.",Romania,Breb,,
+market:ro-bucharest,market,Bucharest,city,RO-BUCHAREST,City,Romania,Bucharest,,
+market:ro-cluj-napoca,market,Cluj-Napoca,city,RO-CLUJ-NAPOCA,"Cluj-Napoca, Romania.",Romania,Cluj-Napoca,,
+market:ro-cobor,market,Cobor,city,RO-COBOR,"Cobor, Romania.",Romania,Cobor,,
+market:ro-constanta,market,Constanța,,RO-CONSTANTA,,Romania,Constanța,,
+market:ro-iasi,market,Iași,,RO-IASI,,Romania,Iași,,
+market:ro-ploiesti,market,Ploiești,,RO-PLOIESTI,,Romania,Ploiești,,
+market:ro-targu-jiu,market,Târgu Jiu,,RO-TARGU-JIU,,Romania,Târgu Jiu,,
+market:ro-timisoara,market,Timișoara,,RO-TIMISOARA,,Romania,Timișoara,,
+market:ro-vaslui,market,Vaslui,,RO-VASLUI,,Romania,Vaslui,,
+market:ro-viscri,market,Viscri,city,RO-VISCRI,"Viscri, Romania.",Romania,Viscri,,

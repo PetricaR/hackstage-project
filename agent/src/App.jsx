@@ -28,7 +28,7 @@ import { ChatPanel, clampChatWidth } from './components/ChatPanel.jsx';
 import { WelcomeHero } from './components/WelcomeHero.jsx';
 import { MessageBubble } from './components/MessageBubble.jsx';
 import { Composer, ACCEPTED_FILES } from './components/Composer.jsx';
-import { GraphPanel } from './components/GraphPanel.jsx';
+import { RightPanel } from './components/RightPanel.jsx';
 import { Button, Dialog, EmptyState, Snackbar, TooltipLayer } from './components/ui.jsx';
 import { SwipeDrawer } from './components/SwipeDrawer.jsx';
 import { UserProfileModal } from './components/UserProfileModal.jsx';
@@ -902,6 +902,25 @@ export default function App() {
     return { id: steps[0]?.id || lastAgentMsg.id, live: Boolean(lastAgentMsg.streaming), steps };
   }, [lastAgentMsg?.tool_calls, lastAgentMsg?.streaming, lastAgentMsg?.graph_focus, lastAgentMsg?.id]);
 
+  // What the agent's last turn found: radar channels (for the "Radar YouTube" tab) and talent cards.
+  const radarFromAgent = lastAgentMsg?.youtube_candidates
+    ? { key: `${lastAgentMsg.id}:${lastAgentMsg.youtube_candidates.read_at}`, data: lastAgentMsg.youtube_candidates }
+    : null;
+  const askAboutResult = useStableCallback((text) => {
+    setComposerText(text);
+    if (!isDesktop) setGraphOpen(false);
+    requestAnimationFrame(() => composerRef.current?.focus());
+  });
+  const rightPanelProps = {
+    onSelect: setGraphSelection,
+    trace,
+    radar: radarFromAgent,
+    talents: lastAgentMsg?.talents,
+    dossier: lastAgentMsg?.dossier ? { key: `${lastAgentMsg.id}:${lastAgentMsg.dossier.kind}:${lastAgentMsg.dossier.id}`, ...lastAgentMsg.dossier } : null,
+    onAsk: askAboutResult,
+    onNotify: showSnack,
+  };
+
   const graphModalOpen = !isDesktop && graphOpen;
   const streamingHere = Boolean(streaming) && streaming.sessionId === activeSessionId;
   const busyElsewhere = Boolean(streaming) && !streamingHere;
@@ -1068,12 +1087,12 @@ export default function App() {
         </div>
 
         {isDesktop && (
-          <GraphPanel mode="main" onSelect={setGraphSelection} trace={trace} />
+          <RightPanel mode="main" {...rightPanelProps} />
         )}
         </div>
         {!isDesktop && (
 <SwipeDrawer side="right" open={graphOpen} onClose={() => setGraphOpen(false)} label="Graful de cunoștințe" width="92dvw">
-            <GraphPanel mode="modal" onSelect={setGraphSelection} onClose={() => setGraphOpen(false)} trace={trace} />
+            <RightPanel mode="modal" {...rightPanelProps} onClose={() => setGraphOpen(false)} />
           </SwipeDrawer>
         )}
 

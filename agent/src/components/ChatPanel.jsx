@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { ChevronsLeft, ChevronsRight, History, MessageSquare, PanelLeftClose, PanelLeftOpen, Plus, SquarePen } from 'lucide-react';
 import { inertProps } from '../lib/hooks.js';
 import { Sidebar } from './Sidebar.jsx';
@@ -127,6 +127,62 @@ function ResizeHandle({ width, onResize }) {
   );
 }
 
+const ChatToolsContext = createContext(null);
+
+/**
+ * The row under the message box: new chat and history on the left, the panel's
+ * width and visibility on the right, the disclaimer in between.
+ * Outside a ChatPanel it shows the disclaimer alone.
+ */
+export function ChatToolbar({ note }) {
+  const t = useContext(ChatToolsContext);
+  const noteEl = <p className="min-w-0 truncate text-center text-label-sm font-normal text-on-surface-variant">{note}</p>;
+  if (!t) return <div className="mt-1.5">{noteEl}</div>;
+  return (
+    <div
+      role="toolbar"
+      aria-label="Acțiuni chat"
+      className="mt-1 grid grid-cols-[minmax(max-content,1fr)_minmax(0,auto)_minmax(max-content,1fr)] items-center gap-1"
+    >
+      <div className="flex items-center gap-0.5">
+        <button
+          type="button"
+          onClick={t.newChatDisabled ? undefined : t.onNewChat}
+          aria-disabled={t.newChatDisabled ? 'true' : undefined}
+          aria-label="Conversație nouă"
+          data-tooltip="Conversație nouă"
+          className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg px-2 text-label-md text-on-surface-variant hover:bg-on-surface/8 hover:text-on-surface aria-disabled:cursor-default aria-disabled:text-on-surface/38 aria-disabled:hover:bg-transparent"
+        >
+          <Plus aria-hidden="true" className="h-4 w-4" />
+          Nou
+        </button>
+        <IconButton
+          ref={t.historyButtonRef}
+          size="sm"
+          icon={History}
+          label="Istoricul conversațiilor"
+          aria-expanded={t.historyOpen}
+          onClick={() => t.onHistoryChange(true)}
+        />
+      </div>
+      {noteEl}
+      <div className="flex items-center justify-end gap-0.5">
+        {t.docked && (
+          <>
+            <IconButton
+              size="sm"
+              icon={t.wide ? ChevronsLeft : ChevronsRight}
+              label={t.wide ? 'Micșorează chat-ul' : 'Lărgește chat-ul'}
+              onClick={() => t.onResize(t.wide ? null : wideChatWidth())}
+            />
+            <IconButton size="sm" icon={PanelLeftClose} label="Ascunde chat-ul" aria-expanded onClick={t.onToggleCollapsed} />
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
 /**
  * The whole chat as one left panel: header, campaign progress, conversation, composer.
  * Past conversations open over it, so there is never a second sidebar.
@@ -169,11 +225,12 @@ export function ChatPanel({
     wasOpen.current = historyOpen;
   }, [historyOpen]);
 
+  const tools = { docked, wide, historyOpen, onHistoryChange, onNewChat, newChatDisabled, onResize, onToggleCollapsed, historyButtonRef };
+
   return (
     <>
       {hidden && (
-        <div className="flex h-full w-14 shrink-0 flex-col items-center gap-1 border-r border-outline-variant/50 bg-surface-container-low py-2">
-          <IconButton icon={PanelLeftOpen} label="Arată chat-ul" aria-expanded={false} onClick={onToggleCollapsed} />
+        <div className="flex h-full w-14 shrink-0 flex-col items-center justify-end gap-1 border-r border-outline-variant/50 bg-surface-container-low py-2">
           <IconButton
             icon={SquarePen}
             label="Conversație nouă"
@@ -182,6 +239,7 @@ export function ChatPanel({
               onNewChat();
             }}
           />
+          <IconButton icon={PanelLeftOpen} label="Arată chat-ul" aria-expanded={false} onClick={onToggleCollapsed} />
         </div>
       )}
 
@@ -200,40 +258,13 @@ export function ChatPanel({
           {...inertProps(historyOpen)}
         >
           <div className="shrink-0 border-b border-outline-variant/40">
-            <div className="flex h-12 items-center gap-0.5 pl-4 pr-2">
+            <div className="flex h-12 items-center pl-4 pr-4">
               <MessageSquare aria-hidden="true" className="mr-2.5 h-[18px] w-[18px] shrink-0 text-on-surface-variant" />
               <h1 className="min-w-0 flex-1 truncate text-title-sm font-semibold text-on-surface">{title || 'Asistent de campanie'}</h1>
-              <button
-                type="button"
-                onClick={newChatDisabled ? undefined : onNewChat}
-                aria-disabled={newChatDisabled ? 'true' : undefined}
-                aria-label="Conversație nouă"
-                className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg px-2.5 text-label-lg text-on-surface hover:bg-on-surface/8 aria-disabled:cursor-default aria-disabled:text-on-surface/38 aria-disabled:hover:bg-transparent"
-              >
-                <Plus aria-hidden="true" className="h-4 w-4" />
-                Nou
-              </button>
-              <IconButton
-                ref={historyButtonRef}
-                size="sm"
-                icon={History}
-                label="Istoricul conversațiilor"
-                aria-expanded={historyOpen}
-                onClick={() => onHistoryChange(true)}
-              />
-              {docked && (
-                <IconButton
-                  size="sm"
-                  icon={wide ? ChevronsLeft : ChevronsRight}
-                  label={wide ? 'Micșorează chat-ul' : 'Lărgește chat-ul'}
-                  onClick={() => onResize(wide ? null : wideChatWidth())}
-                />
-              )}
-              {docked && <IconButton size="sm" icon={PanelLeftClose} label="Ascunde chat-ul" aria-expanded onClick={onToggleCollapsed} />}
             </div>
             <WorkflowProgress workflow={workflow} />
           </div>
-          {children}
+          <ChatToolsContext.Provider value={tools}>{children}</ChatToolsContext.Provider>
         </div>
 
         {historyOpen && (

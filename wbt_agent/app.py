@@ -1,5 +1,6 @@
 """HTTP API for the WBT agent studio. Keeps the `/api/agent/*` contract of agent/src/lib/api.js,
-adds `/api/graph*`, `/api/workflow/*`, `/api/exports/*`, and serves the built UI (agent/dist).
+adds `/api/graph*`, `/api/workflow/*`, `/api/exports/*`, the YouTube radar (`/api/radar/*`, `/api/prospects*`,
+see radar_routes.py), and serves the built UI (agent/dist).
 
     wbt_agent/.venv/bin/python -m uvicorn wbt_agent.app:app --port 8090
 """
@@ -35,19 +36,35 @@ TOOL_LABELS = {
     "extract_brief": ("Extracție brief", "brief"),
     "update_brief": ("Actualizare brief", "brief"),
     "audit_brand": ("Audit de comunicare", "audit"),
+    "agency_benchmark": ("Concurență · agenții", "audit"),
     "build_influence_map": ("Hartă de influență", "influence"),
     "match_talents": ("Selecție talente", "talents"),
     "check_exclusivity": ("Verificare exclusivitate", "talents"),
     "talent_profile": ("Profil talent", "talents"),
+    "discover_talents": ("Talente noi", "talents"),
+    "audience_quality": ("Calitatea audienței", "talents"),
+    "youtube_radar": ("Radar YouTube", "talents"),
+    "prospect_update": ("Pipeline scouting", "talents"),
     "set_shortlist": ("Shortlist final", "talents"),
     "save_strategy": ("Strategie", "strategy"),
     "save_campaign_plan": ("Plan de campanie", "campaign"),
+    "forecast_campaign": ("Estimare vizualizări", "campaign"),
     "campaign_report": ("Raport campanie", "report"),
+    "campaign_effectiveness": ("Eficiența campaniei", "report"),
     "log_result": ("Rezultat KPI", "report"),
+    "extract_brand_feedback": ("Feedback brand · extragere", "report"),
+    "confirm_feedback": ("Feedback brand · confirmare", "report"),
+    "brand_feedback": ("Feedback brand", "report"),
     "save_step_notes": ("Note pe pas", "workflow"),
     "export_deliverable": ("Export plan", "export"),
+    "export_report": ("Raport pentru client", "export"),
+    "open_dossier": ("Dosar", "export"),
     "web_research": ("Căutare web", "web"),
 }
+
+
+# Tools whose answers carry email or feedback text: never stored in data_sessions/.
+PRIVATE_TOOLS = {"search_brand_emails", "read_email_thread", "create_email_draft", "extract_brand_feedback"}
 
 
 def _sse(payload: dict[str, Any]) -> str:
@@ -119,8 +136,43 @@ def _summarize(name: str, resp: dict[str, Any]) -> str:
     if name == "check_exclusivity":
         rs = resp.get("results", [])
         return f"{sum(r.get('status') == 'conflict' for r in rs)} conflicte · {sum(r.get('status') == 'warning' for r in rs)} atenționări"
+    if name == "youtube_radar":
+        cs = resp.get("candidates") or []
+        rising = sum((c.get("growth_ratio") or 0) >= 1.1 for c in cs)
+        comp = sum(c["checks"]["agency"]["status"] == "competitor" for c in cs)
+        anpc = sum(c["checks"]["disclosure"]["status"] in ("yellow", "red") for c in cs)
+        conflict = sum(bool(c.get("conflict")) for c in cs)
+        bits = [f"{len(cs)} canale", f"{rising} în creștere", f"{comp} la concurență", f"{anpc} risc ANPC"] + ([f"{conflict} conflict"] if conflict else [])
+        return " · ".join(bits)
+    if name == "prospect_update":
+        p = resp.get("prospect") or {}
+        return f"{p.get('name') or p.get('channel_id')}: {p.get('status')}"
+    if name == "forecast_campaign":
+        t = resp.get("total")
+        return f"{len(resp.get('items') or [])} livrabile estimate" + (f" · ~{t['estimate']:,.0f} vizualizări".replace(",", ".") if t else "")
+    if name == "campaign_effectiveness":
+        v = resp.get("verdict") or {}
+        return "Dovezi insuficiente" if v.get("locked") else (v.get("text") or "Gata")[:160]
+    if name == "agency_benchmark":
+        return " · ".join(f"{a['agency'].split(' (')[0]} {a['roster']}" for a in resp.get("agencies", []))
+    if name == "discover_talents":
+        pool = resp.get("pool") or {}
+        return f"{len(resp.get('candidates', []))} candidați din {pool.get('matching_category', 0)} potriviți · {len(resp.get('excluded_conflicts', []))} conflicte"
+    if name == "audience_quality":
+        sig = resp.get("signals") or []
+        return " · ".join(f"{s['signal']}: {s['status']}" for s in sig) or "Gata"
+    if name == "extract_brand_feedback":
+        return "Ciornă de feedback · de confirmat" + (f" · {resp['dropped_quotes']} citate eliminate" if resp.get("dropped_quotes") else "")
+    if name == "confirm_feedback":
+        return "Feedback confirmat" if resp.get("status") == "success" else str(resp.get("status"))
+    if name == "brand_feedback":
+        return f"{len(resp.get('feedback', []))} feedback confirmat"
     if name == "export_deliverable":
         return "Plan exportat (.md)"
+    if name == "open_dossier":
+        return f"Dosar {resp.get('title')}: {len(resp.get('chapters', []))} capitole"
+    if name == "export_report":
+        return "Raport PDF + prezentare" + (" · dovezi insuficiente" if resp.get("verdict") == "dovezi_insuficiente" else "")
     if name == "web_research":
         return "Rezultate web"
     return "Gata"
@@ -282,6 +334,8 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
     tool_log: list[dict[str, Any]] = []
     started: dict[str, float] = {}
     talents: list[dict[str, Any]] = []
+    youtube: dict[str, Any] | None = None
+    dossier: dict[str, Any] | None = None
     artifacts: list[dict[str, Any]] = []
     citations: list[dict[str, str]] = []
     graph_focus: dict[str, Any] | None = None
@@ -342,7 +396,8 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
                             status="error" if is_err else "done",
                             duration_ms=int((time.perf_counter() - t0) * 1000) if t0 else None,
                             summary=_summarize(name, resp),
-                            response_preview=json.dumps(resp, ensure_ascii=False, default=str)[:3000],
+                            # Email and feedback text is private: it is shown in the turn, never written to the session file.
+                            response_preview="[conținut privat: nesalvat]" if name in PRIVATE_TOOLS else json.dumps(resp, ensure_ascii=False, default=str)[:3000],
                         )
                     artifacts += turn_artifacts
                     yield _sse({"type": "tool_result", "id": cid, "name": name, "status": "error" if is_err else "done",
@@ -356,6 +411,12 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
                         if ui.get("talents"):
                             talents = ui["talents"]
                             yield _sse({"type": "talents", "talents": talents})
+                        if ui.get("youtube_candidates"):
+                            youtube = ui["youtube_candidates"]
+                            yield _sse({"type": "youtube_candidates", "radar": youtube})
+                        if ui.get("dossier"):
+                            dossier = ui["dossier"]
+                            yield _sse({"type": "dossier", "dossier": dossier})
                         if ui.get("graph_focus"):
                             graph_focus = ui["graph_focus"]
                             yield _sse({"type": "graph_focus", "focus": graph_focus})
@@ -383,7 +444,7 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
                     "graph_selection": selection, "timestamp": now_iso}
         agent_rec = {
             "id": f"{turn_id}-a", "role": "assistant", "text": final_text or "Am terminat pașii solicitați.", "thoughts": thoughts,
-            "tool_calls": tool_log, "listings": [], "talents": talents, "artifacts": artifacts, "citations": citations,
+            "tool_calls": tool_log, "listings": [], "talents": talents, "youtube_candidates": youtube, "dossier": dossier, "artifacts": artifacts, "citations": citations,
             "graph_focus": graph_focus, "workflow": workflow, "duration_ms": int((time.perf_counter() - start) * 1000),
             "timestamp": dt.datetime.now(dt.UTC).isoformat(),
         }
@@ -443,13 +504,44 @@ async def graph_page() -> FileResponse:
     return FileResponse(page, media_type="text/html; charset=utf-8", headers={"Cache-Control": "no-cache"})
 
 
+@router.get("/api/dossier/asset/{key}/{name}")
+async def dossier_asset(key: str, name: str) -> FileResponse:
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", key) or not re.fullmatch(r"[A-Za-z0-9_.-]+\.(png|jpe?g|webp|gif)", name):
+        raise HTTPException(status_code=404, detail="Fișier necunoscut.")
+    path = config.CAMPAIGNS_DIR / key / "report" / "images" / name
+    if not path.is_file():
+        raise HTTPException(status_code=404, detail="Fișier necunoscut.")
+    return FileResponse(path)
+
+
+@router.get("/api/dossier/{kind}/{ref:path}")
+async def dossier_view(kind: str, ref: str, format: str = "json") -> Response:
+    from wbt_agent import dossier
+
+    if kind not in ("campaign", "brand"):
+        raise HTTPException(status_code=404, detail="Dosar necunoscut.")
+    d = dossier.campaign_dossier(ref) if kind == "campaign" else dossier.brand_dossier(ref)
+    if not d:
+        raise HTTPException(status_code=404, detail="Dosar necunoscut.")
+    if format == "md":
+        name = re.sub(r"[^a-z0-9]+", "-", d["title"].lower()).strip("-") or "dosar"
+        return Response(dossier.to_markdown(d), media_type="text/markdown; charset=utf-8",
+                        headers={"Content-Disposition": f'attachment; filename="dosar-{name}.md"'})
+    return Response(json.dumps(d, ensure_ascii=False, default=str), media_type="application/json")
+
+
 @router.get("/api/exports/{name}")
 async def export_file(name: str) -> FileResponse:
-    if not re.fullmatch(r"[a-z0-9-]+\.md", name):
+    m = re.fullmatch(r"[a-z0-9-]+\.(md|html|deck\.json)", name)
+    if not m:
         raise HTTPException(status_code=404, detail="Fișier necunoscut.")
     path = config.EXPORTS_DIR / name
     if not path.is_file():
         raise HTTPException(status_code=404, detail="Fișier necunoscut.")
+    if m.group(1) == "html":  # the printable report: opened in the browser, saved as PDF from there
+        return FileResponse(path, media_type="text/html; charset=utf-8", headers={"Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src https: data:"})
+    if m.group(1) == "deck.json":
+        return FileResponse(path, media_type="application/json")
     return FileResponse(path, media_type="text/markdown; charset=utf-8", filename=name)
 
 
@@ -464,6 +556,9 @@ async def healthz() -> dict[str, Any]:
 def create_app() -> FastAPI:
     app = FastAPI(title="WBT Influence Room agent", docs_url="/api/docs", openapi_url="/api/openapi.json")
     app.include_router(router)
+    from wbt_agent.radar_routes import router as radar_router
+
+    app.include_router(radar_router)
 
     @app.get("/{path:path}", include_in_schema=False)
     async def spa(path: str) -> Response:

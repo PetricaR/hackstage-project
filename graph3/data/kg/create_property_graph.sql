@@ -177,6 +177,10 @@ CREATE OR REPLACE PROPERTY GRAPH talent_knowledge_graph_v3
       SOURCE KEY (subject_id) REFERENCES Company (entity_id)
       DESTINATION KEY (object_id) REFERENCES Award (entity_id)
       LABEL CREDITED_ON_AWARD PROPERTIES ALL COLUMNS,
+    kg3_e_credited_on_award__event__award AS CreditedOnAward_event_award KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Event (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Award (entity_id)
+      LABEL CREDITED_ON_AWARD PROPERTIES ALL COLUMNS,
     kg3_e_credited_on_award__talent__award AS CreditedOnAward_talent_award KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Talent (entity_id)
       DESTINATION KEY (object_id) REFERENCES Award (entity_id)
@@ -265,12 +269,20 @@ CREATE OR REPLACE PROPERTY GRAPH talent_knowledge_graph_v3
       SOURCE KEY (subject_id) REFERENCES Event (entity_id)
       DESTINATION KEY (object_id) REFERENCES Company (entity_id)
       LABEL ORGANIZED_BY PROPERTIES ALL COLUMNS,
+    kg3_e_organized_by__event__talent AS OrganizedBy_event_talent KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Event (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Talent (entity_id)
+      LABEL ORGANIZED_BY PROPERTIES ALL COLUMNS,
     kg3_e_owned_by__brand__brand AS OwnedBy_brand_brand KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Brand (entity_id)
       DESTINATION KEY (object_id) REFERENCES Brand (entity_id)
       LABEL OWNED_BY PROPERTIES ALL COLUMNS,
     kg3_e_participated_in__talent__campaign AS ParticipatedIn_talent_campaign KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Talent (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Campaign (entity_id)
+      LABEL PARTICIPATED_IN PROPERTIES ALL COLUMNS,
+    kg3_e_participated_in__unclear__campaign AS ParticipatedIn_unclear_campaign KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Unclear (entity_id)
       DESTINATION KEY (object_id) REFERENCES Campaign (entity_id)
       LABEL PARTICIPATED_IN PROPERTIES ALL COLUMNS,
     kg3_e_part_of__agency__company AS PartOf_agency_company KEY (fact_id)
@@ -313,10 +325,18 @@ CREATE OR REPLACE PROPERTY GRAPH talent_knowledge_graph_v3
       SOURCE KEY (subject_id) REFERENCES Talent (entity_id)
       DESTINATION KEY (object_id) REFERENCES Agency (entity_id)
       LABEL REPRESENTED_BY PROPERTIES ALL COLUMNS,
+    kg3_e_represented_by__talent__company AS RepresentedBy_talent_company KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Talent (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Company (entity_id)
+      LABEL REPRESENTED_BY PROPERTIES ALL COLUMNS,
     kg3_e_represented_by__talent__unclear AS RepresentedBy_talent_unclear KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Talent (entity_id)
       DESTINATION KEY (object_id) REFERENCES Unclear (entity_id)
       LABEL REPRESENTED_BY PROPERTIES ALL COLUMNS,
+    kg3_e_run_by__campaign__agency AS RunBy_campaign_agency KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Campaign (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Agency (entity_id)
+      LABEL RUN_BY PROPERTIES ALL COLUMNS,
     kg3_e_run_by__campaign__brand AS RunBy_campaign_brand KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Campaign (entity_id)
       DESTINATION KEY (object_id) REFERENCES Brand (entity_id)
@@ -328,6 +348,10 @@ CREATE OR REPLACE PROPERTY GRAPH talent_knowledge_graph_v3
     kg3_e_run_by__campaign__company AS RunBy_campaign_company KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Campaign (entity_id)
       DESTINATION KEY (object_id) REFERENCES Company (entity_id)
+      LABEL RUN_BY PROPERTIES ALL COLUMNS,
+    kg3_e_run_by__campaign__talent AS RunBy_campaign_talent KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Campaign (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Talent (entity_id)
       LABEL RUN_BY PROPERTIES ALL COLUMNS,
     kg3_e_same_as__brand__brand AS SameAs_brand_brand KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Brand (entity_id)
@@ -396,5 +420,13 @@ CREATE OR REPLACE PROPERTY GRAPH talent_knowledge_graph_v3
     kg3_e_works_at__person__company AS WorksAt_person_company KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Person (entity_id)
       DESTINATION KEY (object_id) REFERENCES Company (entity_id)
+      LABEL WORKS_AT PROPERTIES ALL COLUMNS,
+    kg3_e_works_at__person__talent AS WorksAt_person_talent KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Person (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Talent (entity_id)
+      LABEL WORKS_AT PROPERTIES ALL COLUMNS,
+    kg3_e_works_at__person__unclear AS WorksAt_person_unclear KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Person (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Unclear (entity_id)
       LABEL WORKS_AT PROPERTIES ALL COLUMNS
   );

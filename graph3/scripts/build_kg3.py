@@ -39,6 +39,8 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]  # graph3/
 PROJECT = ROOT.parent
+if str(PROJECT) not in sys.path:  # services/ lives at the project root
+    sys.path.insert(0, str(PROJECT))
 TALENTS = PROJECT / "data_talents"
 CAMPAIGNS = PROJECT / "data_campaigns"
 GRAPH1 = PROJECT / "graph"
@@ -278,37 +280,7 @@ TOPIC_SYNONYMS = {
     "medical education": "health", "entrepreneurs": "business", "tiktok": None, "content creators": None,
     "celebrities": None, "mixed": None, "creators": None,
 }
-TOPIC_PARENT = {
-    "pop": "music", "songwriting": "music", "dance": "music", "hip-hop": "music", "trap": "music", "urban pop": "music",
-    "electronic": "music", "latin": "music", "alternative": "music", "music": "music",
-    "entertainment": "entertainment", "comedy": "entertainment", "vlogging": "entertainment", "film": "entertainment",
-    "acting": "entertainment", "media": "entertainment",
-    "lifestyle": "lifestyle", "travel": "lifestyle", "wellness": "health & wellness", "health": "health & wellness",
-    "parenting": "family", "beauty": "beauty & fashion", "fashion": "beauty & fashion", "food": "food",
-    "sport": "sport", "automotive": "sport", "art": "art", "business": "business",
-}
-FAMILIES = sorted(set(TOPIC_PARENT.values()))
-
-# which talent topic families fit a brand category (Q1 heuristic, v0)
-CATEGORY_FIT = {
-    "Beauty & personal care": ["beauty & fashion", "lifestyle"],
-    "Fashion & accessories": ["beauty & fashion", "lifestyle"],
-    "Food & drink": ["food", "lifestyle", "entertainment", "music"],
-    "Restaurants": ["food", "entertainment", "lifestyle"],
-    "Finance": ["lifestyle", "business", "family", "entertainment"],
-    "Electronics & telecom": ["entertainment", "music", "lifestyle"],
-    "Retail": ["lifestyle", "food", "family"],
-    "Tobacco & nicotine": ["music", "art", "lifestyle"],
-    "Travel & leisure": ["lifestyle", "music", "entertainment"],
-    "Toys & kids": ["family"],
-    "Healthcare": ["health & wellness", "family"],
-    "Automotive": ["sport", "lifestyle"],
-    "Media & entertainment": ["entertainment", "music"],
-    "Household": ["family", "lifestyle"],
-    "Home appliances": ["food", "family", "lifestyle"],
-    "Software & apps": ["entertainment", "business"],
-    "NGO": ["family", "music"],
-}
+from services.taxonomy import CATEGORY_FIT, FAMILIES, TOPIC_PARENT  # noqa: E402  shared with the YouTube radar
 
 AD_MARKERS = re.compile(r"(#ad\b|#reclama|#publicitate|#sponsored|#advertising|#paidpartnership|paid partnership|#colaborare"
                         r"|#parteneriat|#partener\b|#promo\b|\bad\b\s*\||#adv\b)", re.I)

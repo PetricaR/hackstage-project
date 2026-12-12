@@ -72,6 +72,15 @@ export function applyAgentEvent(msg, evt) {
       };
     }
 
+    case 'talents':
+      return { ...msg, talents: evt.talents || [] };
+
+    case 'youtube_candidates':
+      return { ...msg, youtube_candidates: evt.radar || null };
+
+    case 'dossier':
+      return { ...msg, dossier: evt.dossier || null };
+
     case 'text_delta':
       return { ...msg, text: evt.text ?? `${msg.text || ''}${evt.delta || ''}` };
 

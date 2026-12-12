@@ -1,6 +1,7 @@
 import React, { forwardRef, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { ArrowUp, FileText, Image as ImageIcon, Mic, Paperclip, Share2, Square, X } from 'lucide-react';
 import { formatBytes } from '../lib/format.js';
+import { ChatToolbar } from './ChatPanel.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
 export const ACCEPTED_FILES = '.pdf,.docx,.doc,.png,.jpg,.jpeg,.webp,.heic,.csv,.txt,.md,.json';
@@ -284,9 +285,7 @@ export const Composer = forwardRef(function Composer(
             )}
           </div>
         </div>
-        <p className="mt-1.5 truncate text-center text-label-sm font-normal text-on-surface-variant">
-          Agentul poate greși. Verifică datele importante.
-        </p>
+        <ChatToolbar note="Agentul poate greși. Verifică datele importante." />
       </form>
     </div>
   );

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChartColumn, Compass, FileText, Map, ShieldCheck, Users } from 'lucide-react';
+import { BookOpen, ChartColumn, Compass, FileText, Gauge, Map, ShieldCheck, Swords, UserPlus, Users } from 'lucide-react';
 import { firstName } from '../lib/format.js';
 
 // The Influence Room workflow, one entry point per module. Prompts use brands that are in the graph.
@@ -52,6 +52,38 @@ const WORKFLOW_CARDS = [
     desc: 'KPI, conținut și cronologie pentru o campanie cercetată.',
     badge: 'Raport',
     prompt: 'Fă raportul campaniei Coca-Cola on Tour (MMB26-COKE-TOUR): KPI-uri, conținut, talente, cronologie și ce lipsește din date.',
+  },
+  {
+    icon: Gauge,
+    tone: 'bg-[#C4EED0] text-[#0F5223] dark:bg-[#0F5223] dark:text-[#C4EED0]',
+    title: 'Cât de eficientă a fost campania',
+    desc: 'Țintă vs realizat, conținut vs normalul creatorului, premii, ce lipsește.',
+    badge: 'Eficiență',
+    prompt: 'Cât de eficientă a fost campania Lidl Let Us Cook (MMB26-LIDL-COOK)? Fă și raportul pentru client ca PDF și prezentare.',
+  },
+  {
+    icon: Swords,
+    tone: 'bg-[#FFDF99] text-[#5C3F00] dark:bg-[#5C3F00] dark:text-[#FFDF99]',
+    title: 'Concurența cu alte agenții',
+    desc: 'Roster, clienți, campanii, premii și talente comune cu WBT.',
+    badge: 'Concurență',
+    prompt: 'Compară WBT cu Squad Influencers și Influence Room (influenceroom.ro): roster, clienți, premii și talentele comune.',
+  },
+  {
+    icon: UserPlus,
+    tone: 'bg-[#EADDFF] text-[#4F378B] dark:bg-[#4F378B] dark:text-[#EADDFF]',
+    title: 'Talente noi, în afara rosterului',
+    desc: 'Creatori din graf care nu sunt la WBT, cu statut și scor explicat.',
+    badge: 'Discovery',
+    prompt: 'Găsește talente noi pentru Lidl, în afara rosterului WBT, și verifică-le calitatea audienței.',
+  },
+  {
+    icon: BookOpen,
+    tone: 'bg-[#D3E3FD] text-[#0842A0] dark:bg-[#0842A0] dark:text-[#D3E3FD]',
+    title: 'Dosarul unui brand',
+    desc: 'Campanii, agenții, talente, competitori și feedback, într-un singur loc.',
+    badge: 'Dosar',
+    prompt: 'Deschide dosarul brandului Lidl.',
   },
 ];
 

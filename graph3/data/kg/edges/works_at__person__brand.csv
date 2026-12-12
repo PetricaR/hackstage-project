@@ -1,10 +1,16 @@
 fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
 person:nicoleta-deliu-pasol|WORKS_AT|brand:bcr,person:nicoleta-deliu-pasol,brand:bcr,Director Comunicare & CSR,,,,1,1,CONFIRMED,brand_site,high,,,,,
+person:flavia-popa|WORKS_AT|brand:brd,person:flavia-popa,brand:brd,Secretary General,2023-10-01,2023-10-01,day,2,1,CONFIRMED,news,high,,2023,2023,past,secretary_general
+person:roxana-pavel|WORKS_AT|brand:orange,person:roxana-pavel,brand:orange,Representative,2024-01-01,2024-01-01,day,2,1,CONFIRMED,brand_site,high,,2024,2024,past,executive
 person:oana-radu|WORKS_AT|brand:lidl,person:oana-radu,brand:lidl,Head of Marketing,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
 person:raluca-ioana-nistor|WORKS_AT|brand:lidl,person:raluca-ioana-nistor,brand:lidl,Influencer Marketing Project Manager,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
 person:elena-camelia-ene|WORKS_AT|brand:lidl,person:elena-camelia-ene,brand:lidl,Social Media Specialist,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
 person:ioana-alexandra-dumitrescu|WORKS_AT|brand:lidl,person:ioana-alexandra-dumitrescu,brand:lidl,Engagement Department Manager,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
+person:aliona-stratan|WORKS_AT|brand:maib,person:aliona-stratan,brand:maib,First Deputy Chairwoman,2024-01-01,2024-01-01,day,2,1,CONFIRMED,news,high,,2024,2024,past,
+person:macar-stoianov|WORKS_AT|brand:maib,person:macar-stoianov,brand:maib,Deputy Chairman,2026-01-01,2026-01-01,day,2,1,CONFIRMED,brand_site,high,,2026,2026,current,
+person:ruxanda-capmari|WORKS_AT|brand:maib,person:ruxanda-capmari,brand:maib,Marketing Director,2022-01-01,2022-01-01,day,2,1,CONFIRMED,brand_site,high,,2022,2022,past,
 person:gabriela-alexandrescu|WORKS_AT|brand:salvati-copiii-romania,person:gabriela-alexandrescu,brand:salvati-copiii-romania,Executive President,,,,1,1,CONFIRMED,trade_press,high,,,,,
+person:anca-ungureanu|WORKS_AT|brand:unicredit-bank,person:anca-ungureanu,brand:unicredit-bank,Identity and Communication Director,,,,2,1,CONFIRMED,brand_site,high,,,,,executive
 person:claudia-tocila|WORKS_AT|brand:vola-ro,person:claudia-tocila,brand:vola-ro,Head of Marketing,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:daniel-truica|WORKS_AT|brand:vola-ro,person:daniel-truica,brand:vola-ro,CEO,2004-01-01,2004-12-31,year,2,2,CONFIRMED,news|trade_press,high,,2004,2004,past,
 person:tommy-seres|WORKS_AT|brand:wizz-air,person:tommy-seres,brand:wizz-air,Senior Brand Manager,,,,1,1,UNVERIFIED,brand_site,low,,,,,

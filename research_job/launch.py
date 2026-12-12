@@ -1,0 +1,54 @@
+"""Start one execution of the campaign-research Cloud Run Job, one task per campaign.
+
+    python research_job/launch.py                    # every campaign without a local data_campaigns/<id>/ folder
+    python research_job/launch.py --ids GR19-LIDL-POEM WBT-FUGITI
+    python research_job/launch.py --dry-run
+    python research_job/launch.py --sync             # copy the bucket's folders back into data_campaigns/
+
+Tasks are safe to retry (see main.py). Outputs: gs://$BUCKET/data_campaigns/<campaign_id>/
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data_campaigns"
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--ids", nargs="*", help="campaign_ids (default: those without a local folder)")
+    ap.add_argument("--project", default="global-records-group-e-dev")
+    ap.add_argument("--region", default="europe-west1")
+    ap.add_argument("--job", default="campaign-research")
+    ap.add_argument("--bucket", default=None, help="default <project>-campaign-research")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sync", action="store_true", help="download gs://<bucket>/data_campaigns into data_campaigns/")
+    a = ap.parse_args()
+    bucket = a.bucket or f"{a.project}-campaign-research"
+
+    if a.sync:
+        return subprocess.call(["gcloud", "storage", "rsync", "-r", f"gs://{bucket}/data_campaigns", str(DATA)])
+
+    known = [r["campaign_id"] for r in csv.DictReader(open(DATA / "campaigns.csv", encoding="utf-8"))]
+    ids = a.ids or [c for c in known if not (DATA / c).is_dir()]
+    unknown = [c for c in ids if c not in known]
+    if unknown:
+        print("Not in campaigns.csv:", unknown)
+        return 1
+    if not ids:
+        print("Nothing to run")
+        return 0
+    cmd = ["gcloud", "run", "jobs", "execute", a.job, "--project", a.project, "--region", a.region,
+           "--tasks", str(len(ids)), "--update-env-vars", "^@^CAMPAIGN_IDS=" + ",".join(ids), "--async"]
+    print(f"{len(ids)} campaigns:", " ".join(ids))
+    print(" ".join(cmd))
+    return 0 if a.dry_run else subprocess.call(cmd)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
