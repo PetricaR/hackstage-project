@@ -4,5 +4,43 @@
   "agent": "deep-research-preview-04-2026",
   "mode": "stream",
   "started_at": "2026-12-12T19:08:44+00:00",
-  "interaction_id": "v1_Chd2WnNkYTgzaUU4ek92ZElQMjZldjJRSRIXdlpzZGE4M2lFOHpPdmRJUDI2ZXYyUUk"
+  "interaction_id": "v1_Chd2WnNkYTgzaUU4ek92ZElQMjZldjJRSRIXdlpzZGE4M2lFOHpPdmRJUDI2ZXYyUUk",
+  "finished_at": "2026-12-12T19:19:39+00:00",
+  "elapsed_seconds": 655.7,
+  "status": "completed",
+  "chars": 88578,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 13,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:echoes-a-drum-and-bass-writing-camp",
+    "ids_mapped": 1,
+    "rows_excluded": 22,
+    "confidence_downgraded": 5,
+    "graph_enrichments": 0,
+    "entities_added": 0,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
 }

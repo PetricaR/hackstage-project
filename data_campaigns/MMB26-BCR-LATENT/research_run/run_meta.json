@@ -4,5 +4,43 @@
   "agent": "deep-research-preview-04-2026",
   "mode": "stream",
   "started_at": "2026-12-12T19:08:35+00:00",
-  "interaction_id": "v1_Chd0WnNkYS1DOENiSE12ZElQMkp6UDhROBIXdFpzZGEtQzhDYkhNdmRJUDJKelA4UTg"
+  "interaction_id": "v1_Chd0WnNkYS1DOENiSE12ZElQMkp6UDhROBIXdFpzZGEtQzhDYkhNdmRJUDJKelA4UTg",
+  "finished_at": "2026-12-12T19:20:41+00:00",
+  "elapsed_seconds": 726.2,
+  "status": "completed",
+  "chars": 87434,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 4,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:latent-giving-a-generation-its-own-voice",
+    "ids_mapped": 1,
+    "rows_excluded": 45,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 0,
+    "entities_added": 0,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
 }

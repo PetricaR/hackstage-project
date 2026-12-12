@@ -60,6 +60,7 @@ export function createGraphStage(win) {
   let shown = []; // ids on stage, most important first
   let at = null; // node the cursor stands at
   let cursor = null;
+  let rest = null; // reveals what the running step has not reached yet
 
   const scale = () => $('svg')?.__zoom?.k || 1;
   const later = (fn, ms) => timers.push(win.setTimeout(fn, ms));
@@ -103,6 +104,7 @@ export function createGraphStage(win) {
   const strip = () => {
     timers.forEach((t) => win.clearTimeout(t));
     timers = [];
+    rest = null;
     shown = [];
     doc.querySelectorAll('#svg .agent').forEach((el) => el.classList.remove('agent', 'primary', 'conflict', 'agent-label'));
   };
@@ -129,10 +131,29 @@ export function createGraphStage(win) {
     });
   };
 
-  /** Plays one step and returns how long it takes, in ms. */
-  const show = ({ nodes = [], primary = [], conflicts = [] }, { scan = false } = {}) => {
+  /** Ends the running step at once: every node of it on stage, the cursor where it is. */
+  const finish = () => {
+    timers.forEach((t) => win.clearTimeout(t));
+    timers = [];
+    rest?.();
+    rest = null;
+  };
+
+  /** Moves the cursor to a node that is already on stage. */
+  const point = (id) => {
+    if (!shown.includes(id)) return;
+    moveCursor(els.get(id).__data__);
+    layout();
+  };
+
+  /**
+   * Plays one step and returns how long it takes, in ms. With `stops`, the cursor visits those nodes
+   * first, `dwell` ms each, calling `onArrive` at every one; the rest then appear around them.
+   */
+  const show = ({ nodes = [], primary = [], conflicts = [], stops = [] }, { scan = false, dwell = 0, onArrive } = {}) => {
     const lead = new Set(primary);
-    const ids = [...new Set([...primary, ...nodes])].filter((id) => els.has(id));
+    const visit = stops?.filter((id) => els.has(id)) || [];
+    const ids = [...new Set([...visit, ...primary, ...nodes])].filter((id) => els.has(id));
     if (!ids.length) return 0;
     strip();
     doc.documentElement.setAttribute('data-agent', scan ? 'scan' : 'on');
@@ -143,14 +164,15 @@ export function createGraphStage(win) {
     const clash = new Set(conflicts.filter((c) => c.pred !== 'HISTORY').map((c) => pair(c.s, c.o)));
     const clashing = new Set(conflicts.filter((c) => c.pred !== 'HISTORY').map((c) => c.s));
     const on = new Set();
-    const reveal = (id) => {
+    const reveal = (id, i) => {
+      if (on.has(id)) return;
       const el = els.get(id);
       el.classList.add('agent');
       el.classList.toggle('primary', lead.has(id) || scan);
       el.classList.toggle('conflict', clashing.has(id));
       on.add(id);
       shown.push(id);
-      moveCursor(el.__data__);
+      if (i < (visit.length || ids.length)) moveCursor(el.__data__);
       for (const line of edges) {
         const { source, target } = line.__data__;
         if ((source.id !== id && target.id !== id) || !on.has(source.id) || !on.has(target.id)) continue;
@@ -158,14 +180,25 @@ export function createGraphStage(win) {
         line.classList.toggle('conflict', clash.has(pair(source.id, target.id)));
       }
       layout();
+      if (i < visit.length) onArrive?.(id);
     };
 
     const settle = 120; // the page re-fits itself when its side panel closes; frame after that
     const gap = calm ? 0 : Math.min(160, Math.max(18, 1600 / ids.length));
     later(() => frame(ids), settle);
-    ids.forEach((id, i) => later(() => reveal(id), settle + 250 + i * gap));
-    return settle + 250 + ids.length * gap;
+    const start = settle + (visit.length ? 650 : 250); // a visited node is read where it stands: let the zoom finish
+    const when = (i) => start + Math.min(i, visit.length) * dwell + Math.max(0, i - visit.length) * gap;
+    ids.forEach((id, i) => later(() => reveal(id, i), when(i)));
+    rest = () => ids.forEach((id) => reveal(id, Infinity));
+    return when(ids.length);
   };
 
-  return { show, clear, fitAll: () => $('zFit')?.click(), nodes: [...els.values()].map((el) => el.__data__) };
+  return {
+    show,
+    clear,
+    point,
+    finish,
+    fitAll: () => $('zFit')?.click(),
+    nodes: [...els.values()].map((el) => el.__data__),
+  };
 }

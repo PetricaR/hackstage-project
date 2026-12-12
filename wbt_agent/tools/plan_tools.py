@@ -231,9 +231,11 @@ def campaign_report(campaign: Optional[str] = None, tool_context=None) -> dict[s
         set_step(tool_context, "report", status="done", summary=f"Raport {out['name']}", data={"existing": {k: v for k, v in out.items() if k != 'status'}})
     if cid:
         nodes = [cid, *[e["o"] for e in kg.out[cid]], *[e["s"] for e in kg.inn[cid]]]
+        from wbt_agent.notes import campaign_notes
         from wbt_agent.workflow import focus
 
-        out["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="brand", label=f"Campanie · {out['name']}", primary=[cid])}
+        out["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="brand", label=f"Campanie · {out['name']}", primary=[cid],
+                                             notes=campaign_notes(kg, cid))}
     return out
 
 

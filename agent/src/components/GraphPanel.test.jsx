@@ -1,7 +1,7 @@
 import React from 'react';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { afterEach, beforeEach, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { GraphPanel } from './GraphPanel.jsx';
 
 const NODES = [
@@ -95,4 +95,47 @@ it('plays the agent steps one after another, and hands the graph back when the u
   act(() => win.select('brand:lidl', 'Lidl'));
   expect(onStage()).toEqual([]);
   expect(doc.documentElement.hasAttribute('data-agent')).toBe(false);
+});
+
+describe('the node in the steps panel', () => {
+  const focus = {
+    label: 'Audit · Avon',
+    nodes: ['brand:avon', 'talent:inna', 'brand:lidl'],
+    primary: ['brand:avon'],
+    conflicts: [],
+    stops: ['brand:avon', 'talent:inna'],
+    notes: {
+      'brand:avon': { name: 'Avon', type: 'brand', found: ['2 campanii'], insight: 'Are istoric cu WBT' },
+      'talent:inna': { name: 'INNA', type: 'talent', found: ['Colaborare: 2025'], insight: 'Cunoaște brandul' },
+      'brand:lidl': { name: 'Lidl', type: 'brand', found: ['1 campanie'], insight: null },
+    },
+  };
+  const card = (name) => screen.queryByRole('region', { name: `Ce a găsit agentul la ${name}` });
+
+  it('follows the agent from node to node, then lets the user turn the pages', async () => {
+    const { onStage, update } = mount({ trace: { id: 't', live: true, steps: [] } });
+    update({ trace: { id: 'a', live: true, steps: [step('a', { graph_focus: focus })] } });
+    wait(900);
+    expect(card('Avon')).toHaveTextContent('2 campanii');
+    expect(card('Avon')).toHaveTextContent('Are istoric cu WBT');
+    expect(onStage()).toEqual(['brand:avon']);
+    wait(2300);
+    expect(card('Avon')).toBeNull();
+    expect(card('INNA')).toHaveTextContent('2 din 3');
+
+    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
+    await user.click(screen.getByRole('button', { name: 'Nodul următor' }));
+    expect(card('Lidl')).not.toHaveTextContent('A preluat');
+    expect(onStage()).toHaveLength(3); // turning a page completes the step on the graph
+    wait(5000);
+    expect(card('Lidl')).toBeInTheDocument(); // the tour does not take the page back
+    expect(screen.getByRole('region', { name: 'Ce face agentul în graf' })).toContainElement(card('Lidl'));
+  });
+
+  it('opens at the first node, without the tour, in a reopened conversation', () => {
+    const { onStage } = mount({ trace: { id: 'a', live: false, steps: [step('a', { graph_focus: focus })] } });
+    wait(8000);
+    expect(card('Avon')).toBeInTheDocument();
+    expect(onStage()).toHaveLength(3);
+  });
 });

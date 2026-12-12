@@ -1,11 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ExternalLink, Info, SlidersHorizontal, X } from 'lucide-react';
+import { ExternalLink, Info, SlidersHorizontal, UsersRound, X } from 'lucide-react';
 import { STAGE_CSS, createGraphStage, namedEntities } from '../lib/graphStage.js';
 import { AgentTrace } from './AgentTrace.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
 // The talent knowledge-graph page (graph3/data/wbt/kg_bq/index.html), served by the backend as is.
-export const GRAPH_URL = '/graph/kg/';
+// The query skips copies that browsers cached before the backend sent Cache-Control.
+export const GRAPH_URL = '/graph/kg/?v=3';
 
 // The page is a three-column tool of its own. Beside the chat only the canvas stays in the layout; its
 // controls and inspector become cards beside it (over it when there is no room). Added to the embedded document from here: the file is unchanged.
@@ -22,10 +23,17 @@ html:not([data-overview]) .insp:not(:has(#back)){display:none!important}
 html[data-filters] .canvas{margin-left:304px}
 html[data-overview] .canvas,.app:has(#back) .canvas{margin-right:336px}
 html[data-overview] .insp,.app:has(#back) .insp{top:16px}
+html[data-trace] .canvas{margin-left:336px}
+html[data-trace][data-filters] .canvas{margin-left:640px}
 }
+@media(max-width:899px){html[data-trace] .canvas{height:54%!important}}
 @media(max-width:600px){.ctitle{padding-right:170px}.ctitle p{display:none}.ttl p,.ttl .eng{display:none}.ttl{max-width:45%}}
 `;
 
+// Filters, steps panel and a usable map side by side need this much; with less, the filters make way for the steps.
+const ROOM_FOR_BOTH = 1240;
+const DWELL_MS = 2200; // at each node with a note: long enough to read the insight
+const HURRIED_MS = 1200; // the agent is already further ahead
 const MIN_STEP_MS = 900; // graph queries take milliseconds: hold each step long enough to be seen
 
 /**
@@ -40,10 +48,13 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
   const playRef = useRef({ id: null, seen: new Set(), queue: [], timer: 0 });
   const steeringRef = useRef(false); // the stage is changing the page's selection, not the user
   const [currentId, setCurrentId] = useState('');
+  const [note, setNote] = useState(null); // the node the agent is at: { step, id }
   const [traceHidden, setTraceHidden] = useState(false);
   const [panels, setPanels] = useState({ filters: false, overview: false });
   const [status, setStatus] = useState('loading'); // loading | ready | error
+  const foldedRef = useRef(false); // the filters were closed to make room for the steps
   const isModal = mode === 'modal';
+  const traceOpen = status === 'ready' && Boolean(trace) && !traceHidden && (trace.live || trace.steps.some((s) => s.graph_focus));
 
   const stopPlaying = () => {
     clearTimeout(playRef.current.timer);
@@ -54,11 +65,18 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
     stopPlaying();
     stageRef.current?.clear();
     setCurrentId('');
+    setNote(null);
   };
 
   const play = ({ step, focus, scan }) => {
     steeringRef.current = true;
-    const ms = stageRef.current.show(focus, { scan });
+    // The last node stays in the panel, dimmed, until the agent reaches the next one.
+    if (!scan && !focus.stops?.length) setNote(null);
+    const ms = stageRef.current.show(focus, {
+      scan,
+      dwell: playRef.current.queue.length ? HURRIED_MS : DWELL_MS,
+      onArrive: (id) => setNote({ step, id }),
+    });
     steeringRef.current = false;
     setCurrentId(step.id);
     playRef.current.timer = setTimeout(() => {
@@ -70,6 +88,11 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
     if (playRef.current.timer) return;
     const next = playRef.current.queue.shift();
     if (next) play(next);
+  };
+  const openNote = (id) => {
+    stageRef.current.finish(); // the user turns the pages now
+    stageRef.current.point(id);
+    setNote((n) => n && { ...n, id });
   };
   const replay = (step) => {
     stopPlaying();
@@ -89,12 +112,13 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
       stopPlaying();
       p.id = trace.id;
       p.seen = new Set();
+      setNote(null);
       setTraceHidden(false);
       if (!trace.live) {
-        // A reopened conversation: only where the agent ended up.
+        // A reopened conversation: only where the agent ended up, without the tour.
         trace.steps.forEach((s) => p.seen.add(`${s.id}:scan`).add(`${s.id}:done`));
         const last = trace.steps.filter((s) => s.graph_focus?.nodes?.length).pop();
-        if (last) p.queue.push({ step: last, focus: last.graph_focus });
+        if (last) p.queue.push({ step: last, focus: { ...last.graph_focus, stops: last.graph_focus.stops?.slice(0, 1) } });
         else leaveStage();
       }
     }
@@ -120,10 +144,23 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
     root?.toggleAttribute('data-overview', next.overview);
   };
   const toggle = (key) => {
+    if (key === 'filters') foldedRef.current = false; // the user decides from here on
     const next = { ...panels, [key]: !panels[key] };
     setPanels(next);
     applyPanels(next);
   };
+
+  // The map keeps clear of the steps panel.
+  useEffect(() => {
+    if (status !== 'ready') return;
+    frameRef.current.contentDocument.documentElement.toggleAttribute('data-trace', traceOpen);
+    const fold = traceOpen && panels.filters && frameRef.current.clientWidth < ROOM_FOR_BOTH;
+    if (!fold && (traceOpen || !foldedRef.current)) return;
+    foldedRef.current = fold;
+    const next = { ...panels, filters: !fold };
+    setPanels(next);
+    applyPanels(next);
+  }, [traceOpen, status]);
 
   const handleLoad = () => {
     const doc = frameRef.current?.contentDocument;
@@ -156,7 +193,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
   const Root = isModal ? 'div' : 'section';
 
   return (
-    <Root aria-label="Graful de cunoștințe WBT" className={cx('relative h-full min-h-0 bg-white', !isModal && 'min-w-0 flex-1')}>
+    <Root aria-label="Graful de cunoștințe WBT" className={cx('relative h-full [container-type:inline-size] min-h-0 bg-white', !isModal && 'min-w-0 flex-1')}>
       <iframe
         ref={frameRef}
         title="Graful de cunoștințe WBT"
@@ -199,18 +236,35 @@ export function GraphPanel({ mode, onClose, trace, onSelect }) {
         </a>
         {isModal && <IconButton size="sm" icon={X} label="Închide graful" onClick={onClose} />}
       </div>
-      {status === 'ready' && trace && !traceHidden && (trace.live || trace.steps.some((s) => s.graph_focus)) && (
+      {status === 'ready' && !panels.filters && (
+        <button
+          type="button"
+          onClick={() => toggle('filters')}
+          className="absolute bottom-4 left-[4.5rem] flex h-10 items-center gap-2 rounded-full border border-outline-variant/60 bg-surface px-4 text-label-lg text-primary shadow-elevation-1 hover:bg-surface-container"
+        >
+          <UsersRound aria-hidden="true" className="h-[18px] w-[18px]" />
+          Compară agențiile
+        </button>
+      )}
+      {traceOpen && (
         <AgentTrace
           steps={trace.steps}
           live={trace.live}
           currentId={currentId}
+          note={note}
+          onNote={openNote}
           onPlay={replay}
           onClose={() => {
             leaveStage();
             stageRef.current.fitAll();
             setTraceHidden(true);
           }}
-          className={cx('top-4', panels.filters ? 'left-[20rem]' : 'left-4')}
+          // Beside the map when there is room, under it when there is not.
+          className={cx(
+            'bottom-4 left-[4.5rem] max-h-[44%]',
+            '[@container(min-width:900px)]:bottom-auto [@container(min-width:900px)]:top-4 [@container(min-width:900px)]:max-h-[calc(100%-10rem)]',
+            panels.filters ? '[@container(min-width:900px)]:left-[20rem]' : '[@container(min-width:900px)]:left-4'
+          )}
         />
       )}
     </Root>

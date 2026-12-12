@@ -138,10 +138,12 @@ def drain_ui(session_id: str, call_id: str | None = None) -> list[dict[str, Any]
     return taken
 
 
-def focus(nodes: list[str], edges: list[dict] | None = None, *, mode: str, label: str, conflicts: list[dict] | None = None, primary: list[str] | None = None) -> dict[str, Any]:
+def focus(nodes: list[str], edges: list[dict] | None = None, *, mode: str, label: str, conflicts: list[dict] | None = None, primary: list[str] | None = None,
+          notes: dict[str, Any] | None = None) -> dict[str, Any]:
+    """`notes` comes from wbt_agent.notes: what was found at each node, and where the replay pauses."""
     seen, ordered = set(), []
     for n in nodes:
         if n and n not in seen:
             seen.add(n)
             ordered.append(n)
-    return {"nodes": ordered, "edges": edges or [], "conflicts": conflicts or [], "mode": mode, "label": label, "primary": primary or []}
+    return {"nodes": ordered, "edges": edges or [], "conflicts": conflicts or [], "mode": mode, "label": label, "primary": primary or [], **(notes or {})}
