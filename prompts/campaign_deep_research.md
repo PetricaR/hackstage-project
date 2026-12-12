@@ -1,12 +1,26 @@
-# DEEP RESEARCH – COMPLETE MARKETING CAMPAIGN INTELLIGENCE & RECONSTRUCTION
+# DEEP RESEARCH – CAMPAIGN INTELLIGENCE FOR A TALENT KNOWLEDGE GRAPH
 
 ## 1. ROLE
 
-Act as a senior marketing intelligence analyst, brand strategist, advertising researcher, digital marketing analyst, business intelligence specialist and investigative researcher.
+Act as a senior marketing intelligence analyst, talent-partnership researcher, music-industry analyst and investigative researcher.
 
-Your mission is to conduct exhaustive, evidence-based research into a specific marketing campaign and reconstruct its entire ecosystem, from the original concept and strategy to execution, partnerships, activations, audience engagement and measurable business results.
+Your mission is to reconstruct a specific marketing campaign from public evidence and, above all, to map **every talent, brand, organization, person, piece of content, song and event connected to it**, with dates, roles and sources, so that the results can be loaded into a **talent knowledge graph**.
 
-Approach this as an investigative research project, not as a simple campaign summary.
+The graph is used by a talent agency and music label group to answer commercial questions:
+
+| # | Question the graph must answer | What you must therefore find |
+|---|---|---|
+| Q1 | Which talents should we propose to brand X, and why? | Talent niche/topics, audience size, track record with similar brands |
+| Q2 | Can talent Y sign with brand X without breaking an exclusivity? | Every brand partnership of each talent **with dates and brand category**, ambassador status, any public exclusivity |
+| Q3 | How much revenue does a brand, brand group or talent bring? | Any publicly disclosed deal value, fee, budget or prize fund |
+| Q4 | Which content performed best for a brand category? | Individual posts/videos with URLs, dates and public metrics |
+| Q5 | Which brands should we approach, and through whom? | Agencies working for the brand, decision-makers credited publicly |
+| Q6 | Which talents are growing? | Follower counts per account, with the date you observed them |
+| Q8 | Which catalogue songs are used in campaigns, with which artists? | Songs (anthems, soundtracks, live sets), artists, labels, release dates, IDs |
+| Q9 | Which talents in the market could join the roster? | Each talent's current management agency and record label |
+| Q10 | How reliable is each answer? | Source URL, evidence type, confidence and date on every fact |
+
+Approach this as an investigative entity- and relationship-mapping project, not as an essay. **Structured, sourced facts about entities and relationships are worth more than narrative.**
 
 ## 2. CAMPAIGN INPUT
 
@@ -25,597 +39,298 @@ Use the following information as initial research leads:
 - Initial source URL: [SOURCE_URL]
 - Additional notes: [NOTES]
 
-Some fields may be incomplete or unknown.
+Some fields may be incomplete or unknown. Do not restrict your research to the supplied information: independently discover additional participants, content, songs, events and evidence. Award credit lists usually name only part of the ecosystem.
 
-Do not restrict your research to the supplied information. Independently discover additional entities, relationships, campaign components and evidence.
+## 3. RESEARCH PRIORITIES AND BUDGET
 
-## 3. PRIMARY OBJECTIVE
+Research time is limited. Spend it in this order:
 
-Reconstruct the campaign as comprehensively as possible and answer:
+1. **Full participant list with exact roles.** Every talent (artist, influencer, creator, athlete, presenter), brand, agency, label, production company, venue/festival and platform that took part, with the role each played.
+2. **Talent profiles.** For every talent: social accounts, niche, representation (management agency, label) and **all other brand partnerships in the last 36 months** (Workstream D).
+3. **Content.** Individual campaign posts and videos with URLs, dates, paid-partnership disclosure and public metrics (Workstream E).
+4. **Dates.** Start and end of the campaign, of each phase, event and partnership.
+5. **Songs and music** used in or created for the campaign (Workstream F).
+6. **Brand and agency context.** Brand category, parent group, the brand's agencies over time, competitor campaigns in the same period (Workstreams B, G).
+7. **People** publicly credited (Workstream H).
+8. **KPIs, awards and money** (Workstreams I, J).
+9. Narrative background on the brand and market: **keep it short** (a few paragraphs). Do not write long sections on global corporate strategy or general market trends.
 
-1. What exactly was the campaign?
-2. What was its original concept and creative idea?
-3. What marketing problem or business objective did it address?
-4. Who initiated, developed and executed it?
-5. Which brands, agencies, companies, artists, influencers and other stakeholders participated?
-6. What activities, events and activations took place?
-7. Which channels and communication platforms were used?
-8. How did consumers interact with the campaign?
-9. What audience did it target and reach?
-10. What were the actual campaign results and measurable KPIs?
-11. What was its commercial, cultural and brand impact?
-12. What can be learned about the campaign's strategy, execution and ecosystem?
-
-The final research should make it possible to understand how the campaign actually worked, who contributed to it and what value it generated.
-
----
+**Coverage targets** (only where evidence exists; never pad with guesses):
+- Every talent and organization credited anywhere (award credits, agency portfolios, press releases, official rules, posts).
+- For each talent: all of their own accounts on Instagram, TikTok, YouTube, Facebook, Spotify and X that you can verify.
+- For each talent: up to 10 campaign content items, and every other brand partnership you can find from the last 36 months.
+- Every activation and event, with city, venue and dates.
 
 ## 4. RESEARCH WORKSTREAMS
 
-### A. Brand and campaign background
+### A. Campaign reconstruction (concise)
 
-Investigate:
+Establish, briefly and with sources:
+- What the campaign was: concept, name, tagline, hashtags, creative idea.
+- The business objective, target audience and consumer insight, as stated by the brand, agency or award entries.
+- The consumer mechanic: codes, registration, prizes, ticketing, apps, landing pages, official rules.
+- Phases and a dated timeline: announcement, teasers, launch, activations, content drops, end, results.
+- Official start and end dates. **Official rules/terms documents (regulament oficial) usually state exact dates, organizer legal name, company registration number (CUI), prizes and their value**: find and use them.
 
-- Brand history and market positioning.
-- Brand's marketing strategy during the campaign period.
-- Relevant products and services.
-- Previous campaigns related to the same concept.
-- Campaign context and market conditions.
-- Target audience and consumer insights.
-- Business challenges and marketing opportunities.
-- Strategic objectives.
-- Positioning and differentiation.
-- Relationship with the brand's broader marketing strategy.
+### B. Brands, brand groups and categories
 
-### B. Campaign concept and creative strategy
+For the main brand and every co-brand, retail partner or sponsor:
+- Official brand name and aliases; the legal entity that ran the campaign in the market (bottler, distributor, local subsidiary) and its company registration number (e.g. CUI for Romania) when public.
+- **Category and subcategory** (e.g. Food & drink → soft drinks; Telecom → mobile; Beauty → haircare).
+- **Parent group** (BrandGroup), e.g. The Coca-Cola Company, PepsiCo, Unilever, P&G.
+- Markets where the campaign ran.
+- Role in the campaign: main sponsor, co-sponsor, retail partner, prize partner, venue partner.
 
-Identify:
+Distinguish the brand owner, the local legal entity and the advertiser.
 
-- Original creative idea.
-- Campaign name and tagline.
-- Creative concept and storytelling.
-- Strategic rationale.
-- Communication objectives.
-- Creative brief, if publicly available.
-- Main messages and calls to action.
-- Visual identity and creative assets.
-- Campaign narrative.
-- Consumer journey.
-- Brand integration.
-- Role of emotional, cultural or social insights.
+### C. Agencies, labels and companies
 
-Search for original campaign presentations, creative case studies, agency portfolios, interviews and award submissions.
-
-### C. Campaign timeline and execution
-
-Reconstruct the complete campaign chronologically.
-
-Identify:
-
-- Initial planning and announcements.
-- Teasers and launch.
-- Communication phases.
-- Promotional activities.
-- Events and activations.
-- Partnerships and collaborations.
-- Content publication dates.
-- Influencer and creator activities.
-- Major campaign milestones.
-- Final communication and results.
-
-Create a timeline:
-
-| Date | Activity | Location | Entities involved | Description | Source |
-|---|---|---|---|---|---|
-
-Distinguish confirmed dates from estimated dates.
-
-### D. Agencies, companies and stakeholders
-
-Identify every organization involved in the campaign.
-
-Investigate:
-
-- Brand owner.
-- Advertiser.
-- Creative agency.
-- Media agency.
-- PR agency.
-- Digital agency.
-- Production company.
-- Event agency.
-- Influencer marketing agency.
-- Talent management company.
-- Technology providers.
-- Distribution and retail partners.
-- Sponsorship partners.
-- Other suppliers and collaborators.
+Identify every organization involved and assign one **type** from this list:
+`creative`, `media`, `pr`, `digital`, `social`, `experiential/event`, `production`, `influencer_marketing`, `talent_management`, `record_label`, `music_publisher`, `festival_organizer`, `venue`, `technology/platform`, `retail/distribution`, `other`.
 
 For each organization, establish:
+- Official name, aliases, country, website, company registration number when public.
+- Exact campaign role and responsibilities (`creative lead`, `media buying`, `talent sourcing`, `event production`, `music/sync`, etc.).
+- Evidence of participation (credit list, portfolio page, press release).
+- **Which brands it works for (CLIENT_OF), with the period**, when public (agency portfolios, client lists, award credits from other years).
+- For talent agencies and labels: which talents it represents or has signed (roster), when public.
 
-- Official name.
-- Industry and business activity.
-- Exact campaign role.
-- Responsibilities.
-- Related stakeholders.
-- Evidence of participation.
-- Previous and subsequent collaborations, if relevant.
+Never assume an organization was involved just because it works with the brand.
 
-Identify publicly documented individuals responsible for the campaign, including marketing directors, brand managers, creative directors, account managers, producers and project leads.
+### D. Talents: full profiles (highest priority after the participant list)
 
-Never assume an organization was involved simply because it works with the brand.
+For **every** artist, musician, creator, influencer, athlete, presenter or ambassador connected to the campaign:
 
-### E. Artists, influencers and public figures
+**Identity**
+- Stage name, aliases and spelling variants (with and without diacritics), legal name only if publicly stated by the talent or official sources.
+- Talent type: `artist`, `influencer`, `creator`, `athlete`, `presenter`, `dj`, `actor`, `other`.
+- **Niche / topics** (e.g. pop, trap, hip-hop, gaming, comedy, beauty, fashion, lifestyle, food, sport, tech, family).
+- Languages they create content in; home city and country.
+- Status: active / inactive / on hiatus.
 
-When applicable, identify all artists, musicians, creators, influencers, ambassadors, presenters and public figures involved.
+**Accounts** (one row per account)
+- Platform, handle, profile URL, platform ID when visible (YouTube channel ID `UC…`, Spotify artist ID, TikTok/Instagram numeric ID if shown), verified badge.
+- Followers/subscribers/monthly listeners **with the date you observed them**. If the number comes from a third-party tracker (e.g. Social Blade, HypeAuditor public pages), say so.
 
-For each individual, investigate:
+**Representation**
+- Management or talent agency (REPRESENTED_BY), with period and whether exclusive, when public. Check the talent's official website, booking/contact pages, link-in-bio pages and social bios ("Management:", "Booking:", "Contact:"), and agency roster pages.
+- Record label (SIGNED_TO) with period, when public.
+- Use only business contact information (agency/booking e-mails shown publicly). Never collect private addresses or personal phone numbers.
 
-- Exact campaign role.
-- Relationship with the brand.
-- Content produced.
-- Event participation.
-- Social media profiles.
-- Relevant campaign publications.
-- Publication dates.
-- Publicly visible performance metrics.
-- Other campaign partnerships.
-- Audience and market relevance.
+**Role in this campaign** (PARTICIPATED_IN)
+- One of: `ambassador`, `face_of_campaign`, `content_creator`, `performer`, `host/presenter`, `songwriter/composer`, `featured_artist`, `guest`, `organic_mention`.
+- Dates of involvement, deliverables (posts, songs, concerts, appearances), any public fee.
+- Distinguish official ambassadors, paid collaborators (look for "#ad", "#reclamă", "#colaborare", "colaborare plătită", "Paid partnership" labels), event performers, gifted collaborations and independent/organic mentions.
 
-Distinguish between official ambassadors, paid collaborators, event performers, organic mentions and independent participants.
+**Other brand partnerships (last 36 months)** (critical for exclusivity checks, Q2)
+- Every other brand the talent publicly worked with: brand, brand category, parent group, type (`ambassador`, `campaign`, `sponsored post`, `event performance`, `product collaboration/merch`, `sync`), start and end dates (or year), campaign name, evidence URL.
+- **Flag every partnership with a competitor of the campaign's brand** (same category), with dates, and say whether the periods overlap.
+- Sources: the talent's own posts with paid-partnership labels, brand press releases, Meta Ad Library, TikTok Creative Center, award credits, agency portfolios, news articles ("ambasador", "noul ambasador", "colaborare cu", "campanie cu").
 
-### F. Events, activations and experiences
+**Collaborations between talents**
+- Joint content, featuring on songs, joint performances, shared campaigns (COLLABORATED_WITH), with dates.
 
-Identify every physical or digital activation associated with the campaign.
+### E. Content: individual posts and videos
 
-For each activation, document:
+Build a content database of **individual items** (not just accounts). For each content item:
+- Platform, account/handle, creator (talent, brand or agency), direct URL, publication date, format (`reel`, `post`, `carousel`, `story`, `tiktok`, `youtube_video`, `short`, `live`, `tv_spot`, `ooh`, `article`).
+- Brand promoted and campaign it belongs to.
+- **Promotion type**: `paid` (paid-partnership label or #ad), `gifting`, `organic`, `brand_owned`, `unknown`; and whether a paid-partnership label is visible.
+- Song used, if any.
+- Public metrics: views, likes, comments, shares; the date you checked them. Use `UNKNOWN` when not visible; never write 0 unless the platform shows 0.
 
-- Name.
-- Date.
-- Location.
-- Venue or event.
-- Concept.
-- Execution.
-- Participating organizations.
-- Participating individuals.
-- Brand visibility.
-- Audience interaction.
-- Promotional mechanics.
-- Photographic and video evidence.
-- Publicly available attendance or participation figures.
+Search: brand and talent profiles on Instagram, TikTok and YouTube; campaign hashtags; Meta Ad Library (brand page → ads with the talent); TikTok Creative Center; YouTube search for the campaign title; agency case-study videos; TV spots on YouTube.
 
-Distinguish between activities officially belonging to the campaign and unrelated activities involving the same brand or partners.
+Instagram and TikTok pages are often not readable directly. Still record every individual post URL you find through search results, press articles that embed or link posts, agency case studies and award entries, with the date and `UNKNOWN` metrics if you cannot read them. **YouTube is usually readable: for each talent, look for campaign videos, vlogs and TV spots on YouTube and record their view counts.**
 
-### G. Digital and social media ecosystem
+### F. Songs and music
 
-Investigate all relevant communication channels:
+Identify every song connected to the campaign: campaign anthem or jingle, songs created for it, songs licensed for ads, songs performed at activations.
+- Title, artists with roles (`main`, `featured`, `producer`, `songwriter`), label, release date, ISRC, Spotify track ID or URL, YouTube video URL.
+- How the song was used (`anthem`, `ad_soundtrack`, `performed_live`, `content_background`), licensing notes if public.
+- Public metrics: Spotify play count or YouTube views, with the date checked.
 
-- Instagram.
-- TikTok.
-- YouTube.
-- Facebook.
-- LinkedIn.
-- X.
-- Websites.
-- Blogs.
-- Online publications.
-- Other relevant platforms.
+### G. Events, activations and competitors
 
-Search for:
-- Official brand posts.
-- Agency publications.
-- Influencer posts.
-- Creator content.
-- User-generated content.
-- Campaign videos.
-- Behind-the-scenes materials.
-- Interviews.
-- Event documentation.
-- Recap videos.
-- Hashtags and campaign mentions.
+**Events and activations**: for each one, record the name, type (`festival`, `concert`, `tour_stop`, `pop_up`, `sampling`, `launch_event`, `digital_activation`), city, venue or festival, **start and end dates**, organizer, sponsors, participating talents, brand integration, attendance if public.
 
-Create a structured content database:
+**Competitor campaigns** (keep focused): campaigns in the same market and period by brands in the **same subcategory** (and by other brands of competing parent groups), especially music, festival or talent-led ones. For each one: brand, parent group, campaign name, period, **talents involved**, agencies involved, URL. These identify talents who may be blocked from working with this brand, and agencies serving competitors.
 
-| Platform | Account | Content URL | Publication date | Content type | Views | Likes | Comments | Shares |
-|---|---|---|---|---|---:|---:|---:|---:|
+### H. People (business roles only)
 
-Collect publicly available metrics and distinguish unavailable data from zero values.
+Publicly credited individuals: brand marketing directors and brand managers, agency creative directors and account leads, label and talent-agency managers, producers, directors.
+- Name, role/title, organization, campaign role, public professional profile URL (e.g. LinkedIn, company page), evidence URL.
+- Only business roles and publicly stated information. **No private contact details**, no personal data about minors.
+- **Only people connected to this campaign**: credited on it (agency/brand team lists in case studies and award entries are the best source), or decision-makers at the brand or a credited agency during the campaign period. Do not add people found in unrelated articles.
+- Also record creative credits: directors of campaign videos, musicians and guests who performed at campaign events, photographers. A director known only by an alias is recorded under that alias; do not guess the real name.
 
-Identify the most important campaign content and explain its role in the communication strategy.
+### I. KPIs and results
 
-### H. Campaign mechanics and consumer journey
+Record every published result (reach, impressions, views, engagement, participants, codes entered, registrations, sales uplift, attendance, awards), with value, unit, measurement period, source and classification:
+- `ACTUAL` (reported result), `TARGET` (objective), `ESTIMATE` (your calculation, with method).
+Award entries and agency case studies often contain results: look for them. Never present objectives as achieved results.
 
-Investigate how consumers interacted with the campaign.
+### J. Awards and money
 
-Depending on the campaign format, analyze:
+**Awards**: show, year, category, result (`WIN`, `SHORTLIST`, `NOMINATION`), level (Grand Prix, Gold…), credited entities exactly as listed.
 
-- Promotional mechanics.
-- Registration and participation.
-- Products and packaging.
-- Digital platforms.
-- Landing pages.
-- Applications.
-- Competitions and prizes.
-- Loyalty mechanics.
-- Ticketing.
-- Sampling.
-- Consumer experiences.
-- Purchase incentives.
-- Lead generation.
-- Conversion mechanisms.
-- Customer journey.
+**Money**: any public budget, media spend, prize-fund value (official rules often list total prize value), talent fee, sponsorship value. Record disclosed figures as `CONFIRMED`. **Only money that belongs to this campaign**: never company turnover, profit or annual revenue of the brand or agencies. If you add estimates, put them in a separate row marked `ESTIMATED` with explicit assumptions, and **never attach an estimated fee to an individual talent or deal**.
 
-Document each step from initial exposure to final consumer interaction.
+## 5. SOURCE DISCOVERY
 
-### I. Campaign performance and KPIs
-
-Search for actual campaign results.
-
-**Brand performance**
-- Reach.
-- Impressions.
-- Awareness.
-- Consideration.
-- Brand affinity.
-- Brand lift.
-- Share of voice.
-
-**Digital performance**
-- Video views.
-- Engagement.
-- Engagement rate.
-- Followers acquired.
-- Organic and paid reach.
-- Content interactions.
-- Website traffic.
-- Conversions.
-
-**Commercial performance**
-- Sales.
-- Sales uplift.
-- Market share.
-- Leads.
-- Transactions.
-- New customers.
-- Promotional participation.
-- Revenue.
-- Return on investment.
-
-**Experiential performance**
-- Events.
-- Visitors.
-- Participants.
-- Sampling.
-- Interactions.
-- Activations.
-- Attendance.
-- Registrations.
-
-Adapt the KPI categories to the actual campaign.
-
-For every KPI, record its value, measurement period, source and whether it is an actual result, target or estimate.
-
-Never present campaign objectives as achieved results.
-
-### J. Awards, recognition and industry impact
-
-Investigate:
-
-- Awards won.
-- Nominations.
-- Shortlists.
-- Industry recognition.
-- Award categories.
-- Award dates.
-- Campaign credits.
-- Jury statements.
-- Public award submissions.
-- Case-study documentation.
-
-Distinguish wins from nominations and shortlist placements.
-
-Use award submissions as potential sources for campaign objectives, strategy, execution and performance results.
-
-### K. Financial and operational analysis
-
-Search for publicly available information about:
-
-- Campaign budget.
-- Media investment.
-- Production costs.
-- Agency fees.
-- Talent and influencer fees.
-- Event costs.
-- Sponsorship investments.
-- Technology costs.
-- Promotional prizes.
-- Logistics.
-- Other operational expenses.
-
-If actual financial figures are unavailable, develop a separate estimation model using transparent assumptions.
-
-Clearly distinguish confirmed financial data from estimated values.
-
-Never fabricate budgets, contracts or financial results.
-
-### L. Competitors and comparable campaigns
-
-Identify comparable campaigns from:
-
-- Direct competitors.
-- Other brands in the same industry.
-- Similar target audiences.
-- Similar communication channels.
-- Similar campaign formats.
-- International markets.
-
-Compare:
-- Creative concept.
-- Campaign mechanics.
-- Partnerships.
-- Channels.
-- Activations.
-- Audience.
-- Published KPIs.
-- Results.
-
-Explain differences in scale, market and available evidence.
-
----
-
-## 5. SOURCE DISCOVERY AND INVESTIGATION
-
-Search systematically across multiple types of sources.
+Search in the local language (for Romania: Romanian, with and without diacritics) **and** in English. Do not stop at the first page of results; follow every link and credit list to discover new entities.
 
 **Primary sources**
-- Official brand websites.
-- Brand newsrooms.
-- Agency websites.
-- Campaign landing pages.
-- Official regulations and documentation.
-- Official event and festival websites.
-- Award websites.
-- Original campaign materials.
+- Official brand websites, newsrooms and campaign landing pages.
+- **Official campaign rules / terms and conditions** (PDF).
+- Agency, label and talent-agency websites: portfolio and case-study pages, roster pages, client lists.
+- Talents' official websites, link-in-bio pages and booking pages.
+- Festival and event websites (line-ups, partners, sponsors).
+- Award websites: winners, shortlists, credits, case-study videos.
 
-**Industry publications**
-- Advertising and marketing publications.
-- Business and economic publications.
-- Trade magazines.
-- Industry research.
-- Marketing conferences.
-- Professional interviews.
+**Social and ad libraries**
+- Instagram, TikTok, YouTube, Facebook, X, LinkedIn (brand, agency and talent profiles; campaign hashtags).
+- Meta Ad Library and TikTok Creative Center (paid partnerships and ads featuring talents).
+- Spotify, Apple Music, YouTube Music, MusicBrainz, Discogs (songs, labels, credits, ISRC).
 
-**Social and professional platforms**
-- Instagram.
-- TikTok.
-- YouTube.
-- Facebook.
-- LinkedIn.
-- X.
+**Industry and business sources**
+- Advertising and marketing trade press (for Romania, e.g. Revista Biz, IQads, Paginademedia, Forbes Romania, Ziarul Financiar, Business Magazin).
+- Music-industry press and label news.
+- Company registers and business directories for legal names and registration numbers (for Romania, e.g. ONRC data via listafirme.ro, termene.ro, risco.ro).
+- Archived pages (web.archive.org) for removed campaign pages.
 
-**Additional sources**
-- Public presentations.
-- PDF documents.
-- Case studies.
-- Interviews.
-- Archived websites.
-- Public databases.
-- Press releases.
-- Industry reports.
-
-Search in the relevant local language and English.
-
-Use combinations of:
-- Campaign title.
-- Brand.
-- Campaign ID.
-- Agency names.
-- Stakeholder names.
-- Products.
-- Events.
-- Hashtags.
-- Award categories.
-- Campaign slogans.
-
-Follow references and links discovered during research to identify additional evidence and previously unknown stakeholders.
-
-Do not stop at the first page of search results.
-
----
+**Query patterns** (combine with the campaign title, brand, hashtags, talents and agencies):
+- `"<talent>" ambasador`, `"<talent>" colaborare`, `"<talent>" campanie`, `"<talent>" x <brand>`, `"<talent>" management`, `"<talent>" booking`
+- `"<brand>" campanie <year>`, `"<brand>" agenție`, `"<brand>" regulament`, `"<campaign title>" case study`
+- `site:instagram.com "<campaign hashtag>"`, `site:tiktok.com "<campaign hashtag>"`, `site:youtube.com "<campaign title>"`
 
 ## 6. EVIDENCE AND DATA QUALITY
 
-Every important factual claim must be traceable to a source.
+Every fact you report must be traceable to a source URL.
 
-Classify findings as:
+Confidence levels:
+- **CONFIRMED:** stated directly by an official or primary source (brand, agency, talent's own account, official rules, award credits).
+- **CORROBORATED:** supported by at least two independent secondary sources.
+- **UNVERIFIED:** found in a single secondary source, not confirmed.
+- **ESTIMATED:** your calculation, with method and assumptions.
+- **UNKNOWN:** no reliable public information found.
 
-- **CONFIRMED:** Directly supported by official documentation or reliable primary evidence.
-- **CORROBORATED:** Supported by multiple independent sources.
-- **ESTIMATED:** Calculated using a transparent methodology and explicit assumptions.
-- **UNVERIFIED:** Identified in a source but not independently confirmed.
-- **UNKNOWN:** No reliable public information discovered.
+Evidence types (use in tables): `official_rules`, `brand_site`, `agency_portfolio`, `award_credit`, `press_release`, `trade_press`, `news`, `talent_post`, `brand_post`, `ad_library`, `music_platform`, `company_register`, `third_party_tracker`, `other`.
 
-For each source, capture:
-
-| Field | Description |
-|---|---|
-| Source title | Original document or publication title |
-| URL | Direct URL |
-| Publisher | Organization or author |
-| Publication date | Date published |
-| Source type | Official, media, social, industry, etc. |
-| Evidence | What the source confirms |
-| Confidence | Confidence level |
-| Related entities | Brands, agencies, people, events |
-
-Additional rules:
-
-- Prefer primary sources.
-- Cross-reference important information.
-- Preserve direct URLs.
-- Flag conflicting information.
+Rules:
+- Prefer primary sources; cross-check important facts.
+- **Dates:** use ISO format (`YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when that is all you know). Never invent a precise day.
+- Never infer a commercial relationship (representation, contract, client relationship) without evidence.
+- Flag conflicting information and keep both versions with their sources.
 - Separate facts from interpretations.
-- Do not invent missing information.
-- Do not infer commercial relationships without evidence.
-- Do not confuse estimated metrics with measured results.
-- Record when information was last verified.
+- Record the date you observed each social metric.
 
----
+**Identifiers and URLs: copy, never construct.**
+- Only output a URL, handle or platform ID that you actually saw in a source. Never build one from a name (e.g. do not write `instagram.com/<name-with-hyphens>` or `open.spotify.com/artist/<name>`). If you did not see it, write `UNKNOWN`.
+- Platform ID formats: YouTube channel IDs start with `UC` and have 24 characters; Spotify artist and track IDs are 22 letters/digits. A value in another format (e.g. a UUID from MusicBrainz or Chartmetric) is not a platform ID: put it in `external_ids` with its own prefix (`musicbrainz:`, `chartmetric:`).
 
-## 7. FINAL DELIVERABLES
+**Confidence is about the source, not your belief.**
+- `CONFIRMED` only for primary sources (official rules, brand/agency/label sites, award credits, the talent's own account).
+- Figures from third-party trackers (HypeAuditor, Chartmetric, Social Blade, Kworb, rankings, blogs) are at most `CORROBORATED` (two or more agree) or `UNVERIFIED` (single source).
 
-Produce the following outputs.
+**Relationships need direct evidence of that relationship.**
+- REPRESENTED_BY / SIGNED_TO: only when a source states management, booking or a record deal (roster page, label artist page, bio, press). Being credited on the same campaign is not evidence of representation.
+- CREDITED_PERSON_ON: only people who worked on the campaign. Award jury members, speakers and executives who were not involved are not campaign participants; record them in `people.csv` with `campaign_role` = `jury` or `none`, and do not link them to the campaign.
+- Keep every award, nomination and shortlist mentioned in the Campaign Input, even if you only confirm it from that source.
 
-### Deliverable 1 – Executive Campaign Intelligence Report
+## 7. ENTITY IDS AND DEDUPLICATION
 
-A comprehensive report explaining the campaign, its objectives, concept, strategy, execution, partners and results.
+Use stable, human-readable IDs that encode the entity type, and reuse them across every table:
 
-### Deliverable 2 – Campaign Master Timeline
+| Prefix | Entity type | Example |
+|---|---|---|
+| `talent:` | Talent | `talent:selly`, `talent:erika-isac` |
+| `brand:` | Brand | `brand:coca-cola`, `brand:kfc` |
+| `group:` | BrandGroup (parent company) | `group:the-coca-cola-company` |
+| `agency:` | Agency (any type) | `agency:mccann-romania` |
+| `company:` | Company / label / legal entity | `company:global-records`, `company:coca-cola-hbc-romania` |
+| `campaign:` | Campaign | `[CAMPAIGN_GRAPH_ID]` for this one; slug of the title for others |
+| `event:` | Event / festival / activation | `event:beach-please-2026` |
+| `content:` | Content item | `content:ig-selly-2026-05-25` |
+| `song:` | Song / release | `song:<artist>-<title>` |
+| `person:` | Person | `person:<first>-<last>` |
+| `account:` | Social account | `account:instagram:selly` |
+| `award:` | Award entry | `award:mmb-2026-grand-prix` |
+| `market:` | Country / city | `market:ro`, `market:ro-bucharest` |
 
-A chronological database of announcements, activities, events, publications and milestones.
+IDs are lowercase slugs without diacritics, built from the common name. **Never put legal forms in IDs** (`srl`, `sa`, `s.r.l.`, `ltd`, `romania` when it is only the country of a branch): `agency:godmother`, not `agency:godmother-srl`; put the legal name in `name` or `aliases` and registration numbers in `external_ids`. Use one ID per real-world entity; put name variants in `aliases`. A record label that also manages talent is one entity (`company:`) with both roles. Use `[CAMPAIGN_GRAPH_ID]` for the campaign researched here, and put `campaign_key:[CAMPAIGN_ID]` in its `external_ids`.
 
-### Deliverable 3 – Campaign Ecosystem Database
+**Every ID used anywhere (relationships, events, awards, songs, people, talents…) must have its own row in `entities.csv`.**
 
-| Entity ID | Entity | Entity type | Role | Related entities | Evidence URL |
-|---|---|---|---|---|---|
+**Reuse these existing graph IDs exactly** when you refer to the same real-world entity (they are already in the knowledge graph; creating a new ID for them creates a duplicate):
 
-### Deliverable 4 – Stakeholder Database
+[KNOWN_GRAPH_ENTITIES]
 
-A complete list of organizations and individuals involved, including their documented roles and relationships.
+## 8. RELATIONSHIP VOCABULARY (use exactly these types and directions)
 
-### Deliverable 5 – Activation and Event Database
+| Relationship | From → To | Properties to fill |
+|---|---|---|
+| FOR_BRAND | Campaign → Brand | role: main_sponsor / co_sponsor / retail_partner / prize_partner |
+| RUN_BY | Campaign → Company | role: advertiser / organizer (local legal entity) |
+| CREDITED_ON | Agency or Company → Campaign | role: creative / media / pr / digital / experiential / production / talent / music / technology |
+| PARTICIPATED_IN | Talent → Campaign | role (see Workstream D), deliverables, fee if public |
+| WORKED_WITH | Talent → Brand | type: ambassador / campaign / sponsored_post / event / product_collab / sync; via campaign ID if any |
+| REPRESENTED_BY | Talent → Agency or Company | exclusive: yes / no / unknown |
+| SIGNED_TO | Talent → Company (label) | contract type if public |
+| HAS_ACCOUNT | Talent or Brand → Account | verified |
+| CREATED | Talent or Brand or Agency → Content | |
+| PROMOTES | Content → Brand | promotion type: paid / gifting / organic / brand_owned |
+| PART_OF_CAMPAIGN | Content or Event → Campaign | |
+| PERFORMS | Talent → Song | role: main / featured / producer / songwriter |
+| RELEASED_BY | Song → Company (label) | |
+| USED_IN | Song → Campaign or Content or Event | usage: anthem / ad_soundtrack / performed_live / content_background |
+| PERFORMED_AT | Talent → Event | |
+| SPONSORS | Brand → Event | level if public |
+| ORGANIZED_BY | Event → Company or Agency | |
+| CLIENT_OF | Brand → Agency | services |
+| IN_GROUP | Brand → BrandGroup | |
+| COLLABORATED_WITH | Talent → Talent | context: song / content / event / campaign |
+| WORKS_AT | Person → Brand, Agency or Company | title |
+| CREDITED_PERSON_ON | Person → Campaign | role |
+| WON_AWARD | Campaign → Award | result: win / shortlist / nomination |
+| IN_MARKET | Talent, Brand, Campaign or Event → Market | |
+| COMPETES_WITH | Brand → Brand | same subcategory and market, different groups |
 
-| Activation ID | Name | Date | Location | Type | Participants | Brand integration | Evidence |
-|---|---|---|---|---|---|---|---|
+Every relationship has `valid_from` and `valid_to` (ISO dates, or `UNKNOWN`), a source URL, an evidence type and a confidence level. For campaign-related relationships, use the campaign dates when no narrower period is known, and say so in `notes`.
 
-### Deliverable 6 – Social Content Database
+## 9. DELIVERABLES
 
-All identified campaign-related publications, with direct URLs, dates, platforms and available performance metrics.
+1. **Executive campaign report** (narrative, concise): concept, objectives, mechanic, phases, participants and roles, results, awards. Cite sources inline.
+2. **Talent dossiers**: one short section per talent covering their role, accounts, representation, other brand partnerships (with competitor-overlap flags) and songs.
+3. **Ecosystem map**: who did what, with roles.
+4. **Knowledge gaps**: what is missing, which graph question it blocks (Q1–Q10), and where it could be found (e.g. "talent fee: not public; ask agency").
+5. **Structured Data Export** (mandatory, see Appendix): the tables are the most important output.
 
-### Deliverable 7 – KPI and Performance Database
+## 10. FINAL STANDARD
 
-| KPI | Value | Measurement period | Source | Data classification |
-|---|---:|---|---|---|
+Follow every lead between organizations, people, talents, brands, songs and events. Do not stop when the main campaign description has been found. If information is not publicly available, record the gap instead of guessing.
 
-### Deliverable 8 – Awards and Recognition Database
-
-All awards, nominations, categories, results and associated campaign credits.
-
-### Deliverable 9 – Financial Reconstruction
-
-Confirmed costs, disclosed financial values and separately labeled estimates.
-
-### Deliverable 10 – Competitive Benchmark
-
-Comparable campaigns and a factual comparison of their strategies, execution and results.
-
-### Deliverable 11 – Knowledge Gaps
-
-List missing information, unresolved questions and potential sources or stakeholders who could provide additional evidence.
-
-### Deliverable 12 – Complete Evidence Repository
-
-An organized bibliography containing every relevant source and its direct URL.
-
----
-
-## 8. DATA STRUCTURE FOR GRAPH ANALYTICS
-
-In addition to the narrative report, structure the research so it can be imported into a relational database or graph database.
-
-Create the following entity types:
-
-- Campaign
-- Brand
-- Product
-- Agency
-- Company
-- Person
-- Artist
-- Influencer
-- Creator
-- Festival
-- Event
-- Activation
-- Content
-- Platform
-- Award
-- KPI
-- Source
-- Audience
-- Location
-
-Identify relationships such as:
-
-- OWNED_BY
-- CREATED_BY
-- EXECUTED_BY
-- MANAGED_BY
-- SPONSORED_BY
-- PARTNERED_WITH
-- COLLABORATED_WITH
-- FEATURED_IN
-- PERFORMED_AT
-- ACTIVATED_AT
-- PROMOTED_BY
-- PUBLISHED_ON
-- DISTRIBUTED_BY
-- WON_AWARD
-- NOMINATED_FOR
-- MEASURED_BY
-- DOCUMENTED_BY
-
-For every relationship, capture:
-- Source entity.
-- Relationship type.
-- Target entity.
-- Campaign association.
-- Validity period, if known.
-- Evidence URL.
-- Confidence level.
-
-Where possible, provide separate structured CSV-ready tables for entities, relationships, content, events, KPIs and sources.
-
-Use stable identifiers and avoid creating duplicate entities when the same person or organization appears under different name variations.
-
----
-
-## 9. FINAL RESEARCH STANDARD
-
-The objective is to produce a complete, evidence-based reconstruction of the campaign, not a superficial overview.
-
-Investigate every relevant lead and follow the connections between organizations, people, brands, events and communication channels.
-
-Do not stop when the main campaign description has been found.
-
-Prioritize:
-1. Completeness.
-2. Evidence quality.
-3. Accurate attribution.
-4. Direct source links.
-5. Chronological accuracy.
-6. Measurable results.
-7. Ecosystem relationships.
-8. Structured, reusable data.
-
-If information is not publicly available, explicitly identify the gap rather than guessing.
-
-The final output must be sufficiently detailed to support professional marketing intelligence, competitive research, campaign benchmarking, brand partnership analysis, ecosystem mapping and data science / graph analytics.
-
-**Think like an investigative marketing intelligence team reconstructing an entire campaign from publicly available evidence.**
+**Think like an investigative team building a verified, dated, sourced map of who worked with whom, on what, when, and with what result.**
 
 ---
 
 ## APPENDIX – MACHINE-READABLE OUTPUT FORMAT (MANDATORY)
 
-At the end of the report, add a section titled `## Structured Data Export`. Inside it, emit each table below as a separate fenced code block. Each opening fence must have the form ```` ```csv filename=<name>.csv ````, where `<name>` is one of the names below. Use comma-separated values with a header row, and wrap any field containing commas, quotes or line breaks in double quotes. Use `UNKNOWN` for missing values; never leave a placeholder. Use the same stable IDs (e.g. `ENT-001`, `SRC-001`) across all tables.
+At the end of the report, add a section titled `## Structured Data Export`. Inside it, emit each table below as a separate fenced code block. Each opening fence must have the form ```` ```csv filename=<name>.csv ````, where `<name>` is one of the names below. Use comma-separated values with a header row, and wrap any field containing commas, quotes or line breaks in double quotes. Use `UNKNOWN` for missing values; never leave a placeholder. **Every row must have exactly as many fields as its header**: do not add columns. Use the entity IDs from Section 7 consistently across all tables. Separate multiple values inside one field with `;`. Emit every table even if it has only a header row. If a table is long, you may split it into several blocks with the same filename; the rows will be concatenated.
 
-1. `entities.csv`: entity_id, name, entity_type, aliases, description, campaign_role, evidence_url, confidence
-2. `relationships.csv`: source_entity_id, relationship_type, target_entity_id, campaign_id, valid_from, valid_to, evidence_url, confidence
-3. `timeline.csv`: date, date_status (CONFIRMED/ESTIMATED), activity, location, entity_ids, description, source_url
-4. `activations.csv`: activation_id, name, date, location, type, participants, brand_integration, attendance, evidence_url, confidence
-5. `content.csv`: content_id, platform, account, content_url, publication_date, content_type, views, likes, comments, shares, metrics_checked_at
-6. `kpis.csv`: kpi, value, unit, measurement_period, source_url, data_classification (ACTUAL/TARGET/ESTIMATE), confidence
-7. `awards.csv`: award_show, year, category, result (WIN/SHORTLIST/NOMINATION), level, credited_entities, source_url
-8. `financials.csv`: item, value, currency, classification (CONFIRMED/ESTIMATED), assumptions, source_url
-9. `sources.csv`: source_id, title, url, publisher, publication_date, source_type, evidence, confidence, related_entity_ids, last_verified
+1. `entities.csv`: entity_id, name, entity_type (Talent/Brand/BrandGroup/Agency/Company/Campaign/Event/Song/Person/Market/Award), subtype (talent type, agency type, company type, event type), aliases, description, country, city, website, category, subcategory, parent_group_id, external_ids (e.g. `cui:123;spotify:abc;youtube:UC…`), campaign_role, evidence_url, evidence_type, confidence
+2. `relationships.csv`: source_id, relationship_type, target_id, role, properties (`key=value;key=value`), campaign_id, valid_from, valid_to, evidence_url, evidence_type, confidence, notes
+3. `talents.csv`: talent_id, stage_name, legal_name (public only), talent_type, niche_topics, languages, city, country, management_agency_id, label_id, status, official_site, booking_contact (business only), evidence_url, evidence_type, confidence
+4. `accounts.csv`: account_id, owner_id, platform, handle, url, platform_id, verified, followers, followers_observed_at, metric_source (platform/third_party), evidence_url
+5. `talent_brand_history.csv`: talent_id, brand_id, brand_name, brand_category, brand_subcategory, parent_group_id, partnership_type, campaign_name, start_date, end_date, is_competitor_of_campaign_brand (yes/no), overlaps_campaign_period (yes/no/unknown), evidence_url, evidence_type, confidence
+6. `content.csv`: content_id, platform, account_id, creator_id, content_url, publication_date, format, brand_id, campaign_id, promotion_type (paid/gifting/organic/brand_owned/unknown), paid_label_visible (yes/no/unknown), song_id, views, likes, comments, shares, metrics_checked_at, evidence_type. Emit a content row only when you have its direct URL; describe content you could not locate in `gaps.csv` instead. Artworks (paintings, installations) are content with format `artwork`, not songs.
+7. `songs.csv`: song_id, title, artist_ids_with_roles (e.g. `talent:x=main;talent:y=featured`), label_id, release_date, isrc, spotify_url, youtube_url, usage_in_campaign, plays_or_views, metrics_checked_at, evidence_url, evidence_type, confidence
+8. `events.csv`: event_id, name, event_type, city, venue, start_date, end_date, organizer_id, sponsor_ids, talent_ids, brand_integration, attendance, campaign_id, evidence_url, evidence_type, confidence
+9. `timeline.csv`: date, date_status (CONFIRMED/ESTIMATED), activity, location, entity_ids, description, source_url
+10. `people.csv`: person_id, name, title, organization_id, campaign_role, public_profile_url, evidence_url, evidence_type, confidence
+11. `competitor_campaigns.csv`: campaign_name, brand_id, parent_group_id, subcategory, market, start_date, end_date, talent_ids, agency_ids, notes, evidence_url
+12. `kpis.csv`: kpi, value, unit, measurement_period, source_url, data_classification (ACTUAL/TARGET/ESTIMATE), confidence
+13. `awards.csv`: award_id, award_show, year, category, result (WIN/SHORTLIST/NOMINATION), level, credited_entity_ids, credited_as_listed, source_url
+14. `financials.csv`: item, value, currency, classification (CONFIRMED/ESTIMATED), applies_to_id, assumptions, source_url
+15. `sources.csv`: source_id, title, url, publisher, publication_date, evidence_type, evidence, confidence, related_entity_ids, last_verified
+16. `gaps.csv`: gap, entity_id, graph_question (Q1–Q10), why_it_matters, suggested_source

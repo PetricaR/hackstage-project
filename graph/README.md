@@ -20,6 +20,7 @@ Scripts resolve paths from this folder (`ROOT = graph/`), so keep the `scripts/`
 |---|---|---|
 | `talent_kg_bq.py` | Loads the knowledge-graph CSV export (Drive) into BigQuery and creates the property graph `talent_knowledge_graph` | `gcloud auth login --enable-gdrive-access`, BigQuery |
 | `talent_kg_page.py` | Queries that graph and renders `data/wbt/kg_bq/index.html` (`--render-only` reuses the saved JSON) | BigQuery |
+| `talent_kg_algorithms.py` | Graph algorithms on that graph, run in BigQuery: PageRank and degree on talents and brands, connected components, talent communities by brand portfolio (tables `kg_algo_*`); then rebuilds the graph so `Talent` nodes carry `pagerank`, `pagerank_rank`, `community_no` | BigQuery |
 | `talent_graph_data.py` | Collects who-follows-whom on Instagram between talents | instaloader + Instagram login |
 | `talent_graph_bq.py` | Loads the follow network into BigQuery Graph, runs GQL, renders `graph_bq/` (`--steps render` is offline) | BigQuery |
 | `artist_graph_data.py` / `artist_graph_render.py` | Same follow graph for an arbitrary list of artists | instaloader |

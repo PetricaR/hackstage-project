@@ -1,0 +1,42 @@
+{
+  "campaign_id": "MMB26-IQOS-ETU",
+  "campaign_title": "IQOS Enjoy the Unexpected",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T13:48:38+00:00",
+  "interaction_id": "v1_Chd1bEFkYTR2MUFzNi12ZElQLU1hSGtBTRIXdWxBZGE0djFBczYtdmRJUC1NYUhrQU0",
+  "finished_at": "2026-12-12T14:00:06+00:00",
+  "elapsed_seconds": 688.1,
+  "status": "completed",
+  "chars": 96650,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/campaign_timeline.png"
+  ],
+  "table_issues": {
+    "songs.csv": "header has 13 fields; mismatched rows: row 2: 14, row 3: 14"
+  },
+  "curation": {
+    "curated_at": "2026-12-12",
+    "data": "data/ = raw_tables -> services/kg_postprocess.py -> manual fixes in research_run/curate_data.py (web re-check of primary sources)",
+    "rebuild": "python data_campaigns/MMB26-IQOS-ETU/research_run/curate_data.py",
+    "quality_report": "research_run/quality_report.md"
+  }
+}

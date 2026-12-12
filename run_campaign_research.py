@@ -1,11 +1,12 @@
 """
-Run Gemini Deep Research for one campaign from data/campaigns.csv.
+Run Gemini Deep Research for one campaign from data_campaigns/campaigns.csv.
 
   python run_campaign_research.py                          # first campaign (index 0)
   python run_campaign_research.py --campaign-id MMB26-COKE-TOUR
   python run_campaign_research.py --dry-run                # write prompt only, no API call
   python run_campaign_research.py --stream                 # live thought summaries
   python run_campaign_research.py --campaign-id MMB26-COKE-TOUR --resume <interaction_id>
+  python run_campaign_research.py --campaign-id MMB26-COKE-TOUR --postprocess   # rebuild data/ from raw tables
 """
 import argparse
 import json
@@ -16,7 +17,10 @@ from services.campaign_research_service import (
     CSV_PATH,
     DEEP_RESEARCH_AGENT,
     build_prompt,
+    RUN_SUBDIR,
     campaign_dir,
+    sub_dir,
+    postprocess,
     load_campaign,
     run_campaign,
 )
@@ -30,6 +34,8 @@ def main() -> int:
     p.add_argument("--dry-run", action="store_true", help="build and save the prompt, do not call the API")
     p.add_argument("--stream", action="store_true", help="stream thought summaries live (with reconnect)")
     p.add_argument("--resume", metavar="INTERACTION_ID", help="resume polling an existing interaction")
+    p.add_argument("--postprocess", action="store_true",
+                   help="only rebuild data/ from research_run/raw_tables (graph alignment, repairs, enrichment)")
     p.add_argument("--poll-seconds", type=int, default=10)
     args = p.parse_args()
 
@@ -42,10 +48,17 @@ def main() -> int:
 
     if args.dry_run:
         prompt = build_prompt(row)
-        path = campaign_dir(cid) / "prompt.md"
+        # prompt_preview.md, so a dry run never overwrites the prompt of a completed run
+        path = sub_dir(campaign_dir(cid), RUN_SUBDIR) / "prompt_preview.md"
         path.write_text(prompt, encoding="utf-8")
         print(f"\nPrompt written to {path} ({len(prompt):,} chars)\n")
-        print(prompt.split("## 3. PRIMARY OBJECTIVE")[0])  # show the filled input section
+        print(prompt.split("## 3. ")[0])  # show the filled input section
+        return 0
+
+    if args.postprocess:
+        summary = postprocess(campaign_dir(cid), cid)
+        print(json.dumps(summary, indent=2, ensure_ascii=False))
+        print(f"Report: {campaign_dir(cid) / RUN_SUBDIR / 'quality_report.md'}")
         return 0
 
     meta = run_campaign(row, stream=args.stream, resume_id=args.resume, poll_seconds=args.poll_seconds)

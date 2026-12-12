@@ -415,7 +415,7 @@ const animateTo = () => {
 // ---------- GQL panels ----------
 const KW = new Set(('GRAPH GRAPH_TABLE MATCH OPTIONAL RETURN WHERE LET ANY SHORTEST NOT EXISTS GROUP BY ORDER LIMIT DISTINCT SELECT FROM JOIN LEFT CROSS USING WITH AS ON ' +
   'CREATE OR REPLACE TABLE PROPERTY NODE EDGE TABLES KEY SOURCE DESTINATION REFERENCES LABEL PROPERTIES ALL COLUMNS EXCEPT NO AND IS NULL DESC COUNT COUNTIF ' +
-  'ARRAY_AGG ARRAY_CONCAT ARRAY_LENGTH TO_JSON UNNEST OFFSET IFNULL IF ROUND SUM LABELS TRUE FALSE IN').split(' '));
+  'ARRAY_AGG ARRAY_CONCAT ARRAY_LENGTH TO_JSON UNNEST OFFSET IFNULL IF ROUND SUM LABELS TRUE FALSE IN QUALIFY OVER PARTITION ROW_NUMBER ANY_VALUE').split(' '));
 const LABELS = new Set(['Entity', 'Talent', 'Brand', 'Campaign', 'Agency', 'Company', 'Festival', 'Unclear', 'Account', ...presentPreds, 'HAS_ACCOUNT']);
 const hl = sql => esc(sql).replace(/(:?)\b([A-Za-z_][A-Za-z0-9_]*)\b/g, (m, colon, w) =>
   colon && LABELS.has(w) ? `:<span class="lab">${w}</span>` : KW.has(w) ? `${colon}<b>${w}</b>` : m);
@@ -476,7 +476,7 @@ const tiles = n => {
   return `<div class="kp">${T2.map(([v, l]) => `<div><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>`;
 };
 const metaFor = n => {
-  const p = n.p, bits = [];
+  const p = n.p, bits = [...algoMeta(n)];
   if (p.gtu_categories?.length) bits.push(`<b>GTU categories</b> ${esc(p.gtu_categories.join(', '))}`);
   if (p.position_label) bits.push(`<b>Position</b> ${esc(p.position_label)}`);
   if (p.category) bits.push(`<b>Category</b> ${esc(p.category === 'Unknown' ? 'unknown' : p.category + ' · ' + p.subcategory)}`);
@@ -540,6 +540,59 @@ const gapsHtml = () => {
       const t = gapTarget(it.entity_id); return `<li>${t ? lnk(t) : esc(it.name)}${it.detail ? ` <span style="color:var(--muted)">${esc(it.detail)}</span>` : ''}${r.entity_type === 'fact' ? ` <span style="color:var(--muted)">${esc(it.name)}</span>` : ''}</li>`; }).join('')}</ul></details></li>`).join('')}</ol>`).join('');
 };
 
+// ---------- graph algorithms (scripts/talent_kg_algorithms.py) ----------
+const ALG = new Map((RES.algo_nodes || []).map(r => [r.node_id, r]));
+const COMM = RES.algo_communities || [], COMMS = COMM.filter(c => c.n_talents > 1);
+const algTalents = (RES.algo_nodes || []).filter(r => r.node_type === 'talent'), algBrands = (RES.algo_nodes || []).filter(r => r.node_type === 'brand');
+const commOf = no => COMM.find(c => c.community_no === no);
+const subsTxt = c => (c?.top_subcategories || []).slice(0, 3).map(s => s.subcategory).join(', ');
+const modularity = d3.sum(COMM, c => c.modularity || 0);
+const algoInsight = () => {
+  if (!algTalents.length) return '';
+  const top = algTalents.slice(0, 3).map(r => byId.get(r.node_id)?.label || r.node_id);
+  const big = COMMS.slice(0, 2).map(c => `${subsTxt(c)} (${c.n_talents} talents)`);
+  return `<li><b>Who sits at the centre.</b> By PageRank on the brand-tie network, ${esc(list(top))} are the most central talents. Talents fall into ${plural(COMMS.length, 'community', 'communities')} of two or more by shared brands and subcategories; the largest are ${esc(list(big))}. Portfolios, not audiences: audience data is not in the graph yet.</li>`;
+};
+const algoHtml = () => {
+  if (!algTalents.length) return `<h3 class="big">Network algorithms</h3><p class="none">Not computed yet: run <code>scripts/talent_kg_algorithms.py</code>, then rebuild this page.</p>`;
+  const tmax = d3.max(algTalents, r => r.pagerank) || 1, bmax = d3.max(algBrands, r => r.pagerank) || 1;
+  const rankList = (rows, max, via) => `<ol class="rank">${rows.map(r => `<li><span>${lnkId(r.node_id)}</span><b>${r.pagerank.toFixed(2)}</b><span class="bar"><span style="width:${r.pagerank / max * 100}%"></span></span><span class="via">${via(r)}</span></li>`).join('')}</ol>`;
+  const member = t => `${lnkId(t.talent_id, t.name)}${t.label_stable === false ? '<sup title="label flipped on the last iterations">*</sup>' : ''}`;
+  const comps = d3.rollups(RES.algo_components || [], v => ({n: v.length, big: d3.max(v, r => r.n_talents), single: v.filter(r => r.n_talents === 1).length}), r => r.network);
+  const singles = COMM.length - COMMS.length;
+  return `<h3 class="big">Network algorithms</h3>
+    <p class="tables">Computed in BigQuery by <code>scripts/talent_kg_algorithms.py</code> on the talent - brand network: ${algTalents.length} talents and ${algBrands.length} brands joined by <code>BRAND_TIE</code> (read with <code>GRAPH_TABLE</code>, duplicate brands merged, group campaigns down-weighted). PageRank 1.0 = an average node. The results are also properties of every <code>Talent</code> node: <code>pagerank</code>, <code>pagerank_rank</code>, <code>community_no</code>, <code>community_label_stable</code>. The view behind those nodes reads the results at query time, so a new run of the algorithms shows up in GQL without rebuilding the graph.</p>
+    <h3>Most central talents <span>PageRank</span></h3>
+    ${rankList(algTalents.slice(0, 12), tmax, r => `${plural(r.degree, 'brand')} · ${plural(r.n_subcategories || 0, 'subcategory', 'subcategories')}${r.community_no ? ' · community ' + r.community_no : ''}`)}
+    <h3>Most central brands <span>PageRank</span></h3>
+    ${rankList(algBrands.slice(0, 10), bmax, r => `${plural(r.degree, 'talent')} tied · weighted ${r.weighted_degree.toFixed(1)}`)}
+    ${gql('algo_nodes')}
+    <h3>Communities <span>similar brand portfolios</span></h3>
+    <p class="tables">Label propagation on talent pairs that share brands (or brands of the same subcategory, at a quarter of the weight). Most central member first.${singles ? ` ${plural(singles, 'talent')} with no similar talent form communities of one and are not listed.` : ''} Modularity ${modularity.toFixed(2)}.</p>
+    <ol class="rank">${COMMS.map(c => `<li><span><b>#${c.community_no}</b> ${esc(subsTxt(c))}</span><b>${c.n_talents}</b><span class="via">${c.talents.slice(0, 8).map(member).join(' ')}${c.talents.length > 8 ? `<details class="ev"><summary>${c.talents.length - 8} more</summary><p>${c.talents.slice(8).map(member).join(' ')}</p></details>` : ''}<br><small>top brands: ${esc((c.top_brands || []).map(b => `${b.name} (${b.n_talents})`).join(', '))}</small></span></li>`).join('')}</ol>
+    ${COMMS.some(c => c.n_unstable) ? '<p class="meta">* flipped between two labels on the last iterations; kept in the community with the smaller label.</p>' : ''}
+    ${gql('algo_communities')}
+    ${(RES.algo_graph || []).length ? `<h3>Read back from the graph <span>GQL on Talent properties</span></h3>
+    <table><thead><tr><th>Community</th><th>Talents</th><th>Most central</th><th>PageRank</th><th>Border</th></tr></thead><tbody>${RES.algo_graph.filter(r => r.talents > 1).map(r => `<tr><td>#${r.community_no}</td><td>${r.talents}</td><td>${lnkId(r.most_central_id, r.most_central)}</td><td>${r.top_pagerank.toFixed(2)}</td><td>${r.border || ''}</td></tr>`).join('')}</tbody></table>
+    ${gql('algo_graph')}` : ''}
+    <h3>Connected components</h3>
+    <table><thead><tr><th>Network</th><th>Components</th><th>Largest (talents)</th><th>With one talent</th></tr></thead><tbody>${comps.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.n}</td><td>${v.big}</td><td>${v.single}</td></tr>`).join('')}</tbody></table>
+    ${gql('algo_components')}
+    <h3>Runs</h3>
+    <table><thead><tr><th>Algorithm</th><th>Iterations</th><th>Converged</th><th>Note</th></tr></thead><tbody>${(RES.algo_runs || []).map(r => `<tr><td>${esc(r.algorithm)} <small>${esc(r.params)}</small></td><td>${r.iterations}</td><td>${r.converged ? 'yes' : 'no'}</td><td>${esc(r.note || '')}</td></tr>`).join('')}</tbody></table>
+    ${gql('algo_runs')}`;
+};
+const algoMeta = n => {
+  const a = ALG.get(n.id); if (!a) return [];
+  const bits = [`<b>Centrality</b> PageRank ${a.pagerank.toFixed(2)} · #${a.pagerank_rank} of ${n.type === 'talent' ? algTalents.length + ' talents' : algBrands.length + ' brands'}`];
+  const c = a.community_no && commOf(a.community_no);
+  if (c && c.n_talents > 1) {
+    const others = c.talents.filter(t => t.talent_id !== n.id);
+    bits.push(`<b>Community #${c.community_no}</b> ${esc(subsTxt(c))}${a.community_label_stable === false ? ' · <span class="badge">border</span>' : ''}<br>${others.slice(0, 10).map(t => lnkId(t.talent_id, t.name)).join(' ')}${others.length > 10 ? ` <small>+${others.length - 10} more</small>` : ''}`);
+  } else if (c) bits.push('<b>Community</b> none: no talent with a shared brand or subcategory');
+  return bits;
+};
+
 function renderInsp() {
   const el = $('insp'), n = S.sel;
   if (!n) {
@@ -556,6 +609,7 @@ function renderInsp() {
         ${ovF && ovN ? `<li><b>Followers share brands.</b> Talents who follow each other on Instagram share a brand in ${(ovF.rate * 100).toFixed(1)}% of pairs, against ${(ovN.rate * 100).toFixed(1)}% for pairs that don't (${linked} linked talents only, so a hint, not a finding).</li>` : ''}
         ${(RES.conflicts || []).length ? (() => { const all = RES.conflicts, ov = all.filter(c => c.timing === 'overlapping'), ot = new Set(ov.map(c => c.talent_id)), sep = all.filter(c => c.timing === 'separate');
           return `<li><b>Exclusivity: ${plural(ov.length, 'pair')} to check.</b> ${plural(ot.size, 'talent')} worked with competing brands (same subcategory, different owner group) in the same period: ${esc(list([...ot].map(id => byId.get(id)?.label || id)))}. Another ${sep.length} ${sep.length === 1 ? 'pair is' : 'pairs are'} years apart and probably fine.</li>`; })() : ''}
+        ${algoInsight()}
         <li><b>Open items.</b> ${plural(unclear.length, 'unclassified name')} credited on campaigns, ${plural((DATA.unresolved || []).length, 'unresolved question')}${isolated.length ? `, and ${esc(list(isolated.map(x => x.label)))} with no relations` : ''}.</li></ul>
 
       <h3 class="big">Graph answers</h3>
@@ -580,6 +634,8 @@ function renderInsp() {
       <h3>Open questions <span>${(DATA.unresolved || []).length}</span></h3>
       <ol class="rank">${(DATA.unresolved || []).map(u => `<li><span>${esc(u.name)}</span><span class="via">${u.context_entity_id && byId.has(u.context_entity_id) ? lnk(byId.get(u.context_entity_id)) + ' · ' : esc(u.context) + ' · '}${esc(u.reason)}</span></li>`).join('')}</ol>
       ${gql('unresolved')}
+
+      ${algoHtml()}
 
       <h3 class="big">Possible exclusivity conflicts</h3>
       <p class="tables">One talent, two brands in the same subcategory, different owner groups; the years of the two ties decide whether they overlap. Categories and owner groups come from <code>kg_brand_category</code>; most were assigned from general knowledge and are marked for review.</p>

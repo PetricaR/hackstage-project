@@ -30,6 +30,7 @@ import sys
 from pathlib import Path
 
 import requests
+from google.api_core.exceptions import NotFound
 from google.cloud import bigquery
 
 FOLDER_ID = "1y3xOleHk5CbdSPk1z7kPne7GitKduksJ"
@@ -48,6 +49,14 @@ def gcloud_token() -> str:
     return subprocess.run(
         [gcloud, "auth", "print-access-token"], capture_output=True, text=True, check=True
     ).stdout.strip()
+
+
+def has_table(c: bigquery.Client, table: str) -> bool:
+    try:
+        c.get_table(table)
+        return True
+    except NotFound:
+        return False
 
 
 def run(c: bigquery.Client, sql: str, ds: str) -> list[dict]:
@@ -415,9 +424,15 @@ def views(c: bigquery.Client, ds: str) -> tuple[list[str], list[str]]:
                 f"WHERE e.entity_type = '{t}'"
             )
         elif t == "talent":
-            extra = (", l.wbt_handle AS ig_network_handle, w.followers AS ig_followers"
-                     f" FROM {q['kg_entity']} e LEFT JOIN {q['kg_wbt_link']} l USING (entity_id)"
-                     f" LEFT JOIN {q['wbt_talent']} w ON w.handle = l.wbt_handle")  # fmt: skip
+            # graph-algorithm results (scripts/talent_kg_algorithms.py); typed NULLs until that has run once
+            algo = has_table(c, f"{ds}.kg_algo_node_metrics")
+            extra = (", l.wbt_handle AS ig_network_handle, w.followers AS ig_followers, "
+                     + ("m.pagerank, m.pagerank_rank, m.community_no, m.community_label_stable" if algo else
+                        "CAST(NULL AS FLOAT64) AS pagerank, CAST(NULL AS INT64) AS pagerank_rank, "
+                        "CAST(NULL AS INT64) AS community_no, CAST(NULL AS BOOL) AS community_label_stable")
+                     + f" FROM {q['kg_entity']} e LEFT JOIN {q['kg_wbt_link']} l USING (entity_id)"
+                     f" LEFT JOIN {q['wbt_talent']} w ON w.handle = l.wbt_handle"
+                     + (f" LEFT JOIN `{ds}.kg_algo_node_metrics` m ON m.node_id = e.entity_id" if algo else ""))  # fmt: skip
             cols = ", ".join(f"e.{x.strip()}" for x in TYPE_COLS[t].split(","))
             sql = f"SELECT e.entity_id, e.entity_type, e.name, {cols}{extra} WHERE e.entity_type = '{t}'"
         elif t == "brand":

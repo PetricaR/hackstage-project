@@ -197,6 +197,67 @@ FROM kg_v_brand_conflicts
 ORDER BY CASE timing WHEN 'overlapping' THEN 1 WHEN 'unknown' THEN 2 ELSE 3 END, strength, latest_year DESC, talent""",
     },
     {
+        "key": "algo_nodes",
+        "optional": True,
+        "title": "PageRank, components and communities per talent and brand",
+        "about": "Plain SQL over kg_algo_node_metrics, written by scripts/talent_kg_algorithms.py: weighted PageRank on "
+        "the talent - brand network read with GRAPH_TABLE (1.0 = an average node), connected components, and the "
+        "label-propagation community of each talent.",
+        "sql": """SELECT node_id, node_type, degree, weighted_degree, n_subcategories, pagerank, pagerank_rank,
+  component_brand, component_category, community_no, community_label_stable
+FROM kg_algo_node_metrics
+ORDER BY node_type, pagerank DESC""",
+    },
+    {
+        "key": "algo_communities",
+        "optional": True,
+        "title": "Communities of talents with similar brand portfolios",
+        "about": "Plain SQL over kg_algo_community: label propagation on kg_algo_talent_similarity (two talents are "
+        "similar when they share brands, or brands of the same subcategory at a quarter of the weight).",
+        "sql": """SELECT community_no, n_talents, n_unstable, talents, top_subcategories, top_brands, internal_weight, modularity
+FROM kg_algo_community
+ORDER BY community_no""",
+    },
+    {
+        "key": "algo_components",
+        "optional": True,
+        "title": "Connected components",
+        "about": "Plain SQL over kg_algo_component: components of the talent - brand network, and of the same network "
+        "with one node per brand subcategory.",
+        "sql": """SELECT network, component_no, ANY_VALUE(n_talents) AS n_talents, ANY_VALUE(n_nodes) AS n_nodes
+FROM kg_algo_component
+GROUP BY network, component_no
+ORDER BY network, component_no""",
+    },
+    {
+        "key": "algo_graph",
+        "optional": True,
+        "title": "Communities read back from Talent node properties",
+        "about": "GQL over the graph itself: kg_n_talent, the view behind Talent nodes, reads kg_algo_node_metrics at "
+        "query time, so pagerank, pagerank_rank, community_no and community_label_stable are node properties and a "
+        "new run of the algorithms shows up here without rebuilding the graph.",
+        "sql": f"""GRAPH {G}
+MATCH (t:Talent)
+WHERE t.community_no IS NOT NULL
+RETURN t.community_no AS community_no, COUNT(*) AS talents,
+  ARRAY_AGG(t.entity_id ORDER BY t.pagerank DESC LIMIT 1)[OFFSET(0)] AS most_central_id,
+  ARRAY_AGG(t.name ORDER BY t.pagerank DESC LIMIT 1)[OFFSET(0)] AS most_central,
+  ROUND(MAX(t.pagerank), 2) AS top_pagerank,
+  COUNTIF(NOT t.community_label_stable) AS border
+GROUP BY community_no
+ORDER BY community_no""",
+    },
+    {
+        "key": "algo_runs",
+        "optional": True,
+        "title": "Algorithm runs",
+        "about": "Plain SQL over kg_algo_runs: the latest run of each iterative algorithm.",
+        "sql": """SELECT algorithm, params, run_at, iterations, converged, last_change, note
+FROM kg_algo_runs
+QUALIFY ROW_NUMBER() OVER (PARTITION BY algorithm, params ORDER BY run_at DESC) = 1
+ORDER BY algorithm, params""",
+    },
+    {
         "key": "gaps",
         "title": "Data gaps",
         "about": "Plain SQL over kg_data_gaps: one row per missing piece of information; priority 1 blocks an analysis.",
@@ -240,6 +301,7 @@ def compact(d: dict, drop: tuple[str, ...] = ()) -> dict:
 
 
 def query_all(project: str, dataset: str) -> dict:
+    from google.api_core.exceptions import NotFound  # noqa: PLC0415
     from google.cloud import bigquery  # noqa: PLC0415
 
     ds = f"{project}.{dataset}"
@@ -250,8 +312,15 @@ def query_all(project: str, dataset: str) -> dict:
     for q in QUERIES:
         t0 = time.perf_counter()
         q = {**q, "sql": q["sql"].replace("__DATASET__", dataset)}
-        job = client.query(q["sql"], job_config=cfg)
-        rows = [dict(r.items()) for r in job.result()]
+        try:
+            job = client.query(q["sql"], job_config=cfg)
+            rows = [dict(r.items()) for r in job.result()]
+        except NotFound as e:
+            if not q.get("optional"):
+                raise
+            log(f"{q['key']:<10} skipped: {e.message} (run scripts/talent_kg_algorithms.py)")
+            results[q["key"]] = []
+            continue
         results[q["key"]] = rows
         stats.append({**q, "job_id": job.job_id, "bytes_processed": job.total_bytes_processed or 0,
                       "cache_hit": bool(job.cache_hit), "ms": round((time.perf_counter() - t0) * 1000),
@@ -292,7 +361,8 @@ def query_all(project: str, dataset: str) -> dict:
         "pics": {r["entity_id"]: r["profile_pic"] for r in results["pics"]},
         "results": {
             k: results[k]
-            for k in ("brands", "talents", "groups", "tiers", "recency", "credits", "overlap", "owners", "conflicts", "gaps")
+            for k in ("brands", "talents", "groups", "tiers", "recency", "credits", "overlap", "owners", "conflicts", "gaps",
+                      "algo_nodes", "algo_communities", "algo_components", "algo_runs", "algo_graph")
         },
         "unresolved": results["unresolved"],
         "ddl": ddl,

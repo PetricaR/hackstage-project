@@ -1,0 +1,915 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -------------------------------------------------------------------------
+ * Material 3 color roles (Google baseline blue), as RGB channels so Tailwind
+ * opacity modifiers work: `bg-on-surface/8` is the M3 hover state layer.
+ * ---------------------------------------------------------------------- */
+@layer base {
+  :root {
+    color-scheme: light dark;
+
+    --md-primary: 11 87 208;
+    --md-on-primary: 255 255 255;
+    --md-primary-container: 211 227 253;
+    --md-on-primary-container: 4 30 73;
+    --md-secondary-container: 194 231 255;
+    --md-on-secondary-container: 0 29 53;
+    --md-success: 20 108 46;
+    --md-success-container: 196 238 208;
+    --md-on-success-container: 7 39 17;
+    --md-warning-container: 254 239 195;
+    --md-on-warning-container: 92 63 0;
+    --md-error: 179 38 30;
+    --md-on-error: 255 255 255;
+    --md-error-container: 249 222 220;
+    --md-on-error-container: 65 14 11;
+    --md-surface: 255 255 255;
+    --md-surface-container-lowest: 255 255 255;
+    --md-surface-container-low: 248 250 253;
+    --md-surface-container: 240 244 249;
+    --md-surface-container-high: 233 238 246;
+    --md-surface-container-highest: 221 227 234;
+    --md-on-surface: 31 31 31;
+    --md-on-surface-variant: 68 71 70;
+    --md-outline: 116 119 117;
+    --md-outline-variant: 196 199 197;
+    --md-inverse-surface: 48 48 48;
+    --md-inverse-on-surface: 242 242 242;
+    --md-inverse-primary: 168 199 250;
+    --md-scrim: 0 0 0;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      --md-primary: 168 199 250;
+      --md-on-primary: 6 46 111;
+      --md-primary-container: 8 66 160;
+      --md-on-primary-container: 211 227 253;
+      --md-secondary-container: 0 74 119;
+      --md-on-secondary-container: 194 231 255;
+      --md-success: 109 213 140;
+      --md-success-container: 15 82 35;
+      --md-on-success-container: 196 238 208;
+      --md-warning-container: 86 62 0;
+      --md-on-warning-container: 254 239 195;
+      --md-error: 242 184 181;
+      --md-on-error: 96 20 16;
+      --md-error-container: 140 29 24;
+      --md-on-error-container: 249 222 220;
+      --md-surface: 19 19 20;
+      --md-surface-container-lowest: 14 14 14;
+      --md-surface-container-low: 27 27 28;
+      --md-surface-container: 30 31 32;
+      --md-surface-container-high: 40 42 44;
+      --md-surface-container-highest: 51 53 55;
+      --md-on-surface: 227 227 227;
+      --md-on-surface-variant: 196 199 197;
+      --md-outline: 142 145 143;
+      --md-outline-variant: 68 71 70;
+      --md-inverse-surface: 227 227 227;
+      --md-inverse-on-surface: 48 48 48;
+      --md-inverse-primary: 11 87 208;
+    }
+  }
+
+  :root[data-theme='light'] {
+    color-scheme: light;
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --md-primary: 168 199 250;
+    --md-on-primary: 6 46 111;
+    --md-primary-container: 8 66 160;
+    --md-on-primary-container: 211 227 253;
+    --md-secondary-container: 0 74 119;
+    --md-on-secondary-container: 194 231 255;
+    --md-success: 109 213 140;
+    --md-success-container: 15 82 35;
+    --md-on-success-container: 196 238 208;
+    --md-warning-container: 86 62 0;
+    --md-on-warning-container: 254 239 195;
+    --md-error: 242 184 181;
+    --md-on-error: 96 20 16;
+    --md-error-container: 140 29 24;
+    --md-on-error-container: 249 222 220;
+    --md-surface: 19 19 20;
+    --md-surface-container-lowest: 14 14 14;
+    --md-surface-container-low: 27 27 28;
+    --md-surface-container: 30 31 32;
+    --md-surface-container-high: 40 42 44;
+    --md-surface-container-highest: 51 53 55;
+    --md-on-surface: 227 227 227;
+    --md-on-surface-variant: 196 199 197;
+    --md-outline: 142 145 143;
+    --md-outline-variant: 68 71 70;
+    --md-inverse-surface: 227 227 227;
+    --md-inverse-on-surface: 48 48 48;
+    --md-inverse-primary: 11 87 208;
+  }
+
+  html {
+    accent-color: rgb(var(--md-primary));
+    scrollbar-color: rgb(var(--md-on-surface) / 0.24) transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-surface font-sans text-on-surface antialiased;
+    overflow: hidden;
+    font-optical-sizing: auto;
+    /* Scale fallback fonts to Google Sans Flex's x-height while it loads. */
+    font-size-adjust: from-font;
+  }
+
+  ::selection {
+    background: rgb(var(--md-primary) / 0.24);
+  }
+
+  /* One focus treatment for every interactive element (keyboard only). */
+  :focus-visible {
+    outline: 2px solid rgb(var(--md-primary));
+    outline-offset: 2px;
+  }
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+}
+
+/* Thin themed scrollbars; macOS overlay scrollbars need scrollbar-width. */
+.scroll-thin {
+  scrollbar-width: thin;
+}
+
+@layer components {
+  /* Gemini-style multi-hue gradient used for the AI mark and greeting. */
+  .ai-gradient-text {
+    background: linear-gradient(74deg, #4285f4 0%, #9b72cb 45%, #d96570 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Loading text shimmer for the agent's live status line. */
+  .shimmer-text {
+    background: linear-gradient(
+        90deg,
+        rgb(var(--md-on-surface-variant)) 0%,
+        rgb(var(--md-on-surface-variant)) 40%,
+        rgb(var(--md-on-surface) / 0.95) 50%,
+        rgb(var(--md-on-surface-variant)) 60%,
+        rgb(var(--md-on-surface-variant)) 100%
+      )
+      0 0 / 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 2s linear infinite;
+  }
+
+  .spin-slow {
+    animation: spin 2.4s linear infinite;
+  }
+
+  /* --------------------------------------------------------------------
+   * Agent markdown (react-markdown output). Styled here instead of per
+   * element so streamed content stays cheap to re-render.
+   * ----------------------------------------------------------------- */
+  .md {
+    @apply text-body-lg text-on-surface;
+    overflow-wrap: anywhere;
+  }
+  .md > * + * {
+    margin-top: 0.875rem;
+  }
+  .md h1,
+  .md h2,
+  .md h3,
+  .md h4,
+  .md h5,
+  .md h6 {
+    @apply text-on-surface;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+  .md > :first-child {
+    margin-top: 0;
+  }
+  .md .md-h1 {
+    @apply text-title-lg;
+    font-weight: 600;
+  }
+  .md .md-h2 {
+    @apply text-title-lg;
+    font-weight: 500;
+  }
+  .md .md-h3 {
+    @apply text-title-md;
+    font-weight: 600;
+  }
+  .md .md-h4,
+  .md .md-h5,
+  .md .md-h6 {
+    @apply text-title-sm;
+    font-weight: 600;
+  }
+  .md p {
+    white-space: pre-line;
+  }
+  .md strong {
+    font-weight: 600;
+  }
+  .md a {
+    color: rgb(var(--md-primary));
+    text-decoration: underline;
+    text-decoration-color: rgb(var(--md-primary) / 0.4);
+    text-underline-offset: 3px;
+    border-radius: 2px;
+  }
+  .md a:hover {
+    text-decoration-color: rgb(var(--md-primary));
+  }
+  .md ul,
+  .md ol {
+    padding-left: 1.5rem;
+  }
+  .md ul {
+    list-style: disc;
+  }
+  .md ol {
+    list-style: decimal;
+  }
+  .md li + li {
+    margin-top: 0.375rem;
+  }
+  .md li > ul,
+  .md li > ol {
+    margin-top: 0.375rem;
+  }
+  .md li::marker {
+    color: rgb(var(--md-on-surface-variant));
+  }
+  .md blockquote {
+    border-left: 3px solid rgb(var(--md-outline-variant));
+    padding-left: 1rem;
+    color: rgb(var(--md-on-surface-variant));
+  }
+  .md hr {
+    border: 0;
+    border-top: 1px solid rgb(var(--md-outline-variant));
+    margin: 1.5rem 0;
+  }
+  .md :not(pre) > code {
+    @apply font-mono;
+    font-size: 0.875em;
+    padding: 0.125rem 0.375rem;
+    border-radius: 0.375rem;
+    background: rgb(var(--md-surface-container-high));
+  }
+  .md pre {
+    @apply font-mono text-body-md;
+    padding: 1rem;
+    border-radius: 1rem;
+    overflow-x: auto;
+    background: rgb(var(--md-surface-container));
+    scrollbar-width: thin;
+  }
+  .md .md-table {
+    overflow-x: auto;
+    border: 1px solid rgb(var(--md-outline-variant));
+    border-radius: 1rem;
+    scrollbar-width: thin;
+  }
+  .md table {
+    @apply text-body-md;
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+  .md th {
+    @apply text-label-lg;
+    text-align: left;
+    white-space: nowrap;
+    color: rgb(var(--md-on-surface-variant));
+    background: rgb(var(--md-surface-container));
+  }
+  .md th,
+  .md td {
+    padding: 0.625rem 0.875rem;
+    vertical-align: top;
+  }
+  .md tbody tr + tr td {
+    border-top: 1px solid rgb(var(--md-outline-variant) / 0.7);
+  }
+  .md img {
+    max-width: 100%;
+    border-radius: 0.75rem;
+  }
+  .md input[type='checkbox'] {
+    margin-right: 0.375rem;
+  }
+
+  /* Compact variant for the agent's reasoning trace. */
+  .md.md-compact {
+    @apply text-body-md text-on-surface-variant;
+  }
+  .md.md-compact > * + * {
+    margin-top: 0.5rem;
+  }
+  .md.md-compact :is(h3, h4, h5, h6) {
+    @apply text-title-sm text-on-surface;
+    margin-top: 0.75rem;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.animate-rise-in {
+  animation: rise-in 280ms cubic-bezier(0.05, 0.7, 0.1, 1) both;
+}
+
+/* ==========================================================================
+ * Top-layer surfaces: <dialog>, menus, snackbar, tooltip.
+ * Entry uses @starting-style; exit transitions `display` + `overlay` with
+ * allow-discrete. Where that is unsupported, closeTopLayer() (lib/topLayer.js)
+ * sets [data-closing] so the same transition runs before closing.
+ * ======================================================================= */
+
+.md-dialog {
+  margin: auto;
+  padding: 0;
+  border: 1px solid transparent; /* becomes visible in forced-colors mode */
+  border-radius: 1.75rem;
+  width: min(28rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 4rem);
+  color: rgb(var(--md-on-surface));
+  background: rgb(var(--md-surface-container-high));
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.3), 0 4px 8px 3px rgb(0 0 0 / 0.15);
+  opacity: 0;
+  transform: scale(0.95);
+  transition-property: opacity, transform;
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+.md-dialog:modal {
+  overscroll-behavior: contain;
+}
+.md-dialog::backdrop {
+  background-color: rgb(0 0 0 / 0);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  transition-property: background-color;
+  transition-duration: 200ms;
+}
+.md-dialog[open]:where(:not([data-closing])) {
+  opacity: 1;
+  transform: scale(1);
+}
+.md-dialog[open]:where(:not([data-closing]))::backdrop {
+  background-color: rgb(0 0 0 / 0.32);
+}
+@starting-style {
+  .md-dialog[open]:where(:not([data-closing])) {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  .md-dialog[open]:where(:not([data-closing]))::backdrop {
+    background-color: rgb(0 0 0 / 0);
+  }
+}
+
+@supports (overlay: auto) {
+  .md-dialog,
+  .md-menu {
+    transition-property: opacity, transform, display, overlay;
+    transition-behavior: allow-discrete;
+  }
+  .md-snackbar {
+    transition-property: opacity, translate, display, overlay;
+    transition-behavior: allow-discrete;
+  }
+  .md-dialog::backdrop {
+    transition-property: background-color, display, overlay;
+    transition-behavior: allow-discrete;
+  }
+}
+
+/* Overflow menu (popover="auto"). */
+.md-menu {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  overflow: visible;
+  color: rgb(var(--md-on-surface));
+  opacity: 0;
+  transform: translateY(-4px);
+  transition-property: opacity, transform;
+  transition-duration: 150ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  z-index: 80; /* only matters for the no-popover fallback */
+}
+.md-menu:is(:popover-open, [data-open]):where(:not([data-closing])) {
+  opacity: 1;
+  transform: none;
+}
+@starting-style {
+  .md-menu:is(:popover-open, [data-open]):where(:not([data-closing])) {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@supports (position-area: block-end) and (anchor-name: --a) {
+  .md-menu[popover] {
+    position-area: block-end span-inline-start;
+    margin-block: 4px;
+  }
+  /* Flipping is decided in script (OverflowMenu): WebKit 26 hangs when an
+     element using position-try-fallbacks loses its anchor to display:none
+     (e.g. the mobile drawer closing with a menu trigger inside it). */
+  .md-menu[popover][data-flip] {
+    position-area: block-start span-inline-start;
+  }
+}
+
+/* Snackbar (popover="manual"), positioned above the composer by inline style. */
+.md-snackbar {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 0 1rem;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  color: inherit;
+  z-index: 60;
+  opacity: 0;
+  translate: 0 8px;
+  transition-property: opacity, translate;
+  transition-duration: 200ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+.md-snackbar:not([popover]):not([data-open]) {
+  display: none;
+}
+.md-snackbar:is(:popover-open, [data-open]):where(:not([data-closing])) {
+  opacity: 1;
+  translate: 0 0;
+}
+@starting-style {
+  .md-snackbar:is(:popover-open, [data-open]):where(:not([data-closing])) {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+/* Plain tooltip (popover="manual"), positioned by TooltipLayer. */
+.md-tooltip {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  max-width: min(20rem, calc(100vw - 1rem));
+  padding: 0.25rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  background: rgb(var(--md-inverse-surface));
+  color: rgb(var(--md-inverse-on-surface));
+  font-size: 0.75rem;
+  line-height: 1rem;
+  letter-spacing: 0.025em;
+  white-space: pre-line;
+  z-index: 90;
+  pointer-events: auto;
+}
+.md-tooltip:not([popover]):not([data-open]) {
+  display: none;
+}
+@starting-style {
+  .md-tooltip:is(:popover-open, [data-open]) {
+    opacity: 0;
+  }
+}
+.md-tooltip:is(:popover-open, [data-open]) {
+  transition: opacity 100ms linear;
+}
+
+/* ==========================================================================
+ * Swipeable modal drawers (SwipeDrawer.jsx): scroll-snap between the sheet
+ * and a viewport-wide spacer; the backdrop fades with the scroll position.
+ * ======================================================================= */
+.md-drawer {
+  --drawer-backdrop: 0;
+  position: fixed;
+  inset: 0;
+  width: auto;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  color: inherit;
+  background: rgb(var(--md-scrim) / calc(var(--drawer-backdrop) * 0.32));
+  z-index: 50; /* no-popover fallback */
+}
+.md-drawer:not([popover]):not([data-open]) {
+  display: none;
+}
+.md-drawer-scroller {
+  display: grid;
+  height: 100%;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.md-drawer-scroller::-webkit-scrollbar {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .md-drawer-scroller {
+    scroll-behavior: smooth;
+  }
+}
+.md-drawer[data-side='left'] .md-drawer-scroller {
+  grid-template-columns: var(--drawer-width) 100%;
+}
+.md-drawer[data-side='right'] .md-drawer-scroller {
+  grid-template-columns: 100% var(--drawer-width);
+}
+/* The spacer is the "closed" snap stop; open the popover already scrolled to it. */
+.md-drawer[data-side='left'] .md-drawer-scroller::after,
+.md-drawer[data-side='right'] .md-drawer-scroller::before {
+  content: '';
+  scroll-initial-target: nearest;
+}
+.md-drawer[data-side='left'] .md-drawer-scroller::after {
+  scroll-snap-align: end;
+}
+.md-drawer[data-side='right'] .md-drawer-scroller::before {
+  scroll-snap-align: start;
+}
+.md-drawer-sheet {
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
+  overflow: hidden;
+  background: rgb(var(--md-surface-container));
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.3), 0 2px 6px 2px rgb(0 0 0 / 0.15);
+  outline-offset: -2px;
+}
+.md-drawer[data-side='left'] .md-drawer-sheet {
+  scroll-snap-align: start;
+  border-right: 1px solid transparent;
+  border-radius: 0 1rem 1rem 0;
+}
+.md-drawer[data-side='right'] .md-drawer-sheet {
+  scroll-snap-align: end;
+  border-left: 1px solid transparent;
+  border-radius: 1rem 0 0 1rem;
+  background: rgb(var(--md-surface-container-low));
+}
+@supports (animation-timeline: scroll()) {
+  @property --drawer-backdrop {
+    syntax: '<number>';
+    inherits: true;
+    initial-value: 0;
+  }
+  .md-drawer {
+    timeline-scope: --drawer-fade;
+    animation: md-drawer-fade linear both;
+    animation-timeline: --drawer-fade;
+  }
+  .md-drawer[data-side='right'] {
+    animation-direction: reverse;
+  }
+  .md-drawer-scroller {
+    scroll-timeline: --drawer-fade x;
+  }
+  @keyframes md-drawer-fade {
+    0% {
+      --drawer-backdrop: 1;
+    }
+    100% {
+      --drawer-backdrop: 0;
+    }
+  }
+}
+
+/* ==========================================================================
+ * Indeterminate spinner on <progress> (Spinner in ui.jsx).
+ * ======================================================================= */
+@property --arc-start {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+@property --arc-end {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+@property --md-spinner-dash {
+  syntax: '*';
+  inherits: false;
+  initial-value: , md-spinner-dash 3s ease-in-out infinite;
+}
+progress.md-spinner {
+  --thickness: 2px;
+  --_from: calc(90deg + var(--arc-start, 0deg));
+  --_to: calc(90deg + var(--arc-end, 158deg));
+  --_duration: 1.4s;
+  display: inline-block;
+  flex-shrink: 0;
+  vertical-align: middle;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  border-radius: 50%;
+  color: inherit;
+  background: conic-gradient(from var(--_from), currentColor calc(var(--_to) - var(--_from)), transparent 0);
+  animation: md-spinner-spin var(--_duration) linear infinite var(--md-spinner-dash, );
+}
+progress.md-spinner::-webkit-progress-bar,
+progress.md-spinner::-webkit-progress-value {
+  display: none;
+  background: none;
+}
+progress.md-spinner::-moz-progress-bar {
+  background: none;
+}
+@supports (background-clip: border-area) {
+  progress.md-spinner {
+    background-clip: border-area;
+    background-origin: border-box;
+    border: var(--thickness) solid transparent;
+  }
+}
+@supports not (background-clip: border-area) {
+  progress.md-spinner {
+    mask-image: radial-gradient(
+      farthest-side,
+      transparent calc(100% - var(--thickness)),
+      #000 calc(100% - var(--thickness))
+    );
+  }
+}
+@keyframes md-spinner-spin {
+  to {
+    rotate: 1turn;
+  }
+}
+@keyframes md-spinner-dash {
+  from {
+    --arc-start: 0deg;
+    --arc-end: 3deg;
+  }
+  50% {
+    --arc-start: 100deg;
+    --arc-end: 358deg;
+  }
+  to {
+    --arc-start: 360deg;
+    --arc-end: 363deg;
+  }
+}
+
+/* ==========================================================================
+ * Guided setup (components/Onboarding.jsx): each step, zone bubble and
+ * summary tag eases in when it is first rendered (@starting-style), so the
+ * neighbours a picked zone brings in pop into place.
+ * ======================================================================= */
+
+.ob-backdrop {
+  background:
+    radial-gradient(56rem 28rem at 90% -12%, rgb(var(--md-primary-container) / 0.85), transparent 70%),
+    radial-gradient(40rem 22rem at -12% 112%, rgb(var(--md-secondary-container) / 0.65), transparent 70%),
+    rgb(var(--md-surface));
+}
+
+.ob-step {
+  opacity: 1;
+  translate: 0;
+  transition:
+    opacity 320ms cubic-bezier(0.05, 0.7, 0.1, 1),
+    translate 480ms cubic-bezier(0.05, 0.7, 0.1, 1);
+}
+@starting-style {
+  .ob-step {
+    opacity: 0;
+    translate: 0 1.25rem;
+  }
+}
+
+.ob-bubble {
+  opacity: 1;
+  scale: 1;
+  transition:
+    opacity 240ms ease-out,
+    scale 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@starting-style {
+  .ob-bubble {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+.ob-tag {
+  opacity: 1;
+  translate: 0;
+  transition:
+    opacity 300ms ease-out,
+    translate 420ms cubic-bezier(0.05, 0.7, 0.1, 1);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+@starting-style {
+  .ob-tag {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+}
+
+/* Budget slider: the native range input, restyled. The page sets --attr-min,
+   --attr-max and --control-value (typed attr() is not in Safari). */
+.ob-range {
+  --slider-track-size: 0.5rem;
+  --slider-thumb-size: 1.75rem;
+  --slider-track-color: rgb(var(--md-on-surface) / 0.12);
+  --slider-fill-color: rgb(var(--md-primary));
+  --slider-thumb-color: rgb(var(--md-primary));
+  --slider-direction: to right;
+  --slider-progress: calc(
+    (var(--control-value) - var(--attr-min)) / (var(--attr-max) - var(--attr-min)) * 100%
+  );
+
+  appearance: none;
+  display: block;
+  inline-size: 100%;
+  block-size: 2.75rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.ob-range:dir(rtl) {
+  --slider-direction: to left;
+}
+.ob-range[data-unset] {
+  --slider-fill-color: rgb(var(--md-on-surface) / 0.12);
+  --slider-thumb-color: rgb(var(--md-outline));
+}
+.ob-range:focus-visible {
+  outline: 2px solid rgb(var(--md-primary));
+  outline-offset: 4px;
+  border-radius: 9999px;
+}
+
+/* WebKit/Blink. */
+.ob-range::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: 9999px;
+  background: linear-gradient(
+    var(--slider-direction),
+    var(--slider-fill-color) var(--slider-progress),
+    var(--slider-track-color) var(--slider-progress)
+  );
+}
+.ob-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
+  border: 4px solid rgb(var(--md-surface));
+  border-radius: 50%;
+  background: var(--slider-thumb-color);
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.3);
+}
+
+/* Firefox. */
+.ob-range::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border: 0;
+  border-radius: 9999px;
+  background: var(--slider-track-color);
+}
+.ob-range::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: 9999px;
+  background: var(--slider-fill-color);
+}
+.ob-range::-moz-range-thumb {
+  box-sizing: border-box;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border: 4px solid rgb(var(--md-surface));
+  border-radius: 50%;
+  background: var(--slider-thumb-color);
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.3);
+}
+
+/* ==========================================================================
+ * User preferences.
+ * ======================================================================= */
+
+/* Reduced motion: drop decorative movement; slow (not stop) activity indicators. */
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-text {
+    animation: none;
+    color: rgb(var(--md-on-surface-variant));
+    background: none;
+  }
+  .animate-rise-in {
+    animation: none;
+  }
+  .spin-slow {
+    animation-duration: 12s;
+  }
+  progress.md-spinner {
+    --_duration: 6s;
+  }
+  .md-dialog,
+  .md-menu {
+    transform: none;
+    transition-duration: 0.1s;
+  }
+  .md-snackbar {
+    translate: none;
+    transition-duration: 0.1s;
+  }
+  .ob-step,
+  .ob-bubble,
+  .ob-tag {
+    translate: none;
+    scale: none;
+    transition-duration: 0.1s;
+    transition-delay: 0s;
+  }
+  @starting-style {
+    .md-dialog[open],
+    .md-menu:is(:popover-open, [data-open]) {
+      transform: none;
+    }
+    .md-snackbar:is(:popover-open, [data-open]) {
+      translate: none;
+    }
+    .ob-step,
+    .ob-tag {
+      translate: none;
+    }
+    .ob-bubble {
+      scale: none;
+    }
+  }
+}
+
+/* Higher contrast: strengthen the subtle borders and secondary text. */
+@media (prefers-contrast: more) {
+  :root,
+  :root:not([data-theme='light']),
+  :root[data-theme='dark'] {
+    --md-outline-variant: var(--md-outline);
+    --md-on-surface-variant: var(--md-on-surface);
+  }
+}
+
+/* Forced colors (Windows High Contrast): backgrounds and gradients are
+   stripped, so give indicators that depend on them a border/system color. */
+@media (forced-colors: active) {
+  progress.md-spinner {
+    background: none;
+    mask-image: none;
+    border: 2px solid CanvasText;
+    border-top-color: transparent;
+  }
+  .ai-gradient-text,
+  .shimmer-text {
+    background: none;
+    color: CanvasText;
+  }
+}

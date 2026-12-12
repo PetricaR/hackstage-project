@@ -1,0 +1,281 @@
+@import 'tailwindcss';
+
+/* Google Fonts, self-hosted via @fontsource — no runtime request to Google's CDN. */
+@import '@fontsource-variable/inter';
+@import '@fontsource/archivo/500.css';
+@import '@fontsource/archivo/600.css';
+@import '@fontsource/archivo/700.css';
+@import '@fontsource/archivo/800.css';
+
+/* `dark:` is driven by the attribute the shell writes, not by the media query alone, so the
+   theme toggle can override the OS in both directions. Almost nothing needs the variant —
+   the semantic tokens below flip on their own — but overlays over artwork do. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Archivo', 'Inter Variable', ui-sans-serif, sans-serif;
+
+  /* --- Carrefour brand constants — the palette the Brand DNA stage reports back. --- */
+  --color-brand-50: #eef4fc;
+  --color-brand-100: #d6e4f7;
+  --color-brand-200: #adc9ef;
+  --color-brand-300: #7ba9e0;
+  --color-brand-400: #3d7cc4;
+  --color-brand-500: #1160ae;
+  --color-brand-600: #004e9f;
+  --color-brand-700: #003d7d;
+  --color-brand-800: #002e5f;
+  --color-brand-900: #002448;
+
+  --color-accent-50: #fdecee;
+  --color-accent-100: #fbd5d8;
+  --color-accent-400: #f04452;
+  --color-accent-500: #e30613;
+  --color-accent-600: #c00510;
+  --color-accent-700: #97040d;
+
+  /* --- Semantic surface tokens. Everything in the app paints with these, so one
+     override block below re-themes the whole product. --- */
+  --color-canvas: #f4f6fa;
+  --color-canvas-deep: #e9edf5;
+  --color-surface: #ffffff;
+  --color-surface-2: #f7f9fc;
+  --color-surface-3: #eef2f8;
+  --color-line: #e2e8f0;
+  --color-line-strong: #cbd5e3;
+
+  --color-fg: #0d1526;
+  --color-fg-muted: #55637a;
+  --color-fg-subtle: #8794a8;
+  --color-fg-inverse: #ffffff;
+
+  /* Interactive brand, resolved per theme so components never pick a shade themselves. */
+  --color-primary: #004e9f;
+  --color-primary-hover: #003d7d;
+  --color-primary-soft: #eef4fc;
+  --color-primary-soft-fg: #003d7d;
+  --color-primary-ring: #adc9ef;
+
+  /* Status pairs: a tint to sit on, a foreground to read at small sizes. */
+  --color-ok: #0f7a52;
+  --color-ok-tint: #e7f6ee;
+  --color-ok-line: #b6e2cd;
+  --color-warn: #9a6100;
+  --color-warn-tint: #fdf3e0;
+  --color-warn-line: #f3ddb0;
+  --color-bad: #c0271f;
+  --color-bad-tint: #fdecea;
+  --color-bad-line: #f6c9c4;
+
+  /* The creative canvas. Artwork is always mounted on this, in either theme, so colour
+     reads the same way it will on the channel it ships to. */
+  --color-studio: #0a0f1a;
+  --color-studio-2: #121a2b;
+  --color-studio-line: #24304a;
+  --color-studio-fg: #e6ecf7;
+  --color-studio-fg-muted: #91a0bd;
+
+  /* --- Elevation. Two steps, so "raised" means something. --- */
+  --shadow-card: 0 1px 2px 0 rgb(13 21 38 / 0.04), 0 1px 3px 0 rgb(13 21 38 / 0.06);
+  --shadow-raised: 0 4px 12px -2px rgb(13 21 38 / 0.08), 0 12px 32px -8px rgb(13 21 38 / 0.12);
+  --shadow-pop: 0 12px 28px -6px rgb(13 21 38 / 0.18), 0 32px 64px -16px rgb(13 21 38 / 0.24);
+  --shadow-inset: inset 0 1px 2px 0 rgb(13 21 38 / 0.05);
+
+  --animate-rise: rise 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-fade: fade 0.2s ease-out both;
+  --animate-pop: pop 0.18s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-sweep: sweep 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  --animate-breathe: breathe 2.4s ease-in-out infinite;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+/* The indeterminate bar under a running stage: a band travelling the track, not a fill. */
+@keyframes sweep {
+  0% {
+    transform: translateX(-100%) scaleX(0.4);
+  }
+  50% {
+    transform: translateX(0%) scaleX(0.7);
+  }
+  100% {
+    transform: translateX(100%) scaleX(0.4);
+  }
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+/* --- Dark theme. Only the semantic tokens move; no component knows this exists. --- */
+[data-theme='dark'] {
+  --color-canvas: #080c14;
+  --color-canvas-deep: #05080e;
+  --color-surface: #101725;
+  --color-surface-2: #161f31;
+  --color-surface-3: #1d283d;
+  --color-line: #222d44;
+  --color-line-strong: #33415e;
+
+  --color-fg: #eaeff8;
+  --color-fg-muted: #9aa8c0;
+  --color-fg-subtle: #6c7b96;
+  --color-fg-inverse: #0d1526;
+
+  /* Carrefour navy is too dark to read against a dark canvas, so interactive brand moves
+     up the scale while the brand-* constants stay exactly as the Brand DNA reports them. */
+  --color-primary: #3d8ddd;
+  --color-primary-hover: #5aa2ea;
+  --color-primary-soft: #13233a;
+  --color-primary-soft-fg: #8dbcf0;
+  --color-primary-ring: #2b5f96;
+
+  --color-ok: #4cc38a;
+  --color-ok-tint: #0f2a1f;
+  --color-ok-line: #1e4a37;
+  --color-warn: #e0a33a;
+  --color-warn-tint: #2b2010;
+  --color-warn-line: #4d3a16;
+  --color-bad: #f2726a;
+  --color-bad-tint: #2c1413;
+  --color-bad-line: #55231f;
+
+  --shadow-card: 0 1px 2px 0 rgb(0 0 0 / 0.4);
+  --shadow-raised: 0 4px 14px -2px rgb(0 0 0 / 0.5), 0 16px 40px -12px rgb(0 0 0 / 0.6);
+  --shadow-pop: 0 16px 40px -8px rgb(0 0 0 / 0.7);
+  --shadow-inset: inset 0 1px 2px 0 rgb(0 0 0 / 0.3);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    color-scheme: light;
+  }
+
+  [data-theme='dark'] {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-fg;
+    /* The whole app moves at once when the theme flips, rather than each element
+       transitioning on its own schedule. */
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+
+  /* One focus treatment everywhere, so keyboard navigation is always visible. */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+
+  /* Native form controls follow the theme instead of staying stubbornly white. */
+  select option {
+    @apply bg-surface text-fg;
+  }
+
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@utility scrollbar-slim {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--color-line-strong);
+    border-radius: 999px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+/* The mount artwork sits on: a dark plate with a faint grid, so a visual with a light
+   background still reads as an object rather than bleeding into the page. */
+@utility studio-mount {
+  background-color: var(--color-studio);
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@utility skeleton {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-surface-2) 25%,
+    var(--color-surface-3) 37%,
+    var(--color-surface-2) 63%
+  );
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

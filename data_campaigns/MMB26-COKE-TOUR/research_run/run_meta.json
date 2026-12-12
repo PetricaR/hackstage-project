@@ -1,0 +1,40 @@
+{
+  "campaign_id": "MMB26-COKE-TOUR",
+  "campaign_title": "Coca-Cola on Tour",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T12:44:25+00:00",
+  "interaction_id": "v1_ChdyVUVkYTZiZko3S3prZFVQa05lYjhBaxIXclVFZGE2YmZKN0t6a2RVUGtOZWI4QWs",
+  "finished_at": "2026-12-12T12:56:38+00:00",
+  "elapsed_seconds": 733.0,
+  "status": "completed",
+  "chars": 68486,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/campaign_timeline.png"
+  ],
+  "curation": {
+    "curated_at": "2026-12-12",
+    "data": "data/ = curated final tables (v2 agent output + v1 additions + existing graph + web re-check of primary sources)",
+    "raw_agent_output": "../_archive/MMB26-COKE-TOUR/v2_raw_agent_output/",
+    "curation_script": "research_run/curate_data.py (python3 research_run/curate_data.py data)",
+    "id_scheme": "existing graph IDs (campaign:coca-cola-on-tour, talent:rares-maris, agency:mccann, festival:*)"
+  }
+}

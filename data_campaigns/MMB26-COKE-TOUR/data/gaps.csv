@@ -1,0 +1,13 @@
+gap,entity_id,graph_question,why_it_matters,suggested_source
+"Talent fees and contract terms (exclusivity, term)",talent:selly;talent:erika-isac;talent:rares-maris;talent:idk,Q2;Q3,Needed for exclusivity checks and revenue,Internal contracts (WBT / Global Records)
+Exact deliverables and role of each talent,campaign:coca-cola-on-tour,Q1;Q4,Only award credits; roles for Erika Isac and Rareș are not public,WBT campaign brief; McCann case study
+"Per-post metrics (views, likes, comments)",content:ig-selly-2026-05-25-cokeontour;content:yt-selly-pauza-scurta-coca-cola,Q4,Content performance by category,YouTube Data API; Instagram Graph API with talent consent
+"More campaign posts by Erika Isac, Rareș, IDK",talent:erika-isac;talent:rares-maris;talent:idk,Q4,Only Selly's posts are known,Talent profiles; Meta Ad Library (Coca-Cola page)
+IDK representation and booking,talent:idk,Q9,Management agency unknown (shares a booking agent with Rareș per internal notes),IDK Instagram bio; WBT roster
+Spotify artist IDs and TikTok handle verification,talent:erika-isac;talent:rares-maris;talent:idk,Q6;Q10,TikTok handles come from the GTU site only; Spotify IDs missing,Spotify Web API; TikTok profiles
+Songs actually used in the campaign,campaign:coca-cola-on-tour,Q8,Song links to the campaign are unconfirmed,TV spot credits (MME); McCann; Global Records
+IDK concert date,event:idk-concert-nibiru-2026,Q10,Event timeline,NIBIRU press office; IDK posts
+"Codes entered, participants, sales uplift",campaign:coca-cola-on-tour,Q3,Only prize data is public,Coca-Cola HBC; award case-study video
+"Selly as NIBIRU / Beach, Please! co-organizer",talent:selly,Q2,Possible conflict of interest; not modeled (needs an OWNS/ORGANIZES relation),ONRC company records; NIBIRU site
+NIBIRU season dates,festival:nibiru-retrograde,Q10,v2 gives 16.07–06.09 (from the eMAG NIBIRU article); the Coca-Cola redemption center ran 16.07–23.08,nibiru.net
+Webstock edition year,award:webstock-best-influencer-marketing-campaign,Q10,Page banner shows a 22 October 2027 gala,webstockawards.ro
