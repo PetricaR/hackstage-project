@@ -633,6 +633,12 @@ const confHtml = () => { const c = RES.confidence || {}; const by = Object.fromE
   return `<div class="kp"><div><b>${pct((by.high || 0) / Math.max(1, c.facts), 0)}</b><span>facts with high confidence</span></div><div><b>${pct(c.with_period / Math.max(1, c.facts), 0)}</b><span>facts with a validity period</span></div><div><b>${pct(c.with_day_or_month / Math.max(1, c.facts), 0)}</b><span>dated to the day or month</span></div></div>
   <table style="margin-top:10px"><thead><tr><th>Relation</th><th>Facts</th><th>High</th><th>Dated</th></tr></thead><tbody>${(c.by_pred || []).slice(0, 16).map(([p, n, h, d]) => `<tr><td><code>${esc(p)}</code></td><td>${n}</td><td>${h}</td><td>${d}</td></tr>`).join('')}</tbody></table>`; };
 
+const agencyHtml = () => { const A = RES.agency_rosters || []; if (!A.length) return '<p class="none">No agency accounts loaded.</p>';
+  const un = A[0]._unresolved_top || [];
+  return `<table><thead><tr><th>Agency</th><th>Posts</th><th>Roster</th><th>New</th><th>Shared with WBT</th></tr></thead><tbody>${A.map(a => `<tr><td>${lnkId(a.agency_id, a.agency)}</td><td>${a.posts}</td><td>${a.roster}</td><td>${a.new_talents}</td><td>${a.shared_with_wbt.length}</td></tr>`).join('')}</tbody></table>
+  ${A.map(a => `<details class="ev" style="margin-top:8px"><summary>${esc(a.agency)} · ${esc(a.handle)} · ${esc(a.from)} → ${esc(a.to)}</summary>
+    <p class="meta"><b>Most tagged talents</b> ${a.top_talents.map(t => lnkId(t.id, t.name)).join(' ') || '—'}<br><b>Brands in its posts</b> ${a.brands.map(b => lnkId(b.id, b.name)).join(' ') || '—'}${a.shared_with_wbt.length ? `<br><b>Also on the WBT roster</b> ${a.shared_with_wbt.map(t => lnkId(t.id, t.name)).join(' ')}` : ''}<br>${a.unresolved_handles} tags not identified (brands, venues or people seen once).</p></details>`).join('')}
+  ${un.length ? `<details class="ev" style="margin-top:8px"><summary>Most frequent unidentified handles · ${un.length}</summary><ul>${un.map(u => `<li>@${esc(u.handle)} <span style="color:var(--muted)">${esc(u.agency)} · ${u.n} posts</span></li>`).join('')}</ul></details>` : ''}`; };
 function renderInsp() {
   const el = $('insp'), n = S.sel;
   if (!n) {
@@ -652,6 +658,8 @@ function renderInsp() {
         <li><b>Revenue (Q3) is the main gap.</b> ${rev.deals} deals are modelled from public evidence, ${rev.with_value} with a value. Loading internal contracts fills <code>Contract.value</code> and the exclusivity fields with no change to the model.</li>
         <li><b>Momentum (Q6) needs time.</b> ${st.snapshots} audience snapshots exist, but only ${st.with_30d} accounts have two that are 20+ days apart; monthly snapshots will make growth measurable. Content momentum is already computed for ${new Set((RES.momentum_content || []).map(r => r.talent_id)).size} talents.</li>
         <li><b>Model coverage.</b> ${ex} of ${cov.length} node types are populated well enough, ${pa} partially${mi.length ? `; missing: ${esc(list(mi.map(c => c.label)))}` : ''}. Topics now give ${nodes.filter(x => x.type === 'talent' && x.p.niche).length} talents a niche.</li>
+        ${(RES.agency_rosters || []).length ? (() => { const A = RES.agency_rosters, sh = new Set(A.flatMap(a => a.shared_with_wbt.map(t => t.id)));
+          return `<li><b>Competing agencies (Q9).</b> ${plural(A.length, 'agency', 'agencies')} loaded from Instagram: ${esc(list(A.map(a => `${a.agency} (${a.roster})`)))} talents on their rosters, ${d3.sum(A, a => a.new_talents)} of them new to the graph. ${sh.size ? `${plural(sh.size, 'WBT talent')} also appear on a competitor's roster: ${esc(list([...sh].slice(0, 6).map(id => byId.get(id)?.label || id)))}${sh.size > 6 ? ' and others' : ''}.` : ''}</li>`; })() : ''}
         <li><b>Open items.</b> ${plural(unclear.length, 'unclassified name')}, ${plural((DATA.unresolved || []).length, 'unresolved question')}, ${(RES.gaps || []).length} data gaps listed below.</li></ul>
 
       <h3 class="big">Model coverage <span>docs/talent_knowledge_graph_model.md</span></h3>
@@ -693,8 +701,12 @@ function renderInsp() {
       ${gql('songs')}
 
       <h3 class="big">Q9 · Talents outside the current roster</h3>
-      <p class="tables">Talents in the graph with audience data who are not on the current WBT roster. Other agencies' rosters are not collected yet.</p>
+      <p class="tables">Talents in the graph with audience data who are not on the current WBT roster. The rosters of four competing agencies are in the section below; most of their talents have no audience numbers yet.</p>
       ${marketHtml()}
+
+      <h3 class="big">Competing agencies <span>Instagram feeds</span></h3>
+      <p class="tables">From <code>data_talents/ig_agency_accounts_*.csv</code>. A talent is on an agency's roster when the agency tags it in 2+ posts or co-authors a post with it; handles not matched to a known talent become talents with an unconfirmed identity (name = handle). Brands tagged in those posts become <code>CLIENT_OF</code> the agency; posts with up to 5 talents also count as <code>WORKED_WITH</code> (agency-post evidence).</p>
+      ${agencyHtml()}
 
       <h3 class="big">Q10 · How sure is an answer</h3>
       ${confHtml()}

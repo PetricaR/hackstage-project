@@ -1,2 +1,2 @@
-fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
-company:multi-media-est|CREATED|content:tv-spot-coke-on-tour,company:multi-media-est,content:tv-spot-coke-on-tour,2026-05-01,2026-05-31,month,2,1,CONFIRMED|UNVERIFIED,agency_portfolio,high,,2026,2026,current,
+fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles,role
+company:multi-media-est|CREATED|content:tv-spot-coke-on-tour,company:multi-media-est,content:tv-spot-coke-on-tour,2026-05-01,2026-05-31,month,2,1,CONFIRMED|UNVERIFIED,agency_portfolio,high,,2026,2026,current,,

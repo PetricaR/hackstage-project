@@ -1,3 +1,3 @@
-fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
-brand:coca-cola|CREATED|content:web-voteaza-orasul,brand:coca-cola,content:web-voteaza-orasul,2026-05-01,2026-05-31,month,1,1,CONFIRMED,brand_site,high,,2026,2026,current,
-brand:coca-cola|CREATED|content:web-coca-cola-lemon-lime-launch,brand:coca-cola,content:web-coca-cola-lemon-lime-launch,2024-04-17,2024-04-17,day,1,1,CONFIRMED,brand_site,high,,2024,2024,past,
+fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles,role
+brand:coca-cola|CREATED|content:web-voteaza-orasul,brand:coca-cola,content:web-voteaza-orasul,2026-05-01,2026-05-31,month,1,1,CONFIRMED,brand_site,high,,2026,2026,current,,
+brand:coca-cola|CREATED|content:web-coca-cola-lemon-lime-launch,brand:coca-cola,content:web-coca-cola-lemon-lime-launch,2024-04-17,2024-04-17,day,1,1,CONFIRMED,brand_site,high,,2024,2024,past,,

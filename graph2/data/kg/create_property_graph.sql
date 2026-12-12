@@ -177,6 +177,10 @@ CREATE OR REPLACE PROPERTY GRAPH talent_knowledge_graph_v2
       SOURCE KEY (subject_id) REFERENCES Campaign (entity_id)
       DESTINATION KEY (object_id) REFERENCES Event (entity_id)
       LABEL FOR_BRAND PROPERTIES ALL COLUMNS,
+    kg2_e_has_account__agency__account AS HasAccount_agency_account KEY (fact_id)
+      SOURCE KEY (subject_id) REFERENCES Agency (entity_id)
+      DESTINATION KEY (object_id) REFERENCES Account (entity_id)
+      LABEL HAS_ACCOUNT PROPERTIES ALL COLUMNS,
     kg2_e_has_account__talent__account AS HasAccount_talent_account KEY (fact_id)
       SOURCE KEY (subject_id) REFERENCES Talent (entity_id)
       DESTINATION KEY (object_id) REFERENCES Account (entity_id)
