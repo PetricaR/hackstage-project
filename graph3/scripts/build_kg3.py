@@ -1205,6 +1205,34 @@ def add_markets(kg: KG, acc: Accounts) -> None:
                                                       "origin": "collected/youtube_channel_profiles.csv"})
 
 
+def apply_brand_seed(kg: KG) -> None:
+    """kg_seed/brand_category.csv decides a brand's category. The campaign files carry free text ("beauty", "Fashion"),
+    which would split the taxonomy and hide competitors: exclusivity compares subcategories by exact name."""
+    seed = {r["brand_id"]: r for r in read(GRAPH1 / "data/wbt/kg_seed/brand_category.csv")}
+    missing = []
+    for nid, n in list(kg.nodes.items()):
+        if n["type"] != "brand":
+            continue
+        s = seed.get(nid)
+        if not s:
+            if n["p"].get("category"):
+                missing.append(f"{nid} ({n['p']['category']} / {n['p'].get('subcategory')})")
+            continue
+        if s["category"] != "Unknown":
+            kg.node(nid, "brand", None, override=True, category=clean(s["category"]), subcategory=clean(s["subcategory"]),
+                    classification_source=clean(s["source"]), classification_confidence=clean(s["confidence"]),
+                    classification_needs_review=s["source"] != "data" or s["confidence"] != "high")
+        group = clean(s["parent_group"])
+        if group and not n["p"].get("group_id"):
+            gid = f"group:{slug(group)}"
+            kg.node(nid, "brand", None, parent_group=group, group_id=gid)
+            kg.node(gid, "brand_group", group)
+            kg.fact(nid, "IN_GROUP", gid, {"evidence_level": "analyst", "evidence_type": clean(s["source"]),
+                                           "note": "kg_seed/brand_category.csv", "origin": "brand_category"})
+    if missing:
+        log(f"WARNING: not in brand_category.csv, free-text category kept: {', '.join(sorted(missing))}")
+
+
 def add_categories(kg: KG) -> None:
     for nid, n in list(kg.nodes.items()):
         if n["type"] != "brand":
@@ -2227,6 +2255,7 @@ def build() -> dict:
                 f = kg.facts.pop((s, pred, o))
                 for e in f["ev"]:
                     kg.fact(cid if s == alias else s, pred, cid if o == alias else o, e, **f["p"])
+    apply_brand_seed(kg)
     add_categories(kg)
     matcher = BrandMatcher(kg)
     load_bundles(kg, acc, contents, matcher)

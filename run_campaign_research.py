@@ -7,6 +7,7 @@ Run Gemini Deep Research for one campaign from data_campaigns/campaigns.csv.
   python run_campaign_research.py --stream                 # live thought summaries
   python run_campaign_research.py --campaign-id MMB26-COKE-TOUR --resume <interaction_id>
   python run_campaign_research.py --campaign-id MMB26-COKE-TOUR --postprocess   # rebuild data/ from raw tables
+  python run_campaign_research.py --campaign-id MMB26-COKE-TOUR --youtube       # re-check cited YouTube videos, then rebuild data/
 """
 import argparse
 import json
@@ -24,6 +25,7 @@ from services.campaign_research_service import (
     load_campaign,
     run_campaign,
 )
+from services.youtube_check import check_videos
 
 
 def main() -> int:
@@ -36,6 +38,8 @@ def main() -> int:
     p.add_argument("--resume", metavar="INTERACTION_ID", help="resume polling an existing interaction")
     p.add_argument("--postprocess", action="store_true",
                    help="only rebuild data/ from research_run/raw_tables (graph alignment, repairs, enrichment)")
+    p.add_argument("--youtube", action="store_true",
+                   help="read the cited YouTube pages (dates, views, channels), then rebuild data/ (manual fixes: run curate_data.py after)")
     p.add_argument("--poll-seconds", type=int, default=10)
     args = p.parse_args()
 
@@ -55,7 +59,15 @@ def main() -> int:
         print(prompt.split("## 3. ")[0])  # show the filled input section
         return 0
 
-    if args.postprocess:
+    if args.youtube:
+        raw = campaign_dir(cid) / RUN_SUBDIR / "raw_tables"
+        if not any(raw.glob("*.csv")):
+            print(f"No raw tables in {raw}")
+            return 1
+        videos = check_videos([f.read_text(encoding="utf-8") for f in sorted(raw.glob("*.csv"))], campaign_dir(cid) / RUN_SUBDIR)
+        print("YouTube:", {s: sum(v["status"] == s for v in videos.values()) for s in ("ok", "missing", "unreadable")})
+
+    if args.postprocess or args.youtube:
         summary = postprocess(campaign_dir(cid), cid)
         print(json.dumps(summary, indent=2, ensure_ascii=False))
         print(f"Report: {campaign_dir(cid) / RUN_SUBDIR / 'quality_report.md'}")

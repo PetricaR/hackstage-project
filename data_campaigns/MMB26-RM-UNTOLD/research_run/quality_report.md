@@ -37,6 +37,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talents.csv: talent:marius-moga (https://www.viberate.com/artist/marius-moga/)
 - songs.csv: song:irina-rimes-in-palme youtube_url removed, not a valid link (https://adia.ro/ecstasy/oxipum)
 
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (5 notes)
+- CHECK `agency:the-drop` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `company:aerwear` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:parcfilm` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `talent:lidia-rusu` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+- CHECK `talent:oana-nicolau` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
+
 ## Rows excluded (16) – full rows in excluded_rows.csv
 - financials.csv: financial item without a value
 - kpis.csv: proxy figure from another edition/campaign, not a result of this one

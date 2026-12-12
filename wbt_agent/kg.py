@@ -1,4 +1,4 @@
-"""In-memory index over the WBT talent knowledge graph (graph/data/wbt/kg_bq/kg_graph.json).
+"""In-memory index over the WBT talent knowledge graph (graph3/data/wbt/kg_bq/kg_graph.json).
 
 Read-only. Every answer carries the ids it rests on, so the UI can light them up in the graph
 and the agent can cite them. Nothing here calls a model.
@@ -20,11 +20,14 @@ WBT = "agency:wbt"
 TIE_PREDS = ("BRAND_TIE",)
 # Relation families, as on the KG page: what kind of tie a line is.
 FAMILIES = {
-    "commercial": {"BRAND_TIE", "WORKED_WITH", "FOR_BRAND", "CLIENT_OF"},
-    "campaign": {"PARTICIPATED_IN", "CREDITED_ON", "ACTIVATED_AT", "APPEARED_AT"},
+    "commercial": {"BRAND_TIE", "WORKED_WITH", "FOR_BRAND", "CLIENT_OF", "HAS_CONTRACT", "CONTRACT_FOR", "COMPETES_WITH"},
+    "campaign": {"PARTICIPATED_IN", "CREDITED_ON", "ACTIVATED_AT", "APPEARED_AT", "PERFORMED_AT", "SPONSORS", "ORGANIZED_BY",
+                 "WON_AWARD", "CREDITED_ON_AWARD"},
+    "content": {"CREATED", "FEATURES", "PROMOTES", "PART_OF_CAMPAIGN", "PERFORMS", "USED_IN", "RELEASED_BY"},
     "roster": {"REPRESENTED_BY", "SIGNED_TO", "IN_POOL_OF"},
-    "structure": {"IN_GROUP", "OWNED_BY", "PART_OF", "SAME_AS"},
-    "social": {"FOLLOWS_ON_INSTAGRAM"},
+    "structure": {"IN_GROUP", "OWNED_BY", "PART_OF", "SAME_AS", "RUN_BY", "WORKS_AT"},
+    "taxonomy": {"ABOUT", "IN_CATEGORY", "SUBCATEGORY_OF", "SUBTOPIC_OF", "IN_MARKET"},
+    "social": {"FOLLOWS_ON_INSTAGRAM", "COLLABORATED_WITH"},
 }
 
 
@@ -47,7 +50,7 @@ def _year_min(p: dict) -> int | None:
 class KnowledgeGraph:
     def __init__(self, path: Path = config.KG_PATH, social_csv: Path = config.SOCIAL_CSV):
         raw = json.loads(Path(path).read_text(encoding="utf-8"))
-        self.meta = raw.get("bq", {})
+        self.meta = raw.get("meta") or raw.get("bq", {})
         self.nodes: dict[str, dict] = {n["id"]: n for n in raw["nodes"]}
         self.edges: list[dict] = raw["edges"]
         self.evidence: dict[str, list[dict]] = raw.get("evidence", {})
@@ -55,7 +58,12 @@ class KnowledgeGraph:
         self.pics: dict[str, str] = raw.get("pics", {})
         results = raw.get("results", {})
         self.results = results
-        self.algo: dict[str, dict] = {a["node_id"]: a for a in results.get("algo_nodes", [])}
+        # v1 exports list the PageRank in results.algo_nodes; from v2 on it is a property of the node.
+        self.algo: dict[str, dict] = {a["node_id"]: a for a in results.get("algo_nodes", [])} or {
+            i: {"node_id": i, "pagerank": p["pagerank"], "pagerank_rank": p.get("pagerank_rank")}
+            for i, n in self.nodes.items()
+            if (p := n.get("p") or {}).get("pagerank") is not None
+        }
         self.conflicts: list[dict] = results.get("conflicts", [])
         self.out: dict[str, list[dict]] = defaultdict(list)
         self.inn: dict[str, list[dict]] = defaultdict(list)
@@ -64,25 +72,34 @@ class KnowledgeGraph:
             self.inn[e["o"]].append(e)
         self.wbt_roster = {e["s"] for e in self.inn[WBT] if e["pred"] == "REPRESENTED_BY"}
         self.labels = {e["s"]: e["o"] for e in self.edges if e["pred"] == "SIGNED_TO"}
-        self.ref_year = max(
-            (y for e in self.edges if (y := _year(e.get("p", {}))) is not None), default=2026
+        # "Now" for recency and exclusivity. Only brand ties count: an award dated next year would otherwise
+        # move the window and clear real conflicts.
+        as_of = str(self.meta.get("as_of") or "")[:4]
+        self.ref_year = int(as_of) if as_of.isdigit() else max(
+            (y for e in self.edges if e["pred"] in TIE_PREDS and (y := _year(e.get("p", {}))) is not None), default=2026
         )
         self._by_name: dict[str, list[str]] = defaultdict(list)
         for n in self.nodes.values():
             for key in {normalize(n.get("name", "")), normalize(n["id"].split(":", 1)[-1].replace("-", " "))}:
                 if key:
                     self._by_name[key].append(n["id"])
-        self.followers = self._load_followers(social_csv)
+        self.followers = self._load_followers(social_csv, raw.get("audience", {}))
 
     # ── lookup ──────────────────────────────────────────────────────────────
 
-    def _load_followers(self, social_csv: Path) -> dict[str, dict]:
+    def _load_followers(self, social_csv: Path, audience: dict[str, list[dict]]) -> dict[str, dict]:
+        """Instagram followers: the graph's latest snapshot, then the older CSV exports for who is missing."""
         out: dict[str, dict] = {}
+        for tid, snapshots in audience.items():
+            ig = [s for s in snapshots if s.get("platform") == "instagram" and s.get("followers")]
+            if tid.startswith("talent:") and ig:
+                last = max(ig, key=lambda s: s.get("as_of") or "")
+                out[tid] = {"platform": "instagram", "followers": int(last["followers"]), "observed_at": last.get("as_of")}
         if Path(social_csv).exists():
             with open(social_csv, newline="", encoding="utf-8") as f:
                 for row in csv.DictReader(f):
                     tid = self.resolve(row.get("stage_name", ""), "talent")
-                    if tid and (row.get("ig_followers") or "").isdigit():
+                    if tid and tid not in out and (row.get("ig_followers") or "").isdigit():
                         out[tid] = {
                             "platform": "instagram",
                             "followers": int(row["ig_followers"]),
@@ -137,6 +154,28 @@ class KnowledgeGraph:
                 tax[n["p"]["category"]].add(n["p"].get("subcategory") or "")
         return {c: sorted(s - {""}) for c, s in sorted(tax.items())}
 
+    def resolve_category(self, category: str | None, subcategory: str | None) -> tuple[str | None, str | None]:
+        """The graph's own names for what was asked ("beauty" -> "Beauty & personal care"); None for what it does not have."""
+        tax = self.taxonomy()
+        subs = {s: c for c, ss in tax.items() for s in ss}
+
+        def find(text: str | None, names: Iterable[str]) -> str | None:
+            words = set(normalize(text or "").split())
+            if not words:
+                return None
+            names = list(names)
+            exact = next((n for n in names if normalize(n) == normalize(text)), None)
+            # Otherwise the name that shares most words, the shortest one on a tie.
+            near = [(len(words & set(normalize(n).split())), -len(n), n) for n in names]
+            best = max(near, default=(0, 0, None))
+            return exact or (best[2] if best[0] else None)
+
+        sub = find(subcategory, subs)
+        cat = find(category, tax)
+        if not cat and not sub:  # a subcategory given as the category, or the other way round
+            sub, cat = find(category, subs), find(subcategory, tax)
+        return (subs[sub] if sub else cat), sub
+
     def group_of(self, brand_id: str) -> str | None:
         gid = self.props(brand_id).get("group_id")
         if gid:
@@ -146,7 +185,7 @@ class KnowledgeGraph:
     def edge_evidence(self, e: dict, limit: int = 3) -> list[dict]:
         items = self.evidence.get(f'{e["s"]}|{e["pred"]}|{e["o"]}', [])
         return [
-            {k: it.get(k) for k in ("evidence_level", "evidence_type", "role", "year", "source_url") if it.get(k)}
+            {k: it.get(k) for k in ("evidence_level", "evidence_type", "role", "year", "valid_from", "source_url") if it.get(k)}
             for it in items[:limit]
         ]
 
@@ -227,7 +266,7 @@ class KnowledgeGraph:
                 }
             )
             for e in self.inn[cid]:
-                if e["pred"] == "CREDITED_ON":
+                if e["pred"] == "CREDITED_ON" and self.nodes.get(e["s"], {}).get("type") != "person":
                     agencies[e["s"]].add(self.name(cid))
             for e in self.out[cid]:
                 if e["pred"] == "ACTIVATED_AT":
@@ -340,10 +379,11 @@ class KnowledgeGraph:
         exclude_conflicts: bool = True,
     ) -> dict[str, Any]:
         bid = self.resolve(brand, "brand") if brand else None
+        category, subcategory = self.resolve_category(category, subcategory)
         if bid and not (category or subcategory):
             category, subcategory = self.props(bid).get("category"), self.props(bid).get("subcategory")
         if not (category or subcategory):
-            return {"status": "error", "error_message": "Dă un brand din graf sau o categorie/subcategorie.", "taxonomy": self.taxonomy()}
+            return {"status": "error", "error_message": "Dă un brand din graf sau o categorie/subcategorie din taxonomie.", "taxonomy": self.taxonomy()}
 
         rows: dict[str, dict] = {}
         for e in self.edges:
@@ -368,7 +408,11 @@ class KnowledgeGraph:
             r["edges"].append({"s": e["s"], "o": e["o"], "pred": e["pred"]})
 
         if not rows:
-            return {"status": "success", "talents": [], "note": "Niciun talent cu istoric în această categorie."}
+            return {
+                "status": "success", "brand_id": bid, "category": category, "subcategory": subcategory, "roster": roster, "scoring": "",
+                "talents": [], "excluded_conflicts": [], "n_candidates": 0, "wbt_roster_without_history": len(self.wbt_roster) if roster == "wbt" else 0,
+                "note": "Niciun talent cu istoric în această categorie.",
+            }
 
         max_cat = max(r["cat"] for r in rows.values()) or 1
         max_pr = max((self.algo.get(t, {}).get("pagerank") or 0) for t in rows) or 1
@@ -494,6 +538,8 @@ class KnowledgeGraph:
         if bid:
             category = category or self.props(bid).get("category")
             subcategory = subcategory or self.props(bid).get("subcategory")
+        else:
+            category, subcategory = self.resolve_category(category, subcategory)
         match = self.match_talents(brand=bid, category=category, subcategory=subcategory, k=8, roster="all")
         talents = match.get("talents", [])
         tids = [t["talent_id"] for t in talents]

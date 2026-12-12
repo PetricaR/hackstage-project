@@ -1,0 +1,46 @@
+{
+  "campaign_id": "MMB26-BCR-18ANI",
+  "campaign_title": "18 ani: The Parents' Anthem, Sung for Their Kids",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T18:23:43+00:00",
+  "interaction_id": "v1_ChdNSkVkYS11UUpNSGJ2ZElQdUxTUXFBOBIXTUpFZGEtdVFKTUhidmRJUHVMU1FxQTg",
+  "finished_at": "2026-12-12T18:35:09+00:00",
+  "elapsed_seconds": 686.1,
+  "status": "completed",
+  "chars": 65130,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 3,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:18-ani-the-parents-anthem-sung-for-their-kids",
+    "ids_mapped": 2,
+    "rows_excluded": 12,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 0,
+    "entities_added": 1,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

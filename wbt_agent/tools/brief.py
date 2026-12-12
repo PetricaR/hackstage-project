@@ -13,6 +13,7 @@ from pydantic import BaseModel, Field
 
 from wbt_agent import config
 from wbt_agent.kg import get_kg
+from wbt_agent.notes import brand_notes
 from wbt_agent.workflow import focus, get_workflow, save_workflow, set_step
 
 REFINE_PROMPT = """Ești strateg senior la o agenție de influencer marketing și comunicare 360 (WBT · Influence Room).
@@ -76,7 +77,9 @@ def _client():
 def _generate(system: str, prompt: str, schema: type[BaseModel] | None = None) -> Any:
     from google.genai import types
 
-    cfg = types.GenerateContentConfig(system_instruction=system, temperature=0.2)
+    cfg = types.GenerateContentConfig(
+        system_instruction=system, temperature=0.2, thinking_config=types.ThinkingConfig(thinking_level=config.THINKING)
+    )
     if schema is not None:
         cfg.response_mime_type = "application/json"
         cfg.response_schema = schema
@@ -118,8 +121,10 @@ def refine_brief(brief_text: str, tool_context=None) -> dict[str, Any]:
 def _apply_extraction(tool_context, ext: dict[str, Any]) -> dict[str, Any]:
     kg = get_kg()
     bid = kg.resolve(ext.get("brand") or "", "brand")
+    filled_from_graph = []
     if bid:
         bp = kg.props(bid)
+        filled_from_graph = [ro for key, ro in (("category", "categoria"), ("subcategory", "subcategoria")) if not ext.get(key) and bp.get(key)]
         ext["category"] = ext.get("category") or bp.get("category")
         ext["subcategory"] = ext.get("subcategory") or bp.get("subcategory")
     ext["brand_id"] = bid
@@ -135,7 +140,7 @@ def _apply_extraction(tool_context, ext: dict[str, Any]) -> dict[str, Any]:
         save_workflow(tool_context, wf)
     out = {"status": "success", "step_status": status, "extraction": ext, "open_questions": questions}
     if bid:
-        out["_ui"] = {"graph_focus": focus([bid], mode="brand", label=kg.name(bid), primary=[bid])}
+        out["_ui"] = {"graph_focus": focus([bid], mode="brand", label=kg.name(bid), primary=[bid], notes=brand_notes(kg, bid, filled_from_graph))}
     return out
 
 

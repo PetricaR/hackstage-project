@@ -1,14 +1,15 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { History, MessageSquare, PanelLeftClose, PanelLeftOpen, Plus, SquarePen } from 'lucide-react';
+import { ChevronsLeft, ChevronsRight, History, MessageSquare, PanelLeftClose, PanelLeftOpen, Plus, SquarePen } from 'lucide-react';
 import { inertProps } from '../lib/hooks.js';
 import { Sidebar } from './Sidebar.jsx';
 import { IconButton, cx } from './ui.jsx';
 
-export const CHAT_WIDTH = { min: 340, max: 640 };
+export const CHAT_WIDTH = { min: 340, max: 900 };
 export const clampChatWidth = (px) =>
   Math.round(Math.min(CHAT_WIDTH.max, Math.max(CHAT_WIDTH.min, Number(px) || CHAT_WIDTH.min)));
 // Until the user drags the edge: 30% of the window, so chat and graph keep their proportions.
 const autoChatWidth = () => clampChatWidth(Math.min(window.innerWidth * 0.3, 540));
+const wideChatWidth = () => clampChatWidth(window.innerWidth * 0.5);
 
 // Same order as STEPS in wbt_agent/workflow.py.
 const STEP_ORDER = ['brief', 'audit', 'influence_map', 'talents', 'strategy', 'campaign', 'report'];
@@ -26,7 +27,12 @@ export function WorkflowProgress({ workflow }) {
   if (!steps.some((s) => s.status !== 'todo')) return null;
   const open = (s) => s.status === 'running' || s.status === 'needs_input';
   let index = steps.findIndex(open);
-  if (index === -1) index = steps.findIndex((s) => s.status === 'todo');
+  if (index === -1) {
+    // A single module can be done on its own: what comes next is after it, not back at the brief.
+    const last = steps.findLastIndex((s) => s.status !== 'todo');
+    index = steps.findIndex((s, i) => i > last && s.status === 'todo');
+    if (index === -1) index = steps.findIndex((s) => s.status === 'todo');
+  }
   const finished = index === -1;
   if (finished) index = steps.length - 1;
   const current = steps[index];
@@ -88,6 +94,7 @@ function ResizeHandle({ width, onResize }) {
         tabIndex={0}
         aria-orientation="vertical"
         aria-label="Lățimea panoului de chat"
+        data-tooltip={dragging ? undefined : 'Trage pentru a lărgi chat-ul'}
         aria-valuemin={CHAT_WIDTH.min}
         aria-valuemax={CHAT_WIDTH.max}
         aria-valuenow={width}
@@ -103,10 +110,17 @@ function ResizeHandle({ width, onResize }) {
           onResize(clampChatWidth(width + step));
         }}
         className={cx(
-          'absolute -right-1 top-0 z-30 h-full w-2 cursor-col-resize touch-none transition-colors hover:bg-primary/30 focus-visible:bg-primary/40',
-          dragging && 'bg-primary/40'
+          'group absolute -right-1.5 top-0 z-30 flex h-full w-3 cursor-col-resize touch-none items-center justify-center'
         )}
-      />
+      >
+        <span
+          aria-hidden="true"
+          className={cx(
+            'h-12 w-1.5 rounded-full transition-colors',
+            dragging ? 'bg-primary' : 'bg-outline-variant group-hover:bg-primary/60 group-focus-visible:bg-primary/60'
+          )}
+        />
+      </div>
       {/* Covers the graph's iframe, which would otherwise swallow the pointer mid-drag. */}
       {dragging && <div className="fixed inset-0 z-20 cursor-col-resize" />}
     </>
@@ -139,6 +153,7 @@ export function ChatPanel({
   const hidden = docked && collapsed;
   const [autoWidth, setAutoWidth] = useState(autoChatWidth);
   const width = chosenWidth ?? autoWidth;
+  const wide = width > autoWidth + 40;
 
   useEffect(() => {
     const measure = () => setAutoWidth(autoChatWidth());
@@ -206,6 +221,14 @@ export function ChatPanel({
                 aria-expanded={historyOpen}
                 onClick={() => onHistoryChange(true)}
               />
+              {docked && (
+                <IconButton
+                  size="sm"
+                  icon={wide ? ChevronsLeft : ChevronsRight}
+                  label={wide ? 'Micșorează chat-ul' : 'Lărgește chat-ul'}
+                  onClick={() => onResize(wide ? null : wideChatWidth())}
+                />
+              )}
               {docked && <IconButton size="sm" icon={PanelLeftClose} label="Ascunde chat-ul" aria-expanded onClick={onToggleCollapsed} />}
             </div>
             <WorkflowProgress workflow={workflow} />

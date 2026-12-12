@@ -100,7 +100,7 @@ describe('Imobiliare AI — Agent UI', () => {
     expect(screen.getByText('Verifică exclusivități')).toBeInTheDocument();
 
     // Desktop: the graph is the main area; the chat panel on the left can be folded away.
-    expect(screen.getByTitle('Graful de cunoștințe WBT').getAttribute('src')).toBe('/graph/kg/');
+    expect(screen.getByTitle('Graful de cunoștințe WBT').getAttribute('src')).toBe('/graph/kg/?v=3');
     await user.click(screen.getByRole('button', { name: 'Ascunde chat-ul' }));
     expect(screen.getByRole('textbox', { name: 'Mesaj către agent', hidden: true }).closest('[inert]')).not.toBeNull();
     await user.click(screen.getByRole('button', { name: 'Arată chat-ul' }));

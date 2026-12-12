@@ -1,3 +1,4 @@
-entity_id,entity_type,name,country,external_ids,aliases,subtype,iso,description
-market:ro,market,Romania,Romania,iso:RO,RO,country,RO,Country
-market:ro-bucharest,market,Bucharest,,,,,RO-BUCHAREST,City
+entity_id,entity_type,name,country,subtype,iso,external_ids,aliases,description,city
+market:ro,market,Romania,Romania,country,RO,iso:RO,RO,Country,
+market:ro-bucharest,market,Bucharest,market:ro,city,RO-BUCHAREST,,,City,Bucharest
+market:ro-cluj-napoca,market,Cluj-Napoca,market:ro,city,RO-CLUJ-NAPOCA,,,,

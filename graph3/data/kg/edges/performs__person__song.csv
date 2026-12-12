@@ -1,0 +1,8 @@
+fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
+person:gelu-ionescu|PERFORMS|song:tudor-chirila-cojo-generatii,person:gelu-ionescu,song:tudor-chirila-cojo-generatii,mix and master,2025-12-15,2025-12-15,day,1,1,CONFIRMED,brand_post,high,,2025,2025,current,
+person:tudor-bastien|PERFORMS|song:inna-bilet-doar-dus,person:tudor-bastien,song:inna-bilet-doar-dus,songwriter,2024-11-29,2024-11-29,day,1,1,CONFIRMED,music_platform,high,,2024,2024,past,
+person:razvan-dragan|PERFORMS|song:inna-bilet-doar-dus,person:razvan-dragan,song:inna-bilet-doar-dus,songwriter,2024-11-29,2024-11-29,day,1,1,CONFIRMED,music_platform,high,,2024,2024,past,
+person:mario-dorian|PERFORMS|song:inna-bilet-doar-dus,person:mario-dorian,song:inna-bilet-doar-dus,producer,2024-11-29,2024-11-29,day,1,1,CONFIRMED,music_platform,high,,2024,2024,past,
+person:radu-osaciuc|PERFORMS|song:dimitris-bats-kitchen-arrangement,person:radu-osaciuc,song:dimitris-bats-kitchen-arrangement,arranger,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
+person:marcel-botezan|PERFORMS|song:inna-wizz-away,person:marcel-botezan,song:inna-wizz-away,producer,2026-06-12,2026-06-12,day,3,1,CONFIRMED|UNVERIFIED,music_platform,high,,2026,2026,current,producer|songwriter
+person:sebastian-barac|PERFORMS|song:inna-wizz-away,person:sebastian-barac,song:inna-wizz-away,producer,2026-06-12,2026-06-12,day,3,1,CONFIRMED|UNVERIFIED,music_platform,high,,2026,2026,current,producer|songwriter

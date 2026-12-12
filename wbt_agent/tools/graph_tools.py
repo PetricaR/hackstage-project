@@ -5,6 +5,7 @@ from typing import Any, Optional
 
 from pydantic import BaseModel, Field
 
+from wbt_agent import notes as graph_notes
 from wbt_agent.kg import TIE_PREDS, get_kg
 from wbt_agent.workflow import focus, get_workflow, set_step
 
@@ -34,7 +35,7 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
 
     Returns:
         {"status", "brand", "category", "subcategory", "campaigns", "group_campaigns", "talents",
-        "agencies", "festivals", "competitors", ...}. "not_found" = brandul nu e în graf: fă auditul din web.
+        "agencies", "festivals", "competitors", ...}. "not_found" = brandul nu e în graf: spune-i utilizatorului; web_research doar dacă e nevoie.
     """
     kg = get_kg()
     brand = _brand_default(brand, tool_context)
@@ -43,7 +44,7 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
     res = kg.audit_brand(brand)
     if res["status"] != "success":
         if tool_context is not None:
-            set_step(tool_context, "audit", status="running", summary="Brand absent din graf: audit din web", data={"in_graph": False})
+            set_step(tool_context, "audit", status="running", summary="Brand absent din graf", data={"in_graph": False})
         return res
     bid = res["brand_id"]
     summary = (
@@ -55,7 +56,8 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
         set_step(tool_context, "audit", status="done", summary=summary, data={"kg": res, "in_graph": True})
     nodes = [bid, *[c["campaign_id"] for c in res["campaigns"]], *[t["talent_id"] for t in res["talents"][:10]],
              *[a["id"] for a in res["agencies"]], *[f["id"] for f in res["festivals"]], *[c["brand_id"] for c in res["competitors"][:4]]]
-    res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="brand", label=f"Audit · {res['brand']}", primary=[bid])}
+    res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="brand", label=f"Audit · {res['brand']}", primary=[bid],
+                                         notes=graph_notes.audit_notes(kg, res))}
     return res
 
 
@@ -77,8 +79,8 @@ def build_influence_map(
 
     Args:
         brand: Brandul (lipsă = cel din brief).
-        category: Categoria, dacă brandul nu e în graf.
-        subcategory: Subcategoria, dacă brandul nu e în graf.
+        category: Categoria (ex. "Beauty & personal care", "Finance"), dacă nu ai un brand din graf. Merge și „beauty”.
+        subcategory: Subcategoria (ex. "cosmetics", "bank"), dacă nu ai un brand din graf.
         external_vectors: Vectori pe care îi propui TU din afara grafului (media, ONG-uri, comunități).
             Sunt marcați ca ipoteze în livrabil.
 
@@ -100,7 +102,8 @@ def build_influence_map(
     summary = " · ".join(f"{v} {k.replace('_', ' ')}" for k, v in counts.items()) + (f" · {len(hyps)} ipoteze" if hyps else "")
     if tool_context is not None:
         set_step(tool_context, "influence_map", status="done", summary=summary, data={"vectors": res["vectors"], "hypotheses": hyps})
-    res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="map", label="Harta de influență", primary=[res["brand_id"]] if res.get("brand_id") else [])}
+    res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="map", label="Harta de influență", primary=[res["brand_id"]] if res.get("brand_id") else [],
+                                         notes=graph_notes.influence_notes(kg, res))}
     return res
 
 
@@ -139,8 +142,8 @@ def match_talents(
 
     Args:
         brand: Brandul (lipsă = cel din brief).
-        category: Categoria, dacă brandul nu e în graf.
-        subcategory: Subcategoria, dacă brandul nu e în graf.
+        category: Categoria (ex. "Beauty & personal care", "Finance"), dacă nu ai un brand din graf. Merge și „beauty”.
+        subcategory: Subcategoria (ex. "cosmetics", "bank"), dacă nu ai un brand din graf.
         k: Câte talente să propui (implicit 6).
         roster: "wbt" = doar rosterul WBT (implicit); "all" = toată piața din graf.
 
@@ -186,7 +189,7 @@ def match_talents(
     res["_ui"] = {
         "talents": cards + excluded_cards,
         "graph_focus": focus(nodes, edges, mode="talents", label=f"Talente propuse · {kg.name(bid) if bid else res.get('subcategory') or res.get('category')}",
-                             conflicts=conflict_edges, primary=[c["id"] for c in cards]),
+                             conflicts=conflict_edges, primary=[c["id"] for c in cards], notes=graph_notes.match_notes(kg, res)),
     }
     # The model gets the essentials, not every edge.
     res["talents"] = [{k: v for k, v in t.items() if k not in ("brands", "weights", "has_pic")} | {"brands": sorted({x["brand"] for x in t["brands"]})} for t in talents]
@@ -225,7 +228,8 @@ def check_exclusivity(talents: list[str], brand: Optional[str] = None, window_ye
                     if not c.get("same_group"):
                         conflicts.append({"s": r["talent_id"], "o": c["brand_id"], "pred": "HISTORY"})
                         nodes.append(c["brand_id"])
-        res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes, set(TIE_PREDS)), mode="conflict", label=f"Exclusivitate · {res['brand']}", conflicts=conflicts, primary=[bid])}
+        res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes, set(TIE_PREDS)), mode="conflict", label=f"Exclusivitate · {res['brand']}", conflicts=conflicts, primary=[bid],
+                                             notes=graph_notes.exclusivity_notes(kg, res))}
     return res
 
 
@@ -243,7 +247,8 @@ def talent_profile(talent: str, tool_context=None) -> dict[str, Any]:
     if res["status"] == "success":
         tid = res["talent_id"]
         nodes = [tid, *[b["brand_id"] for b in res["brands"][:12]]]
-        res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="talents", label=res["name"], primary=[tid])}
+        res["_ui"] = {"graph_focus": focus(nodes, kg.subgraph_edges(nodes), mode="talents", label=res["name"], primary=[tid],
+                                             notes=graph_notes.profile_notes(kg, res))}
     return res
 
 
@@ -269,5 +274,6 @@ def set_shortlist(talents: list[str], tool_context=None) -> dict[str, Any]:
         "status": "success",
         "shortlist": [{"id": i, "name": kg.name(i)} for i in ids],
         "not_found": missing,
-        "_ui": {"graph_focus": focus([*([wf["brand_id"]] if wf.get("brand_id") else []), *ids], mode="talents", label="Shortlist final", primary=ids)},
+        "_ui": {"graph_focus": focus([*([wf["brand_id"]] if wf.get("brand_id") else []), *ids], mode="talents", label="Shortlist final", primary=ids,
+                                      notes=graph_notes.shortlist_notes(kg, wf.get("brand_id"), ids))},
     }

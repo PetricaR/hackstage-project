@@ -32,10 +32,15 @@ from datetime import date
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
+from services.youtube_check import load_cache, video_id
+
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 GRAPH_JSON = PROJECT_ROOT / "graph" / "data" / "wbt" / "kg_bq" / "kg_graph.json"
 SOCIAL_CSV = PROJECT_ROOT / "graph" / "data" / "wbt" / "wbt_talent_social.csv"
 GRAPH_REF = "internal:graph/data/wbt/kg_bq/kg_graph.json"
+MMB_CSV = PROJECT_ROOT / "data_campaigns" / "mmb_2026_awards.csv"  # official winners + shortlist
+MMB_URL = "https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/"
+MMB_DATE = "2026-11-10"
 LABEL_ID, MGMT_ID = "company:global-records", "agency:wbt"
 # Same company under two prefixes in different campaigns: keep one ID.
 ID_ALIASES = {"agency:loops-production": "company:loops-production", "agency:loops": "company:loops-production"}
@@ -64,7 +69,7 @@ TRACKER_DOMAINS = (
     "hypeauditor.", "chartmetric.", "socialblade.", "kworb.", "soundcharts.", "favikon.", "infludata.",
     "vidiq.", "songstats.", "noxinfluencer.", "starngage.", "modash.", "speakrj.", "playboard.",
 )
-ID_PREFIXES = ("talent", "brand", "group", "agency", "company", "campaign", "event", "festival", "content",
+ID_PREFIXES = ("unclear", "talent", "brand", "group", "agency", "company", "campaign", "event", "festival", "content",
                "song", "person", "account", "award", "market")
 ID_RE = re.compile(r"(?<![\w-])((?:%s):[A-Za-z0-9._:-]*[A-Za-z0-9_])" % "|".join(ID_PREFIXES))
 LEGAL_RE = re.compile(r"\b(s\.?\s?r\.?\s?l\.?|s\.?\s?a\.?|ltd\.?|llc|gmbh|inc\.?|plc|ag|sa)\b", re.I)
@@ -132,6 +137,7 @@ class Report:
     enriched: List[str] = field(default_factory=list)
     added_entities: List[str] = field(default_factory=list)
     unresolved: List[str] = field(default_factory=list)
+    youtube: List[str] = field(default_factory=list)
 
 
 def _blank(v: Optional[str]) -> bool:
@@ -275,7 +281,7 @@ class GraphIndex:
 # ── Prompt support: known graph entities ────────────────────────────────────
 
 
-def known_entities_for_prompt(campaign_key: str, graph: Optional[GraphIndex] = None) -> Tuple[Optional[str], str]:
+def _known_entities(campaign_key: str, graph: Optional[GraphIndex] = None) -> Tuple[Optional[str], str]:
     """(graph campaign id or None, markdown list of existing IDs the agent must reuse)."""
     graph = graph or GraphIndex()
     if not graph.ok:
@@ -302,7 +308,36 @@ def known_entities_for_prompt(campaign_key: str, graph: Optional[GraphIndex] = N
 # ── Post-processing ─────────────────────────────────────────────────────────
 
 
+def mmb_official(campaign_key: str) -> List[Dict[str, str]]:
+    if not MMB_CSV.exists():
+        return []
+    with open(MMB_CSV, newline="", encoding="utf-8") as f:
+        return [r for r in csv.DictReader(f) if r["campaign_id"] == campaign_key]
+
+
+def known_entities_for_prompt(campaign_key: str, graph: Optional[GraphIndex] = None) -> Tuple[Optional[str], str]:
+    """Graph IDs, plus the official MMB credit line and the brand's other campaigns (so they are not mixed up)."""
+    gid, text = _known_entities(campaign_key, graph)
+    official = mmb_official(campaign_key)
+    if official:
+        text += "\n\nOfficial MMB 2026 credit line for this campaign (participants not in it need their own source):\n"
+        text += "\n".join(f"- {o['category']}: {o['result']} {o['level'].replace(U, '')} – {o['credited_as_listed']}" for o in official)
+    camp_csv = MMB_CSV.parent / "campaigns.csv"
+    if camp_csv.exists():
+        with open(camp_csv, newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        own = next((r for r in rows if r["campaign_id"] == campaign_key), None)
+        if own and own.get("brand"):
+            sib = [r for r in rows if r["campaign_id"] != campaign_key and r.get("brand") == own["brand"]]
+            if sib:
+                text += "\n\nOther campaigns of the same brand. They are researched separately: do not use their songs, talents, awards, KPIs or credits here:\n"
+                text += "\n".join(f"- {r['campaign_title']}" for r in sib)
+    return gid, text
+
+
 def _remap_cell(v: str, mapping: Dict[str, str]) -> str:
+    if "unclear:" in v:
+        v = re.sub(r"unclear:[A-Za-z0-9_-]+", lambda m: mapping.get(m.group(0), m.group(0)), v)
     return ID_RE.sub(lambda m: mapping.get(m.group(1), m.group(1)), v) if v and ":" in v else v
 
 
@@ -366,6 +401,22 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
         if gid and gid != eid:
             mapping[eid] = gid
             rep.mapping.append((eid, gid, "name/alias match"))
+    # The graph has its own "unclear:" nodes (kept as they are). New ones get the prefix of the entity type the agent gave.
+    type_prefix = {"agency": "agency", "company": "company", "person": "person", "talent": "talent", "brand": "brand"}
+    for r in ents.rows:
+        eid = r.get("entity_id", "")
+        if eid.startswith("unclear:") and eid not in mapping and eid not in graph.nodes:
+            new = f"{type_prefix.get((r.get('entity_type') or '').lower(), 'company')}:{eid.split(':', 1)[1]}"
+            mapping[eid] = new
+            rep.mapping.append((eid, new, "unclear prefix, typed from entity_type"))
+    # The graph may hold the same slug under "unclear:" (GRF+, iRonic Distors…): reuse that node.
+    for r in ents.rows:
+        eid = r.get("entity_id", "")
+        if ":" in eid and eid not in mapping and eid not in graph.nodes and f"unclear:{eid.split(':', 1)[1]}" in graph.nodes:
+            mapping[eid] = f"unclear:{eid.split(':', 1)[1]}"
+            rep.mapping.append((eid, mapping[eid], "existing unclear: node"))
+    if "brand:ing" in graph.nodes:
+        mapping.setdefault("brand:ing-bank", "brand:ing")
     for a, b in ID_ALIASES.items():
         if any(a in (v or "") for t in tables.values() for r in t.rows for v in r.values()):
             mapping[a] = b
@@ -471,6 +522,7 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
         exclude("accounts.csv", lambda r: r.get("owner_id", "").startswith("talent:") and r["owner_id"] not in core, why)
         exclude("talent_brand_history.csv", lambda r: r.get("talent_id") not in core, why)
         exclude("relationships.csv", lambda r: r["source_id"].startswith("talent:") and r["source_id"] not in core, why)
+    _apply_youtube(tables, load_cache(out_dir / RUN_SUBDIR), campaign_id, exclude, rep)
     removed_ids.discard("")
     exclude("relationships.csv", lambda r: r["source_id"] in removed_ids or r["target_id"] in removed_ids,
             "edge of an excluded person/event/song/content item")
@@ -480,6 +532,7 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
                 if any(x in (r.get(h) or "") for x in removed_ids):
                     kept = [x for x in r[h].split(";") if x.strip() not in removed_ids]
                     r[h] = ";".join(kept) or U
+    _link_awards(tables, campaign_id, campaign_key, exclude, rep)
     won = {r["target_id"] for r in rels.rows if r["relationship_type"] == "WON_AWARD"}
     exclude("awards.csv", lambda r: r.get("award_id") not in won, "award not linked to this campaign or its brand/talents")
 
@@ -696,6 +749,129 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
     }
 
 
+def _far(given: Optional[str], real: str, days: int = 60) -> bool:
+    try:
+        return abs((date.fromisoformat(given or "") - date.fromisoformat(real)).days) > days
+    except ValueError:
+        return False
+
+
+def _award_cat(s: str) -> str:
+    s = normalize(re.sub(r"[×x&]", " ", (s or "").lower()))
+    return " ".join(w for w in s.split() if w not in ("award", "best", "and", "x") and not w.isdigit())
+
+
+def _link_awards(tables: Dict[str, Table], campaign_id: str, campaign_key: str, exclude, rep: Report) -> None:
+    """Make awards.csv and WON_AWARD agree, and take MMB 2026 results from the official list."""
+    rels, aw = tables["relationships.csv"], tables.setdefault("awards.csv", Table(
+        "award_id,award_show,year,category,result,level,credited_entity_ids,credited_as_listed,source_url".split(",")))
+    is_mmb = lambda r: bool(re.search(r"mmb|music\s*(x|×)\s*brands", r.get("award_show") or "", re.I))  # noqa: E731
+    official = []
+    if MMB_CSV.exists():
+        official = mmb_official(campaign_key)
+    fixed = set()
+    if official:
+        by_cat = {_award_cat(o["category"]): o for o in official}
+        artist_award = re.compile(r"special|best (artist|brand|agency)( advocate)?\W*($|\()|favourite|ally|excellence", re.I)
+        exclude("awards.csv", lambda r: is_mmb(r) and not artist_award.search(r.get("category") or "") and _award_cat(r.get("category")) not in by_cat,
+                "MMB award of another campaign (not in the official list for this one)")
+        seen = set()
+        for r in [r for r in aw.rows if is_mmb(r)]:
+            o = by_cat.get(_award_cat(r.get("category")))
+            if not o:
+                continue
+            if o["category"] in seen:
+                exclude("awards.csv", lambda x: x is r, "duplicate of the same MMB category")
+                continue
+            seen.add(o["category"])
+            if (r["result"], (r["level"] or U).title()) not in ((o["result"], o["level"].title()), (o["result"], U.title())) or o["level"] != r["level"]:
+                rep.shape.append(f"awards.csv: {r['award_id']} set to {o['result']} {o['level']} (official MMB list)")
+                r.update(result=o["result"], level=o["level"])
+            fixed.add(r["award_id"])
+        for o in official:
+            if o["category"] not in seen:
+                aid = f"award:mmb-2026-{slug(o['category'])}"
+                aw.rows.append(new_row(aw, award_id=aid, award_show="MMB Music x Brands Awards", year="2026", category=o["category"], result=o["result"],
+                                       level=o["level"], credited_entity_ids=campaign_id, credited_as_listed=o["credited_as_listed"], source_url=MMB_URL))
+                rep.shape.append(f"awards.csv: added {o['category']} {o['result']} {o['level']} (official MMB list)")
+                fixed.add(aid)
+        line = " " + normalize(" ".join(o["credited_as_listed"] for o in official)) + " "
+        names = {r["entity_id"]: [r.get("name") or ""] + (r.get("aliases") or "").split(";") for r in tables["entities.csv"].rows}
+        for r in rels.rows:
+            if r["relationship_type"] in ("PARTICIPATED_IN", "CREDITED_ON") and r["target_id"] == campaign_id:
+                ns = [normalize(n) for n in names.get(r["source_id"], []) if not _blank(n)]
+                if not any(n and (f" {n} " in line or n.split()[0] in line.split()) for n in ns):
+                    rep.youtube.append(f"CHECK `{r['source_id']}` {r['relationship_type']}: not in the official MMB credit line, needs its own source")
+    ids = {r["award_id"] for r in aw.rows}
+    linked = {r["target_id"] for r in rels.rows if r["relationship_type"] == "WON_AWARD"}
+    for r in aw.rows:
+        if r["award_id"] in linked or not (r["award_id"] in fixed or campaign_id in (r.get("credited_entity_ids") or "")):
+            continue
+        rels.rows.append(new_row(rels, source_id=campaign_id, relationship_type="WON_AWARD", target_id=r["award_id"],
+                                 properties=f"result={r['result'].lower()};level={r['level']}", campaign_id=campaign_id,
+                                 valid_from=MMB_DATE if r["award_id"] in fixed else r.get("year") or U, valid_to=MMB_DATE if r["award_id"] in fixed else r.get("year") or U,
+                                 evidence_url=r.get("source_url") or U, evidence_type="award_credit", confidence="CONFIRMED", notes="linked from awards.csv"))
+    exclude("relationships.csv", lambda r: r["relationship_type"] == "WON_AWARD" and r["target_id"] not in ids, "award edge without a row in awards.csv")
+
+
+def _apply_youtube(tables: Dict[str, Table], videos: Dict[str, dict], campaign_id: str, exclude, rep: Report) -> None:
+    """Overwrite dates and views with what the watch page says; remove dead videos; flag channels nobody in the campaign owns."""
+    if not videos:
+        return
+    names = set()
+    for r in tables["entities.csv"].rows:
+        if r["entity_id"].split(":", 1)[0] in ("talent", "brand", "company", "agency", "festival"):
+            names |= {normalize(n) for n in [r.get("name", "")] + (r.get("aliases") or "").split(";") if not _blank(n)}
+    names = {n for n in names if len(n) > 2}
+
+    def known(v: dict) -> bool:
+        ch = f" {normalize(re.sub(r' - Topic$', '', v['channel']))} "
+        joined = ch.replace(" ", "")  # "LidlRomania", "cojo10kyu"
+        return any(f" {n} " in ch or (len(n) > 3 and joined.startswith(n.replace(" ", ""))) for n in names)
+
+    def missing(url: Optional[str]) -> bool:
+        return videos.get(video_id(url) or "", {}).get("status") == "missing"
+
+    for vid, v in sorted(videos.items()):
+        if v["status"] != "ok":
+            rep.youtube.append(f"`{vid}`: {v['status']}")
+    exclude("content.csv", lambda r: missing(r.get("content_url")), "YouTube video does not exist")
+    exclude("kpis.csv", lambda r: missing(r.get("source_url")), "KPI from a YouTube video that does not exist")
+    for r in tables["content.csv"].rows if "content.csv" in tables else []:
+        v = videos.get(video_id(r.get("content_url")) or "", {})
+        if v.get("status") != "ok":
+            continue
+        if v["published"] and r.get("publication_date") != v["published"]:
+            rep.youtube.append(f"`{r['content_id']}`: date {r.get('publication_date')} → {v['published']}")
+        if _far(r.get("publication_date"), v["published"]):
+            rep.youtube.append(f"CHECK `{r['content_id']}`: \"{v['title']}\" is from {v['published']}, far from the date given; probably another video")
+        r.update(publication_date=v["published"] or r.get("publication_date") or U, views=v["views"] or U, metrics_checked_at=v["checked"])
+        if not known(v):
+            rep.youtube.append(f"CHECK `{r['content_id']}`: uploaded by \"{v['channel']}\", not a channel of this campaign's brand, talents or label")
+    for r in tables["songs.csv"].rows if "songs.csv" in tables else []:
+        v = videos.get(video_id(r.get("youtube_url")) or "", {})
+        if v.get("status") == "missing":
+            rep.youtube.append(f"`{r['song_id']}`: video does not exist, link removed")
+            r["youtube_url"] = U
+        elif v.get("status") == "ok":
+            r.update(plays_or_views=v["views"] or U, metrics_checked_at=v["checked"])
+            if not known(v):
+                r["confidence"] = "UNVERIFIED"
+                rep.youtube.append(f"CHECK `{r['song_id']}`: video uploaded by \"{v['channel']}\" ({v['views']} views), song marked UNVERIFIED")
+    # Views read from the page replace the agent's view counts for the same videos.
+    kpis = tables.setdefault("kpis.csv", Table("kpi,value,unit,measurement_period,source_url,data_classification,confidence".split(",")))
+    for r in tables["content.csv"].rows if "content.csv" in tables else []:
+        vid = video_id(r.get("content_url"))
+        v = videos.get(vid or "", {})
+        if v.get("status") != "ok" or not v["views"] or r.get("campaign_id") != campaign_id or not known(v):
+            continue
+        exclude("kpis.csv", lambda k: video_id(k.get("source_url")) == vid and re.search(r"view|vizualiz", f"{k.get('kpi')} {k.get('unit')}", re.I)
+                and not re.search(r"first|primele|day|week|target", f"{k.get('kpi')} {k.get('measurement_period')}", re.I)
+                and k.get("data_classification") != "TARGET", "view count replaced by the one read from the video page")
+        kpis.rows.append(new_row(kpis, kpi=f"YouTube views – {v['title']}", value=v["views"], unit="views", measurement_period=f"{v['published']}/{v['checked']}",
+                                 source_url=f"https://www.youtube.com/watch?v={vid}", data_classification="ACTUAL", confidence="CONFIRMED"))
+
+
 def _report_md(key: str, cid: str, tables: Dict[str, Table], rep: Report) -> str:
     def bullets(items, empty="none"):
         return "\n".join(f"- {x}" for x in items) if items else f"- {empty}"
@@ -718,6 +894,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `{ci
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) ({len(rep.downgraded)})
 {bullets(rep.downgraded)}
+
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) ({len(rep.youtube)} notes)
+{bullets(rep.youtube)}
 
 ## Rows excluded ({len(rep.excluded)}) – full rows in excluded_rows.csv
 {bullets([f"{t}: {why}" for t, why, _ in rep.excluded])}
@@ -791,3 +970,17 @@ def set_period(tables: Dict[str, Table], campaign_id: str, start: str, end: str)
             r.update(campaign_id=campaign_id, valid_from=start, valid_to=end)
     for r in tables["talent_brand_history.csv"].rows:
         r["overlaps_campaign_period"] = _dates_overlap(r["start_date"], r["end_date"], start, end)
+
+
+def prune_orphans(tables: Dict[str, Table], campaign_id: str) -> None:
+    """After manual fixes: drop entities nothing refers to any more."""
+    used = {campaign_id}
+    for name, t in tables.items():
+        if name not in ("entities.csv", "sources.csv"):
+            for r in t.rows:
+                for v in r.values():
+                    used.update(ID_RE.findall(v or ""))
+    for r in tables["entities.csv"].rows:
+        if r["entity_id"] in used:
+            used.update(ID_RE.findall(r.get("parent_group_id") or ""))
+    drop(tables["entities.csv"], lambda r: r["entity_id"] not in used and not r["entity_id"].startswith("market:"))

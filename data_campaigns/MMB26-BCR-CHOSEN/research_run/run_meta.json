@@ -1,0 +1,46 @@
+{
+  "campaign_id": "MMB26-BCR-CHOSEN",
+  "campaign_title": "Chosen to Be Believed",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T18:23:46+00:00",
+  "interaction_id": "v1_ChdNNUVkYTVYbkdwYWFrZFVQbUs3WThBbxIXTTVFZGE1WG5HcGFha2RVUG1LN1k4QW8",
+  "finished_at": "2026-12-12T18:34:49+00:00",
+  "elapsed_seconds": 662.8,
+  "status": "completed",
+  "chars": 64506,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 2,
+    "missing": 0,
+    "unreadable": 0
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:chosen-to-be-believed",
+    "ids_mapped": 2,
+    "rows_excluded": 5,
+    "confidence_downgraded": 2,
+    "graph_enrichments": 0,
+    "entities_added": 1,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

@@ -35,6 +35,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:rares-azi-pot-sa-mor-fericit youtube_url removed, not a valid link (https://www.youtube.com/channel/UC0fFhAcvNI5cRgZODXN_29Q?app)
 
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (2 notes)
+- CHECK `agency:essence-mediacom` CREDITED_ON: not in the official MMB credit line, needs its own source
+- CHECK `agency:ogilvy-romania` CREDITED_ON: not in the official MMB credit line, needs its own source
+
 ## Rows excluded (65) – full rows in excluded_rows.csv
 - financials.csv: money attached to a talent/person, not to the campaign
 - kpis.csv: KPI sourced from a profile/channel page, not from the campaign
@@ -76,7 +80,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent_brand_history.csv: talent not part of this campaign (context only)
 - relationships.csv: talent not part of this campaign (context only)
 - relationships.csv: talent not part of this campaign (context only)
-- awards.csv: award not linked to this campaign or its brand/talents
+- awards.csv: MMB award of another campaign (not in the official list for this one)
 - relationships.csv: Global Records is the label, not the management agency
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)

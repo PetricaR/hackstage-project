@@ -68,3 +68,29 @@ def test_planned_campaign_report_and_export(ctx):
     assert exp["url"].startswith("/api/exports/")
     md = plan_tools.render_markdown(ctx.state["wbt"])
     assert "| Reach | de stabilit | 1,2 mil. |" in md
+
+
+def test_graph_steps_say_what_they_found_at_each_node(ctx):
+    steps = [
+        graph_tools.audit_brand("Coca-Cola"),
+        graph_tools.build_influence_map("Coca-Cola"),
+        graph_tools.build_influence_map(category="Finance"),
+        graph_tools.match_talents("Coca-Cola"),
+        graph_tools.check_exclusivity(["Selly", "INNA"], "Coca-Cola"),
+        graph_tools.talent_profile("INNA"),
+        graph_tools.set_shortlist(["Selly", "INNA"], tool_context=ctx),
+        plan_tools.campaign_report("MMB26-COKE-TOUR"),
+    ]
+    for res in steps:
+        f = res["_ui"]["graph_focus"]
+        assert f["stops"] and set(f["stops"]) <= set(f["notes"]) and set(f["stops"]) <= set(f["nodes"])
+        for note in f["notes"].values():
+            assert note["name"] and all(isinstance(x, str) for x in note["found"])
+
+
+def test_match_notes_explain_proposals_and_exclusions():
+    res = graph_tools.match_talents("Coca-Cola")
+    notes = res["_ui"]["graph_focus"]["notes"]
+    assert notes[res["talents"][0]["talent_id"]]["insight"].startswith("Propus pe locul 1")
+    out = res["excluded_conflicts"][0]
+    assert notes[out["talent_id"]]["insight"] == "Exclus: conflict cu " + ", ".join(c["brand"] for c in out["conflicts"])
