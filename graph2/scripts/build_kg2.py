@@ -940,6 +940,202 @@ def load_campaign_folders(kg: KG, acc: Accounts, contents: dict[str, dict], ctx:
 
 # ------------------------------------------------------------------------------------ topics + markets
 
+# ------------------------------------------------------------------------------- other agencies (Instagram)
+
+BRANDISH = re.compile(r"(romania|\.ro$|_ro$|resort|hotel|store|shop|magazin|events?$|festival|media|agency|records|"
+                      r"music$|^tv|radio|water|official\.?ro|cosmetics|beauty$|brand|club$|bar$|restaurant|press|news|"
+                      r"magazine|libertatea|editura|teatr|cinema|film$|gallery|studio$)", re.I)
+BRANDISH_EXTRA = re.compile(r"(europe|global|wines?$|drinks|kitchen|farmacie|pharma|mall|laboratoire|icecream|salon|provider|"
+                            r"week$|^fc|creators|divas|podcast|theofficial|lab$|temple|practice|influencer|talents?$|"
+                            r"agency|casa|jackpot)", re.I)
+# brand accounts tagged by the agencies that are not yet Brand nodes: analyst mapping, marked for review
+BRAND_HANDLES = {
+    "nivea": ("NIVEA", "Beauty & personal care", "skincare", "Beiersdorf"),
+    "niveamen": ("NIVEA", "Beauty & personal care", "skincare", "Beiersdorf"),
+    "dove": ("Dove", "Beauty & personal care", "skincare", "Unilever"),
+    "pringles": ("Pringles", "Food & drink", "snacks", "Kellanova"),
+    "primark": ("Primark", "Fashion & accessories", "apparel", "Associated British Foods"),
+    "zalando": ("Zalando", "Retail", "fashion marketplace", None),
+    "alpro": ("Alpro", "Food & drink", "plant-based dairy", "Danone"),
+    "liptonicetea": ("Lipton Ice Tea", "Food & drink", "soft drinks", "PepsiCo"),
+    "schweppeseurope": ("Schweppes", "Food & drink", "soft drinks", "The Coca-Cola Company"),
+    "fuzeteaeurope": ("Fuze Tea", "Food & drink", "soft drinks", "The Coca-Cola Company"),
+    "larocheposay": ("La Roche-Posay", "Beauty & personal care", "skincare", "L'Oréal"),
+    "vichylaboratoires": ("Vichy", "Beauty & personal care", "skincare", "L'Oréal"),
+    "theofficialpandora": ("Pandora", "Fashion & accessories", "jewellery", None),
+    "drmaxfarmacie": ("Dr.Max", "Retail", "pharmacy", None),
+    "hm": ("H&M", "Fashion & accessories", "apparel", "H&M Group"),
+    "nuii_icecream_global": ("Nuii", "Food & drink", "frozen desserts", None),
+    "ninjakitchenro": ("Ninja Kitchen", "Home appliances", "small appliances", "SharkNinja"),
+    "budureasca_wines": ("Budureasca", "Food & drink", "wine", None),
+    "rcvrydrinksro": ("RCVRY", "Food & drink", "soft drinks", None),
+}
+NOT_TALENT = {"copiiispun"}  # shows / projects tagged like people
+HANDLE_SUFFIX = re.compile(r"(romania|_ro|\.ro|official|oficial|_offical|\.official|_official|ro)$", re.I)
+GROUP_POST = 5  # more talents than this in one post = group activation: no direct WORKED_WITH from it
+
+
+def load_agency_accounts(kg: KG, acc: Accounts, contents: dict[str, dict], ctx: dict, matcher: BrandMatcher,
+                         unresolved_handles: Counter) -> list[dict]:
+    """data_talents/ig_agency_accounts_<agency>.csv: posts of other talent agencies' Instagram accounts.
+
+    Tagged handles are resolved to known talents (accounts, then names) or brands; unknown handles that one agency tags
+    in 2+ posts and that do not look like a company become new Talent nodes (identity = Instagram handle only)."""
+    talent_by_name = {k: sorted(i for i in ids if i.startswith("talent:"))[0] for k, ids in ctx["aliases"].items()
+                      if len(k) >= 5 and any(i.startswith("talent:") for i in ids)}
+    summary = []
+    for path in sorted(TALENTS.glob("ig_agency_accounts_*.csv")):
+        rows = read(path)
+        if not rows:
+            continue
+        key = path.stem.replace("ig_agency_accounts_", "")
+        aname = key.replace("_", " ").title()
+        agency_id = f"agency:{slug(key)}"
+        owner = Counter(r["handle"] for r in rows).most_common(1)[0][0]
+        own_handles = {handle_norm(owner)}
+        kg.node(agency_id, "agency", aname, agency_type="talent",
+                source=f"data_talents/{path.name}", instagram_handle=owner)
+        aid = acc.add(agency_id, "instagram", owner, url=f"https://www.instagram.com/{handle_norm(owner)}/",
+                      status="confirmed", how="agency account crawl")
+        own_handles |= {handle_norm(r["handle"]) for r in rows if handle_norm(r["handle"]) and
+                        (agency_id.split(":")[1].replace("-", "") in norm(r["handle"]) or norm(r["handle"]).startswith(norm(key)[:5]))}
+
+        def resolve_handle(h: str) -> tuple[str, str] | None:
+            hn = handle_norm(h)
+            if not hn or hn in own_handles:
+                return None
+            if hn in BRAND_HANDLES:
+                name, cat, sub, grp = BRAND_HANDLES[hn]
+                bid = next((i for i, n in kg.nodes.items() if n["type"] == "brand" and norm(n["name"]) == norm(name)),
+                           f"brand:{slug(name)}")
+                kg.node(bid, "brand", name, category=cat, subcategory=sub, parent_group=grp,
+                        group_id=f"group:{slug(grp)}" if grp else None, classification_source="analyst (from Instagram handle)",
+                        classification_confidence="medium", classification_needs_review=True)
+                if grp:
+                    kg.node(f"group:{slug(grp)}", "brand_group", grp)
+                    kg.fact(bid, "IN_GROUP", f"group:{slug(grp)}", {"evidence_level": "analyst", "origin": "BRAND_HANDLES"})
+                return bid, "brand handle (analyst)"
+            a = acc.find("instagram", hn)
+            if a and acc.rows[a]["owner_id"] != agency_id:
+                return acc.rows[a]["owner_id"], "account"
+            base = norm(HANDLE_SUFFIX.sub("", hn)) or norm(hn)
+            if base in matcher.keys:
+                return matcher.keys[base], "brand handle"
+            for k in (norm(hn), base):
+                if k in talent_by_name:
+                    return talent_by_name[k], "talent name"
+            return None
+
+        # pass 1: count unknown handles per agency
+        tag_count: Counter = Counter()
+        for r in rows:
+            for h in {handle_norm(x) for c in ("caption_mentions", "photo_tags", "coauthors") for x in split(r[c])}:
+                if h and not resolve_handle(h):
+                    tag_count[h] += 1
+        new_talents: dict[str, str] = {}
+        for h, c in tag_count.items():
+            if BRANDISH.search(h) or BRANDISH_EXTRA.search(h) or h in NOT_TALENT:
+                unresolved_handles[(aname, h)] += c
+                continue
+            if c >= 2:
+                tid = f"talent:{slug(h)}"
+                if kg.has(tid) and kg.nodes[tid]["type"] != "talent":
+                    tid = f"talent:ig-{slug(h)}"
+                kg.node(tid, "talent", "@" + h, identity="instagram handle only (tagged by an agency)",
+                        identity_confirmed=False, discovered_via=aname)
+                acc.add(tid, "instagram", "@" + h, url=f"https://www.instagram.com/{h}/", status="probable",
+                        how=f"tagged by @{handle_norm(owner)} in {c} posts")
+                new_talents[h] = tid
+            else:
+                unresolved_handles[(aname, h)] += c
+
+        # pass 2: posts → content, roster, brand work
+        talents_seen: Counter = Counter()
+        brands_seen: Counter = Counter()
+        for r in rows:
+            cid = content_id(r["url"], f"content:instagram:{r['short_code']}")
+            likes = intn(r["likes"])
+            likes = None if likes is not None and likes < 0 else likes
+            paid = truthy(r["paid_partnership"]) or bool(AD_MARKERS.search(r["caption"] or ""))
+            c = contents.setdefault(cid, {"content_id": cid})
+            for k, v in {"platform": "instagram", "url": clean(r["url"]), "account_id": aid, "creator_id": agency_id,
+                         "relation": "agency post" if handle_norm(r["handle"]) in own_handles else f"collab post by {r['handle']}",
+                         "publication_date": clean(r["post_date"]), "format": clean(r["product_type"]) or clean(r["post_type"]),
+                         "caption": (r["caption"] or "")[:300] or None, "hashtags": clean(r["hashtags"]),
+                         "mentions": clean(r["caption_mentions"]), "coauthors": clean(r["coauthors"]),
+                         "likes": likes, "comments": intn(r["comments"]), "paid_flag": truthy(r["paid_partnership"]),
+                         "ad_disclosure": bool(AD_MARKERS.search(r["caption"] or "")),
+                         "metrics_checked_at": clean(r["checked_at"]), "source": f"data_talents/{path.name}"}.items():
+                if v is not None and c.get(k) is None:
+                    c[k] = v
+            ev = {"evidence_level": "L1-agency-post", "evidence_type": "agency_social", "platform": "instagram",
+                  "valid_from": clean(r["post_date"]), "valid_to": clean(r["post_date"]), "source_url": clean(r["url"]),
+                  "checked_at": clean(r["checked_at"]), "origin": f"data_talents/{path.name}"}
+            kg.fact(agency_id, "CREATED", cid, ev, role="agency feed")
+            ts, bs = set(), set()
+            for h in {handle_norm(x) for col in ("caption_mentions", "photo_tags", "coauthors") for x in split(r[col])}:
+                hit = resolve_handle(h) if h else None
+                if hit:
+                    eid, how = hit
+                    (ts if eid.startswith("talent:") else bs if eid.startswith("brand:") else set()).add(eid)
+                elif h in new_talents:
+                    ts.add(new_talents[h])
+            for t in ts:
+                talents_seen[t] += 1
+                kg.fact(cid, "FEATURES", t, ev)
+            for bid in bs:
+                brands_seen[bid] += 1
+                kg.fact(cid, "PROMOTES", bid, {**ev, "evidence_level": "L4" if truthy(r["paid_partnership"]) else "L1-agency-post"},
+                        promotion_type="paid" if paid else "agency claim", match="brand handle")
+                kg.fact(bid, "CLIENT_OF", agency_id, {**ev, "note": "brand tagged in the agency's own post"})
+                if 0 < len(ts) <= GROUP_POST:
+                    for t in ts:
+                        kg.fact(t, "WORKED_WITH", bid, {**ev, "note": f"agency post by {aname}"})
+        # roster: tagged in 2+ posts, or co-author of one
+        coauth = Counter(t for r in rows for h in split(r["coauthors"]) for t in [new_talents.get(handle_norm(h)) or
+                                                                                  (resolve_handle(h) or (None,))[0]] if t and t.startswith("talent:"))
+        roster = {t for t, n in talents_seen.items() if n >= 2} | set(coauth)
+        for t in roster:
+            dates = sorted(r["post_date"] for r in rows if r["post_date"])
+            kg.fact(t, "REPRESENTED_BY", agency_id, {"evidence_level": "L1-agency-post", "evidence_type": "agency_social",
+                                                     "valid_from": dates[0] if dates else None, "valid_to": dates[-1] if dates else None,
+                                                     "n_items": talents_seen.get(t, 0), "source_url": f"https://www.instagram.com/{handle_norm(owner)}/",
+                                                     "note": f"tagged in {talents_seen.get(t, 0)} of the agency's posts",
+                                                     "origin": f"data_talents/{path.name}"})
+        summary.append({"agency_id": agency_id, "agency": aname, "handle": owner, "posts": len(rows),
+                        "from": min(r["post_date"] for r in rows), "to": max(r["post_date"] for r in rows),
+                        "roster": len(roster), "known_talents": sorted((t for t in roster if not t in new_talents.values()),
+                                                                       key=lambda t: -talents_seen[t]),
+                        "new_talents": len([t for t in roster if t in new_talents.values()]),
+                        "top_talents": [t for t, _ in talents_seen.most_common(10)],
+                        "brands": [b for b, _ in brands_seen.most_common(12)],
+                        "unresolved_handles": sum(v for (a, _), v in unresolved_handles.items() if a == aname)})
+        log(f"{aname}: {len(rows)} posts, roster {len(roster)} ({summary[-1]['new_talents']} new), {len(brands_seen)} brands")
+    return summary
+
+
+def agency_panel(kg: KG, ctx: dict) -> list[dict]:
+    """Per competing agency: roster, brands, and talents it shares with WBT (Q5, Q9)."""
+    N = kg.nodes
+    rep = defaultdict(set)
+    for (s, pred, o) in kg.facts:
+        if pred == "REPRESENTED_BY":
+            rep[s].add(o)
+    out = []
+    for a in ctx.get("agencies", []):
+        roster = [t for t, ags in rep.items() if a["agency_id"] in ags]
+        shared = [t for t in roster if "agency:wbt" in rep[t]]
+        out.append({**{k: a[k] for k in ("agency_id", "agency", "handle", "posts", "from", "to", "roster", "new_talents",
+                                         "unresolved_handles")},
+                    "top_talents": [{"id": t, "name": N[t]["name"]} for t in a["top_talents"] if t in N],
+                    "brands": [{"id": b, "name": N[b]["name"]} for b in a["brands"] if b in N],
+                    "shared_with_wbt": [{"id": t, "name": N[t]["name"]} for t in shared]})
+    unres = ctx.get("unresolved_handles", Counter())
+    if out:
+        out[0]["_unresolved_top"] = [{"agency": a, "handle": h, "n": n} for (a, h), n in unres.most_common(25)]
+    return out
+
+
 def add_topics(kg: KG) -> None:
     wbt = {norm(r["stage_name"]): r for r in read(GRAPH1 / "data/wbt/wbt_talents.csv")}
     for nid, n in list(kg.nodes.items()):
@@ -1537,7 +1733,8 @@ def indicators(kg: KG, acc: Accounts, contents: dict[str, dict], extra_gaps: lis
     persons_at = defaultdict(list)
     for f in by_pred["WORKS_AT"]:
         persons_at[f["o"]].append({"id": f["s"], "name": name(f["s"]), "title": N[f["s"]]["p"].get("title") if f["s"] in N else None})
-    tied_brands = set(bagg)
+    # "untied" = no tie with a WBT talent (current or past roster); ties through other agencies' talents make a prospect
+    tied_brands = {t["o"] for t in ties if N[t["s"]]["p"].get("wbt_roster")}
     pros = []
     for n in N.values():
         if n["type"] != "brand" or n["id"] in tied_brands or n["p"].get("same_as_brand_id"):
@@ -1547,6 +1744,9 @@ def indicators(kg: KG, acc: Accounts, contents: dict[str, dict], extra_gaps: lis
                 if n["id"] in (f["s"], f["o"]) and (f["o"] if f["s"] == n["id"] else f["s"]) in tied_brands]
         if comp:
             why.append(f"competitor of {', '.join(sorted(set(comp))[:3])}")
+        others = sorted({name(t["s"]) for t in ties if t["o"] == n["id"]})
+        if others:
+            why.append(f"works with {len(others)} non-WBT talents ({', '.join(others[:3])})")
         ags = [name(f["o"]) for f in by_pred["CLIENT_OF"] if f["s"] == n["id"]]
         if ags:
             why.append(f"client of {', '.join(ags)}")
@@ -1998,6 +2198,9 @@ def build() -> dict:
     matcher = BrandMatcher(kg)
     load_bundles(kg, acc, contents, matcher)
     load_social_evidence(kg, acc, contents, resolve, resolve_brand)
+    unresolved_handles: Counter = Counter()
+    ctx["agencies"] = load_agency_accounts(kg, acc, contents, ctx, matcher, unresolved_handles)
+    ctx["unresolved_handles"] = unresolved_handles
     add_topics(kg)
     add_markets(kg, acc)
     pics = add_follows(kg)
@@ -2015,6 +2218,12 @@ def build() -> dict:
     derived_competition(kg)
     rollup(kg)  # the derived COMPETES_WITH facts carry analyst evidence: give them the common properties
     R = indicators(kg, acc, contents, gaps)
+    R["agency_rosters"] = agency_panel(kg, ctx)
+    for (a, h), n in ctx.get("unresolved_handles", Counter()).most_common():
+        if n >= 2:
+            R["gaps"].append({"entity_id": f"handle:{h}", "entity_type": "instagram handle", "name": "@" + h,
+                              "gap": "handle tagged by an agency, not identified", "detail": f"{a}, {n} posts: brand, venue or person?",
+                              "priority": 3, "questions": "Q5 Q9"})
     cov = coverage(kg, acc, contents)
     ddl = write_tables(kg, acc, contents, R, sources)
     payload = page_payload(kg, acc, contents, R, ddl, pics, cov, ctx["unresolved"])

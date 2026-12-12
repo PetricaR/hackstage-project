@@ -26,6 +26,10 @@ brand:bcr|COMPETES_WITH|brand:maib,brand:bcr,brand:maib,,,,1,0,analyst,"same sub
 brand:bcr|COMPETES_WITH|brand:raiffeisen-bank,brand:bcr,brand:raiffeisen-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:bcr|COMPETES_WITH|brand:unicredit-bank,brand:bcr,brand:unicredit-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:bioderma|COMPETES_WITH|brand:garnier,brand:bioderma,brand:garnier,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:bioderma|COMPETES_WITH|brand:dove,brand:bioderma,brand:dove,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:bioderma|COMPETES_WITH|brand:la-roche-posay,brand:bioderma,brand:la-roche-posay,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:bioderma|COMPETES_WITH|brand:nivea,brand:bioderma,brand:nivea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:bioderma|COMPETES_WITH|brand:vichy,brand:bioderma,brand:vichy,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
 brand:brd|COMPETES_WITH|brand:ing,brand:brd,brand:ing,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:brd|COMPETES_WITH|brand:libra-bank,brand:brd,brand:libra-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:brd|COMPETES_WITH|brand:maib,brand:brd,brand:maib,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
@@ -37,11 +41,15 @@ brand:cartofisserie|COMPETES_WITH|brand:shaormeria-baneasa,brand:cartofisserie,b
 brand:cartofisserie|COMPETES_WITH|brand:splendid-chicken,brand:cartofisserie,brand:splendid-chicken,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
 brand:cartofisserie|COMPETES_WITH|brand:taco-bell,brand:cartofisserie,brand:taco-bell,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
 brand:cartofisserie|COMPETES_WITH|brand:mcdonalds,brand:cartofisserie,brand:mcdonalds,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
+brand:catena|COMPETES_WITH|brand:dr-max,brand:catena,brand:dr-max,,,,1,0,analyst,"same subcategory, different group",low,,,,,,pharmacy
 brand:catmobile|COMPETES_WITH|brand:vodafone,brand:catmobile,brand:vodafone,,,,1,0,analyst,"same subcategory, different group",low,,,,,,mobile operator
 brand:chilis|COMPETES_WITH|brand:happy,brand:chilis,brand:happy,,,,1,0,analyst,"same subcategory, different group",low,,,,,,casual dining
 brand:chupa-chups|COMPETES_WITH|brand:favorina,brand:chupa-chups,brand:favorina,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
 brand:chupa-chups|COMPETES_WITH|brand:kitkat,brand:chupa-chups,brand:kitkat,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
 brand:chupa-chups|COMPETES_WITH|brand:toortitzi,brand:chupa-chups,brand:toortitzi,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
+brand:coca-cola|COMPETES_WITH|brand:lipton-ice-tea,brand:coca-cola,brand:lipton-ice-tea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:coca-cola|COMPETES_WITH|brand:rcvry,brand:coca-cola,brand:rcvry,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:daar|COMPETES_WITH|brand:pandora,brand:daar,brand:pandora,,,,1,0,analyst,"same subcategory, different group",low,,,,,,jewellery
 brand:dior-beauty|COMPETES_WITH|brand:essence,brand:dior-beauty,brand:essence,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:dior-beauty|COMPETES_WITH|brand:estee-lauder,brand:dior-beauty,brand:estee-lauder,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:dior-beauty|COMPETES_WITH|brand:lancome,brand:dior-beauty,brand:lancome,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
@@ -51,6 +59,7 @@ brand:dior-beauty|COMPETES_WITH|brand:nyx-professional-makeup,brand:dior-beauty,
 brand:dyson|COMPETES_WITH|brand:philips,brand:dyson,brand:philips,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
 brand:dyson|COMPETES_WITH|brand:rowenta,brand:dyson,brand:rowenta,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
 brand:dyson|COMPETES_WITH|brand:tefal,brand:dyson,brand:tefal,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
+brand:dyson|COMPETES_WITH|brand:ninja-kitchen,brand:dyson,brand:ninja-kitchen,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
 brand:essence|COMPETES_WITH|brand:estee-lauder,brand:essence,brand:estee-lauder,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:essence|COMPETES_WITH|brand:lancome,brand:essence,brand:lancome,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:essence|COMPETES_WITH|brand:mac-cosmetics,brand:essence,brand:mac-cosmetics,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
@@ -60,13 +69,19 @@ brand:estee-lauder|COMPETES_WITH|brand:lancome,brand:estee-lauder,brand:lancome,
 brand:estee-lauder|COMPETES_WITH|brand:maybelline,brand:estee-lauder,brand:maybelline,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:estee-lauder|COMPETES_WITH|brand:nyx-professional-makeup,brand:estee-lauder,brand:nyx-professional-makeup,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:fanta|COMPETES_WITH|brand:pepsi,brand:fanta,brand:pepsi,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:fanta|COMPETES_WITH|brand:lipton-ice-tea,brand:fanta,brand:lipton-ice-tea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:fanta|COMPETES_WITH|brand:rcvry,brand:fanta,brand:rcvry,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
 brand:favorina|COMPETES_WITH|brand:kitkat,brand:favorina,brand:kitkat,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
 brand:favorina|COMPETES_WITH|brand:mentos,brand:favorina,brand:mentos,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
 brand:favorina|COMPETES_WITH|brand:toortitzi,brand:favorina,brand:toortitzi,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
+brand:franui|COMPETES_WITH|brand:nuii,brand:franui,brand:nuii,,,,1,0,analyst,"same subcategory, different group",low,,,,,,frozen desserts
+brand:dove|COMPETES_WITH|brand:garnier,brand:dove,brand:garnier,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:garnier|COMPETES_WITH|brand:nivea,brand:garnier,brand:nivea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
 brand:glo-hilo|COMPETES_WITH|brand:iqos,brand:glo-hilo,brand:iqos,,,,1,0,analyst,"same subcategory, different group",low,,,,,,heated tobacco
 brand:handm|COMPETES_WITH|brand:motivi,brand:handm,brand:motivi,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
 brand:handm|COMPETES_WITH|brand:sinsay,brand:handm,brand:sinsay,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
 brand:handm|COMPETES_WITH|brand:takko-fashion,brand:handm,brand:takko-fashion,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
+brand:handm|COMPETES_WITH|brand:primark,brand:handm,brand:primark,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
 brand:hbo|COMPETES_WITH|brand:netflix,brand:hbo,brand:netflix,,,,1,0,analyst,"same subcategory, different group",low,,,,,,streaming
 brand:head-and-shoulders|COMPETES_WITH|brand:loreal-paris,brand:head-and-shoulders,brand:loreal-paris,,,,1,0,analyst,"same subcategory, different group",low,,,,,,hair care
 brand:head-and-shoulders|COMPETES_WITH|brand:schwarzkopf,brand:head-and-shoulders,brand:schwarzkopf,,,,1,0,analyst,"same subcategory, different group",low,,,,,,hair care
@@ -80,6 +95,7 @@ brand:loreal-paris|COMPETES_WITH|brand:pantene,brand:loreal-paris,brand:pantene,
 brand:loreal-paris|COMPETES_WITH|brand:schwarzkopf,brand:loreal-paris,brand:schwarzkopf,,,,1,0,analyst,"same subcategory, different group",low,,,,,,hair care
 brand:lancome|COMPETES_WITH|brand:mac-cosmetics,brand:lancome,brand:mac-cosmetics,,,,1,0,analyst,"same subcategory, different group",low,,,,,,cosmetics
 brand:lays|COMPETES_WITH|brand:takis,brand:lays,brand:takis,,,,1,0,analyst,"same subcategory, different group",low,,,,,,snacks
+brand:lays|COMPETES_WITH|brand:pringles,brand:lays,brand:pringles,,,,1,0,analyst,"same subcategory, different group",low,,,,,,snacks
 brand:lego|COMPETES_WITH|brand:paw-patrol-spin-master,brand:lego,brand:paw-patrol-spin-master,,,,1,0,analyst,"same subcategory, different group",low,,,,,,toys
 brand:libra-bank|COMPETES_WITH|brand:maib,brand:libra-bank,brand:maib,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:libra-bank|COMPETES_WITH|brand:raiffeisen-bank,brand:libra-bank,brand:raiffeisen-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
@@ -92,19 +108,46 @@ brand:mastercard|COMPETES_WITH|brand:visa,brand:mastercard,brand:visa,,,,1,0,ana
 brand:mentos|COMPETES_WITH|brand:toortitzi,brand:mentos,brand:toortitzi,,,,1,0,analyst,"same subcategory, different group",low,,,,,,confectionery
 brand:motivi|COMPETES_WITH|brand:sinsay,brand:motivi,brand:sinsay,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
 brand:motivi|COMPETES_WITH|brand:takko-fashion,brand:motivi,brand:takko-fashion,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
+brand:motivi|COMPETES_WITH|brand:primark,brand:motivi,brand:primark,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
 brand:nike|COMPETES_WITH|brand:puma,brand:nike,brand:puma,,,,1,0,analyst,"same subcategory, different group",low,,,,,,sportswear
 brand:oppo|COMPETES_WITH|brand:samsung,brand:oppo,brand:samsung,,,,1,0,analyst,"same subcategory, different group",low,,,,,,smartphones
 brand:pantene|COMPETES_WITH|brand:schwarzkopf,brand:pantene,brand:schwarzkopf,,,,1,0,analyst,"same subcategory, different group",low,,,,,,hair care
 brand:pepsi|COMPETES_WITH|brand:sprite,brand:pepsi,brand:sprite,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
 brand:pepsi|COMPETES_WITH|brand:the-coca-cola-company,brand:pepsi,brand:the-coca-cola-company,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:pepsi|COMPETES_WITH|brand:schweppes,brand:pepsi,brand:schweppes,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:fuze-tea|COMPETES_WITH|brand:pepsi,brand:fuze-tea,brand:pepsi,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:pepsi|COMPETES_WITH|brand:rcvry,brand:pepsi,brand:rcvry,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
 brand:philips|COMPETES_WITH|brand:rowenta,brand:philips,brand:rowenta,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
 brand:philips|COMPETES_WITH|brand:tefal,brand:philips,brand:tefal,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
+brand:ninja-kitchen|COMPETES_WITH|brand:philips,brand:ninja-kitchen,brand:philips,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
 brand:raiffeisen-bank|COMPETES_WITH|brand:unicredit-bank,brand:raiffeisen-bank,brand:unicredit-bank,,,,1,0,analyst,"same subcategory, different group",low,,,,,,bank
 brand:revolut|COMPETES_WITH|brand:xtb,brand:revolut,brand:xtb,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fintech / investing
+brand:ninja-kitchen|COMPETES_WITH|brand:rowenta,brand:ninja-kitchen,brand:rowenta,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
 brand:shaormeria-baneasa|COMPETES_WITH|brand:splendid-chicken,brand:shaormeria-baneasa,brand:splendid-chicken,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
 brand:shaormeria-baneasa|COMPETES_WITH|brand:taco-bell,brand:shaormeria-baneasa,brand:taco-bell,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
 brand:mcdonalds|COMPETES_WITH|brand:shaormeria-baneasa,brand:mcdonalds,brand:shaormeria-baneasa,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
 brand:sinsay|COMPETES_WITH|brand:takko-fashion,brand:sinsay,brand:takko-fashion,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
+brand:primark|COMPETES_WITH|brand:sinsay,brand:primark,brand:sinsay,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
 brand:splendid-chicken|COMPETES_WITH|brand:taco-bell,brand:splendid-chicken,brand:taco-bell,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
 brand:mcdonalds|COMPETES_WITH|brand:splendid-chicken,brand:mcdonalds,brand:splendid-chicken,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
+brand:lipton-ice-tea|COMPETES_WITH|brand:sprite,brand:lipton-ice-tea,brand:sprite,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:rcvry|COMPETES_WITH|brand:sprite,brand:rcvry,brand:sprite,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
 brand:mcdonalds|COMPETES_WITH|brand:taco-bell,brand:mcdonalds,brand:taco-bell,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fast food
+brand:pringles|COMPETES_WITH|brand:takis,brand:pringles,brand:takis,,,,1,0,analyst,"same subcategory, different group",low,,,,,,snacks
+brand:primark|COMPETES_WITH|brand:takko-fashion,brand:primark,brand:takko-fashion,,,,1,0,analyst,"same subcategory, different group",low,,,,,,apparel
+brand:ninja-kitchen|COMPETES_WITH|brand:tefal,brand:ninja-kitchen,brand:tefal,,,,1,0,analyst,"same subcategory, different group",low,,,,,,small appliances
+brand:lipton-ice-tea|COMPETES_WITH|brand:the-coca-cola-company,brand:lipton-ice-tea,brand:the-coca-cola-company,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:rcvry|COMPETES_WITH|brand:the-coca-cola-company,brand:rcvry,brand:the-coca-cola-company,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:budureasca|COMPETES_WITH|brand:tohani,brand:budureasca,brand:tohani,,,,1,0,analyst,"same subcategory, different group",low,,,,,,wine
+brand:vinted|COMPETES_WITH|brand:zalando,brand:vinted,brand:zalando,,,,1,0,analyst,"same subcategory, different group",low,,,,,,fashion marketplace
+brand:glo|COMPETES_WITH|brand:ploom,brand:glo,brand:ploom,,,,1,0,analyst,"same subcategory, different group",low,,,,,,Heated tobacco
+brand:dove|COMPETES_WITH|brand:la-roche-posay,brand:dove,brand:la-roche-posay,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:dove|COMPETES_WITH|brand:nivea,brand:dove,brand:nivea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:dove|COMPETES_WITH|brand:vichy,brand:dove,brand:vichy,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:la-roche-posay|COMPETES_WITH|brand:nivea,brand:la-roche-posay,brand:nivea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:lipton-ice-tea|COMPETES_WITH|brand:schweppes,brand:lipton-ice-tea,brand:schweppes,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:rcvry|COMPETES_WITH|brand:schweppes,brand:rcvry,brand:schweppes,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:nivea|COMPETES_WITH|brand:vichy,brand:nivea,brand:vichy,,,,1,0,analyst,"same subcategory, different group",low,,,,,,skincare
+brand:fuze-tea|COMPETES_WITH|brand:lipton-ice-tea,brand:fuze-tea,brand:lipton-ice-tea,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:fuze-tea|COMPETES_WITH|brand:rcvry,brand:fuze-tea,brand:rcvry,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
+brand:lipton-ice-tea|COMPETES_WITH|brand:rcvry,brand:lipton-ice-tea,brand:rcvry,,,,1,0,analyst,"same subcategory, different group",low,,,,,,soft drinks
