@@ -1238,6 +1238,39 @@ def add_follows(kg: KG) -> dict:
     return d.get("pics", {})
 
 
+def add_ig_profiles(kg: KG, acc: Accounts, pics: dict) -> None:
+    """Light Instagram profile read (data_talents/ig_profiles_light.py): followers, following, posts, badge, bio and the
+    profile picture (embedded, CDN links expire). Run after every Instagram account is known (agency-tagged talents too)."""
+    import base64
+    for r in read(TALENTS / "collected/ig_profiles_light.csv"):
+        aid = acc.find("instagram", r["handle"])
+        if not aid:
+            continue
+        a = acc.rows[aid]
+        if r["status"] != "ok":
+            a.setdefault("profile_check", "not found on Instagram " + r["fetched_at"][:10])
+            continue
+        a["verified_badge"] = truthy(r["verified"])
+        for k, v in (("display_name", clean(r["full_name"])), ("platform_id", clean(r["ig_id"]))):
+            if v and not a.get(k):
+                a[k] = v
+        if truthy(r["private"]):
+            a["private"] = True
+        acc.snap(aid, clean(r["fetched_at"]), r["followers"], "platform: Instagram profile (Apify)",
+                 posts_total=intn(r["posts"]), following=intn(r["following"]))
+        owner = a["owner_id"]
+        n = kg.nodes.get(owner)
+        if n and n["type"] == "talent":
+            if r["biography"] and not n["p"].get("bio"):
+                n["p"]["bio"] = r["biography"]
+                n["p"]["bio_as_of"] = r["fetched_at"][:10]
+            if r["category"] and not n["p"].get("instagram_category"):
+                n["p"]["instagram_category"] = r["category"]
+        pic = TALENTS / r["pic_file"] if r["pic_file"] else None
+        if owner not in pics and pic and pic.exists():
+            pics[owner] = "data:image/jpeg;base64," + base64.b64encode(pic.read_bytes()).decode()
+
+
 def add_collaborations(kg: KG, acc: Accounts, contents: dict[str, dict]) -> None:
     """Talent ↔ talent: co-authored or tagged posts between talents, and songs performed together."""
     pair: dict[tuple[str, str], dict] = defaultdict(lambda: {"n": 0, "urls": [], "dates": [], "how": set()})
@@ -1503,7 +1536,7 @@ def indicators(kg: KG, acc: Accounts, contents: dict[str, dict], extra_gaps: lis
                 ka, kb = pa.get("same_as_brand_id") or a["o"], pb.get("same_as_brand_id") or b["o"]
                 if ka == kb or (pa.get("group_id") or ka) == (pb.get("group_id") or kb):
                     continue
-                fa, ta, fb, tb = lo(a["p"]["valid_from"]), hi(a["p"]["valid_to"]), lo(b["p"]["valid_from"]), hi(b["p"]["valid_to"])
+                fa, ta, fb, tb = lo(a["p"].get("valid_from")), hi(a["p"].get("valid_to")), lo(b["p"].get("valid_from")), hi(b["p"].get("valid_to"))
                 if not (fa and fb):
                     timing, gap_days = "unknown", None
                 elif max(fa, fb) <= min(ta, tb):
@@ -1514,11 +1547,11 @@ def indicators(kg: KG, acc: Accounts, contents: dict[str, dict], extra_gaps: lis
                             "one direct" if a["p"]["direct"] or b["p"]["direct"] else "campaigns only")
                 conflicts.append({"talent_id": tid, "talent": name(tid), "category": pa.get("category"), "subcategory": sub,
                                   "brand_1_id": a["o"], "brand_1": name(a["o"]), "route_1": a["p"]["routes"],
-                                  "from_1": a["p"]["valid_from"], "to_1": a["p"]["valid_to"],
+                                  "from_1": a["p"].get("valid_from"), "to_1": a["p"].get("valid_to"),
                                   "brand_2_id": b["o"], "brand_2": name(b["o"]), "route_2": b["p"]["routes"],
-                                  "from_2": b["p"]["valid_from"], "to_2": b["p"]["valid_to"], "strength": strength,
+                                  "from_2": b["p"].get("valid_from"), "to_2": b["p"].get("valid_to"), "strength": strength,
                                   "timing": timing, "days_apart": gap_days,
-                                  "latest": max(filter(None, [a["p"]["valid_to"], b["p"]["valid_to"]]), default=None)})
+                                  "latest": max(filter(None, [a["p"].get("valid_to"), b["p"].get("valid_to")]), default=None)})
     order = {"overlapping": 0, "unknown": 1, "separate": 2}
     R["conflicts"] = sorted(conflicts, key=lambda c: (order[c["timing"]], c["strength"], -(int((c["latest"] or "0")[:4]))))
 
@@ -2204,6 +2237,7 @@ def build() -> dict:
     add_topics(kg)
     add_markets(kg, acc)
     pics = add_follows(kg)
+    add_ig_profiles(kg, acc, pics)
     add_collaborations(kg, acc, contents)
     add_deals(kg, deals)
     # drop facts whose ends were never declared as nodes (content handled separately)
