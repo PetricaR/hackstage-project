@@ -1,0 +1,71 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgFKGa0IJi4/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "HSum7IaTMpzjlONSX",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 6
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgFKGa0IJi4/",
+      "comment_id": "18143537008754420",
+      "text": "Bravooooo",
+      "timestamp": "2026-12-05T12:21:10.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKGa0IJi4/",
+      "comment_id": "18121551560519383",
+      "text": "Arata minunat totul! Te rog daca poti sa mi spui ce feta folosesti si cat timp ai lasat somonul si la ce temperatura? Multumesc ❤️",
+      "timestamp": "2026-11-29T21:26:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKGa0IJi4/",
+      "comment_id": "17897335149432921",
+      "text": "Ce pudra ai folosit?",
+      "timestamp": "2026-11-23T17:26:43.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKGa0IJi4/",
+      "comment_id": "18003639270028957",
+      "text": "Felicitări",
+      "timestamp": "2026-11-23T17:26:33.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKGa0IJi4/",
+      "comment_id": "18148823317585969",
+      "text": "Ce frumiiii",
+      "timestamp": "2026-11-23T11:51:46.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgFKGa0IJi4/",
+      "comment_id": "18098739089447581",
+      "text": "Desert - Bomboane energizante cu ciocolată și alune de pădure\n\nAm hidratat 100 g curmale în apă, le-am scurs bine și le-am pasat. Le-am amestecat cu 100 g fulgi de ovăz, 50 g migdale măcinate, 60 g pudră proteică whey cu aromă de ciocolată, 25 g unt de arahide și un praf de sare.\n\nAm format biluțele, apoi am topit 70 g ciocolată neagră fără zahăr cu o linguriță de ulei de cocos. Am trecut fiecare biluță prin ciocolată și, cât glazura era încă moale, am presărat deasupra alune de pădure mărunțite.",
+      "timestamp": "2026-11-23T10:37:17.000Z",
+      "likes": 5,
+      "replies": null,
+      "by_talent": true
+    }
+  ]
+}

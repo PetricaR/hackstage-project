@@ -1,0 +1,14 @@
+area,record_ref,question,answer,answered_by,answered_at,applied_as
+identity,WBTIG-054|WBTIG-129,Is @alexlavsw the 'Alex Lav' of the 11.11 recap (alex lav x Fanta)?,da,user,2026-12-11,"ALIASES alexlavsw -> Alex Lav (build_graph.py); claim notes"
+identity,WBTIG-065,Is @foameangat a talent or WBT staff?,"talent: Instagram bio has ingrid@wbt.ro",user,2026-12-11,"wbt_talent_evidence.csv row (L1-indicated); claim note"
+identity,WBTIG-066,Is Adela Bara a talent or WBT staff?,"nu știu cine e; nu o găsesc pe Instagram; scoate-o",user,2026-12-11,"EXCLUDED_CLAIMS (build_graph.py); picture deleted"
+identity,WBTIG-015,What is 'Bubble Pop' (brand/product; Selly's own brand?),"e colaborare; nu știu al cui e brandul",user,2026-12-11,"claim and brand_categories notes; category stays unknown"
+identity,WBTIG-021,What is 'Happy' (which company/product?),"Happy e un restaurant",user,2026-12-11,"brand_categories.csv: food_snacks (restaurant)"
+identity,WBTIG-113,Is @olivia.nutritie = Bakeoliv (GTU talent)?,da,user,2026-12-11,"talent_accounts.csv verified_by; claim note"
+identity,WBTIG-117|WBTIG-123,Is Rareș's MMB gold the campaign MMB26-COKE-TWIST?,da,user,2026-12-11,"claim notes (campaign_ref confirmed)"
+identity,WBTIG-143,Which post is INNA × Wizz Air? (candidates: ✈️ posts of 2026-06-12),"ambele postări ✈️ din 12.06.2026 sunt despre campanie (DZf5b3kDiJf, DZf5M7UOsUp)",user,2026-12-11,"wbt_ig_claims.py: WBTIG-143 + WBTIG-167, both linked to MMB26-WIZZ-AWAY"
+identity,brand:hbo | brand:hbo-max,Are 'HBO' (WBT post 2026, Miruna Simina) and 'HBO Max' (2022 documentary) the same brand node?,"da, le tratăm la fel",user,2026-12-11,"ALIASES hbo max -> HBO (build_graph.py)"
+identity,WBT-LIDL-MANIFESTO | GR20-LIDL-3INIMI,Is wbt.ro's 'Lidl Manifesto' the 2020 Lidl spot with Carla's Dreams & Irina Rimes?,"da, au luat parte în 2020",user,2026-12-11,"CAMPAIGN_SAME (build_graph.py)"
+merge,Alex Lav,Is 'alexlavsw' the same as 'Alex Lav'?,"da (same answer as RQ-001)",user,2026-12-11,"ALIASES alexlavsw -> Alex Lav"
+merge,HBO,Is 'hbo max' the same as 'HBO'?,"da (same answer as the HBO question)",user,2026-12-11,"ALIASES hbo max -> HBO"
+account,talent:carmen-grebenisan,"Which YouTube channel belongs to Carmen Grebenisan (GTU link CarmenGrebenisanLive no longer resolves)?",@Carmen-Grebenisan,user,2026-12-12,talent_accounts.csv row

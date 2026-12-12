@@ -1,0 +1,289 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "https://www.instagram.com/p/Df7qFjKxxHl/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "MwjZg3M8oeMyByQfT",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 10
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "17960084991300749",
+      "text": "😍❤️",
+      "timestamp": "2026-12-12T09:27:52.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "17983515146917421",
+      "text": "👏👏👏👏",
+      "timestamp": "2026-12-12T07:44:14.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "18137221861828399",
+      "text": "❤️❤️❤️🔥🔥🔥😍😍😍 Ești superbă Simona!",
+      "timestamp": "2026-12-12T05:49:34.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "18009637316993534",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-12-11T23:15:44.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "17909798100355910",
+      "text": "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️I love you",
+      "timestamp": "2026-12-11T23:14:25.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "18025073627728685",
+      "text": "👏👏👏❤️❤️❤️👏👏👏",
+      "timestamp": "2026-12-11T21:37:33.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "18102485414400606",
+      "text": "Super,mare FRUMUSETE!❤️❤️❤️❤️❤️",
+      "timestamp": "2026-12-11T20:02:28.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "17949271845372167",
+      "text": "Foarte drăguță combinația 😍❤️",
+      "timestamp": "2026-12-11T18:46:45.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "18142671376641152",
+      "text": "Sunt curios ce vă doriți să vă aducă moș crăciun?!🤔🧑‍🎄☃️",
+      "timestamp": "2026-12-11T18:00:49.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgzdVxwIMdu/",
+      "comment_id": "18459873988134947",
+      "text": "🧡🧡🧡🧡🧡🧡🧡",
+      "timestamp": "2026-12-11T17:55:08.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18083968220727822",
+      "text": "❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-21T09:18:57.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "17959178061290319",
+      "text": "",
+      "timestamp": "2026-11-20T09:25:54.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18080445023439296",
+      "text": "",
+      "timestamp": "2026-11-20T09:25:38.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18499622272129871",
+      "text": "",
+      "timestamp": "2026-11-20T09:25:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18005389496809873",
+      "text": "❤️❤️❤️🔥🔥🔥🥰🥰🥰🖤🖤🖤💫💫💫",
+      "timestamp": "2026-11-20T09:24:47.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18038543684850381",
+      "text": "😍😍😍",
+      "timestamp": "2026-11-20T07:23:11.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18157734985527041",
+      "text": "❤️❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-20T06:20:12.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18184779334435212",
+      "text": "😍😍😍",
+      "timestamp": "2026-11-20T06:07:35.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18116494532464102",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-11-20T05:18:33.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Df7qFjKxxHl/",
+      "comment_id": "18144136921615353",
+      "text": "😍😍😍",
+      "timestamp": "2026-11-20T05:18:23.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18125309099595775",
+      "text": "😂😂😂,ce misto virbesti ,parcă prezinti teleenciclopedia 😂😂",
+      "timestamp": "2026-11-24T15:02:07.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18150969664559645",
+      "text": "Jacheta?",
+      "timestamp": "2026-11-20T16:21:17.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18143832781729482",
+      "text": "❤️❤️❤️❤️🔥🔥",
+      "timestamp": "2026-11-17T11:19:27.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18142357219712762",
+      "text": "Întotdeauna negru,dar pt tine care ai atâta grație și eleganță, bun gust accept și maro. Multă sănătate.",
+      "timestamp": "2026-11-16T19:35:17.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18101548547385585",
+      "text": "Maro",
+      "timestamp": "2026-11-14T22:36:12.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18602786557068515",
+      "text": "Super tare frumoasă!❤️❤️❤️❤️❤️",
+      "timestamp": "2026-11-13T13:36:04.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18109597055351468",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-11-13T00:30:27.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "18343202803260346",
+      "text": "ATÂT DE,FRUMOASA.❤️",
+      "timestamp": "2026-11-12T06:06:06.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "17925573195223886",
+      "text": "❤️❤️❤️❤️",
+      "timestamp": "2026-11-11T16:52:57.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dfjl4FjRtNg/",
+      "comment_id": "17929217673440247",
+      "text": "Ador toate lucrurile  de la @enzobertinishoes 😍❤️",
+      "timestamp": "2026-11-11T13:50:17.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

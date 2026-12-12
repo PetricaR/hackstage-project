@@ -1,0 +1,240 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "S08gBFg7CFCBQOxz4",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 2,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 20,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "B3sLTiNdv4lRPBBmi"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142595085141000965",
+      "text": "❤️miercuri, 14 septembrie e on pe canalul meu de youtube si sper sa va placa",
+      "created": "2022-09-12T20:37:09.000Z",
+      "likes": 209,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": true
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142564249716818693",
+      "text": "Aștept varianta lui Luis Gabriel😂",
+      "created": "2022-09-12T18:37:29.000Z",
+      "likes": 168,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142538015661966085",
+      "text": "CÂND APARE??? 🥺🥺🥺",
+      "created": "2022-09-12T16:55:38.000Z",
+      "likes": 26,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142521035920671494",
+      "text": "Suna grozav, dragilor. Doamne, ce frumoasa e Holly Molly🥰",
+      "created": "2022-09-12T15:49:53.000Z",
+      "likes": 43,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142523699965543174",
+      "text": "Vaiiii frate cât de superba e piesa🥺🥺♥️♥️♥️♥️",
+      "created": "2022-09-12T16:00:09.000Z",
+      "likes": 12,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142580565354234629",
+      "text": "când apare",
+      "created": "2022-09-12T19:40:50.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142516040601174789",
+      "text": "prima 😁",
+      "created": "2022-09-12T15:30:30.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142545163914986245",
+      "text": "ador!!!!🤍",
+      "created": "2022-09-12T17:23:36.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7143141079302259461",
+      "text": "deja o ador🥰🥰🥰🥰",
+      "created": "2022-09-14T07:56:36.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7142515173415243013",
+      "comment_id": "7142581315179053830",
+      "text": "Printre cele mai bune voci din România 🥰 love this song 🥰",
+      "created": "2022-09-12T19:43:49.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7562657502342398742",
+      "text": "7 zile nu au fost,dar astăzi am ascultat-o 7 ore în continuu 😎 🔥 Felicitări!🤍",
+      "created": "2025-10-18T20:13:43.000Z",
+      "likes": 126,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7565476088832787222",
+      "text": "Super melodie! ❤",
+      "created": "2025-10-26T10:31:23.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7566698525673669398",
+      "text": "adorr piesa❤",
+      "created": "2025-10-29T17:34:54.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7562654688358499094",
+      "text": "As asculta o non stooooop❤",
+      "created": "2025-10-18T20:02:46.000Z",
+      "likes": 19,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7562970188523651862",
+      "text": "Adooor❤",
+      "created": "2025-10-19T16:27:04.000Z",
+      "likes": 3,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7578759753883714326",
+      "text": "foarte frumoasă melodia!",
+      "created": "2025-12-01T05:38:57.000Z",
+      "likes": 5,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7566856663762240278",
+      "text": "Eu nu mai inteleg , apare si Inna si Bogdan de la Ploiesti 🤦🏼 pana la urma a cui este melodia?!",
+      "created": "2025-10-30T03:49:54.000Z",
+      "likes": 2,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7563709012202652438",
+      "text": "superbă!",
+      "created": "2025-10-21T16:14:05.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7562870185469346582",
+      "text": "Aoleu aoleu 🥰 O ascult neincetat! Nu ma asteptam la collab asta! Ador",
+      "created": "2025-10-19T09:59:05.000Z",
+      "likes": 1,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@florianrusmusic/video/7562579338688728342",
+      "comment_id": "7562910241818739458",
+      "text": "Top ❤",
+      "created": "2025-10-19T12:34:28.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

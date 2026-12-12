@@ -1,0 +1,228 @@
+{
+  "results": [
+    {
+      "entity_id": "talent:tina-duceac",
+      "platform": "instagram",
+      "account": "tinaduceac",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_CRISTI_1",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154018Z_tinaduceac"
+        },
+        {
+          "step": "comments",
+          "posts": 9,
+          "token": "APIFY_TOKEN_ARTIST_FULL",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154106Z_tinaduceac"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:simona-taranu",
+      "platform": "instagram",
+      "account": "simona.taranu",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_CRISTI_2",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154027Z_simona.taranu"
+        },
+        {
+          "step": "comments",
+          "posts": 3,
+          "token": "APIFY_CRISTI_2",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154058Z_simona.taranu"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:bakeoliv",
+      "platform": "instagram",
+      "account": "olivia.nutritie",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_TOKEN_ARTIST_FULL",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154036Z_olivia.nutritie"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:rares-maris",
+      "platform": "instagram",
+      "account": "raresmaris",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_CLAUDIU_MAIN",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154043Z_raresmaris"
+        },
+        {
+          "step": "comments",
+          "posts": 1,
+          "token": "APIFY_CLAUDIU_MAIN",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154157Z_raresmaris"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:andrei-ursu",
+      "platform": "instagram",
+      "account": "andreiursumusic",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_CRISTI_1",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154112Z_andreiursumusic"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:sergiu-smerea",
+      "platform": "instagram",
+      "account": "sergiusmerea",
+      "steps": [
+        {
+          "step": "posts",
+          "token": "APIFY_CRISTI_2",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154122Z_sergiusmerea"
+        },
+        {
+          "step": "comments",
+          "posts": 4,
+          "token": "APIFY_CRISTI_2",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154207Z_sergiusmerea"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:deliric",
+      "platform": "tiktok",
+      "account": "deliric",
+      "steps": [
+        {
+          "step": "videos",
+          "token": "APIFY_TOKEN_ARTIST_FULL",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154127Z_deliric"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:carlas-dreams",
+      "platform": "tiktok",
+      "account": "carlas.dreams",
+      "steps": [
+        {
+          "step": "videos",
+          "token": "APIFY_CRISTI_1",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154150Z_carlas.dreams"
+        },
+        {
+          "step": "comments",
+          "posts": 1,
+          "token": "APIFY_CRISTI_1",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154224Z_carlas.dreams"
+        }
+      ],
+      "status": "done"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle simona.taranu --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_CRISTI_2",
+      "rc": 0,
+      "tail": "), ('the.marmorosch', 1)]\n  top mentions: [('diorbeauty', 3), ('diorbeautylovers', 3), ('_alicebursuc_', 3), ('enzobertinishoes', 3), ('consiglieridonna', 3), ('risci_photography', 2), ('hara_visuals', 2), ('nutakiki', 1), ('starbucksromania.ro', 1), ('caesarprivateclub', 1)]\n  top coauthorProducers: [('enzobertinishoes', 3), ('clinicanuwe', 2), ('dr.cristina.nisipasu', 2), ('mmarquise', 1), ('loraofficial', 1)]\n  paidPartnership=true: 2 of 30 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154027Z_simona.taranu\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle tinaduceac --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_CRISTI_1",
+      "rc": 0,
+      "tail": "egenerale', 2), ('costimax23', 2), ('rezidenta9', 1), ('ceraveromania', 1), ('tgh_fashion', 1), ('lorealparis', 1), ('roxanablenche', 1), ('chefsamuel.ro', 1), ('emagromania', 1), ('dralexandramircea', 1)]\n  top coauthorProducers: [('costimax23', 7), ('dralexandramircea', 3), ('tgh_fashion', 1), ('antena1_oficial', 1), ('antenaplay.ro', 1), ('wolt.romania', 1), ('artra.salon.alexa.traila', 1), ('issa_nailtech', 1)]\n  paidPartnership=true: 9 of 30 feed items\n  tagged by: []\n  spent: $0.076\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154018Z_tinaduceac\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle olivia.nutritie --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_TOKEN_ARTIST_FULL",
+      "rc": 0,
+      "tail": " items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  posts        30 items  SUCCEEDED\n  top taggedUsers: [('novera.clinique', 8), ('makeupbycorinaturcu', 1), ('kitchenaffairyt', 1), ('rawberry.atelier', 1), ('sharonturcu', 1), ('danielcafelutza', 1), ('itsmedoina', 1), ('adapetcu_', 1), ('dr.andreeapetraflorea', 1)]\n  top mentions: [('novera.clinique', 10)]\n  top coauthorProducers: [('novera.clinique', 8)]\n  paidPartnership=true: 0 of 30 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154036Z_olivia.nutritie\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle simona.taranu --steps comments --comment-urls Dfjl4FjRtNg,DgzdVxwIMdu,Df7qFjKxxHl --comment-posts 3 --comments-per-post 10 --budget 0.10 --token-env APIFY_CRISTI_2",
+      "rc": 0,
+      "tail": "ify~instagram-comment-scraper    max $0.08\n  total                                        max $0.08  (budget $0.10)\nApify account: $1.05 used of $5.00 this month, $3.90 usable\n\n[comments] $0.10 left of budget\n  run MwjZg3M8oeMyByQfT SUCCEEDED\n  SUCCEEDED: 30 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  comments     30 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154058Z_simona.taranu\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle tinaduceac --steps comments --comment-urls Dee1M_lMtjR,DfFjEcvMW3o,DgLIB1XI9-F,DfU9AXTsw93,DgF3pAno4ow,DfXOvKNMlv8,DfXly5bMA-i,Dgs1z-Isior,DeuWaMHsr1B --comment-posts 9 --comments-per-post 10 --budget 0.25 --token-env APIFY_TOKEN_ARTIST_FULL",
+      "rc": 0,
+      "tail": "apify~instagram-comment-scraper    max $0.23\n  total                                        max $0.23  (budget $0.25)\nApify account: $5.99 used of $10.00 this month, $3.96 usable\n\n[comments] $0.25 left of budget\n  run TcpyR0EWd9zlCxuxI SUCCEEDED\n  SUCCEEDED: 88 items, 0 errors, spent so far $0.076\n\n=== Summary ===\n  comments     88 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.076\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154106Z_tinaduceac\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle andreiursumusic --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_CRISTI_1",
+      "rc": 0,
+      "tail": "]\n  top mentions: [('artdecocafe', 3), ('edi_tns', 2), ('tanasealex._', 2), ('reverse.trip', 2), ('filip.trifon', 2), ('hearitfeelitmixit', 2), ('thesupereliza', 2), ('soundreiii', 1), ('oliverhatesolives', 1), ('mihaifeflea', 1)]\n  top coauthorProducers: [('artdecocafe', 2), ('dance.prestige', 1), ('condurachevlad.jpg', 1), ('munteanupestetot', 1), ('niciodatasingur', 1), ('expiratclub', 1), ('fwdagency', 1)]\n  paidPartnership=true: 0 of 30 feed items\n  tagged by: []\n  spent: $0.056\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154112Z_andreiursumusic\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle raresmaris --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_CLAUDIU_MAIN",
+      "rc": 0,
+      "tail": "                   max $0.08  (budget $0.10)\nApify account: $6.06 used of $10.00 this month, $3.89 usable\n\n[posts] $0.10 left of budget\n  run oFYfAocy7xFKeLgcD SUCCEEDED\n  SUCCEEDED: 28 items, 0 errors, spent so far $0.070\n\n=== Summary ===\n  posts        28 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: [('cocacolaromania', 1), ('nibiru.universe', 1), ('cinematografuleuropa', 1)]\n  top coauthorProducers: []\n  paidPartnership=true: 1 of 28 feed items\n  tagged by: []\n  spent: $0.070\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154043Z_raresmaris\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle sergiusmerea --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_CRISTI_2",
+      "rc": 0,
+      "tail": "llette_romania', 3), ('aditadelatara', 2), ('gillette', 2), ('floringorgos', 2), ('ingromania', 1), ('padeloneromania', 1), ('fundatianeuroatipic', 1), ('komuna__', 1)]\n  top mentions: [('bogdan.teches', 1), ('fundatianeuroatipic', 1)]\n  top coauthorProducers: [('aditadelatara', 2), ('floringorgos', 2), ('fundatianeuroatipic', 1), ('komuna__', 1), ('fornetti_romania', 1), ('bromania', 1), ('gillette_romania', 1)]\n  paidPartnership=true: 4 of 30 feed items\n  tagged by: []\n  spent: $0.081\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154122Z_sergiusmerea\n"
+    },
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle deliric --steps videos --max-videos 30 --no-date-filter --budget 0.13 --token-env APIFY_TOKEN_ARTIST_FULL",
+      "rc": 0,
+      "tail": "$3.88 usable\n\n[videos] cap $0.13\n  run eiFcfMtj1WJBjdaSv SUCCEEDED\n  SUCCEEDED: 30 items, 0 errors, spent so far $0.229\n\n=== Summary ===\n  videos: 30 (2026-10-27 .. 2026-12-12)\n  isAd: 0, isSponsored: 0, brand-like: 1\n  top mentions: [('@inna', 1)]\n  top hashtags: [('flexyourwax', 6), ('deliric', 6), ('gta', 2), ('marcopolo', 1), ('fatjoe', 1), ('vicecity', 1), ('diablos', 1), ('peterock', 1), ('lakers', 1), ('nba', 1), ('dilatedpeoples', 1), ('common', 1), ('judgmentnight', 1)]\n  spent: $0.340\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154127Z_deliric\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle raresmaris --steps comments --comment-urls DcoPZGgNzDw --comment-posts 1 --comments-per-post 10 --budget 0.05 --token-env APIFY_CLAUDIU_MAIN",
+      "rc": 0,
+      "tail": "apify~instagram-comment-scraper    max $0.03\n  total                                        max $0.03  (budget $0.05)\nApify account: $6.13 used of $10.00 this month, $3.82 usable\n\n[comments] $0.05 left of budget\n  run 43b6p65RjNYf8XEIF SUCCEEDED\n  SUCCEEDED: 10 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  comments     10 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154157Z_raresmaris\n"
+    },
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle carlas.dreams --steps videos --max-videos 30 --no-date-filter --budget 0.13 --token-env APIFY_CRISTI_1",
+      "rc": 0,
+      "tail": "    up to   30 videos              max $0.11\n  comments  up to  150 posts x 15 comments  max $0.00 (shrunk to what is left)\n  budget $0.13\nApify account: $1.10 used of $5.00 this month, $3.85 usable\n\n[videos] cap $0.13\n  run sQTJWnEmOYmyHBxVm SUCCEEDED\n  SUCCEEDED: 30 items, 0 errors, spent so far $0.111\n\n=== Summary ===\n  videos: 30 (2026-09-30 .. 2026-12-04)\n  isAd: 1, isSponsored: 0, brand-like: 3\n  top mentions: [('@digifmradio', 1), ('@kiss fm', 1)]\n  top hashtags: []\n  spent: $0.111\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154150Z_carlas.dreams\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle sergiusmerea --steps comments --comment-urls DermIjZM-Zz,DgLB_LMRe3c,DdJ6OWkgSwN,DfFdXSPR_PN --comment-posts 4 --comments-per-post 10 --budget 0.12 --token-env APIFY_CRISTI_2",
+      "rc": 0,
+      "tail": "pify~instagram-comment-scraper    max $0.10\n  total                                        max $0.10  (budget $0.12)\nApify account: $1.21 used of $5.00 this month, $3.74 usable\n\n[comments] $0.12 left of budget\n  run qcHqkInqYZGDAlXPb SUCCEEDED\n  SUCCEEDED: 40 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  comments     40 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154207Z_sergiusmerea\n"
+    },
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle teodorastoica --steps videos --max-videos 30 --no-date-filter --budget 0.13 --token-env APIFY_CLAUDIU_MAIN",
+      "rc": 0,
+      "tail": "ideos: 30 (2026-09-18 .. 2026-12-04)\n  isAd: 0, isSponsored: 0, brand-like: 3\n  top mentions: [('@ally', 1), ('@evani\\U0001fabd', 1), ('@columna esthetic', 1)]\n  top hashtags: [('teodorastoica', 23), ('fypromania', 20), ('tiktokromania', 9), ('healthresort', 9), ('vivamayrmariawoerth', 8), ('vivamayr', 7), ('restartwithme', 7), ('justagirl', 2), ('coffee', 2), ('london', 2), ('vivamayrmariawörth', 2), ('normalgirl', 1), ('overpacking', 1), ('traveltok', 1), ('amstaff', 1)]\n  spent: $0.026\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154219Z_teodorastoica\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle dan_has_the_munchies --steps posts --max-posts 30 --budget 0.10 --token-env APIFY_TOKEN_ARTIST_FULL",
+      "rc": 0,
+      "tail": "n', 2), ('hikari.radisson', 2), ('yuso.yum', 2), ('heinz_romania', 1), ('tuborgsound', 1), ('czerldn', 1), ('puffyparis', 1), ('nacmayfair', 1), ('crunch.london', 1)]\n  top coauthorProducers: [('pavakert', 2), ('heinz_romania', 1), ('truczaa', 1), ('ottowienerkitchen', 1), ('maytrei.ro', 1), ('hikari.radisson', 1), ('eggcetera.cluj', 1), ('argentine.steak.sushi', 1), ('soulbrasov', 1), ('pandemideea', 1)]\n  paidPartnership=true: 0 of 30 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154213Z_dan_has_the_munchies\n"
+    },
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle carlas.dreams --steps comments --videos-from /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154150Z_carlas.dreams/videos.json --collab-only --comment-posts 1 --comments-per-post 10 --budget 0.50 --token-env APIFY_CRISTI_1",
+      "rc": 0,
+      "tail": "x $0.00\n  comments  up to    1 posts x 10 comments  max $0.02 (shrunk to what is left)\n  budget $0.50\nApify account: $1.21 used of $5.00 this month, $3.74 usable\n\n[comments] 1 posts x 10 comments, est $0.02, $0.50 left\n  run AfslEH48M0cTJUBoF SUCCEEDED\n  SUCCEEDED: 10 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  videos: 30 (2026-09-30 .. 2026-12-04)\n  isAd: 1, isSponsored: 0, brand-like: 3\n  top mentions: [('@digifmradio', 1), ('@kiss fm', 1)]\n  top hashtags: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154224Z_carlas.dreams\n"
+    }
+  ]
+}

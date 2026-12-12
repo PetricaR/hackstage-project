@@ -1,0 +1,2856 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "denisacotolan"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "SuPZR0aTS9VrUuBaP",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7349574249335606560",
+      "text": "@Sterp Iancu 💞",
+      "textLanguage": "un",
+      "createTime": 1711206113,
+      "createTimeISO": "2024-03-23T15:01:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Un mesaj Rioo Zeno Music Remix",
+        "musicAuthor": "Zeno Music",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a51abce05c947171cd2210a7365011fe/6b1dc1d1/video/tos/useast2a/tos-useast2a-v-2370-euttp/oIZEPA6C6TENAplwVzicCxiz9pAAnQjx0PFBb/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=am1udms5cjw6cDMzZjU8M0Bpam1udms5cjw6cDMzZjU8M0Bnb15lMmQ0NHFgLS1kMWNzYSNnb15lMmQ0NHFgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/85e2b0f6b31e936d67d6dce0969d7c65~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6908495b&x-expires=1797260400&x-signature=2VGT9kEbMUorisolQfInJ%2FQTvyk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/85e2b0f6b31e936d67d6dce0969d7c65~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=6908495b&x-expires=1797260400&x-signature=2VGT9kEbMUorisolQfInJ%2FQTvyk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7330298480885386017"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7349574249335606560",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/7e1a76e4f45d42b794f3ac6ae6c0d144_1711212844~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kYhObuWQ1wN05TEPfrFeexghV90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/7e1a76e4f45d42b794f3ac6ae6c0d144_1711212844~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kYhObuWQ1wN05TEPfrFeexghV90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 153800,
+      "shareCount": 821,
+      "playCount": 3300000,
+      "collectCount": 5421,
+      "commentCount": 642,
+      "repostCount": 0,
+      "mentions": [
+        "@Sterp Iancu"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6686696646401262598",
+          "name": "sterpiancu",
+          "nickName": "Sterp Iancu",
+          "profileUrl": "https://www.tiktok.com/@6686696646401262598"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715814229382565142",
+      "text": "Lumea mea.🤍",
+      "textLanguage": "ro",
+      "createTime": 1796478000,
+      "createTimeISO": "2026-12-05T13:40:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Christmas",
+        "musicAuthor": "Axby",
+        "musicOriginal": false,
+        "musicAlbum": "Christmas",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/oEAAZOQQQGAjHDO8yfWA6CM9Ief6p1KfMFvmAS~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=efe5defc&x-expires=1797109200&x-signature=wOW7czw%2FPGeN2Bgktb1RMC2A9I0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/oEAAZOQQQGAjHDO8yfWA6CM9Ief6p1KfMFvmAS~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=efe5defc&x-expires=1797109200&x-signature=wOW7czw%2FPGeN2Bgktb1RMC2A9I0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7552183815725877265"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7715814229382565142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/os51iBBEECAits9HfCAwIBlisgUl42PnDTAIyF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=fnUY946228hofJug8CwUDhwlrII%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/os51iBBEECAits9HfCAwIBlisgUl42PnDTAIyF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=fnUY946228hofJug8CwUDhwlrII%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 6573,
+      "shareCount": 83,
+      "playCount": 75600,
+      "collectCount": 127,
+      "commentCount": 62,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714718235911933187",
+      "text": "Un parfum frumos este întotdeauna o idee bună de cadou. 🤍\n\nSe apropie sărbătorile, iar cei de la Equivalenza au pregătit pentru luna decembrie o mulțime de seturi cadou, cu arome deosebite, pentru toate gusturile. Fie că vreți să îi surprindeți pe cei dragi sau să vă răsfățați pe voi, vă recomand să descoperiți colecția lor. 🎁\n\nPână la urmă, cele mai frumoase amintiri au și un parfum aparte. ❤️\n\n#ad @Equivalenza Romania ",
+      "textLanguage": "ro",
+      "createTime": 1796222821,
+      "createTimeISO": "2026-12-02T14:47:01.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4c27125c372f3be1ed3df44030d02f61/6b1dc1d5/video/tos/no1a/tos-no1a-v-2370-no/ogAIIIPIGLb7FDXdAIesEeAAJL2ZAWLoOeSTQg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=amhwbXk5cnM1ZjMzbzU8NUBpamhwbXk5cnM1ZjMzbzU8NUBoNjFhMmRzcjVhLS1kMTFzYSNoNjFhMmRzcjVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714718259899730710"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 30,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ok4EUgFENQDf60GAO06gfIE6rgQ9RmXFkosCXB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Or2822AaEzPjn3WQbLrZ9WWgphc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20261202144701-7714718235911933187-ron-RO.vtt?signature=LK86mIi1yizQhe24abKj",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e7ca2ee54687349cb0e654c9adcd43a0/6b201075/video/tos/useast5/tos-useast5-v-0068c799-tx/d93e0be12e62491c8e5b8350bef08374/?a=1988&bti=ODszNWYuMDE6&&bt=1864&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=Mzloa3Q5cmg1ZjMzbzczNUBpMzloa3Q5cmg1ZjMzbzczNUBxaC5iMmRrNDVhLS1kMTFzYSNxaC5iMmRrNDVhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ok4EUgFENQDf60GAO06gfIE6rgQ9RmXFkosCXB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Or2822AaEzPjn3WQbLrZ9WWgphc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2246,
+      "shareCount": 7,
+      "playCount": 28900,
+      "collectCount": 65,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [
+        "@Equivalenza Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7206712754894849029",
+          "name": "equivalenza_romania",
+          "nickName": "Equivalenza Romania",
+          "profileUrl": "https://www.tiktok.com/@7206712754894849029"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712836606767484182",
+      "text": "Dacă vă place stilul meu, vă aștept să mă urmăriți și pe Vinted. 🌟🤩",
+      "textLanguage": "ro",
+      "createTime": 1795784722,
+      "createTimeISO": "2026-11-27T13:05:22.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/d0096172668d80caf3368fdee38134e9/6b1dc1d9/video/tos/no1a/tos-no1a-v-2370-no/oY2BAwBlAa2EJAPiNSAaiA1CFAiDYGOmgBESZ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M2hwbnA5cjhyZjMzbzU8NUBpM2hwbnA5cjhyZjMzbzU8NUBvMWVuMmQ0LTFhLS1kMTFzYSNvMWVuMmQ0LTFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712836651361307414"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7712836606767484182",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 34,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0LeE7BrFgsIFURv3EDBfBaAJ99DCFj8XkCgEE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=U41H%2BxGBv1nKSq0LSLLXs38LB6w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20261127130522-7712836606767484182-ron-RO.vtt?signature=LlT8MIvOPgFE0EHsL7iY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/705e4be0fa91b64100dc175e1eb40b04/6b201079/video/tos/useast5/tos-useast5-v-0068c799-tx/d19066e0867c45a181f81aaf930609c2/?a=1988&bti=ODszNWYuMDE6&&bt=3423&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=anRqeWs5cmlxZjMzbzczNUBpanRqeWs5cmlxZjMzbzczNUBrMWRmMmRjcjFhLS1kMTFzYSNrMWRmMmRjcjFhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0LeE7BrFgsIFURv3EDBfBaAJ99DCFj8XkCgEE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=U41H%2BxGBv1nKSq0LSLLXs38LB6w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 21800,
+      "shareCount": 405,
+      "playCount": 526400,
+      "collectCount": 888,
+      "commentCount": 146,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708465971337383190",
+      "text": "Cea mai mare iubire a vieții mele, într-un singur suflet mic. 🤍",
+      "textLanguage": "ro",
+      "createTime": 1794767099,
+      "createTimeISO": "2026-11-15T18:24:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Georgiana Lobont",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/45aae15fa235aaef8cacccbe515ad6bc/6b1dc1f3/video/tos/no1a/tos-no1a-v-2370-no/oMLorxABLLVaEDIAeSkXTcAAiIE6eLfGEiXEsn/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M3l2aHM5cmw4ODMzbzU8NUBpM3l2aHM5cmw4ODMzbzU8NUBhaWsuMmRzbGVhLS1kMTFzYSNhaWsuMmRzbGVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7a8db79acd42f27b59a99f8a97119142~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=de8dea40&x-expires=1797260400&x-signature=0r3iKbtaS%2FNgBF74UEGb5SRjTQs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7a8db79acd42f27b59a99f8a97119142~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=de8dea40&x-expires=1797260400&x-signature=0r3iKbtaS%2FNgBF74UEGb5SRjTQs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7593733370796460822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7708465971337383190",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc4ce248a94145b5bd7c78da91760365~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=goM5w0lSECOLxwfyVbn2BEMkKyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc4ce248a94145b5bd7c78da91760365~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=goM5w0lSECOLxwfyVbn2BEMkKyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 35400,
+      "shareCount": 173,
+      "playCount": 380700,
+      "collectCount": 778,
+      "commentCount": 150,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc4ce248a94145b5bd7c78da91760365~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=goM5w0lSECOLxwfyVbn2BEMkKyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc4ce248a94145b5bd7c78da91760365~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=goM5w0lSECOLxwfyVbn2BEMkKyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d283c365182949aa815485fcab345198~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=fp%2F2MGUR0cMWYZcOZquzVD771go%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/d283c365182949aa815485fcab345198~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=fp%2F2MGUR0cMWYZcOZquzVD771go%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6a353c6941084727ad9a1e6873b69924~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=f3Z0iwGroaxhq3Y8xvBaot%2B32FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/6a353c6941084727ad9a1e6873b69924~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=f3Z0iwGroaxhq3Y8xvBaot%2B32FM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/210b3ac4943a4e1e92dc52765d5d32bd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=EUfXIqBxIaFUVp7fsqBI4jzQD5w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/210b3ac4943a4e1e92dc52765d5d32bd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=EUfXIqBxIaFUVp7fsqBI4jzQD5w%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7688367730944249110",
+      "text": "𝓟𝓵𝓲𝓶𝓫𝓪̆𝓻𝓲 𝓬𝓪𝓻𝓮 𝓭𝓮𝓿𝓲𝓷 𝓪𝓶𝓲𝓷𝓽𝓲𝓻𝓲𝓮. 🤍",
+      "textLanguage": "pl",
+      "createTime": 1790087617,
+      "createTimeISO": "2026-09-22T14:33:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Horizon Glow",
+        "musicAuthor": "Hyperstring",
+        "musicOriginal": false,
+        "musicAlbum": "Horizon Glow",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/o8mzvfEBvA6Ju8amavJrEsAEDfFiFBAfNCASBE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=23f3594e&x-expires=1797109200&x-signature=4wlRRKm3uP8bc77Fe3PiPpk64vo%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/o8mzvfEBvA6Ju8amavJrEsAEDfFiFBAfNCASBE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=23f3594e&x-expires=1797109200&x-signature=4wlRRKm3uP8bc77Fe3PiPpk64vo%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7600969063624493075"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7688367730944249110",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooEayrksivBiKFBIA6tgBEBiPYw1B35KZcI0Z~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=diElL1fvxbDkrHdd%2F622HzW8ZIg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260922143337-7688367730944249110-eng-US.vtt?signature=vD8JUb4lDrkIx8fFPFB1",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a122356d7b8ad78fb32e2781aa3d1b8f/6b201092/video/tos/useast5/tos-useast5-v-0068c799-tx/8b17acb500ea4257996b7da70f99253a/?a=1988&bti=ODszNWYuMDE6&&bt=3189&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=M2pubHQ5cnE7ZDMzbzczNUBpM2pubHQ5cnE7ZDMzbzczNUBkZWluMmRrc21hLS1kMTFzYSNkZWluMmRrc21hLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260922143337-7688367730944249110-ron-RO.vtt?signature=E7AILiefNqwMJPmMbAbM",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/036249cfa2c5d4fb2a0a1afcf07a2634/6b201092/video/tos/useast5/tos-useast5-v-0068c799-tx/da34471c30a442db81c8044e98037055/?a=1988&bti=ODszNWYuMDE6&&bt=3189&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=M2pubHQ5cnE7ZDMzbzczNUBpM2pubHQ5cnE7ZDMzbzczNUBkZWluMmRrc21hLS1kMTFzYSNkZWluMmRrc21hLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ooEayrksivBiKFBIA6tgBEBiPYw1B35KZcI0Z~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=diElL1fvxbDkrHdd%2F622HzW8ZIg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 19400,
+      "shareCount": 210,
+      "playCount": 364600,
+      "collectCount": 654,
+      "commentCount": 60,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7672401029350133014",
+      "text": "Am avut parte de zile perfecte la mare, la @HVDClubHotelMiramar. ☀️\nFolosește MIRAMAR2026 pentru 5% reducere extra pe site până pe 15 august.\n\n#invitedby @hvdhotels",
+      "textLanguage": "ro",
+      "createTime": 1786370078,
+      "createTimeISO": "2026-08-10T13:54:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9b277a562deeb4298dbc78747dd22aba/6b1dc1e1/video/tos/no1a/tos-no1a-v-2370-no/oQWAII41fDEDsVA5A7FtLTUADo5A2Df8I1fXzE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M3VlZHA5cjp3PDMzbzU8NUBpM3VlZHA5cjp3PDMzbzU8NUBibWtxMmRzZHBhLS1kMTFzYSNibWtxMmRzZHBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7672401034400713494"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7672401029350133014",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQBcE3FzA2Ic2Ma5LADAIgevjwUA2FBIAdEffz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=S9v6WVdMcgTOHyNbWKqdZkDCDgs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260810135438-7672401029350133014-eng-US.vtt?signature=18AzUGTfSpPirAk7HQq6l",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/874b4fe936d515268e3030112b55ccc7/6b201081/video/tos/useast5/tos-useast5-v-0068c799-tx/f13f02a303144112a495e4c88881ec37/?a=1988&bti=ODszNWYuMDE6&&bt=2746&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=am43amo5cjx3PDMzbzczNUBpam43amo5cjx3PDMzbzczNUA1XnBoMmRjYnBhLS1kMTFzYSM1XnBoMmRjYnBhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260810135438-7672401029350133014-ron-RO.vtt?signature=kSczXwY6xiZLF6BXl49l",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5fe46bc8edf76a21b85652e92d0a9cbe/6b201081/video/tos/useast5/tos-useast5-v-0068c799-tx/2b36dc42226246b0a02801d664b5bb12/?a=1988&bti=ODszNWYuMDE6&&bt=2746&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=am43amo5cjx3PDMzbzczNUBpam43amo5cjx3PDMzbzczNUA1XnBoMmRjYnBhLS1kMTFzYSM1XnBoMmRjYnBhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQBcE3FzA2Ic2Ma5LADAIgevjwUA2FBIAdEffz~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=S9v6WVdMcgTOHyNbWKqdZkDCDgs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 34100,
+      "shareCount": 538,
+      "playCount": 682700,
+      "collectCount": 1670,
+      "commentCount": 172,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "invitedby",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7672040963950316822",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1786286244,
+      "createTimeISO": "2026-08-09T14:37:24.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "00smusic-21",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c4775d0fbceaebd3c8f332b9da4d04dd/6b1dc1f5/video/tos/useast5/tos-useast5-v-27dcd7-tx/o8rHcrGhLsmDukqeKTncECboKAFgwkeeASbhXI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzk8NGg8Z2Q7aTQ1aDdpNUBpanM4ZGo5cjNnODMzZzU8NEA0NWAvMi1gXjQxMDMvYi00YSNnYS8uMmRja2JhLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00090000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/ed8ff06ad4e3be39ff8a2a366d879431~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9915516a&x-expires=1797260400&x-signature=k7zEnaNTeTy6FuzbgJl%2FZfLiJzw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/ed8ff06ad4e3be39ff8a2a366d879431~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9915516a&x-expires=1797260400&x-signature=k7zEnaNTeTy6FuzbgJl%2FZfLiJzw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7592184371919014669"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7672040963950316822",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8GS3IUBEIk8lLLIeISeteIK1S2KDjAm4UESAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=gBHiivzN0rGS4utmo6v0PZAn60Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8GS3IUBEIk8lLLIeISeteIK1S2KDjAm4UESAL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=gBHiivzN0rGS4utmo6v0PZAn60Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 42000,
+      "shareCount": 1851,
+      "playCount": 355400,
+      "collectCount": 624,
+      "commentCount": 222,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7671367063583165718",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1786129335,
+      "createTimeISO": "2026-08-07T19:02:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "rares",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c5a0e6e1ce5eb78feef8b562bcbaa12a/6b1dc1cb/video/tos/no1a/tos-no1a-v-2370-no/oQQmumGpePetmti5ewEYMAAQQ2W4JXeAgQAsgW/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M2czdHE5cnNvPDMzbzU8NUBpM2czdHE5cnNvPDMzbzU8NUBqZW1vMmRjaDRhLS1kMTFzYSNqZW1vMmRjaDRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f8783155366cd3a256356f4a2622d4db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=79cfc2f2&x-expires=1797260400&x-signature=3jQ1qERBVlMcfyZrym7U97Oxqjg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f8783155366cd3a256356f4a2622d4db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=79cfc2f2&x-expires=1797260400&x-signature=3jQ1qERBVlMcfyZrym7U97Oxqjg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7660706263277357846"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7671367063583165718",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0ff05b8b1b8495fb60b6ec717e16874~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=t9Z61QssL00yk6MpdSjct2hfNN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0ff05b8b1b8495fb60b6ec717e16874~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=t9Z61QssL00yk6MpdSjct2hfNN4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 27100,
+      "shareCount": 141,
+      "playCount": 379800,
+      "collectCount": 545,
+      "commentCount": 112,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0ff05b8b1b8495fb60b6ec717e16874~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=EvX9dbVwqmoL9WN3x6%2F49xxNqOY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/c0ff05b8b1b8495fb60b6ec717e16874~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=EvX9dbVwqmoL9WN3x6%2F49xxNqOY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/680011a920f043dbad838991f80bbabb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=d4Ps7a9XFlmboG6xMnT4qZ%2F4eA4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/680011a920f043dbad838991f80bbabb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=d4Ps7a9XFlmboG6xMnT4qZ%2F4eA4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/44ab7a7c075443068661b843c80cb6ed~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vcVnReqYjHqca0FPAMDu8GbmvNc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/44ab7a7c075443068661b843c80cb6ed~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vcVnReqYjHqca0FPAMDu8GbmvNc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ac974e50a27549e9874281787d989dee~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=7Y%2FJ8%2FKSO1k17ddWzXBYiZgLAKY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ac974e50a27549e9874281787d989dee~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=7Y%2FJ8%2FKSO1k17ddWzXBYiZgLAKY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7670972349902277891",
+      "text": "Iubirea 🤍",
+      "textLanguage": "ro",
+      "createTime": 1786037435,
+      "createTimeISO": "2026-08-06T17:30:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "LaLaPlanet",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e5f7443969ad12d6f7ba05b691608fb7/6b1dc1cd/video/tos/no1a/tos-no1a-v-2370-no/oIZmxBkiAYYZalAAZSARozLAEBDtqECxABviM/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=am0zbms5cjc2PDMzbzU8NUBpam0zbms5cjc2PDMzbzU8NUA1LmRqMmRrMGlhLS1kMTFzYSM1LmRqMmRrMGlhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f6de03a988ae781f5f75b0f1663c1249~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24a45467&x-expires=1797260400&x-signature=8uNttgDLnFnZa6xz2HcJuvmHOA4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f6de03a988ae781f5f75b0f1663c1249~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=24a45467&x-expires=1797260400&x-signature=8uNttgDLnFnZa6xz2HcJuvmHOA4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7667995797354810134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7670972349902277891",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 22,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAB9D6ZWJEEioJ0TPIPx2IABnIaLU1izUBxwY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IUNHN6qyHYiIlMVvzv7GemhJmdI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAB9D6ZWJEEioJ0TPIPx2IABnIaLU1izUBxwY~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=IUNHN6qyHYiIlMVvzv7GemhJmdI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 79700,
+      "shareCount": 1706,
+      "playCount": 890900,
+      "collectCount": 1753,
+      "commentCount": 486,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7663066556871626006",
+      "text": "🏖️",
+      "textLanguage": "un",
+      "createTime": 1784196732,
+      "createTimeISO": "2026-07-16T10:12:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Culiţa Sterp",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7284541c9cefb572b8cac8f896cd1516/6b1dc1cd/video/tos/no1a/tos-no1a-v-2370-no/oUfvT5YPUIIAoALflDrWeCSQI6MAMBESRA8qJa/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M2l0a3E5cmx2PDMzbzU8NUBpM2l0a3E5cmx2PDMzbzU8NUBqNmltMmQ0aF9hLS1kMTFzYSNqNmltMmQ0aF9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/d3599daac84eca173f5bdd99e5599355~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=eb7fe2e2&x-expires=1797260400&x-signature=KFSL9DWTUYz1ZQvsLgc4THCmvz0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/d3599daac84eca173f5bdd99e5599355~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=eb7fe2e2&x-expires=1797260400&x-signature=KFSL9DWTUYz1ZQvsLgc4THCmvz0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7662815670001830678"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7663066556871626006",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 22,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okn5Ekf76DAnrMAqAKFyFRqABEJgcCVWIwf5YE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kkl%2FU0StSzD2EDd8GPyGxdWvv4U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okn5Ekf76DAnrMAqAKFyFRqABEJgcCVWIwf5YE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kkl%2FU0StSzD2EDd8GPyGxdWvv4U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 28900,
+      "shareCount": 296,
+      "playCount": 289500,
+      "collectCount": 385,
+      "commentCount": 216,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7660909906999971094",
+      "text": "Ochișorii lui mama. 🩵 ",
+      "textLanguage": "ro",
+      "createTime": 1783694594,
+      "createTimeISO": "2026-07-10T14:43:14.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - FlorinPesteRecords",
+        "musicAuthor": "FlorinPesteRecords",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1444295278e2bd18416b20b3389b92c7/6b1dc1cf/video/tos/no1a/tos-no1a-v-2370-no/oICBBrkfhIJqFFCkQlsQJUuDgEfUk1MVImJGY4/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=N2c0NWkzZTk8ZmU3NjY3ZUBpM3FnNWw5cnM1OzMzbzU8NUAuMC0uM2JhXjUxYmEzY15gYSMxX2ovMmQ0ZmZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e000b8000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/b1b11b078089772fe2f7c100eef3f751~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=57ef9cd3&x-expires=1797260400&x-signature=YHd2XrtF3tQviPmauc3iQ9BTKZE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/b1b11b078089772fe2f7c100eef3f751~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=57ef9cd3&x-expires=1797260400&x-signature=YHd2XrtF3tQviPmauc3iQ9BTKZE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7648283542534900502"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7660909906999971094",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oItUkEYID0HSQBB4gEfQAIAp5FwKuqFEwreR0R~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WNG23Sn%2BRqBezrMoKKNJmuGCPxI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oItUkEYID0HSQBB4gEfQAIAp5FwKuqFEwreR0R~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=WNG23Sn%2BRqBezrMoKKNJmuGCPxI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 180800,
+      "shareCount": 5703,
+      "playCount": 1400000,
+      "collectCount": 3435,
+      "commentCount": 1358,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7643505427879202050",
+      "text": "✨",
+      "textLanguage": "un",
+      "createTime": 1779642298,
+      "createTimeISO": "2026-05-24T17:04:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Leo de la Rosiori",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/3fae6343721e391c556f680ed68234ba/6b1dc1c8/video/tos/no1a/tos-no1a-v-2370-no/ooAfNFwUCGDJ3DojIWuF22AcAaEUAqfkgABBIJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=amtya245cmdnOzMzbzU8NUBpamtya245cmdnOzMzbzU8NUBpMDJhMmRrbC1hLS1kMTFzYSNpMDJhMmRrbC1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/d8d6a8e0af085998bdb6dd73a1b081f6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e1f36b4b&x-expires=1797260400&x-signature=HilmOImPzYPllFZg5ICwMeyTtB8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/d8d6a8e0af085998bdb6dd73a1b081f6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e1f36b4b&x-expires=1797260400&x-signature=HilmOImPzYPllFZg5ICwMeyTtB8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7638347061506673430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7643505427879202050",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AoCC81yiLESIqISrTfAiLCABsLSZI4kHE5Yw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sFVEKao4xcH%2FW%2FEQHg%2FM3nZ4NRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8AoCC81yiLESIqISrTfAiLCABsLSZI4kHE5Yw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sFVEKao4xcH%2FW%2FEQHg%2FM3nZ4NRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 47400,
+      "shareCount": 562,
+      "playCount": 791000,
+      "collectCount": 989,
+      "commentCount": 334,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7637916144975973634",
+      "text": "🥹🤍",
+      "textLanguage": "un",
+      "createTime": 1778340939,
+      "createTimeISO": "2026-05-09T15:35:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "ODIN Media",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5c5819330f601cbdf7f6fb131d7a55cb/6b1dc1dd/video/tos/no1a/tos-no1a-v-2370-no/o4DEp1fdJbnapFdUbhvBCakeE6MFpImgJtjw1K/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=Omk7O2g0PDNmZzc4OTs7ZEBpM21xN3E5cnB0OjMzbzU8NUAxYWA0NDQvX2IxMGItYWI2YSNzYW1lMmRrYmhhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/53eee5401c48d409aea51234befd6051~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=82ab407f&x-expires=1797260400&x-signature=Z5wupqNhg3El24lfplncpHR5i08%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/53eee5401c48d409aea51234befd6051~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=82ab407f&x-expires=1797260400&x-signature=Z5wupqNhg3El24lfplncpHR5i08%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7631814994737007382"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7637916144975973634",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM1nIFDDjILvXQos5fEIjPDAVCMAEk3ufTfYv3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sBwiYqGpIxxvX1N0trOSNIXm5rA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oM1nIFDDjILvXQos5fEIjPDAVCMAEk3ufTfYv3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sBwiYqGpIxxvX1N0trOSNIXm5rA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 155900,
+      "shareCount": 3615,
+      "playCount": 1500000,
+      "collectCount": 2788,
+      "commentCount": 1249,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7633509251083685142",
+      "text": "Iubireaaaa💙",
+      "textLanguage": "ro",
+      "createTime": 1777314877,
+      "createTimeISO": "2026-04-27T18:34:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/98e0b490ac58709a4724d36b781d45a4/6b1dc1ca/video/tos/no1a/tos-no1a-v-2370-no/oQDhEIIGAdeLbf7ArT1voe0EDALFrTE3W9DrtA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M3hmZ3k5cml0OjMzbzU8NUBpM3hmZ3k5cml0OjMzbzU8NUBub2FrMmRrbGthLS1kMTFzYSNub2FrMmRrbGthLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7633509256009108246"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7633509251083685142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ECC9GybIA9QyOjakrNvfFbNwiyJAB70I2IWi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lxrOt3d5lb37qUU1ngiBAqJsyjM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ECC9GybIA9QyOjakrNvfFbNwiyJAB70I2IWi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lxrOt3d5lb37qUU1ngiBAqJsyjM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 45200,
+      "shareCount": 532,
+      "playCount": 374100,
+      "collectCount": 641,
+      "commentCount": 336,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7632569074517691670",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1777095993,
+      "createTimeISO": "2026-04-25T05:46:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Promovări💕",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e15ea8754f0969c8f8d990e3b386b60c/6b1dc1ca/video/tos/useast2a/tos-useast2a-v-2370-euttp/oAAAqRWAwiElAr0tWZB70TvasCxiA1k9liBEP/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=ajR4aGs5cnBvcjMzZjU8M0BpajR4aGs5cnBvcjMzZjU8M0A1NW1uMmRraGpgLS1kMWNzYSM1NW1uMmRraGpgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/1050cc2234c678d1c9bd6260de4e848e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d0344cb7&x-expires=1797260400&x-signature=Csmxvr6wd5sDssAQ1Z3F2gsAm3U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/1050cc2234c678d1c9bd6260de4e848e~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d0344cb7&x-expires=1797260400&x-signature=Csmxvr6wd5sDssAQ1Z3F2gsAm3U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7362640305067215648"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7632569074517691670",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 20,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o880wyqzcAq4CIBKwIi19VyBEfry8TiiCCADsI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=qJN2je%2Bc%2FVc4Y2fOEBC117xBgWU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o880wyqzcAq4CIBKwIi19VyBEfry8TiiCCADsI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=qJN2je%2Bc%2FVc4Y2fOEBC117xBgWU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 24700,
+      "shareCount": 378,
+      "playCount": 241600,
+      "collectCount": 527,
+      "commentCount": 295,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7629001131414359318",
+      "text": "Inima mea 💙",
+      "textLanguage": "ro",
+      "createTime": 1776265251,
+      "createTimeISO": "2026-04-15T15:00:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "malina.avasiloaie",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/474f1e82ad764bec6c6b0cb77c5a5c12/6b1dc1cf/video/tos/no1a/tos-no1a-v-2370-no/okAEgEeAJSIEpCRfbAhGA0KMMimDUBFpk9kF59/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=ajU2bXg5cmRuNzMzbzU8NUBpajU2bXg5cmRuNzMzbzU8NUBkby5yMmRjNmFhLS1kMTFzYSNkby5yMmRjNmFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/68d996991bfe3ac7d855bc4600d64f3a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2d0d0204&x-expires=1797260400&x-signature=bjZ8t37u9Ho3Qi4iYYSYijrYFqM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/68d996991bfe3ac7d855bc4600d64f3a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2d0d0204&x-expires=1797260400&x-signature=bjZ8t37u9Ho3Qi4iYYSYijrYFqM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7573722654746725142"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7629001131414359318",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 24,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osWExqCCIn9EkY3BzfMDfFGRa1AFDu6gpnbpQA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=h9D6%2BbV%2BDS4X%2BClhGC1kGIvuDc8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osWExqCCIn9EkY3BzfMDfFGRa1AFDu6gpnbpQA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=h9D6%2BbV%2BDS4X%2BClhGC1kGIvuDc8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 105500,
+      "shareCount": 1292,
+      "playCount": 968500,
+      "collectCount": 2120,
+      "commentCount": 1019,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7620082634747596054",
+      "text": "David, 22.03.2026!💌\n📍 Restaurant SelAva, Hațeg. ",
+      "textLanguage": "en",
+      "createTime": 1774188750,
+      "createTimeISO": "2026-03-22T14:12:30.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Jimmy Fallon",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/5392315b1e5177df3a60a971048addf1/6b1dc269/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oAZRJTiZAEAZATnYAELe0TqGleo2eFpIIoCDpE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M3VzOXA5cm5uNjMzaTU8NEBpM3VzOXA5cm5uNjMzaTU8NEBjcmRfMmRrbGhhLS1kMTJzYSNjcmRfMmRrbGhhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/9bd4bb441aaa4c73855402fd09c2d398~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=30dc1e7d&x-expires=1797260400&x-signature=Rb33c6D1%2FOX1gqnJKbIgOQw2JlE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/9bd4bb441aaa4c73855402fd09c2d398~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=30dc1e7d&x-expires=1797260400&x-signature=Rb33c6D1%2FOX1gqnJKbIgOQw2JlE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7559657182309321503"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7620082634747596054",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 53,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQcgAITFNDXQNAeefgMfbfMWDWuGiMLjgq0s5k~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Lc2Lmf%2FsKXnTSjdhwnCmlWmEW18%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260322141230-7620082634747596054-eng-US.vtt?signature=1l44Mll9W7cmxHAuLPQGL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/42011077d7eb3a2103ffb5e914e38138/6b20108c/video/tos/useast5/tos-useast5-v-0068c799-tx/257f952e5af74287a6dbce7585ebc4f5/?a=1988&bti=ODszNWYuMDE6&&bt=1687&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=ajhxO245cnZ5OTMzbzczNUBpajhxO245cnZ5OTMzbzczNUBlZjNxMmRjZHNhLS1kMTFzYSNlZjNxMmRjZHNhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQcgAITFNDXQNAeefgMfbfMWDWuGiMLjgq0s5k~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=Lc2Lmf%2FsKXnTSjdhwnCmlWmEW18%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 29800,
+      "shareCount": 225,
+      "playCount": 386500,
+      "collectCount": 647,
+      "commentCount": 289,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7620059581217049878",
+      "text": "Astăzi nu este doar o zi… este începutul unui drum.\nDavid, ai adus în viața noastră o iubire pe care nici nu știam că o putem simți.\nNe rugăm să crești sănătos, iubit și protejat în fiecare pas pe care îl vei face.\nIar noi vom fi mereu aici… să te ținem de mână.",
+      "textLanguage": "ro",
+      "createTime": 1774183383,
+      "createTimeISO": "2026-03-22T12:43:03.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/2520001a455f8f9d99df54de48c03a2b/6b1dc1fb/video/tos/no1a/tos-no1a-v-2370-no/ooXGLM714hrAbLefQAA7IeM1gxf7NQSdcsUNAf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=ajl1b3Q5cnB4OTMzbzU8NUBpajl1b3Q5cnB4OTMzbzU8NUBtXm9yMmRrNHNhLS1kMTFzYSNtXm9yMmRrNHNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7620059597272894230"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7620059581217049878",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEpfG8QFmIQkRNWx4GfLo9dIQeGC3dAU7AeV9H~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=TKgTGtDMNSSjoxdwWxxLxNuywWU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260322124303-7620059581217049878-ron-RO.vtt?signature=l62yBcoUq98Bpjz5SYQN",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f657018a0ef90fdb824442d282423f8c/6b20109b/video/tos/useast5/tos-useast5-v-0068c799-tx/616c683321fd4d6c90fff1b4a1a81a41/?a=1988&bti=ODszNWYuMDE6&&bt=1203&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=M252dnY5cml4OTMzbzczNUBpM252dnY5cml4OTMzbzczNUBoaGNiMmRjNHNhLS1kMTFzYSNoaGNiMmRjNHNhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20260322124303-7620059581217049878-eng-US.vtt?signature=13ibmWu6OjDmNojnwUiTz",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5a87cb3e3e217f2ad0aa6665cba447d3/6b20109b/video/tos/useast5/tos-useast5-v-0068c799-tx/ecb8e75bd1a849af81bef336cd34c835/?a=1988&bti=ODszNWYuMDE6&&bt=1203&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=M252dnY5cml4OTMzbzczNUBpM252dnY5cml4OTMzbzczNUBoaGNiMmRjNHNhLS1kMTFzYSNoaGNiMmRjNHNhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEpfG8QFmIQkRNWx4GfLo9dIQeGC3dAU7AeV9H~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=TKgTGtDMNSSjoxdwWxxLxNuywWU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 99400,
+      "shareCount": 3222,
+      "playCount": 1100000,
+      "collectCount": 2577,
+      "commentCount": 1076,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7614526785245416706",
+      "text": "🥹❤️",
+      "textLanguage": "un",
+      "createTime": 1772895176,
+      "createTimeISO": "2026-03-07T14:52:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Theo Rose",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/67fcd15e4c6f0ebc27ec969b82805936/6b1dc1d5/video/tos/no1a/tos-no1a-v-2370-no/oUElEACAEvI0BcB0ViCPfEzKS90KTiAwymtqAp/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzc1bG45cjx1OTMzbzU8NUBpMzc1bG45cjx1OTMzbzU8NUA2YGVeMmRzcWZhLS1kMTFzYSM2YGVeMmRzcWZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/242837d4329105b13cfae25e4e0dbb88~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a60af1ff&x-expires=1797260400&x-signature=DCuhbK7CwT1n3rAQWv6RTRLSsFE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/242837d4329105b13cfae25e4e0dbb88~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a60af1ff&x-expires=1797260400&x-signature=DCuhbK7CwT1n3rAQWv6RTRLSsFE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7612700340249185046"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7614526785245416706",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 18,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osEeQk3fD97QizER8Orp6FFjmp6DpmgFAElBsB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=gFO4gcmDkVKL7m1aUCqxVyUzVTg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osEeQk3fD97QizER8Orp6FFjmp6DpmgFAElBsB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=gFO4gcmDkVKL7m1aUCqxVyUzVTg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 94900,
+      "shareCount": 578,
+      "playCount": 992300,
+      "collectCount": 1511,
+      "commentCount": 694,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7601942602119646486",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1769965194,
+      "createTimeISO": "2026-02-01T16:59:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Suflet Iubit",
+        "musicAuthor": "Neylini",
+        "musicOriginal": false,
+        "musicAlbum": "Suflet Iubit",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o89zMQATg5N7FeabwCrF5gWWKtUeuD8dfMFqzL",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ogikETBrBgAEMAZfAEgGfAbCDjRDAF0B5QUkYt~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/ogikETBrBgAEMAZfAEgGfAbCDjRDAF0B5QUkYt~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7411497497557977104"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7601942602119646486",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc7cb99995844a68be5cb8e2af092c2e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vB3taUc1WyT91QwLXnt6LWJDhS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc7cb99995844a68be5cb8e2af092c2e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vB3taUc1WyT91QwLXnt6LWJDhS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 28500,
+      "shareCount": 254,
+      "playCount": 386000,
+      "collectCount": 440,
+      "commentCount": 202,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc7cb99995844a68be5cb8e2af092c2e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vB3taUc1WyT91QwLXnt6LWJDhS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/fc7cb99995844a68be5cb8e2af092c2e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vB3taUc1WyT91QwLXnt6LWJDhS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a7800d10b81844e1b01d2504ef6c891f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=%2FYo4ntziZvzdABA0YMOBvfAu0sk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/a7800d10b81844e1b01d2504ef6c891f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=%2FYo4ntziZvzdABA0YMOBvfAu0sk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/79d0e5a028074bd98db946e58db61c57~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=XFPl9SeoXrG6OTAnpOFL20AabSg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/79d0e5a028074bd98db946e58db61c57~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=XFPl9SeoXrG6OTAnpOFL20AabSg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b249f9cc695446e3986d7c295a5ad88a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=KyB2bwlhmJUvdwf0gHNWFv1b3P0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b249f9cc695446e3986d7c295a5ad88a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=KyB2bwlhmJUvdwf0gHNWFv1b3P0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/df3d92fad2fc42e4b2bf13fce389507d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=A3DijxsdmsZZ1VzFB%2Flx7gjdRic%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/df3d92fad2fc42e4b2bf13fce389507d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=A3DijxsdmsZZ1VzFB%2Flx7gjdRic%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/157c4bd30268409b9c9af316e239d631~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=8xxXxwgQE0dadxuJQWPIkutPqPU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/157c4bd30268409b9c9af316e239d631~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=8xxXxwgQE0dadxuJQWPIkutPqPU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1f6439f0a97b43ad8d03c29d35a35864~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Cb6qdQmyGJGIm4TAbVATvM602C0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/1f6439f0a97b43ad8d03c29d35a35864~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Cb6qdQmyGJGIm4TAbVATvM602C0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/32eefe5ec7fa469f8eb5c479b20d5589~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SlmJzugttD8UKsJVFN%2FC8T3%2FZ3U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/32eefe5ec7fa469f8eb5c479b20d5589~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=SlmJzugttD8UKsJVFN%2FC8T3%2FZ3U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7596715882370403606",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1768748254,
+      "createTimeISO": "2026-01-18T14:57:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "🎀🦅 mahklah barnard 🎀 🦅",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/11bd45bbfab13596650384cd10720f5f/6b1dc1c5/video/tos/useast5/tos-useast5-v-27dcd7-tx/o04tAeDAAIZAFDn6sIfFmWfYr5levLQaJEOSGI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=amxvb3Y5cnE4czMzZzU8NEBpamxvb3Y5cnE4czMzZzU8NEBoNGlpMmRzcnJgLS1kMS9zYSNoNGlpMmRzcnJgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/30ecc6c87591397c000722fd4e4fb614~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=295ad437&x-expires=1797260400&x-signature=HgReTJqEF4FsfxLKN5PsNp%2FYnww%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/30ecc6c87591397c000722fd4e4fb614~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=295ad437&x-expires=1797260400&x-signature=HgReTJqEF4FsfxLKN5PsNp%2FYnww%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7384882334283270958"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7596715882370403606",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8ce08633fa054769afac65faeafb0418~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JPQ4XsLw6qi0BaZjdnElWrrnt7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8ce08633fa054769afac65faeafb0418~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JPQ4XsLw6qi0BaZjdnElWrrnt7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 30300,
+      "shareCount": 54,
+      "playCount": 484000,
+      "collectCount": 723,
+      "commentCount": 180,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8ce08633fa054769afac65faeafb0418~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JPQ4XsLw6qi0BaZjdnElWrrnt7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/8ce08633fa054769afac65faeafb0418~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JPQ4XsLw6qi0BaZjdnElWrrnt7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/731dc600247242b0bac0488c2152d426~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=sk%2BD7JEH0LmBRbW9wvrQrnhpXmw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/731dc600247242b0bac0488c2152d426~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=sk%2BD7JEH0LmBRbW9wvrQrnhpXmw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e6ef9dc8092a4903a4b75fe8be5e7256~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=4vituh39en7CJBb87ie%2FtZy7JRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e6ef9dc8092a4903a4b75fe8be5e7256~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=4vituh39en7CJBb87ie%2FtZy7JRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7590173872981380374",
+      "text": "Încheiem anul cu cea mai mare binecuvântare a vieții noastre în brațe. 🤍\nMulțumim lui Dumnezeu pentru acest suflet mic care ne-a schimbat lumea pentru totdeauna.\nVă dorim un An Nou plin de sănătate, iubire și lumină. La mulți ani! ✨",
+      "textLanguage": "ro",
+      "createTime": 1767225072,
+      "createTimeISO": "2025-12-31T23:51:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "SARAI RIVERA",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/87f7ca1b464c0cddfff008f2ebd7411f/6b1dc1e3/video/tos/useast5/tos-useast5-v-27dcd7-tx/oQET5kMEpB1hCB7PGHEfeHLA4AACdAevIToALy/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=anh3N3U5cjtucjMzZzU8NEBpanh3N3U5cjtucjMzZzU8NEBxc2pwMmQ0cjRgLS1kMS9zYSNxc2pwMmQ0cjRgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/3825725f29586122e9fb51284727b6e1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=23f06844&x-expires=1797260400&x-signature=GX4PkfKjI1h3jKHz9FdnMpvALtI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/3825725f29586122e9fb51284727b6e1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=23f06844&x-expires=1797260400&x-signature=GX4PkfKjI1h3jKHz9FdnMpvALtI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7354183723510074154"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7590173872981380374",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/709f81f1abc44c3fb81b2e71dc22a357~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=AMK2pen8r9SmKTpdPhUbGrj5OOc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/709f81f1abc44c3fb81b2e71dc22a357~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=AMK2pen8r9SmKTpdPhUbGrj5OOc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 74900,
+      "shareCount": 478,
+      "playCount": 959000,
+      "collectCount": 1063,
+      "commentCount": 664,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/709f81f1abc44c3fb81b2e71dc22a357~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=AMK2pen8r9SmKTpdPhUbGrj5OOc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/709f81f1abc44c3fb81b2e71dc22a357~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=AMK2pen8r9SmKTpdPhUbGrj5OOc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc93d687c8c34cc4a5a943ceb32f6a58~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vrVIXEHifDWps8MSYCnQDoRjsZc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cc93d687c8c34cc4a5a943ceb32f6a58~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=vrVIXEHifDWps8MSYCnQDoRjsZc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/40f90159bbbd433d90fa894021d46631~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=lb9O3iSIbhtXKPQ20c9q0RuFWlk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/40f90159bbbd433d90fa894021d46631~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=lb9O3iSIbhtXKPQ20c9q0RuFWlk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7587442969565875478",
+      "text": "Ieri am trăit cea mai mare minune a vieții mele.🥹\n\nDin iubire, din curaj și din emoții greu de pus în cuvinte, s-a născut băiețelul nostru. 💙\nL-am adus pe lume natural, cu sufletul deschis și inima plină, iar lângă mine a fost soțul meu – sprijin, liniște și iubire.\n\nAm avut parte de o moașă rară, un suflet care m-a ghidat cu blândețe și siguranță, făcând din această naștere o poveste de care inima mea va fi mereu recunoscătoare.🙏🏽🤍 @Moașa Camy \nDe ieri, trăim o iubire care nu se mai termină. ✨\n\nIar vouă, celor care mi-ați scris, vă mulțumesc din inimă — fiecare mesaj a fost o îmbrățișare.🤍",
+      "textLanguage": "ro",
+      "createTime": 1766589236,
+      "createTimeISO": "2025-12-24T15:13:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "rares",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/bb4d5ee1f0ac0946f3f088a27d1656f6/6b1dc1dd/video/tos/no1a/tos-no1a-v-2370-no/oAPclUwjfBEvbAALABE0ZEACwiCyiKATLmAEk6/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M253cHQ5cmxmNzMzbzU8NUBpM253cHQ5cmxmNzMzbzU8NUAuMzYyMmRzLWJhLS1kMTFzYSMuMzYyMmRzLWJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f8783155366cd3a256356f4a2622d4db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=79cfc2f2&x-expires=1797260400&x-signature=3jQ1qERBVlMcfyZrym7U97Oxqjg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/f8783155366cd3a256356f4a2622d4db~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=79cfc2f2&x-expires=1797260400&x-signature=3jQ1qERBVlMcfyZrym7U97Oxqjg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7574140078910507798"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7587442969565875478",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/64726e7fc77e4a638783b0e6f744a025~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JH40FugHOrFVfBNWoPXW3JyiSI4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/64726e7fc77e4a638783b0e6f744a025~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JH40FugHOrFVfBNWoPXW3JyiSI4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 119700,
+      "shareCount": 644,
+      "playCount": 1900000,
+      "collectCount": 2028,
+      "commentCount": 1276,
+      "repostCount": 0,
+      "mentions": [
+        "@Moașa Camy"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7069885566565352454",
+          "name": "moasacamy",
+          "nickName": "Moașa Camy",
+          "profileUrl": "https://www.tiktok.com/@7069885566565352454"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/64726e7fc77e4a638783b0e6f744a025~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JK5u7pXDpZSAn%2FRmEFHKhAU5b90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/64726e7fc77e4a638783b0e6f744a025~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=JK5u7pXDpZSAn%2FRmEFHKhAU5b90%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f6b5e3280ee14eb4b4ea125254c3996d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=TMeSPF39%2BRRNbY%2FHD%2B4gTrkUOE0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/f6b5e3280ee14eb4b4ea125254c3996d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=TMeSPF39%2BRRNbY%2FHD%2B4gTrkUOE0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7580718062245055766",
+      "text": "În timp ce lumea se pregătește de sărbători, eu mă pregătesc pentru cea mai mare minune a vieții mele: întâlnirea cu tine.🥹\n\nTe port sub inimă, dar te simt în fiecare gând, în fiecare vis, în fiecare clipă în care îmi așez mâinile pe burtica în care crești. Te-am dorit, te-am visat și te-am iubit cu mult înainte să te cunosc. În această iarnă, tu ești darul meu, magia mea, lumina care îmi încălzește sufletul. 🤍\n\nBebe drag, abia aștept să te țin în brațe și să-ți șoptesc cât de mult te-a iubit mama încă din primul moment. 💙",
+      "textLanguage": "ro",
+      "createTime": 1765023470,
+      "createTimeISO": "2025-12-06T12:17:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "clintroams",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/25ec3fa7d6652ec7081c98882ba90021/6b1dc1f1/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/929f17bf3f494341983e737dbf1a967e/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=M3V0PDQ6ZjxxaDMzNzU8M0BpM3V0PDQ6ZjxxaDMzNzU8M0BmLW1mcjRfcXBgLS1kMTZzYSNmLW1mcjRfcXBgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7a281974a76d28a4a1808692c90d67d9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e8b37b27&x-expires=1797260400&x-signature=UuXghkVRs1Ch%2BKxhKK%2FGk816tnY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7a281974a76d28a4a1808692c90d67d9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e8b37b27&x-expires=1797260400&x-signature=UuXghkVRs1Ch%2BKxhKK%2FGk816tnY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7185913896820656902"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7580718062245055766",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/db2d562d34374827b38b74ca593325c5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=DxjK405sGpjkjPrxSbcdmb6KsV8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/db2d562d34374827b38b74ca593325c5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=DxjK405sGpjkjPrxSbcdmb6KsV8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 27100,
+      "shareCount": 146,
+      "playCount": 578500,
+      "collectCount": 507,
+      "commentCount": 236,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/db2d562d34374827b38b74ca593325c5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=DxjK405sGpjkjPrxSbcdmb6KsV8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/db2d562d34374827b38b74ca593325c5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=DxjK405sGpjkjPrxSbcdmb6KsV8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4aca0f3a53284d77a3698a528ef691a5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=1HbFvxDaR8Zqd2sY1JvsmANxkcA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/4aca0f3a53284d77a3698a528ef691a5~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=1HbFvxDaR8Zqd2sY1JvsmANxkcA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e7b8f809d9b3456c88a11a9db8ccc9f7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=nQMcCiOyQbSU1Tr%2BvaSUyXmd3ts%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/e7b8f809d9b3456c88a11a9db8ccc9f7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=nQMcCiOyQbSU1Tr%2BvaSUyXmd3ts%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/44c0d65e009c42d58a031c9f425d3917~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=j%2BQqB3BRBZAJlV%2FGu88RclIj8Wg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/44c0d65e009c42d58a031c9f425d3917~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=j%2BQqB3BRBZAJlV%2FGu88RclIj8Wg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7573756074772139286",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1763402505,
+      "createTimeISO": "2025-11-17T18:01:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/310aed36b93b26966c288fbaa6fdc838/6b1dc1ea/video/tos/no1a/tos-no1a-v-2370-no/oUAL9ACRYgBvjYAtlAbZEEMjAxPYZDiwz6Bia/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=anNwcHQ5cjZwNzMzbzU8NUBpanNwcHQ5cjZwNzMzbzU8NUBlLTRtMmQ0M2FhLS1kMTFzYSNlLTRtMmQ0M2FhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7573756062732077846"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7573756074772139286",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 51,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEI60RBpiGbY8Fqd5sEDwgBEk4FfAPbyfI0iE1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6gtw34oHutmnKgww4bXjEU53%2FmI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEI60RBpiGbY8Fqd5sEDwgBEk4FfAPbyfI0iE1~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6gtw34oHutmnKgww4bXjEU53%2FmI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 40600,
+      "shareCount": 466,
+      "playCount": 666500,
+      "collectCount": 685,
+      "commentCount": 245,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7571484326039178518",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1762873573,
+      "createTimeISO": "2025-11-11T15:06:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8a3c25e7ac66b503a745f71265422ee4/6b1dc1e1/video/tos/no1a/tos-no1a-v-2370-no/osfGT0pCFUBEeXgJoaDqkpYOEQ1DlUJy1F8U4J/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=O2k7Omc0OjpkNWU7aGZkOkBpM29mPG45cnRvNzMzbzU8NUA1NWAzXl4tNS0xYmFhYy1fYSNjazEvMmRjLjZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7571484345232263959"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7571484326039178518",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8NocGTeSQLkfPMmDjLIA5GHIJAjdsLQIleJIp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kwRHmbfb6BGy7nv1rGQETMK10J8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8NocGTeSQLkfPMmDjLIA5GHIJAjdsLQIleJIp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kwRHmbfb6BGy7nv1rGQETMK10J8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 93600,
+      "shareCount": 2882,
+      "playCount": 1900000,
+      "collectCount": 2579,
+      "commentCount": 1300,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7570764743930268931",
+      "text": "Uneori, dorințele devin realitate!\nMi-am dorit să găsesc toate într-un singur loc.. și le-am găsit! Am comandat de pe @Eiluminat.ro lustre și alte necesare pentru noua noastră casă!🤍",
+      "textLanguage": "ro",
+      "createTime": 1762706033,
+      "createTimeISO": "2025-11-09T16:33:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/71c42b929fa100800a284cadb91529db/6b1dc1eb/video/tos/no1a/tos-no1a-v-2370-no/oYevFnfDkQt4J1pUihRawEqMhBOCiEJ9FZ10Yg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=NGdpaWVlZDhoNTxoMzxlNUBpam9pb3A5cndmNzMzbzU8NUAtXjIuNGAvXy0xYWAxNGAuYSMzaXJsMmQ0MTVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7570764759994403607"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7570764743930268931",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEiChI3EincBJpNAwAD1YDSAFBBJhAaQRBPA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=7NeesrNTgtVIXYg4weFsmZitV%2BQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20251109163353-7570764743930268931-eng-US.vtt?signature=X5wTiMBr2SEHzkgTWNjM",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/069611346e888adde2463b5a78660e40/6b20108b/video/tos/useast5/tos-useast5-v-0068c799-tx/60f9f1f9451146b290ae388fbf06ec08/?a=1988&bti=ODszNWYuMDE6&&bt=3168&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=anRqZnM5cjpmNzMzbzczNUBpanRqZnM5cjpmNzMzbzczNUA0Z2dlMmRjLzVhLS1kMTFzYSM0Z2dlMmRjLzVhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20251109163353-7570764743930268931-ron-RO.vtt?signature=1m7gcLxnLjmRVPDcK1geL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8dae213ebe3151eb853f3c06f4093285/6b20108b/video/tos/useast5/tos-useast5-v-0068c799-tx/a2f793f234aa40eca74e5f00d02b7204/?a=1988&bti=ODszNWYuMDE6&&bt=3168&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=anRqZnM5cjpmNzMzbzczNUBpanRqZnM5cjpmNzMzbzczNUA0Z2dlMmRjLzVhLS1kMTFzYSM0Z2dlMmRjLzVhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIEiChI3EincBJpNAwAD1YDSAFBBJhAaQRBPA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=7NeesrNTgtVIXYg4weFsmZitV%2BQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 26000,
+      "shareCount": 332,
+      "playCount": 698100,
+      "collectCount": 1419,
+      "commentCount": 119,
+      "repostCount": 0,
+      "mentions": [
+        "@Eiluminat.ro"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7428192241074914337",
+          "name": "eiluminat.ro",
+          "nickName": "Eiluminat.ro",
+          "profileUrl": "https://www.tiktok.com/@7428192241074914337"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7566263554496564502",
+      "text": "La mulți ani, soțul meu drag! 🤍@Sterp Iancu ",
+      "textLanguage": "ro",
+      "createTime": 1761658019,
+      "createTimeISO": "2025-10-28T13:26:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "ELENA",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/16b752abc634b84f5ea01e0dec319c34/6b1dc1da/video/tos/useast2a/tos-useast2a-v-2370-euttp/o8ZvE8NTyEnAKAh6gA1iSCAiEXBAEtB0loftEt/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=anN5ZXQ5cmxycDMzZjU8M0BpanN5ZXQ5cmxycDMzZjU8M0AzNV4vMmRzLWtgLS1kMWNzYSMzNV4vMmRzLWtgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0f0a9896777ab775979ce131a4fd83e8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b43f3aa6&x-expires=1797260400&x-signature=NA6eGEqYjPpnL6mNh4ZRfrCioXo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/0f0a9896777ab775979ce131a4fd83e8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=b43f3aa6&x-expires=1797260400&x-signature=NA6eGEqYjPpnL6mNh4ZRfrCioXo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7327216172347247392"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7566263554496564502",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7c17f7c9c884451e983c2c9251ffc46f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=CjE20rdtob4FU4whEYEErO6gObI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7c17f7c9c884451e983c2c9251ffc46f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=CjE20rdtob4FU4whEYEErO6gObI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 33500,
+      "shareCount": 134,
+      "playCount": 494600,
+      "collectCount": 578,
+      "commentCount": 253,
+      "repostCount": 0,
+      "mentions": [
+        "@Sterp Iancu"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6686696646401262598",
+          "name": "sterpiancu",
+          "nickName": "Sterp Iancu",
+          "profileUrl": "https://www.tiktok.com/@6686696646401262598"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7c17f7c9c884451e983c2c9251ffc46f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=CjE20rdtob4FU4whEYEErO6gObI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/7c17f7c9c884451e983c2c9251ffc46f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=CjE20rdtob4FU4whEYEErO6gObI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/957886d7a159496392fccc184118562d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=GvOgRVpN3JtFwuN0Y5TLL7KkQZQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/957886d7a159496392fccc184118562d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=GvOgRVpN3JtFwuN0Y5TLL7KkQZQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ff507de9dd6c4c6288f43fe8f3673109~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=7cwl4UGe%2BFAMxPU87hI2f6mmS7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/ff507de9dd6c4c6288f43fe8f3673109~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=7cwl4UGe%2BFAMxPU87hI2f6mmS7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7555034250525887766",
+      "text": "Găsiți link-ul în bio✨",
+      "textLanguage": "ro",
+      "createTime": 1759043497,
+      "createTimeISO": "2025-09-28T07:11:37.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6738498261714142213",
+        "name": "denisacotolan",
+        "profileUrl": "https://www.tiktok.com/@denisacotolan",
+        "nickName": "Denisa Coțolan",
+        "verified": true,
+        "signature": "𝒮𝒾𝓂𝓅𝓁𝒾𝒸𝒾𝓉𝓎 𝒾𝓈 𝓉𝒽𝑒 𝓀𝑒𝓎 𝓉𝑜 𝒽𝒶𝓅𝓅𝒾𝓃𝑒𝓈𝓈💫",
+        "bioLink": "https://vinted.shop/26-denisacotolan-tt-ro-nov",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1568929116,
+        "hasActiveStory": false,
+        "following": 209,
+        "friends": 114,
+        "fans": 378500,
+        "heart": 6700000,
+        "video": 113,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Coțolan",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/68f4f4ca58bf93f649dfd6ddfa5d83ac/6b1dc1f4/video/tos/no1a/tos-no1a-v-2370-no/oIOkuqBVEiCfE7B2hAikA3UAF9NufJSYo26Dg2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThoJYcVXq8Zmo&mime_type=audio_mpeg&rc=anBkZ3c5cmRnNjMzbzU8NUBpanBkZ3c5cmRnNjMzbzU8NUBkNmY0MmRzc2BhLS1kMTFzYSNkNmY0MmRzc2BhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/05bc28a1988d1df359389917817d6133~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=fe51067a&x-expires=1797260400&x-signature=X%2Bn2uYwZovmzxTW0kBScN3TwzQ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7555034250525805334"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 61,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQKavNN6DQ21Uxv9AbFCkqRLaBffoDFIEVgcE2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lO0E9vCG4jBWDDNIu8f5wyXrLM0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20250928071137-7555034250525887766-eng-US.vtt?signature=12uGwpvJ2ilD6zkhGEaSN",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5bfade5f4816053fefe99d28e5070586/6b201094/video/tos/useast5/tos-useast5-v-0068c799-tx/a7357f578c77454cbae0a4a94950a56c/?a=1988&bti=ODszNWYuMDE6&&bt=1560&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=M2dubXE5cmxnNjMzbzczNUBpM2dubXE5cmxnNjMzbzczNUAyb2VyMmRzcmBhLS1kMTFzYSMyb2VyMmRzcmBhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/0lcFOMcLSipOINTtx/records/subtitle-denisacoto-20250928071137-7555034250525887766-ron-RO.vtt?signature=BeSBBiNXhZYSsla8wcMG",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1530553e695d1009e606eb885f0250c6/6b201094/video/tos/useast5/tos-useast5-v-0068c799-tx/b8a76175d115448286c4861698a83777/?a=1988&bti=ODszNWYuMDE6&&bt=1560&ft=aEKq_qT0mIoPD12fhF4S3wUKGLAbMeF~O5&mime_type=video_mp4&rc=M2dubXE5cmxnNjMzbzczNUBpM2dubXE5cmxnNjMzbzczNUAyb2VyMmRzcmBhLS1kMTFzYSMyb2VyMmRzcmBhLS1kMTFzcw%3D%3D&l=20261212155047E84EF5A3AEB94670AC8B&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQKavNN6DQ21Uxv9AbFCkqRLaBffoDFIEVgcE2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lO0E9vCG4jBWDDNIu8f5wyXrLM0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 34900,
+      "shareCount": 223,
+      "playCount": 1000000,
+      "collectCount": 1414,
+      "commentCount": 251,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "348693171",
+          "name": "BLUE",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisacotolan",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

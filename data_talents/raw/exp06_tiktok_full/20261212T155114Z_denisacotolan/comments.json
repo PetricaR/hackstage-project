@@ -1,0 +1,240 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "https://www.tiktok.com/@denisacotolan/video/7714718235911933187"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "8C9mtz7GMuGeZG7gS",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 2,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 20,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "9nbicUQhjUingdndC"
+  ],
+  "posts_rescraped": 2,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714795754200957718",
+      "text": "Bună Denisa. De unde din Spania",
+      "created": "2026-12-02T19:48:11.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714833877844919079",
+      "text": "❤️",
+      "created": "2026-12-02T22:16:15.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714793193338585878",
+      "text": "Să mi-a duci si mie deni",
+      "created": "2026-12-02T19:38:20.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7715006921384559382",
+      "text": "",
+      "created": "2026-12-03T09:28:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714754429014983457",
+      "text": "❤️❤️❤️",
+      "created": "2026-12-02T17:07:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714736630032630550",
+      "text": "😘😘😘",
+      "created": "2026-12-02T15:58:50.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714881280477037314",
+      "text": "🥰🥰🥰",
+      "created": "2026-12-03T01:23:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714718490045186838",
+      "text": "❤️❤️❤️",
+      "created": "2026-12-02T14:48:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7714811944628667158",
+      "text": "❤️❤️",
+      "created": "2026-12-02T20:50:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7714718235911933187",
+      "comment_id": "7715028390331679510",
+      "text": "💯💯💯",
+      "created": "2026-12-03T10:51:17.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7555196928633717526",
+      "text": "In Ardeal asa se spune la toata incaltamintea🥰",
+      "created": "2025-09-28T17:42:58.000Z",
+      "likes": 103,
+      "replies": 10,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7555966619907048225",
+      "text": "Adidasi",
+      "created": "2025-09-30T19:29:37.000Z",
+      "likes": 11,
+      "replies": 6,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7561602282564731670",
+      "text": "Eu nu găsesc adidași oare poți lăsa un link doar cu ei? Am intrat pe link ul tău dar mă duce pe site și atat",
+      "created": "2025-10-15T23:59:40.000Z",
+      "likes": 2,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7556597461051081494",
+      "text": "la noi se spun adidași, chiar daca sunt nike😂",
+      "created": "2025-10-02T12:17:50.000Z",
+      "likes": 3,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7564011068227207958",
+      "text": "naștere ușoară 🙏🙏🥰",
+      "created": "2025-10-22T11:46:19.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7568628870930727703",
+      "text": "Ăia sunt adidasi ….",
+      "created": "2025-11-03T22:25:47.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7576796407533667094",
+      "text": "si eu la spun papuci la tot...\npantaloni la mine sunt aproape toti .🤣",
+      "created": "2025-11-25T22:39:56.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7563907440422814486",
+      "text": "Bună ,îți scriu din Com.Mihai Jud.Giurgiu la noi în zonă la papuci se zice adidași naștere usoara pupici 😘😘😘😘😘",
+      "created": "2025-10-22T05:04:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7555528008272462614",
+      "text": "Adidasi se numesc !🥲🥲",
+      "created": "2025-09-29T15:07:47.000Z",
+      "likes": 14,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@denisacotolan/video/7555034250525887766",
+      "comment_id": "7567136225246987009",
+      "text": "papuci??!!😳😂😂😂",
+      "created": "2025-10-30T21:54:00.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}

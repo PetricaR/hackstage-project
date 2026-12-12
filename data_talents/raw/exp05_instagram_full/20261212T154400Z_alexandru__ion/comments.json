@@ -1,0 +1,36 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DfCzKdlN0xL/",
+      "https://www.instagram.com/p/Dd9TEcetf50/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "jxtDA0DpKt4Cc7Ikr",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 2
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DfCzKdlN0xL/",
+      "comment_id": "18194514511401951",
+      "text": "Yess!",
+      "timestamp": "2026-10-29T06:12:56.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dd9TEcetf50/",
+      "comment_id": "18116814421954187",
+      "text": "VREAU",
+      "timestamp": "2026-10-01T16:12:56.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

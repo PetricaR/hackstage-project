@@ -1,0 +1,323 @@
+{
+  "actor": "apify~instagram-comment-scraper",
+  "input": {
+    "directUrls": [
+      "https://www.instagram.com/p/DgSAGMjAb6X/",
+      "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "https://www.instagram.com/p/DY2cotfAijB/",
+      "https://www.instagram.com/p/Dcd5XQDA91R/",
+      "https://www.instagram.com/p/Dgpj-CKqbae/",
+      "https://www.instagram.com/p/DciPtG2AiUs/",
+      "https://www.instagram.com/p/DcReRrIgm-0/",
+      "https://www.instagram.com/p/Db8kBhRgp0c/",
+      "https://www.instagram.com/p/DasV1zBgIgU/"
+    ],
+    "resultsLimit": 10
+  },
+  "run_id": "icmU42uQb1LkofQaw",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "comment": 28
+  },
+  "errors": [],
+  "items": [
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18070334951717480",
+      "text": "Ce reclama de cacat",
+      "timestamp": "2026-08-27T09:30:55.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18083124662273895",
+      "text": "H😢😢❤️❤️❤️",
+      "timestamp": "2026-08-19T16:50:06.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18038244092818200",
+      "text": "Fake",
+      "timestamp": "2026-08-18T22:00:41.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18084546293255892",
+      "text": "Poti pe Wolt sa iti achizitionezi produse si de pe Kaufland m.as bucura ca echipa de pickerii ai Kaufland ti.ar pregati comanda",
+      "timestamp": "2026-08-18T19:46:48.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18120295444894709",
+      "text": "🔥🔥🩵🩵",
+      "timestamp": "2026-08-18T13:52:48.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "17923147290184771",
+      "text": "super! dar si mai misto e ca de la noi poti sa comanzi mancare deja gatita, pentru toata saptamana daca vrei 🤯🤯",
+      "timestamp": "2026-08-18T13:36:56.000Z",
+      "likes": 6,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18049764281799078",
+      "text": "❤️",
+      "timestamp": "2026-08-18T13:23:22.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcLtDaIgBZi/",
+      "comment_id": "18059471159520546",
+      "text": "🔥🔥🔥",
+      "timestamp": "2026-08-18T13:22:13.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DasV1zBgIgU/",
+      "comment_id": "17935529616299481",
+      "text": "😍🔥❤️",
+      "timestamp": "2026-07-12T20:36:11.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dgpj-CKqbae/",
+      "comment_id": "17921592696470389",
+      "text": "O inimioară gravată cu un nume drag, cadoul care nu dă greș niciodată 😍 Aș sta o oră doar să aleg modelul 😄",
+      "timestamp": "2026-12-07T18:33:51.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DciPtG2AiUs/",
+      "comment_id": "18165645949486547",
+      "text": "Da ce asistenta picanta 😂🫶",
+      "timestamp": "2026-10-11T18:54:20.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DciPtG2AiUs/",
+      "comment_id": "18091055153446275",
+      "text": "Ești incredibil de frumoasă 😍",
+      "timestamp": "2026-08-27T09:53:56.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db8kBhRgp0c/",
+      "comment_id": "18103946234523512",
+      "text": "Cum putem sa le comandam",
+      "timestamp": "2026-08-16T16:35:02.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Db8kBhRgp0c/",
+      "comment_id": "18098268833342815",
+      "text": "😍😍",
+      "timestamp": "2026-08-13T18:52:34.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcReRrIgm-0/",
+      "comment_id": "18249489349308165",
+      "text": "❤️",
+      "timestamp": "2026-08-21T05:00:44.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DcReRrIgm-0/",
+      "comment_id": "18113917306968627",
+      "text": "🔥😍🔥",
+      "timestamp": "2026-08-20T19:39:13.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dcd5XQDA91R/",
+      "comment_id": "18137764744670433",
+      "text": "Ți a fost practica în toți acești ani?",
+      "timestamp": "2026-11-20T08:56:05.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dcd5XQDA91R/",
+      "comment_id": "18110056484086725",
+      "text": "🔥😍🔥",
+      "timestamp": "2026-08-26T04:57:59.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/Dcd5XQDA91R/",
+      "comment_id": "18222840151329667",
+      "text": "Când biroul încape în geantă >>> 😍",
+      "timestamp": "2026-08-25T17:07:10.000Z",
+      "likes": 7,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgSAGMjAb6X/",
+      "comment_id": "17919953652493159",
+      "text": "Ești superbă!🔥 mult succes",
+      "timestamp": "2026-12-01T08:30:36.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DgSAGMjAb6X/",
+      "comment_id": "17912902581667625",
+      "text": "La munca",
+      "timestamp": "2026-11-28T10:09:31.000Z",
+      "likes": 5,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "18066692822687808",
+      "text": "❤️❤️❤️",
+      "timestamp": "2026-07-11T23:19:00.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "18104913050082180",
+      "text": "Senior direktor Slovenia, Oriflame je zakon in pika . . .🥰",
+      "timestamp": "2026-06-22T04:38:23.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "17973024105113201",
+      "text": "🌸 فرصة مع أوريفلام 🌸\nبغيتي منتجات أصلية للتجميل والعناية بالبشرة بأثمنة زوينة؟\nأو بغيتي تبداي مشروع صغير وتربحي دخل إضافي من دارك؟\nراسليني على الواتساب للمزيد من المعلومات:\n📱0694788047\nمرحبا بالجميع ❤️",
+      "timestamp": "2026-06-21T10:54:46.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "17947687977013455",
+      "text": "Multumim pentru review!",
+      "timestamp": "2026-06-19T07:39:57.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "17967932189922768",
+      "text": "😍",
+      "timestamp": "2026-06-19T05:36:03.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "18057423329738379",
+      "text": "I have to try it out @oriflameromania ❤️",
+      "timestamp": "2026-06-18T18:47:19.000Z",
+      "likes": 5,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DZvIb1lg3QR/",
+      "comment_id": "18023981279666403",
+      "text": "Such a cutieeee",
+      "timestamp": "2026-06-18T18:00:56.000Z",
+      "likes": 3,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY2cotfAijB/",
+      "comment_id": "17988062612823337",
+      "text": "😍😍😍",
+      "timestamp": "2026-06-20T14:28:22.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY2cotfAijB/",
+      "comment_id": "18537082903072545",
+      "text": "❤️❤️",
+      "timestamp": "2026-05-29T05:01:03.000Z",
+      "likes": 0,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY2cotfAijB/",
+      "comment_id": "18105555004970799",
+      "text": "❤️❤️❤️❤️",
+      "timestamp": "2026-05-28T01:50:43.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY2cotfAijB/",
+      "comment_id": "18089032415371112",
+      "text": "😍",
+      "timestamp": "2026-05-27T18:38:17.000Z",
+      "likes": 2,
+      "replies": null,
+      "by_talent": false
+    },
+    {
+      "post_url": "https://www.instagram.com/p/DY2cotfAijB/",
+      "comment_id": "17972859090022191",
+      "text": "❤️",
+      "timestamp": "2026-05-27T17:49:25.000Z",
+      "likes": 1,
+      "replies": null,
+      "by_talent": false
+    }
+  ]
+}

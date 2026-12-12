@@ -1,0 +1,3207 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "denisageorgiana.ro"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "t4WVZElOdGSa2G4h2",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7365567518674636065",
+      "text": "Paste luminat🩵#denisageorgiana #nastere ",
+      "textLanguage": "ro",
+      "createTime": 1714929834,
+      "createTimeISO": "2024-05-05T17:23:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": ".",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/028ce2092a37497be45a9977224aa33b/6b1dc207/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/ed23ac1b321e46189e052445427a436c/?a=1233&bti=ODszNWYuMDE6&&bt=108&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mp4&rc=M3k2aTs6Zmx4PDMzNzU8M0BpM3k2aTs6Zmx4PDMzNzU8M0BkYmpgcjRfL29gLS1kMTZzYSNkYmpgcjRfL29gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7382b5ca31f53b0e677fcb9d229e16fc~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ed732209&x-expires=1797260400&x-signature=pZ9IjTEku50%2FByo1eST4szQw3Ek%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/7382b5ca31f53b0e677fcb9d229e16fc~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ed732209&x-expires=1797260400&x-signature=pZ9IjTEku50%2FByo1eST4szQw3Ek%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7095387415321578246"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7365567518674636065",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 8,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o8EZR3EQPcAFgE8w4uRd6NfrkBDgDBUIeCKm33~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kxeYqlYQqHUIA7LNNrMwNa9VrWo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20240505172354-7365567518674636065-eng-US.vtt?signature=1vVhVnqCNlbRnfqcmk518",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/bd159a0090749bb67d55537a297b92e4/6b2010a7/video/tos/useast5/tos-useast5-v-0068c799-tx/724859af9cc448f58057383f8ac16744/?a=1988&bti=ODszNWYuMDE6&&bt=1825&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M3dtd3c5cnd2cjMzZjczM0BpM3dtd3c5cnd2cjMzZjczM0BkcGFhMmRzLW9gLS1kMWNzYSNkcGFhMmRzLW9gLS1kMWNzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o8EZR3EQPcAFgE8w4uRd6NfrkBDgDBUIeCKm33~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kxeYqlYQqHUIA7LNNrMwNa9VrWo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 94400,
+      "shareCount": 547,
+      "playCount": 1600000,
+      "collectCount": 2764,
+      "commentCount": 151,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nastere",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7270933295918009632",
+      "text": "Răspunde lui @bianca Cel mai asteptat clip❤️#denisageorgiana #cemananc #cemanancintrozi #cemanancazi #nunta ",
+      "textLanguage": "ro",
+      "createTime": 1692896086,
+      "createTimeISO": "2023-08-24T16:54:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/b64c206f2478026bc8a47d7f2a51fca7/6b1dc23d/video/tos/useast2a/tos-useast2a-v-2370-euttp/ooaW5AnzyAiHmv1fhAA8iBEPKhUnNcBoiEE2Dw/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzltcjo6ZnJybTMzZjU8M0BpMzltcjo6ZnJybTMzZjU8M0BhX2Y0cjQwamdgLS1kMWNzYSNhX2Y0cjQwamdgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7270933338662505248"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7270933295918009632",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oUnMeeQRGQcA18T2fzIDg2PTUZo4HNeiEAtuin~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HnjQXVAaL75cksWjE3qvgEfQXUU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oUnMeeQRGQcA18T2fzIDg2PTUZo4HNeiEAtuin~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=HnjQXVAaL75cksWjE3qvgEfQXUU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 124000,
+      "shareCount": 612,
+      "playCount": 2700000,
+      "collectCount": 6718,
+      "commentCount": 147,
+      "repostCount": 0,
+      "mentions": [
+        "@bianca"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7195304388243014661",
+          "name": "_.bianca._.19",
+          "nickName": "bianca",
+          "profileUrl": "https://www.tiktok.com/@7195304388243014661"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemananc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemanancintrozi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemanancazi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nunta",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7269056063704485152",
+      "text": "Te iubesc🤍 #denisageorgiana #mireasa #nunta ",
+      "textLanguage": "ro",
+      "createTime": 1692459009,
+      "createTimeISO": "2023-08-19T15:30:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "The Motans",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/6fb857f0050302f4d2b21d0a60021d52/6b1dc20e/video/tos/useast2a/tos-useast2a-v-2370-euttp/858215496541425fa871b065c7d00cf8/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=anc5NDQ6Zmg0bDMzZjU8M0Bpanc5NDQ6Zmg0bDMzZjU8M0BkZjFicjRfbDBgLS1kMWNzYSNkZjFicjRfbDBgLS1kMWNzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/d365e900e867d95b2f272205aa63eafb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=611d053a&x-expires=1797260400&x-signature=PlUKiMaUvtRSUKw0lWUmGOK7fek%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/d365e900e867d95b2f272205aa63eafb~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=611d053a&x-expires=1797260400&x-signature=PlUKiMaUvtRSUKw0lWUmGOK7fek%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7243508021916453659"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7269056063704485152",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEGOEgBkDQ8IB3RbbhSAtB7Agt4z4fEeNPw4AE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KmT9vrmLe6OcOoLFAYCmNo9jPxE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEGOEgBkDQ8IB3RbbhSAtB7Agt4z4fEeNPw4AE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=KmT9vrmLe6OcOoLFAYCmNo9jPxE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 66600,
+      "shareCount": 1145,
+      "playCount": 1700000,
+      "collectCount": 2259,
+      "commentCount": 281,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mireasa",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nunta",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716613136207400214",
+      "text": "Pe cât de frumoase sunt sărbătorile, pe atât de stresante sunt pentru organismul nostru. 🥹 @Symprove România mă ajută să mă bucur de toate deliciile fără să-mi dau peste cap flora intestinală. Dacă vreți să-l încercați și voi folosiți codul de reducere Denisa15 pentru 15% reducere. Găsiți link în bio. 🩵 #publicitate",
+      "textLanguage": "ro",
+      "createTime": 1796664010,
+      "createTimeISO": "2026-12-07T17:20:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/6088b42bec7e72a298edbbd67c8ca6df/6b1dc232/video/tos/no1a/tos-no1a-v-2370-no/oAAEwi6AEV6E1B6fWAciA3uQK1kBKAiyyVXC25/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M29lbHQ5cnNoZjMzbzU8NUBpM29lbHQ5cnNoZjMzbzU8NUBiZ2teMmRjaV9hLS1kMTFzYSNiZ2teMmRjaV9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7716613260451138326"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7716613136207400214",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 51,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oofr4vRQE5DF8WKEY6FmuINuFkReIgB8uGIktA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=m0NnSGvfP8FzByjA9GrBu0XC%2FFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261207172010-7716613136207400214-ron-RO.vtt?signature=hAb1ym9HN36C0zql5T7L",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0b6d21881edf1de86de942cc8e55a07d/6b2010d2/video/tos/useast5/tos-useast5-v-0068c799-tx/fe37a5199d114628b88926a50e045ec2/?a=1988&bti=ODszNWYuMDE6&&bt=4017&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=MzlsaXg5cmVoZjMzbzczNUBpMzlsaXg5cmVoZjMzbzczNUBmcmtfMmRrZ19hLS1kMTFzYSNmcmtfMmRrZ19hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oofr4vRQE5DF8WKEY6FmuINuFkReIgB8uGIktA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=m0NnSGvfP8FzByjA9GrBu0XC%2FFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 409,
+      "shareCount": 4,
+      "playCount": 7824,
+      "collectCount": 23,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@Symprove România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7677637724052538390",
+          "name": "symprove_ro",
+          "nickName": "Symprove România",
+          "profileUrl": "https://www.tiktok.com/@7677637724052538390"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "publicitate",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715056711245057302",
+      "text": "Acum doi ani așa, azi cu enterocolită 🤮🤮 vinovatul? Copilul din video 🤣#denisageorgiana #momlife #craciun ",
+      "textLanguage": "ro",
+      "createTime": 1796301629,
+      "createTimeISO": "2026-12-03T12:40:29.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/b4ecf5a38a24ce96c41c0d2aaf160698/6b1dc221/video/tos/no1a/tos-no1a-v-2370-no/oMEALonWIEfAATGIZ2ifDFxIAD7epsIokP8tVA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=amx1ZG45cmlwZjMzbzU8NUBpamx1ZG45cmlwZjMzbzU8NUBhcGpeMmRzMzVhLS1kMTFzYSNhcGpeMmRzMzVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715056742991678230"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7715056711245057302",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 35,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQe7Ys3IIFLLfOhEAICA4AAvfmZAzWtMGIjRIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=pefuYsq4iPipueu9uxUjA0nyVmw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261203124029-7715056711245057302-eng-US.vtt?signature=1uXdjqaiAt1yRolJM5x4Y",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/970bb637efc733e724a002902321e45f/6b2010c2/video/tos/useast5/tos-useast5-v-0068c799-tx/038a6324ad304903a9bc5b8043600205/?a=1988&bti=ODszNWYuMDE6&&bt=1362&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=amp0dWs5cmRwZjMzbzczNUBpamp0dWs5cmRwZjMzbzczNUBxY3AzMmQ0MDVhLS1kMTFzYSNxY3AzMmQ0MDVhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261203124029-7715056711245057302-ron-RO.vtt?signature=15RCFcIEip8MIxbOCr1tA",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7b1b0d99e6db18e51cde7c24b1f40545/6b2010c2/video/tos/useast5/tos-useast5-v-0068c799-tx/8b51c037aa844370b1bc96a19a511113/?a=1988&bti=ODszNWYuMDE6&&bt=1362&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=amp0dWs5cmRwZjMzbzczNUBpamp0dWs5cmRwZjMzbzczNUBxY3AzMmQ0MDVhLS1kMTFzYSNxY3AzMmQ0MDVhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQe7Ys3IIFLLfOhEAICA4AAvfmZAzWtMGIjRIA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=pefuYsq4iPipueu9uxUjA0nyVmw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3640,
+      "shareCount": 155,
+      "playCount": 59200,
+      "collectCount": 126,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "momlife",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "craciun",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714403151092141315",
+      "text": "Spor la împodobit bradul 🎄❤️ vlogmas ziua 1 🤩#denisageorgiana #brad #craciun #daily ",
+      "textLanguage": "ro",
+      "createTime": 1796149455,
+      "createTimeISO": "2026-12-01T18:24:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/dab80760fbf4a69d8d837ff87f006ba0/6b1dc22d/video/tos/no1a/tos-no1a-v-2370-no/owIoHM2TsEVfoEfLIWiAyHGrLbeAEDOAAEQPAv/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M2Z4cXQ5cnVrZjMzbzU8NUBpM2Z4cXQ5cnVrZjMzbzU8NUAzZXNuMmRjLjRhLS1kMTFzYSMzZXNuMmRjLjRhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7714403286035532566"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7714403151092141315",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIgGWHyFYCjiIDEQ0fBLDdJAIQIde1XgdAeLjI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=s%2Fojdk1fcVJmc2PY3mwAnAVu5ls%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261201182415-7714403151092141315-ron-RO.vtt?signature=Y1q53rkiiwsuomtclDyV",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/271ffe8c3ff879245bfc8152ee674235/6b2010cd/video/tos/useast5/tos-useast5-v-0068c799-tx/30e74883c8cb454281f9e186f682180e/?a=1988&bti=ODszNWYuMDE6&&bt=9623&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=anc1NGs5cmZrZjMzbzczNUBpanc1NGs5cmZrZjMzbzczNUA1Ym5eMmRjLTRhLS1kMTFzYSM1Ym5eMmRjLTRhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIgGWHyFYCjiIDEQ0fBLDdJAIQIde1XgdAeLjI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=s%2Fojdk1fcVJmc2PY3mwAnAVu5ls%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 28200,
+      "shareCount": 4755,
+      "playCount": 663600,
+      "collectCount": 5297,
+      "commentCount": 74,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "brad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "craciun",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "daily",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713961723014712598",
+      "text": "Intrați acum pe artynos.ro, pe linkul din BIO și alegeți cadouri deosebite, handmade pentru cei dragi! 💖Care este preferatul vostru? #artynos",
+      "textLanguage": "ro",
+      "createTime": 1796046682,
+      "createTimeISO": "2026-11-30T13:51:22.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/691c8939360d31cb552317f5d307e47e/6b1dc225/video/tos/no1a/tos-no1a-v-2370-no/oE1oUevaOA1TG9AIAG1IE7DIfLGLI95LWe6aAA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M2k5O3c5cnFxZjMzbzU8NUBpM2k5O3c5cnFxZjMzbzU8NUAyNGpfMmRjcjNhLS1kMTFzYSMyNGpfMmRjcjNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713961755055754006"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7713961723014712598",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocrAkpaoZChIXAFRuFgQL1lAADEzg9fAT9fDEw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=dSzZ8xQ2xlsqOvz2bmbnVsqpigU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261130135122-7713961723014712598-ron-RO.vtt?signature=V8pT1z5PfBGjVAB25Ru8",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1954ddb1e4157eae2f7eff422c10f31f/6b2010c5/video/tos/useast5/tos-useast5-v-0068c799-tx/45b7034f337e41edaad23ff54dc845a8/?a=1988&bti=ODszNWYuMDE6&&bt=2738&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajlweXU5cm1xZjMzbzczNUBpajlweXU5cm1xZjMzbzczNUByZDRxMmRrcTNhLS1kMTFzYSNyZDRxMmRrcTNhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocrAkpaoZChIXAFRuFgQL1lAADEzg9fAT9fDEw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=dSzZ8xQ2xlsqOvz2bmbnVsqpigU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 446,
+      "shareCount": 10,
+      "playCount": 40100,
+      "collectCount": 42,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "artynos",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713674220491820310",
+      "text": "Epuizată din toate punctele de vedere 🫠#denisageorgiana #grwm #daily ",
+      "textLanguage": "ro",
+      "createTime": 1795979740,
+      "createTimeISO": "2026-11-29T19:15:40.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/45de56b93da5b1b3936b0304501f03f9/6b1dc29d/video/tos/no1a/tos-no1a-v-2370-no/okfQYY2CFABEA4gz1vDGkrIjDIAoYeJJHFgUAa/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=MzY0dXQ5cmc6ZjMzbzU8NUBpMzY0dXQ5cmc6ZjMzbzU8NUA1bDZwMmRraDNhLS1kMTFzYSM1bDZwMmRraDNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713674618075056918"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7713674220491820310",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 158,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMr5kRYtCBTQHAFR6FYQFGeW0DEQgWfwGl9DEa~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=wIj1Gxgccl%2B1dMovqR%2F5FCMtJ3A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261129191540-7713674220491820310-ron-RO.vtt?signature=UVLqaq3A8LvoaVxa5Vmr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3bdd5d2de9108ff8d72da9f75e0c3a63/6b20113d/video/tos/useast5/tos-useast5-v-0068c799-tx/fe015aa668754aadb9facca79bee64ac/?a=1988&bti=ODszNWYuMDE6&&bt=6635&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajwzO3c5cmo6ZjMzbzczNUBpajwzO3c5cmo6ZjMzbzczNUBqbGlfMmRrZjNhLS1kMTFzYSNqbGlfMmRrZjNhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMr5kRYtCBTQHAFR6FYQFGeW0DEQgWfwGl9DEa~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=wIj1Gxgccl%2B1dMovqR%2F5FCMtJ3A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2582,
+      "shareCount": 82,
+      "playCount": 88100,
+      "collectCount": 128,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "grwm",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "daily",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713250688620383510",
+      "text": "De 6 luni nu am mai avut o dimineata doar pentru mine 🥹❤️#denisageorgiana #daily #morningroutine #morning ",
+      "textLanguage": "ro",
+      "createTime": 1795881129,
+      "createTimeISO": "2026-11-28T15:52:09.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/28c6896a11406a5a459b86b8b72a791d/6b1dc234/video/tos/no1a/tos-no1a-v-2370-no/o876IvBrFgAIrAJ0AE2VfAdCVteDCFyivkL8QU/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M2gzeXM5cmVpZjMzbzU8NUBpM2gzeXM5cmVpZjMzbzU8NUBxXzZiMmRjZTJhLS1kMTFzYSNxXzZiMmRjZTJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713250715333970710"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7713250688620383510",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 54,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okQVQbWTGeDKA6Ds5Fg1fEA6WemRdEiAQXeKGC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=glrjA3zgnV6N8E5AZkPAs0Ocq78%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261128155209-7713250688620383510-ron-RO.vtt?signature=1sJFh0dhcuLKw1O0S49i5",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/311203cc760620ee3b0d0eef6f36ea4c/6b2010d4/video/tos/useast5/tos-useast5-v-0068c799-tx/f2d8efb5b84445409a641846683302b4/?a=1988&bti=ODszNWYuMDE6&&bt=4890&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajU5aW05cjppZjMzbzczNUBpajU5aW05cjppZjMzbzczNUAyazViMmRjYzJhLS1kMTFzYSMyazViMmRjYzJhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okQVQbWTGeDKA6Ds5Fg1fEA6WemRdEiAQXeKGC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=glrjA3zgnV6N8E5AZkPAs0Ocq78%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 11100,
+      "shareCount": 97,
+      "playCount": 250900,
+      "collectCount": 344,
+      "commentCount": 35,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "daily",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "morningroutine",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "morning",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712777737840151830",
+      "text": "Cu o zi întârziere 🎄🫠❤️#denisageorgiana #cemananc #cemanancintrozi ",
+      "textLanguage": "ro",
+      "createTime": 1795771016,
+      "createTimeISO": "2026-11-27T09:16:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/78f38483dd150709d84e98c0c656d9c4/6b1dc244/video/tos/no1a/tos-no1a-v-2370-no/ooJBqFFFARxfAiCNrrU8CBkJqAEUEADdDUSeEg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=anh0ZGs5cmZuZjMzbzU8NUBpanh0ZGs5cmZuZjMzbzU8NUAtMDIwMmRjaTFhLS1kMTFzYSMtMDIwMmRjaTFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712777944771250966"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7712777737840151830",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 69,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o88Qg7CQvhkSFJrCuFUlE1EfJD2rfDASRRBo0k~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=pHKx7lhc2JS4z30PQSaGr%2BJLUrY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261127091656-7712777737840151830-ron-RO.vtt?signature=1IzU9r1oNk6txcD9oMH1r",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/48bb726518feb24db42eeb9001da626d/6b2010e4/video/tos/useast5/tos-useast5-v-0068c799-tx/554c18c4c5a44c5886e505a57fedc03d/?a=1988&bti=ODszNWYuMDE6&&bt=5393&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajw2d3U5cjxuZjMzbzczNUBpajw2d3U5cjxuZjMzbzczNUAtcG5fMmRjaDFhLS1kMTFzYSMtcG5fMmRjaDFhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o88Qg7CQvhkSFJrCuFUlE1EfJD2rfDASRRBo0k~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=pHKx7lhc2JS4z30PQSaGr%2BJLUrY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1963,
+      "shareCount": 5,
+      "playCount": 47900,
+      "collectCount": 72,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemananc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemanancintrozi",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710295152706833686",
+      "text": "Rețetă la lipii? 🥕#denisageorgiana #cemananc #cemanancintrozi ",
+      "textLanguage": "ro",
+      "createTime": 1795192987,
+      "createTimeISO": "2026-11-20T16:43:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/d87a016ea86af90b1b83cf518e7e5970/6b1dc229/video/tos/no1a/tos-no1a-v-2370-no/o0ofR9IAIyEX2QPeA5TwSA8fAEMhLDAIQAJW3A/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=anJ4aXQ5cjo6ZjMzbzU8NUBpanJ4aXQ5cjo6ZjMzbzU8NUBhZHNfMmRrZS1hLS1kMTFzYSNhZHNfMmRrZS1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7710295155248564994"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7710295152706833686",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocsQJmCrFDeAYkaAWcFQgiQERA18SNHfEcBrbH~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=iWqpizgfvFcDTYxo%2FCvtU5nH09s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261120164307-7710295152706833686-ron-RO.vtt?signature=1kFO7bFJkupj6YmGEz6CN",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/298e08a68c298fc05046b069b0693ca8/6b2010c9/video/tos/useast5/tos-useast5-v-0068c799-tx/1d027811b25a4da4ac01b8d449968b4b/?a=1988&bti=ODszNWYuMDE6&&bt=5531&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=MzRqOHQ5cjQ6ZjMzbzczNUBpMzRqOHQ5cjQ6ZjMzbzczNUA0bmFvMmRzZS1hLS1kMTFzYSM0bmFvMmRzZS1hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocsQJmCrFDeAYkaAWcFQgiQERA18SNHfEcBrbH~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=iWqpizgfvFcDTYxo%2FCvtU5nH09s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 879,
+      "shareCount": 5,
+      "playCount": 16500,
+      "collectCount": 26,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemananc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemanancintrozi",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709927427589475607",
+      "text": "MĂ DOR 😱🫠#denisageorgiana #menstruatie #sani ",
+      "textLanguage": "ro",
+      "createTime": 1795107370,
+      "createTimeISO": "2026-11-19T16:56:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "GTA San Andreas Theme",
+        "musicAuthor": "HYGH Lofi Music & Lobit & Cooky",
+        "musicOriginal": false,
+        "musicAlbum": "GTA San Andreas Theme",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/0af67cd894e14d4b86b36fdff978c6b0",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/8505c0d58b3d4a74ad2cd04c71104668~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/8505c0d58b3d4a74ad2cd04c71104668~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6979183049296578562"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7709927427589475607",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUofDfjhIEkIQjKBBWVAFDbfQqjyA3PI3LEXWp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sFVPhK3m5ZGUelIJFdJAxpItqos%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUofDfjhIEkIQjKBBWVAFDbfQqjyA3PI3LEXWp~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=sFVPhK3m5ZGUelIJFdJAxpItqos%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 622,
+      "shareCount": 7,
+      "playCount": 19800,
+      "collectCount": 12,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "menstruatie",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sani",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709907585817742594",
+      "text": "Symprove, bacterii vii, în formă lichidă. 💓 Denisa15 este codul de reducere care vă ofera 15% reducere la probioticele @Symprove România \nLe găsiți pe linkul din descrierea profilului meu! 💗\n\n#denisageorgiana #symprove #disbioza #probiotice #candidoze",
+      "textLanguage": "ro",
+      "createTime": 1795102752,
+      "createTimeISO": "2026-11-19T15:39:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Click_Mouse_Click_02(864360)",
+        "musicAuthor": "Destiny",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/bfda46339cf7457eb0c6eb7f37c544d2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6873506883139799041"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7709907585817742594",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 316,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0GnTWdcAjnQoYEreiQLI27fQGGeNpyfmAGGRv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9PBIk39M1IpbaUN79VR31yaeKCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0GnTWdcAjnQoYEreiQLI27fQGGeNpyfmAGGRv~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9PBIk39M1IpbaUN79VR31yaeKCc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 177,
+      "shareCount": 7,
+      "playCount": 9169,
+      "collectCount": 41,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [
+        "@Symprove România"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7677637724052538390",
+          "name": "symprove_ro",
+          "nickName": "Symprove România",
+          "profileUrl": "https://www.tiktok.com/@7677637724052538390"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "symprove",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "disbioza",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "probiotice",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "candidoze",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709551077498031382",
+      "text": "Revin în forță cu clipurile cu mâncare 🎄❤️#denisageorgiana #cemananc #cemanancintrozi #craciun ",
+      "textLanguage": "ro",
+      "createTime": 1795019746,
+      "createTimeISO": "2026-11-18T16:35:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/8682bfb968128939bd9c064cb7cbea5f/6b1dc22d/video/tos/no1a/tos-no1a-v-2370-no/ooMqAQQAfQT99WhQ9Q38P7efifAcGmAs3rQ0JW/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=anl3c2w5cnl3ZTMzbzU8NUBpanl3c2w5cnl3ZTMzbzU8NUBfc14vMmRrNHJhLS1kMTFzYSNfc14vMmRrNHJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7709551207404112662"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7709551077498031382",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4As0fqueRXBxMe3FfxoGCn0g7nNAkaAtAbiie~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=V7JHI8T6BDizE9bcIa8D2xMC%2FCk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261118163546-7709551077498031382-eng-US.vtt?signature=1Pmk6CEtRXdJEqJtkk7Qi",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a4c7512dba26deb64e0f1af2bccd7ba8/6b2010cd/video/tos/useast5/tos-useast5-v-0068c799-tx/fdff88a3270543a1b38a3455eec021d0/?a=1988&bti=ODszNWYuMDE6&&bt=5115&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M3Q5O245cjx3ZTMzbzczNUBpM3Q5O245cjx3ZTMzbzczNUBpbHMyMmQ0L3JhLS1kMTFzYSNpbHMyMmQ0L3JhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261118163546-7709551077498031382-ron-RO.vtt?signature=JKAc54wDUAq0VGJZysfp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f588a158271360196743db53615c4c83/6b2010cd/video/tos/useast5/tos-useast5-v-0068c799-tx/efee2fb966e847a5ba5624a2bb331a39/?a=1988&bti=ODszNWYuMDE6&&bt=5115&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M3Q5O245cjx3ZTMzbzczNUBpM3Q5O245cjx3ZTMzbzczNUBpbHMyMmQ0L3JhLS1kMTFzYSNpbHMyMmQ0L3JhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4As0fqueRXBxMe3FfxoGCn0g7nNAkaAtAbiie~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=V7JHI8T6BDizE9bcIa8D2xMC%2FCk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2032,
+      "shareCount": 8,
+      "playCount": 50300,
+      "collectCount": 53,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemananc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemanancintrozi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "craciun",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709191653801725206",
+      "text": "Începem numărătoarea inversă până la Crăciun ❤️🎄#denisageorgiana #cemananc #cemanancintrozi #craciun ",
+      "textLanguage": "ro",
+      "createTime": 1794936061,
+      "createTimeISO": "2026-11-17T17:21:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/d9300ad20f950c06077eb3916f6c004c/6b1dc23c/video/tos/no1a/tos-no1a-v-2370-no/osfqToJDUEBf38TiGjiaQEASFQAkEgB3kKAk2C/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M2R4PHE5cjs7ZTMzbzU8NUBpM2R4PHE5cjs7ZTMzbzU8NUA1ZDNvMmRjbnJhLS1kMTFzYSM1ZDNvMmRjbnJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7709191807582014230"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7709191653801725206",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 61,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQffIFyaASFjPDlwQKjLULX1P3EIfVRIAYD8Qw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=tOY%2B2o4k0FQ33E2oTSFE7ggl%2Frg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261117172101-7709191653801725206-ron-RO.vtt?signature=23G3AMwUlgpLFE7Zb3IQ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d51912d42386ccba551b76fc122191ea/6b2010dc/video/tos/useast5/tos-useast5-v-0068c799-tx/6e0ccb47c6cb4ae988c2fc33dff8b647/?a=1988&bti=ODszNWYuMDE6&&bt=6158&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=anJkeGw5cjg7ZTMzbzczNUBpanJkeGw5cjg7ZTMzbzczNUAvMjBmMmQ0bXJhLS1kMTFzYSMvMjBmMmQ0bXJhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQffIFyaASFjPDlwQKjLULX1P3EIfVRIAYD8Qw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=tOY%2B2o4k0FQ33E2oTSFE7ggl%2Frg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 724,
+      "shareCount": 3,
+      "playCount": 13800,
+      "collectCount": 18,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemananc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemanancintrozi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "craciun",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708817892883647766",
+      "text": "Rețetă:\n500 g făină integrală\n500g iaurt grecesc 2%\nUn plic de praf de copt💖\n#denisageorgiana #reteta #cooking #proteine ",
+      "textLanguage": "ro",
+      "createTime": 1794849037,
+      "createTimeISO": "2026-11-16T17:10:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Realistic sound effects for typing on keyboards",
+        "musicAuthor": "Rapid Fire",
+        "musicOriginal": false,
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2d56bd96&x-expires=1797109200&x-signature=tCpWUoPd%2Fki5nRsq2S9VyLKflE0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2d56bd96&x-expires=1797109200&x-signature=tCpWUoPd%2Fki5nRsq2S9VyLKflE0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817471517962536962"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7708817892883647766",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 54,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocA5oInbVLNRcPxcAGDQXf29LUAQIQejiI352e~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=1PsMIfHVCvA11rSsrIaxf5wjXeU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261116171037-7708817892883647766-ron-RO.vtt?signature=1fWNiyRw1IfIZqCaenX7Q",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e6e520b93c82a6b9dd761b5905ba0ef3/6b2010d5/video/tos/useast5/tos-useast5-v-0068c799-tx/0832712e27aa4fa09b856f8f3b6147b5/?a=1988&bti=ODszNWYuMDE6&&bt=7759&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajZ1OnE5cjltZTMzbzczNUBpajZ1OnE5cjltZTMzbzczNUBzaGI0MmQ0ZHFhLS1kMTFzYSNzaGI0MmQ0ZHFhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocA5oInbVLNRcPxcAGDQXf29LUAQIQejiI352e~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=1PsMIfHVCvA11rSsrIaxf5wjXeU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 743,
+      "shareCount": 34,
+      "playCount": 20700,
+      "collectCount": 173,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "reteta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cooking",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "proteine",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707344779666853142",
+      "text": "Nu mă plâng, iubesc să fiu mamă, dar uneori e al naiba de greu. 🫠#denisageorgiana #mama #momlife ",
+      "textLanguage": "ro",
+      "createTime": 1794506050,
+      "createTimeISO": "2026-11-12T17:54:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/7e1d688b480369e4cb6aab05a933e7af/6b1dc2b2/video/tos/no1a/tos-no1a-v-2370-no/ooTfUfAo5QAm0AKrJ4AJIfIr8qQHAGWQyMem1X/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M3Nzank5cmx5ZTMzbzU8NUBpM3Nzank5cmx5ZTMzbzU8NUBic2lqMmRjbm5hLS1kMTFzYSNic2lqMmRjbm5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7707344822239103766"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7707344779666853142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 179,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIYcEg4U9gfrvtCiegb4ffNKkEAcMNA0rXQeAs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=8EXcowyY2Zi8Jv9X9%2BnONZ66014%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261112175410-7707344779666853142-ron-RO.vtt?signature=1lugRh2RDGf2DooXjjmWK",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e1a868c1686266482b1991d94cfb701f/6b201152/video/tos/useast5/tos-useast5-v-0068c799-tx/a12623cfcb25488c9863e35101b789de/?a=1988&bti=ODszNWYuMDE6&&bt=9787&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajppbnE5cnB5ZTMzbzczNUBpajppbnE5cnB5ZTMzbzczNUBnZWJlMmRza25hLS1kMTFzYSNnZWJlMmRza25hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIYcEg4U9gfrvtCiegb4ffNKkEAcMNA0rXQeAs~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=8EXcowyY2Zi8Jv9X9%2BnONZ66014%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 351,
+      "shareCount": 8,
+      "playCount": 10400,
+      "collectCount": 18,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mama",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "momlife",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706807130799508758",
+      "text": "Sunt răcită non stop de două luni 🤪😂😂#denisageorgiana #gradinita #raceala ",
+      "textLanguage": "ro",
+      "createTime": 1794380871,
+      "createTimeISO": "2026-11-11T07:07:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Comedy Corridor",
+        "musicAuthor": "Finley Reed",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4pXDZEKKBLQJCFZiAPYMw3gDhtYgjfeAMkDE0",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okl0MtnkABA6AsLqQEiYwkhBhfdzD8kiAWACEE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/okl0MtnkABA6AsLqQEiYwkhBhfdzD8kiAWACEE~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7603363008859047972"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7706807130799508758",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 38,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owFQEYiq9ArkFuuBEhfBzRFBki0fIoEMEB9gED~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3l1lj7C8hp7TuPf8PfjLEiN5ykE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owFQEYiq9ArkFuuBEhfBzRFBki0fIoEMEB9gED~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3l1lj7C8hp7TuPf8PfjLEiN5ykE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 935,
+      "shareCount": 29,
+      "playCount": 18100,
+      "collectCount": 21,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gradinita",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "raceala",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706187644878867734",
+      "text": "Varianta light, fără sosuri, dar merg și ele adăugate 🤪❤️#denisageorgiana #reteta #cemananc #sandwich ",
+      "textLanguage": "ro",
+      "createTime": 1794236638,
+      "createTimeISO": "2026-11-09T15:03:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Typing sound (keyboard) 1 minute(1006555)",
+        "musicAuthor": "LEOPARD",
+        "musicOriginal": false,
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2d56bd96&x-expires=1797109200&x-signature=tCpWUoPd%2Fki5nRsq2S9VyLKflE0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2d56bd96&x-expires=1797109200&x-signature=tCpWUoPd%2Fki5nRsq2S9VyLKflE0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6954125648029812737"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7706187644878867734",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 26,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEIDbdMSETEHIOFAVJhAf4efJCojDYI4xIL8bR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kgYeEFn%2BkexgeTjTX0wELpXF%2B9Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261109150358-7706187644878867734-eng-US.vtt?signature=eylgwXGWYxkCfEgrw8X1",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f53bb08d4f49465159f2467d05787ce2/6b2010b9/video/tos/useast5/tos-useast5-v-0068c799-tx/e74091507cf64d5e8738d5120627c449/?a=1988&bti=ODszNWYuMDE6&&bt=5118&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajR3ZW45cjl4ZTMzbzczNUBpajR3ZW45cjl4ZTMzbzczNUBhMGMvMmQ0LmxhLS1kMTFzYSNhMGMvMmQ0LmxhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261109150358-7706187644878867734-ron-RO.vtt?signature=1xIJhVoOh9x73WFrKASgR",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4a2550cf019bd56f293a13a78d20da42/6b2010b9/video/tos/useast5/tos-useast5-v-0068c799-tx/06777263e098435fa92ca7feb70682e2/?a=1988&bti=ODszNWYuMDE6&&bt=5118&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajR3ZW45cjl4ZTMzbzczNUBpajR3ZW45cjl4ZTMzbzczNUBhMGMvMmQ0LmxhLS1kMTFzYSNhMGMvMmQ0LmxhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEIDbdMSETEHIOFAVJhAf4efJCojDYI4xIL8bR~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=kgYeEFn%2BkexgeTjTX0wELpXF%2B9Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1408,
+      "shareCount": 26,
+      "playCount": 32300,
+      "collectCount": 118,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "reteta",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "cemananc",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sandwich",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7705766487478258966",
+      "text": "Atât de multe femei minunate în căsnicii cu astfel de specimene văd în jurul meu…🥲#denisageorgiana",
+      "textLanguage": "ro",
+      "createTime": 1794138578,
+      "createTimeISO": "2026-11-08T11:49:38.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Stop The Wedding!",
+        "musicAuthor": "Ashe",
+        "musicOriginal": false,
+        "musicAlbum": "Stop The Wedding!",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oQ8prjmD11MxXj9QJHWe5QxeGeqCYAFfjSdApK",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oA0mfxIDUA2bWjAe1hfLH6AIGeKNLGAARFApjI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oA0mfxIDUA2bWjAe1hfLH6AIGeKNLGAARFApjI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7670069535470848017"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7705766487478258966",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAErFRCq58wYHFldmKDDdgAEkQFfAR6AuIAfEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=2RiEK9JuCYQS3w2UuRI07Rju6OU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oAErFRCq58wYHFldmKDDdgAEkQFfAR6AuIAfEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=2RiEK9JuCYQS3w2UuRI07Rju6OU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4584,
+      "shareCount": 308,
+      "playCount": 61100,
+      "collectCount": 184,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704743437446188310",
+      "text": "Nu mai există conceptul de leneveală când ai copil mic 🥹😅🥲🥰#denisageorgiana #daily #momlife ",
+      "textLanguage": "ro",
+      "createTime": 1793900379,
+      "createTimeISO": "2026-11-05T17:39:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/2b53703ea670830d3e8986a28908d919/6b1dc247/video/tos/no1a/tos-no1a-v-2370-no/ooDI3v11E03oIH2DXs7GeLfT69ELAAXAAMHVEf/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=amVpbXc5cnFlZTMzbzU8NUBpamVpbXc5cnFlZTMzbzU8NUBzaXNyMmRrcmphLS1kMTFzYSNzaXNyMmRrcmphLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7704743447877470998"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7704743437446188310",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 72,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYgAwELsqFAkvgZfADCpD9z7FA9EkIfR1Eqhsm~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=yOfveN0Yy6DRELUHDCKRWM23vyg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261105173939-7704743437446188310-ron-RO.vtt?signature=1cOukmmNVAl18UYd3GpTr",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b6b456337994313fdedf068daa4cb46c/6b2010e7/video/tos/useast5/tos-useast5-v-0068c799-tx/ab8a206793874dd6adad7492f2403674/?a=1988&bti=ODszNWYuMDE6&&bt=7378&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M2ppbXc5cm5lZTMzbzczNUBpM2ppbXc5cm5lZTMzbzczNUBiZG1jMmRjcGphLS1kMTFzYSNiZG1jMmRjcGphLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261105173939-7704743437446188310-eng-US.vtt?signature=1f7Z5CTdibtCMVgRqkYGe",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f3e084d626eb1cfb3594cf9e696ad180/6b2010e7/video/tos/useast5/tos-useast5-v-0068c799-tx/328fb50375654263bbcd6eaae03d92bf/?a=1988&bti=ODszNWYuMDE6&&bt=7378&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M2ppbXc5cm5lZTMzbzczNUBpM2ppbXc5cm5lZTMzbzczNUBiZG1jMmRjcGphLS1kMTFzYSNiZG1jMmRjcGphLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oYgAwELsqFAkvgZfADCpD9z7FA9EkIfR1Eqhsm~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=yOfveN0Yy6DRELUHDCKRWM23vyg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 780,
+      "shareCount": 8,
+      "playCount": 14500,
+      "collectCount": 16,
+      "commentCount": 0,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "daily",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "momlife",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703625739307945238",
+      "text": "Ador un machiaj frumos, dar rapid! ✨ Aceste câteva produse de beauty sunt tot ce aveți nevoie pentru un look natural, elegant și fără efort.\n\nDescoperiți-le acum în cadrul House of Epic Deals de la Trendyol 🧡\n\n#Trendyol #HouseOfEpicDeals #BlackFriday",
+      "textLanguage": "ro",
+      "createTime": 1793640146,
+      "createTimeISO": "2026-11-02T17:22:26.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Realistic sound effects for typing on keyboards",
+        "musicAuthor": "Rapid Fire",
+        "musicOriginal": false,
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2d56bd96&x-expires=1797109200&x-signature=tCpWUoPd%2Fki5nRsq2S9VyLKflE0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=2d56bd96&x-expires=1797109200&x-signature=tCpWUoPd%2Fki5nRsq2S9VyLKflE0%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6817471517962536962"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7703625739307945238",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 77,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQoFGZqQoUhDvB1xgIktMfE2FEARfd6ocq0pYQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BS7dZp29c8%2BNQ8z4p267Gz5lh6Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261102172226-7703625739307945238-eng-US.vtt?signature=UyRTxbV6LoZNxsR6HxT8",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9606c8f11efad44ee68343b247820aeb/6b2010ec/video/tos/useast5/tos-useast5-v-0068c799-tx/b234306649d249beb85f7be7632272ed/?a=1988&bti=ODszNWYuMDE6&&bt=9817&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=amplZG45cmxmZTMzbzczNUBpamplZG45cmxmZTMzbzczNUBuaGdeMmQ0YGhhLS1kMTFzYSNuaGdeMmQ0YGhhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261102172226-7703625739307945238-ron-RO.vtt?signature=180A0wiwfUGic9LXSC0fS",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/099e8dacb812b8457f8054378552aba5/6b2010ec/video/tos/useast5/tos-useast5-v-0068c799-tx/5c2b69581b294943aa7f8f8e661d4309/?a=1988&bti=ODszNWYuMDE6&&bt=9817&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=amplZG45cmxmZTMzbzczNUBpamplZG45cmxmZTMzbzczNUBuaGdeMmQ0YGhhLS1kMTFzYSNuaGdeMmQ0YGhhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQoFGZqQoUhDvB1xgIktMfE2FEARfd6ocq0pYQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BS7dZp29c8%2BNQ8z4p267Gz5lh6Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 224,
+      "shareCount": 4,
+      "playCount": 8252,
+      "collectCount": 7,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "trendyol",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "houseofepicdeals",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "blackfriday",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703211793832774935",
+      "text": "Ce am făcut vineri 🧡👻🌽#denisageorgiana #daily #dailyvlog #halloween #mom ",
+      "textLanguage": "ro",
+      "createTime": 1793543766,
+      "createTimeISO": "2026-11-01T14:36:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/d23ef81b92f11b632c72021fe254e503/6b1dc24a/video/tos/no1a/tos-no1a-v-2370-no/oAJHfFZGC8AIoALqK0kFE5R5IBzfFAPOTgDnU2/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=am5mcHg5cnBuZTMzbzU8NUBpam5mcHg5cnBuZTMzbzU8NUAvZWBhMmRjcGdhLS1kMTFzYSMvZWBhMmRjcGdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7703211812682042114"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7703211793832774935",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 75,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUgnj3xi6ZvENuJidwlO7zYTBCIaBiNOzBiAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=k47AJLcNPbxAEAcHw4pdDUP5B2s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261101143606-7703211793832774935-eng-US.vtt?signature=KCdq5gxmHtmsbjNsTaus",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a2b960f7942654e6f5d1bdbe1f98f2e7/6b2010ea/video/tos/useast5/tos-useast5-v-0068c799-tx/acae68c3edc44c5389a0851bff561f66/?a=1988&bti=ODszNWYuMDE6&&bt=2095&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M21wdms5cmduZTMzbzczNUBpM21wdms5cmduZTMzbzczNUA0Mi5xMmRrcGdhLS1kMTFzYSM0Mi5xMmRrcGdhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261101143606-7703211793832774935-ron-RO.vtt?signature=1FVgolLwv0uWvb7hwcs3J",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e730d4095e3d53d9c289f91346198565/6b2010ea/video/tos/useast5/tos-useast5-v-0068c799-tx/11ca680e26bf4a71aaed1af03c5a23ea/?a=1988&bti=ODszNWYuMDE6&&bt=2095&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M21wdms5cmduZTMzbzczNUBpM21wdms5cmduZTMzbzczNUA0Mi5xMmRrcGdhLS1kMTFzYSM0Mi5xMmRrcGdhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUgnj3xi6ZvENuJidwlO7zYTBCIaBiNOzBiAI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=k47AJLcNPbxAEAcHw4pdDUP5B2s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1100,
+      "shareCount": 8,
+      "playCount": 20400,
+      "collectCount": 21,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "daily",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "dailyvlog",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "halloween",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mom",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702895717160865046",
+      "text": "Ce privilegiu să creștem împreună și să trecem prin toate mâna de mâna 🥰❤️#denisageorgiana #relationship ",
+      "textLanguage": "ro",
+      "createTime": 1793470172,
+      "createTimeISO": "2026-10-31T18:09:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Lils👩🏻",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/3255406fe2e803a2fbb8f3d2d9a00015/6b1dc207/video/tos/no1a/tos-no1a-v-2370-no/ocrrYBZiavaCABmxABgAiAEmm3GAEBbBl4iKA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzlpc3E5cjRoNDMzbzU8NUBpMzlpc3E5cjRoNDMzbzU8NUAyMGlpMmRrLWdhLS1kMTFzYSMyMGlpMmRrLWdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/336875810edf71c366f8c0a83a3100e3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=294690db&x-expires=1797260400&x-signature=UH78CkXJJ4SfJVrJKzwOqegUPIg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/336875810edf71c366f8c0a83a3100e3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=294690db&x-expires=1797260400&x-signature=UH78CkXJJ4SfJVrJKzwOqegUPIg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7522946503179750166"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7702895717160865046",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/10a40c44581348e3aaa7925c706b5cca~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6REu%2Few83NB3bmGsyorAobN0eew%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/10a40c44581348e3aaa7925c706b5cca~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6REu%2Few83NB3bmGsyorAobN0eew%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 791,
+      "shareCount": 13,
+      "playCount": 18400,
+      "collectCount": 10,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relationship",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/10a40c44581348e3aaa7925c706b5cca~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6REu%2Few83NB3bmGsyorAobN0eew%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/10a40c44581348e3aaa7925c706b5cca~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=6REu%2Few83NB3bmGsyorAobN0eew%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b780f376f9ee4f14889edfd9bbfdf561~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=nl%2BGOw2Qm0eqJFLbYWkOiZz1nYI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b780f376f9ee4f14889edfd9bbfdf561~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=nl%2BGOw2Qm0eqJFLbYWkOiZz1nYI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702538976531336470",
+      "text": "Puiul meu 😂❤️#denisageorgiana #mom ",
+      "textLanguage": "ro",
+      "createTime": 1793387113,
+      "createTimeISO": "2026-10-30T19:05:13.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/e0b858a7c571a2dc947a21ee71a20b9c/6b1dc20b/video/tos/no1a/tos-no1a-v-2370-no/ooEALomVIIVAATGETfkeDL6yDG9rDdECTqez8A/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=ajxtaWo5cnRoZTMzbzU8NUBpajxtaWo5cnRoZTMzbzU8NUBzcm1kMmRraGZhLS1kMTFzYSNzcm1kMmRraGZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702538986379627286"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7702538976531336470",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oceekhRALAFIAgAN8PGBIVImyEATE6jvdL0IDe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=eNel666O0JGKYoFQT4M2eo0L7a4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oceekhRALAFIAgAN8PGBIVImyEATE6jvdL0IDe~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=eNel666O0JGKYoFQT4M2eo0L7a4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1964,
+      "shareCount": 11,
+      "playCount": 41700,
+      "collectCount": 22,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mom",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7701246675356142851",
+      "text": "Pentru mai multe sfaturi despre gestionarea atacurilor de panică, urmăriți-mă 🤪#denisageorgiana #anxietate #ipohondrie #sanatate ",
+      "textLanguage": "ro",
+      "createTime": 1793086236,
+      "createTimeISO": "2026-10-27T07:30:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/05ebfa0049576772db7fae6c0703456d/6b1dc22d/video/tos/no1a/tos-no1a-v-2370-no/oIRBIMgZEBHUDi7BAYTCgAuiA0auaKET7xvAl/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M2g0O3U5cjo4ZTMzbzU8NUBpM2g0O3U5cjo4ZTMzbzU8NUBhMC4yMmRrM2RhLS1kMTFzYSNhMC4yMmRrM2RhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7701246716200389378"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7701246675356142851",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 46,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIgVdeiIjQ8AxI8e1jQJfGGVg72LILtKDAAGUw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MtFBc3qyiA0gMlZWTnjAWeIE2Hc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIgVdeiIjQ8AxI8e1jQJfGGVg72LILtKDAAGUw~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=MtFBc3qyiA0gMlZWTnjAWeIE2Hc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4338,
+      "shareCount": 174,
+      "playCount": 88700,
+      "collectCount": 200,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "anxietate",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ipohondrie",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "sanatate",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7699883080261061910",
+      "text": "Găsiți în bio link către produsele @hairburst 🩷 cod de reducere: Denisa10 #denisageorgiana ",
+      "textLanguage": "ro",
+      "createTime": 1792768743,
+      "createTimeISO": "2026-10-23T15:19:03.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/80e17f99403e8c26fa9960c43bb87c1e/6b1dc248/video/tos/no1a/tos-no1a-v-2370-no/og3UC2AGDFbUCBkAVqtsJ1gArEIkfFTDI2euw0/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=MzxkcnA5cnVxZTMzbzU8NUBpMzxkcnA5cnVxZTMzbzU8NUBpbzZkMmQ0aWFhLS1kMTFzYSNpbzZkMmQ0aWFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7699883118592871190"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7699883080261061910",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 73,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okEAQknf3uJIVZERle2qDAFr8ARDCGgFAbtV2C~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lrEe6Wf6EoVlkqB21cIzpKEkyOQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261023151903-7699883080261061910-eng-US.vtt?signature=1ePIDyvPVcliCZ5mQlXfK",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/74d0f359e556d258f1971eb1a0da0790/6b2010e8/video/tos/useast5/tos-useast5-v-0068c799-tx/076e3c10254b4b8588686aa0cc730fb6/?a=1988&bti=ODszNWYuMDE6&&bt=7172&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=anZ4bnk5cmpxZTMzbzczNUBpanZ4bnk5cmpxZTMzbzczNUBhL2llMmRzaGFhLS1kMTFzYSNhL2llMmRzaGFhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261023151903-7699883080261061910-ron-RO.vtt?signature=1SbtGCsQyV0EH2x93FWBy",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/09db44675c01be8e59700582bf6e184b/6b2010e8/video/tos/useast5/tos-useast5-v-0068c799-tx/bcf07ad0b3184474932d739de8ef91b7/?a=1988&bti=ODszNWYuMDE6&&bt=7172&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=anZ4bnk5cmpxZTMzbzczNUBpanZ4bnk5cmpxZTMzbzczNUBhL2llMmRzaGFhLS1kMTFzYSNhL2llMmRzaGFhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okEAQknf3uJIVZERle2qDAFr8ARDCGgFAbtV2C~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=lrEe6Wf6EoVlkqB21cIzpKEkyOQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 588,
+      "shareCount": 57,
+      "playCount": 292800,
+      "collectCount": 128,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [
+        "@hairburst"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6737279760517481477",
+          "name": "hairburst",
+          "nickName": "hairburst",
+          "profileUrl": "https://www.tiktok.com/@6737279760517481477"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698773956853107990",
+      "text": "Următoarele voastre parfumuri preferate vă așteaptă pe parfimo.ro. 💖 aveți link in bio către parfumurile mele preferate 🩷 cod de reducere:GULF15 🩷 @parfimo.ro ",
+      "textLanguage": "ro",
+      "createTime": 1792510502,
+      "createTimeISO": "2026-10-20T15:35:02.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/ae616711aaa7d3cc6834f97eb9eb340b/6b1dc256/video/tos/no1a/tos-no1a-v-2370-no/oUE0gEA1qaXiKiID2mDBlwAKyCCPBWrA9EA9ie/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=MzVueXA5cnByZTMzbzU8NUBpMzVueXA5cnByZTMzbzU8NUBnZGNpMmQ0aF9hLS1kMTFzYSNnZGNpMmQ0aF9hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7698774172616952598"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7698773956853107990",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 87,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEXAArDYAQVcFfgMrIfDjLf5l8mqixIyAELEZQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=0sv%2BgZbbDWkp1oYTmnXsKwdwCLw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261020153502-7698773956853107990-eng-US.vtt?signature=wV6Aq3M7uwAL3TQ3Co48",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9db4386a23ca14cc1179322659fb0995/6b2010f6/video/tos/useast5/tos-useast5-v-0068c799-tx/1a4b81c9d2b844dbadb5f5821b0c9d99/?a=1988&bti=ODszNWYuMDE6&&bt=8377&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M204cng5cjpyZTMzbzczNUBpM204cng5cjpyZTMzbzczNUAuLTAvMmRzZ19hLS1kMTFzYSMuLTAvMmRzZ19hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261020153502-7698773956853107990-ron-RO.vtt?signature=1uXBWFfZEMoOQ2FURxjAz",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1ec462545b50161754f00797ec55a3f2/6b2010f6/video/tos/useast5/tos-useast5-v-0068c799-tx/1e745606b2774b358d3db3575f216d6c/?a=1988&bti=ODszNWYuMDE6&&bt=8377&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=M204cng5cjpyZTMzbzczNUBpM204cng5cjpyZTMzbzczNUAuLTAvMmRzZ19hLS1kMTFzYSMuLTAvMmRzZ19hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEXAArDYAQVcFfgMrIfDjLf5l8mqixIyAELEZQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=0sv%2BgZbbDWkp1oYTmnXsKwdwCLw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 214,
+      "shareCount": 5,
+      "playCount": 8351,
+      "collectCount": 17,
+      "commentCount": 1,
+      "repostCount": 0,
+      "mentions": [
+        "@parfimo.ro"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6867220093563077638",
+          "name": "parfimo.ro",
+          "nickName": "parfimo.ro",
+          "profileUrl": "https://www.tiktok.com/@6867220093563077638"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698275959434235158",
+      "text": "Atât de intens și real se simte totul 🥹#denisageorgiana #anxietate #ipohondrie ",
+      "textLanguage": "ro",
+      "createTime": 1792394566,
+      "createTimeISO": "2026-10-19T07:22:46.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/52996baa61e10291bf3337f3b923621d/6b1dc2b0/video/tos/no1a/tos-no1a-v-2370-no/owFE6aiDDAPtVVyVKtKqxjwEBfBJiCAC9AA1uE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=ajVpdXQ5cm92ZTMzbzU8NUBpajVpdXQ5cm92ZTMzbzU8NUAvbjU0MmRjXl5hLS1kMTFzYSMvbjU0MmRjXl5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7698276061977266966"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7698275959434235158",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 177,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMVVRqaf1rAEEx07FAI6M19fBcOglFIDMnkBJb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BNyCIR%2Fx0UbBT8BOEnObkULYLhA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261019072246-7698275959434235158-ron-RO.vtt?signature=8ReWoOwwXcGDzDHRK9Nb",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/221472751cd9f914ae2478c54cbd1a3f/6b201150/video/tos/useast5/tos-useast5-v-0068c799-tx/8ee41fbdcce24981afeb673de683efb3/?a=1988&bti=ODszNWYuMDE6&&bt=9951&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=amZsanQ5cmp1ZTMzbzczNUBpamZsanQ5cmp1ZTMzbzczNUAxYjBzMmRjcl5hLS1kMTFzYSMxYjBzMmRjcl5hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261019072246-7698275959434235158-eng-US.vtt?signature=I3oMenUCuLFKTI7KIUov",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/50a831e2029a9be80ec1ee10f1837f9d/6b201150/video/tos/useast5/tos-useast5-v-0068c799-tx/0e2ccabcf4c547f3beab19327a8d559a/?a=1988&bti=ODszNWYuMDE6&&bt=9951&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=amZsanQ5cmp1ZTMzbzczNUBpamZsanQ5cmp1ZTMzbzczNUAxYjBzMmRjcl5hLS1kMTFzYSMxYjBzMmRjcl5hLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMVVRqaf1rAEEx07FAI6M19fBcOglFIDMnkBJb~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2BNyCIR%2Fx0UbBT8BOEnObkULYLhA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1174,
+      "shareCount": 62,
+      "playCount": 37500,
+      "collectCount": 120,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "anxietate",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ipohondrie",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697326325928840470",
+      "text": "Nu uitați de codul de reducere DENISA10💖aveți link în bio 🩷#denisageorgiana #hairburst @hairburst ",
+      "textLanguage": "ro",
+      "createTime": 1792173448,
+      "createTimeISO": "2026-10-16T17:57:28.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6783378057748972549",
+        "name": "denisageorgiana.ro",
+        "profileUrl": "https://www.tiktok.com/@denisageorgiana.ro",
+        "nickName": "Denisa Georgiana",
+        "verified": false,
+        "signature": "Mâncare, rețete, discuții, make-up, viața mea reală de mamă 🤪🌸\nColaborări: ingrid@wbt.ro",
+        "bioLink": "symprove.ro/craciun-denisa",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1591967351,
+        "hasActiveStory": false,
+        "following": 445,
+        "friends": 153,
+        "fans": 182000,
+        "heart": 14400000,
+        "video": 2117,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Denisa Georgiana",
+        "musicOriginal": true,
+        "playUrl": "https://v19.tiktokcdn-us.com/142c1f6006dfb7e7923d6d6fcb39a8c1/6b1dc270/video/tos/no1a/tos-no1a-v-2370-no/o8DGTAGZpDMesAq4Sq1eI2bIAAfLEoVvLEAEYY/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIEYcVXq8Zmo&mime_type=audio_mpeg&rc=M3I1cXk5cjY5ZTMzbzU8NUBpM3I1cXk5cjY5ZTMzbzU8NUAtcmtuMmRjXzZhLS1kMTFzYSMtcmtuMmRjXzZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212155158CB01BF34402BE37374A8&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/185c6db38218bb6184da8376a94e80d1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=54ac66eb&x-expires=1797260400&x-signature=UZjzJFuwKZkneP9v%2FfxDcIlV7%2B0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7697326369622330134"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@denisageorgiana.ro/video/7697326325928840470",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 114,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMIhIzyIiC2TCnBjC0wihaVvEfZV1oiAYEJ3SA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=RHHRga9yxjo4TIIiaHnv%2B6UMV0k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261016175728-7697326325928840470-eng-US.vtt?signature=1qy8gWyp02rN5mdqU6zkH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3ccaba9d17e37f6468bec36844c192ee/6b201110/video/tos/useast5/tos-useast5-v-0068c799-tx/04e59e572d2e46e48301b82107333a12/?a=1988&bti=ODszNWYuMDE6&&bt=9801&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajRwOXE5cm45ZTMzbzczNUBpajRwOXE5cm45ZTMzbzczNUBtNC8uMmRjNjZhLS1kMTFzYSNtNC8uMmRjNjZhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/dEoXDaMu0gpSUTD2Y/records/subtitle-denisageor-20261016175728-7697326325928840470-ron-RO.vtt?signature=119QAzfJUxst6FMCsLFHO",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/86c8b6137c675b0bf31d317bdc9f5d1f/6b201110/video/tos/useast5/tos-useast5-v-0068c799-tx/23282ec1171c45e5a9f64bbdd6da20c1/?a=1988&bti=ODszNWYuMDE6&&bt=9801&ft=aEKq_qT0mIoPD12oWF4S3wU0IsAbMeF~O5&mime_type=video_mp4&rc=ajRwOXE5cm45ZTMzbzczNUBpajRwOXE5cm45ZTMzbzczNUBtNC8uMmRjNjZhLS1kMTFzYSNtNC8uMmRjNjZhLS1kMTFzcw%3D%3D&l=20261212155158CB01BF34402BE37374A8&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMIhIzyIiC2TCnBjC0wihaVvEfZV1oiAYEJ3SA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=RHHRga9yxjo4TIIiaHnv%2B6UMV0k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 964,
+      "shareCount": 12,
+      "playCount": 106200,
+      "collectCount": 49,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [
+        "@hairburst"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6737279760517481477",
+          "name": "hairburst",
+          "nickName": "hairburst",
+          "profileUrl": "https://www.tiktok.com/@6737279760517481477"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "denisageorgiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "hairburst",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "denisageorgiana.ro",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

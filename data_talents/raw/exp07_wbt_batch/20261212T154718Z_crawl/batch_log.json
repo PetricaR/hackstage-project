@@ -1,0 +1,84 @@
+{
+  "room_before": {
+    "APIFY_TOKEN": 0.6,
+    "APIFY_TOKEN_ARTIST_FULL": 3.3,
+    "APIFY_PETRICA_1": 0.34,
+    "APIFY_PETRICA_2": 0.56,
+    "APIFY_PETRICA_3": 0.47,
+    "APIFY_CLAUDIU_MAIN": 3.4,
+    "APIFY_CRISTI_1": 3.49,
+    "APIFY_CRISTI_2": 3.43
+  },
+  "room_after": {
+    "APIFY_TOKEN": 0.6,
+    "APIFY_TOKEN_ARTIST_FULL": 3.3,
+    "APIFY_PETRICA_1": 0.34,
+    "APIFY_PETRICA_2": 0.56,
+    "APIFY_PETRICA_3": 0.47,
+    "APIFY_CLAUDIU_MAIN": 3.4,
+    "APIFY_CRISTI_1": 3.37,
+    "APIFY_CRISTI_2": 3.41
+  },
+  "spent_usd": 0.14,
+  "results": [
+    {
+      "platform": "instagram",
+      "account": "dan_has_the_munchies",
+      "steps": [
+        {
+          "step": "comments",
+          "posts": 1,
+          "token": "APIFY_CRISTI_2",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154730Z_dan_has_the_munchies"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "platform": "instagram",
+      "account": "teodorastoica",
+      "steps": [
+        {
+          "step": "comments",
+          "posts": 3,
+          "token": "APIFY_CLAUDIU_MAIN",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154736Z_teodorastoica"
+        }
+      ],
+      "status": "done"
+    },
+    {
+      "entity_id": "talent:maria-palaria",
+      "platform": "tiktok",
+      "account": "maria.palaria",
+      "steps": [
+        {
+          "step": "videos",
+          "token": "APIFY_CRISTI_1",
+          "rc": 0,
+          "run_dir": "/home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154725Z_maria.palaria"
+        }
+      ],
+      "status": "done"
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle dan_has_the_munchies --steps comments --comment-urls DgdHfizqNGT --comment-posts 1 --comments-per-post 10 --budget 0.05 --token-env APIFY_CRISTI_2",
+      "rc": 0,
+      "tail": "tagram-comment-scraper    max $0.03\n  total                                        max $0.03  (budget $0.05)\nApify account: $1.52 used of $5.00 this month, $3.43 usable\n\n[comments] $0.05 left of budget\n  run k2DTVXGLKIApIASKa SUCCEEDED\n  SUCCEEDED: 10 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  comments     10 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154730Z_dan_has_the_munchies\n"
+    },
+    {
+      "cmd": "experiments/exp06_tiktok_full.py --handle maria.palaria --steps videos --max-videos 30 --no-date-filter --budget 0.13 --token-env APIFY_CRISTI_1",
+      "rc": 0,
+      "tail": "3\n  run yg2ZY7a4ceZ41AZ4B SUCCEEDED\n  SUCCEEDED: 30 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  videos: 30 (2024-01-28 .. 2026-11-30)\n  isAd: 0, isSponsored: 0, brand-like: 6\n  top mentions: [('@pia ioana', 2), ('@inna', 1), ('@lost frequencies', 1), ('@zara larsson', 1), ('@burna boy', 1)]\n  top hashtags: [('mariapalaria', 4), ('hatmaker', 3), ('hatswithastory', 3), ('hats', 1), ('customhats', 1), ('cowboyhat', 1), ('hat', 1), ('piaioana', 1), ('grateful', 1)]\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp06_tiktok_full/20261212T154725Z_maria.palaria\n"
+    },
+    {
+      "cmd": "experiments/exp05_instagram_full.py --handle teodorastoica --steps comments --comment-urls DcTRm4go1vX,Det5_HqI0H2,DfXaivao75F --comment-posts 3 --comments-per-post 10 --budget 0.10 --token-env APIFY_CLAUDIU_MAIN",
+      "rc": 0,
+      "tail": "fy~instagram-comment-scraper    max $0.08\n  total                                        max $0.08  (budget $0.10)\nApify account: $6.55 used of $10.00 this month, $3.40 usable\n\n[comments] $0.10 left of budget\n  run vEqMWP3KlcZfbdRdV SUCCEEDED\n  SUCCEEDED: 25 items, 0 errors, spent so far $0.000\n\n=== Summary ===\n  comments     25 items  SUCCEEDED\n  top taggedUsers: []\n  top mentions: []\n  top coauthorProducers: []\n  paidPartnership=true: 0 of 0 feed items\n  tagged by: []\n  spent: $0.000\nOutput: /home/claudiu/projects/hackstage/graphy/data/raw/exp05_instagram_full/20261212T154736Z_teodorastoica\n"
+    }
+  ]
+}

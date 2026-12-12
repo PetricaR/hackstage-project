@@ -1,0 +1,3411 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "bellaeftene"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "QuMSusIh0EXUfjTa7",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7625589645333613856",
+      "text": "Very well trained ",
+      "textLanguage": "en",
+      "createTime": 1775470954,
+      "createTimeISO": "2026-04-06T10:22:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "ɪᴢᴢʏᴍØꜱᴛᴡᴀɴᴛᴇᴅ",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/68878c09e4f4d7b8caa1c3536f2d172a/6b1dc415/video/tos/useast5/tos-useast5-v-27dcd7-tx/oUHQYBLt9IGXlHAJKQAAeJIZgbIJmFfOIAVfeF/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M3h4N2s5cm55MzMzZzU8NEBpM3h4N2s5cm55MzMzZzU8NEBobGdvMmRrZmphLS1kMS9zYSNobGdvMmRrZmphLS1kMS9zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/0c32ef7ebeedd107368168d0bb127209~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7d02bf24&x-expires=1797264000&x-signature=cKVcxuzDyt0mB4j65QphSwdZNk0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/0c32ef7ebeedd107368168d0bb127209~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7d02bf24&x-expires=1797264000&x-signature=cKVcxuzDyt0mB4j65QphSwdZNk0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7506930167667837738"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7625589645333613856",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/8b55ff2993234ab1956e920452f70a2d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=AF4vOqxy%2BPGjxgfo4iiW0dsi9Io%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/8b55ff2993234ab1956e920452f70a2d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=AF4vOqxy%2BPGjxgfo4iiW0dsi9Io%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 358200,
+      "shareCount": 15500,
+      "playCount": 1900000,
+      "collectCount": 23219,
+      "commentCount": 288,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/8b55ff2993234ab1956e920452f70a2d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=AF4vOqxy%2BPGjxgfo4iiW0dsi9Io%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/8b55ff2993234ab1956e920452f70a2d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=AF4vOqxy%2BPGjxgfo4iiW0dsi9Io%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/1663d26dbf0941d6bda9fbf46b064a63~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=STQOgkBpD39vLKLKMcaC7zBUc%2F8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/1663d26dbf0941d6bda9fbf46b064a63~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=STQOgkBpD39vLKLKMcaC7zBUc%2F8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/ff83988d8eea48618d8d9313b33b4e56~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=njx0fSquLmK%2BhxVTpMbuI%2BXOF2I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/ff83988d8eea48618d8d9313b33b4e56~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=njx0fSquLmK%2BhxVTpMbuI%2BXOF2I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/69878446a11f42d8b644709b387590d0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OHrAB2KAk3HgjQ8aQFg9EWPltuE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/69878446a11f42d8b644709b387590d0~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=OHrAB2KAk3HgjQ8aQFg9EWPltuE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/2ca3820158b44c3f9c8b7aa9069a16b8~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=TF6HDJtquTTHNFT%2BH6YdrzEGtBM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/2ca3820158b44c3f9c8b7aa9069a16b8~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=TF6HDJtquTTHNFT%2BH6YdrzEGtBM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/1829c1007c89426693172c3988fa3470~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=BMfUaw%2FW99vuxEikefJ8R5%2FrAJA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/1829c1007c89426693172c3988fa3470~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=BMfUaw%2FW99vuxEikefJ8R5%2FrAJA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/c14e0a2bd70140b89945f78c0622cac9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=goqD3DMaeBV9QaKUb5ci4G%2Bz%2FXY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/c14e0a2bd70140b89945f78c0622cac9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=goqD3DMaeBV9QaKUb5ci4G%2Bz%2FXY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7615254980693331222",
+      "text": "Dacă mă vezi brushing my teeth at the airport, no you didn’t #fyp #model #fy ",
+      "textLanguage": "en",
+      "createTime": 1773064723,
+      "createTimeISO": "2026-03-09T13:58:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Cochise X Playboi Carti Beat",
+        "musicAuthor": "Staysee",
+        "musicOriginal": false,
+        "musicAlbum": "Antes da Nova Era",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8lOQPtXKBlQvCeZRBQYAA6gEFtugsb4wwfnD2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4lrEQCe2DCviEAZAIF9BZmACtYgbBBvEsfi8E~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4lrEQCe2DCviEAZAIF9BZmACtYgbBBvEsfi8E~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7284286460885927938"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7615254980693331222",
+      "videoMeta": {
+        "height": 576,
+        "width": 1024,
+        "duration": 106,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocyIIkG9RDACpBAJAtFvFRpAFEUgUCFrQpfedE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o0YAB0IaAxEBaEiumBMaSP6CRAilEBlA7pp8h.image?dr=9634&x-expires=1797264000&x-signature=10j3Vm9%2Fvq9vC0ecmV0HJz508rc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260309135843-7615254980693331222-eng-US.vtt?signature=mHr2qqDOTEv8rKSPKeKL",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8a4787ad5144ee6439b19336ebebf765/6b201309/video/tos/useast5/tos-useast5-v-0068c799-tx/a46683dbe8a54d8da91e19b14fc49418/?a=1988&bti=ODszNWYuMDE6&&bt=1082&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajU3d2o5cjVnOTMzbzczNUBpajU3d2o5cjVnOTMzbzczNUByZG80MmRrL2thLS1kMTFzYSNyZG80MmRrL2thLS1kMTFzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260309135843-7615254980693331222-ron-RO.vtt?signature=R0FgQbP54Qx75N0Pevdb",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c025463c0278aa51d653d00ab773a2f4/6b201309/video/tos/useast5/tos-useast5-v-0068c799-tx/2f98ceb86b69476ba1b7af79ce7b9220/?a=1988&bti=ODszNWYuMDE6&&bt=1082&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajU3d2o5cjVnOTMzbzczNUBpajU3d2o5cjVnOTMzbzczNUByZG80MmRrL2thLS1kMTFzYSNyZG80MmRrL2thLS1kMTFzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocyIIkG9RDACpBAJAtFvFRpAFEUgUCFrQpfedE~tplv-tiktokx-dmt-logom:tos-no1a-i-0068-no/o0YAB0IaAxEBaEiumBMaSP6CRAilEBlA7pp8h.image?dr=9634&x-expires=1797264000&x-signature=10j3Vm9%2Fvq9vC0ecmV0HJz508rc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 14200,
+      "shareCount": 408,
+      "playCount": 195400,
+      "collectCount": 744,
+      "commentCount": 58,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "model",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715419926810348833",
+      "text": "Primele polaroide de model, at home. Skin prep pentru glow cu L’Oréal Paris Revitalift Filler PDRN+ Serum ✨\n\n@L’Oréal Paris #skincare #pdrn #revitaliftfiller #paidprojectbylorealparis",
+      "textLanguage": "ro",
+      "createTime": 1796386193,
+      "createTimeISO": "2026-12-04T12:09:53.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Bella",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/76e9593a1dc80ccb69511b3a9466700a/6b1dc43d/video/tos/useast2a/tos-useast2a-v-2370-euttp/osfGAsWQKbCGADdtgnMkVeIJLoETBAJjfIxEAQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M2p3a3I5cjdkZjMzZjU8NUBpM2p3a3I5cjdkZjMzZjU8NUBlbGpsMmRzbzZhLS1kMTNzYSNlbGpsMmRzbzZhLS1kMTNzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/7cf325fec29d606341e4c1c5af9b375d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=918647f7&x-expires=1797264000&x-signature=KXCqauzkZFmwvvMpD6TBRVer1%2F0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/7cf325fec29d606341e4c1c5af9b375d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=918647f7&x-expires=1797264000&x-signature=KXCqauzkZFmwvvMpD6TBRVer1%2F0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715419941129800487"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7715419926810348833",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ocARDEQoEIrAcIEZICSAemFAgESErDfqu2AA2Q~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/ooAE2W0xIqvEmVECblfDfDER2PAFAAqQAAOrQW.image?dr=9634&x-expires=1797264000&x-signature=vWvVeIBjCldXZK4YMf95oMtOtiU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20261204120953-7715419926810348833-ron-RO.vtt?signature=1KQbV7nfknJDsaThMGox",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9a0424eb525d76c983d2196b1fe4a76a/6b2012dd/video/tos/useast2a/tos-useast2a-v-0037-euttp/1ca66672ced74465b7dc4d1699c5f49c/?a=1988&bti=ODszNWYuMDE6&&bt=1361&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=M2pwZW05cmVkZjMzZjczNUBpM2pwZW05cmVkZjMzZjczNUBiNi42MmRjajZhLS1kMTNzYSNiNi42MmRjajZhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ocARDEQoEIrAcIEZICSAemFAgESErDfqu2AA2Q~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/ooAE2W0xIqvEmVECblfDfDER2PAFAAqQAAOrQW.image?dr=9634&x-expires=1797264000&x-signature=vWvVeIBjCldXZK4YMf95oMtOtiU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5841,
+      "shareCount": 127,
+      "playCount": 356600,
+      "collectCount": 471,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [
+        "@L’Oréal Paris"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6836085430951101446",
+          "name": "lorealparis",
+          "nickName": "L’Oréal Paris",
+          "profileUrl": "https://www.tiktok.com/@6836085430951101446"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "skincare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pdrn",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "revitaliftfiller",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paidprojectbylorealparis",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710593295994375456",
+      "text": "Baicoi swag #fy #outfit #fyp  #romania #relatable ",
+      "textLanguage": "en",
+      "createTime": 1795262405,
+      "createTimeISO": "2026-11-21T12:00:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Fuera Del Planeta (Remix)",
+        "musicAuthor": "Eloy & Randy & Zion & Jowell & Randy",
+        "musicOriginal": false,
+        "musicAlbum": "Fuera Del Planeta (Remix)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oge0FezXwfr0Kt1rgz2pOMVwcMsbfA4e1A1Ytg",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oMip569jACA7AZJ9gIFuHnQDOf8iJ0pEBtBAeI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oMip569jACA7AZJ9gIFuHnQDOf8iJ0pEBtBAeI~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7472789856634341393"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7710593295994375456",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEQBT9oIihBAgTOiMKBhA1hP7AtBICAAEo8KfZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=YOKPFLqF4%2BljAQDsML518l7PSpY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEQBT9oIihBAgTOiMKBhA1hP7AtBICAAEo8KfZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=YOKPFLqF4%2BljAQDsML518l7PSpY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 6512,
+      "shareCount": 870,
+      "playCount": 44200,
+      "collectCount": 187,
+      "commentCount": 34,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outfit",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706307760778005793",
+      "text": "#fyp #tatiana #alterego #romania #makeup ",
+      "textLanguage": "un",
+      "createTime": 1794264607,
+      "createTimeISO": "2026-11-09T22:50:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "mbeye.kon",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0e4162893f2df97ea3c83e29e69c22e3/6b1dc40c/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oIiqEoABfCBxAiDwUT2IE3EAfFJBBSxA1VEEEa/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=MzV5dm85cmY0NDMzaTU8NEBpMzV5dm85cmY0NDMzaTU8NEBhX19hMmQ0LzFhLS1kMTJzYSNhX19hMmQ0LzFhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/f5ba62fc5630486155714a88fa80b980~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3468e0d3&x-expires=1797264000&x-signature=978QAcukywtRw%2FK979njxMHDIvs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/f5ba62fc5630486155714a88fa80b980~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3468e0d3&x-expires=1797264000&x-signature=978QAcukywtRw%2FK979njxMHDIvs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7514274663413844767"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7706307760778005793",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/7d25e76fbe2b40b385f49ac0757a795a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=wZII63gFByuUWIcPVt5G34Tuhbo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/7d25e76fbe2b40b385f49ac0757a795a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=wZII63gFByuUWIcPVt5G34Tuhbo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 4997,
+      "shareCount": 39,
+      "playCount": 35500,
+      "collectCount": 158,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tatiana",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "alterego",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/7d25e76fbe2b40b385f49ac0757a795a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=wZII63gFByuUWIcPVt5G34Tuhbo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/7d25e76fbe2b40b385f49ac0757a795a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=wZII63gFByuUWIcPVt5G34Tuhbo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/86455d2cf9a541a5a2d11f224607efa7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=qvJqmP0XQpdNSYB2CuHtpxLhJy8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/86455d2cf9a541a5a2d11f224607efa7~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=qvJqmP0XQpdNSYB2CuHtpxLhJy8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704683460660596001",
+      "text": "😒@NOUA UNSPE #ilovemybf #fy #romania #relatable ",
+      "textLanguage": "un",
+      "createTime": 1793886413,
+      "createTimeISO": "2026-11-05T13:46:53.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "QUAN",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7cd0f01b23dd7a621bce9aa83a4866ac/6b1dc40d/video/tos/useast5/tos-useast5-v-27dcd7-tx/o8PTETCVHAAEdDToAI6ReAeEdvEGuLRIkkfIyo/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M3hsd245cjhsZTMzZzU8NEBpM3hsd245cjhsZTMzZzU8NEBoczQ2MmRzL2JhLS1kMS9zYSNoczQ2MmRzL2JhLS1kMS9zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/2d916e31289a6dbd5403cff576cab3c4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c65fc081&x-expires=1797264000&x-signature=rWpTlJP%2FuRlk%2FH4A76cPEu0zCdU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/2d916e31289a6dbd5403cff576cab3c4~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c65fc081&x-expires=1797264000&x-signature=rWpTlJP%2FuRlk%2FH4A76cPEu0zCdU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7700347270952209165"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7704683460660596001",
+      "videoMeta": {
+        "height": 576,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEsEI0BuzAMgxIdiGiIa8pARAMxDByi4PAEwg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Rbpj%2FpmvX8tquUavrnFOg6JwQms%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEsEI0BuzAMgxIdiGiIa8pARAMxDByi4PAEwg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=Rbpj%2FpmvX8tquUavrnFOg6JwQms%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4852,
+      "shareCount": 351,
+      "playCount": 54100,
+      "collectCount": 172,
+      "commentCount": 42,
+      "repostCount": 0,
+      "mentions": [
+        "@NOUA UNSPE"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6767263533526762502",
+          "name": "nouaunspe",
+          "nickName": "NOUA UNSPE",
+          "profileUrl": "https://www.tiktok.com/@6767263533526762502"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ilovemybf",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7698791462074404128",
+      "text": "Eastern European swag #fy #outfit #fyp #swag #romania ",
+      "textLanguage": "en",
+      "createTime": 1792514576,
+      "createTimeISO": "2026-10-20T16:42:56.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "5am",
+        "musicAuthor": "EsDeeKid & Fimiguerrero",
+        "musicOriginal": false,
+        "musicAlbum": "5am",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oAQLgegqRCQQOFLz1DfY3RYO7oazAnei6k6GIE",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4AEgE8AZSfEoCdfQAtUBHIdiqcDtBFIQhiBBp~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o4AEgE8AZSfEoCdfQAtUBHIdiqcDtBFIQhiBBp~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7516635688180549649"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7698791462074404128",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/osFeANerlLGAQIzAIVIG9BeoQA2lgQMmGMvdvj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=rvk22b421%2BJv%2Ff5N%2BKZlzLt8k6k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/osFeANerlLGAQIzAIVIG9BeoQA2lgQMmGMvdvj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=rvk22b421%2BJv%2Ff5N%2BKZlzLt8k6k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4766,
+      "shareCount": 154,
+      "playCount": 40100,
+      "collectCount": 216,
+      "commentCount": 48,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outfit",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "swag",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7697647351237791009",
+      "text": "@NOUA UNSPE #romania #fy #relatable ",
+      "textLanguage": "un",
+      "createTime": 1792248192,
+      "createTimeISO": "2026-10-17T14:43:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "UNSPE",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a5aa038670f1dc97eb352f85cfbfeeb3/6b1dc410/video/tos/no1a/tos-no1a-v-2370-no/oMEi8YE4CiJnBdZ6AvAycY6jDRBmqkAaMslvA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=ajdsZHI5cjplZTMzbzU8NUBpajdsZHI5cjplZTMzbzU8NUBiNGdgMmRrbTNhLS1kMTFzYSNiNGdgMmRrbTNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/4ec9919fbef87ba980c9af2fd6914b07~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5c6154a1&x-expires=1797264000&x-signature=YFy3Efwg%2B6fvRpSF3iog4AMMqSY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/4ec9919fbef87ba980c9af2fd6914b07~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=5c6154a1&x-expires=1797264000&x-signature=YFy3Efwg%2B6fvRpSF3iog4AMMqSY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7695733227583212310"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7697647351237791009",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ocfEE4Rm0CDFre0IAQAA0AANs2nQ6qj9DERnEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=tUbDbTa1ev8IW3VFSRcdwZQ2VCk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ocfEE4Rm0CDFre0IAQAA0AANs2nQ6qj9DERnEG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=tUbDbTa1ev8IW3VFSRcdwZQ2VCk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1293,
+      "shareCount": 38,
+      "playCount": 19600,
+      "collectCount": 64,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@NOUA UNSPE"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6767263533526762502",
+          "name": "nouaunspe",
+          "nickName": "NOUA UNSPE",
+          "profileUrl": "https://www.tiktok.com/@6767263533526762502"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7695800130594671905",
+      "text": "BELLA EFTENE CAUGHT SMUSHING WITH NYX...💋\nThe model was spotted smushing around town with not one, but several Smushy SOS lip masks!!!\n#paidprojectbynyxcosmetics #nyxcosmeticsromania #smushysos @NYX Professional Makeup ",
+      "textLanguage": "en",
+      "createTime": 1791818101,
+      "createTimeISO": "2026-10-12T15:15:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - Bella",
+        "musicOriginal": false,
+        "coverMediumUrl": "",
+        "originalCoverMediumUrl": "",
+        "musicId": "0"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7695800130594671905",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/58f28905663a4901a740d1f29ad7219c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=DN7PWEfAEQVjnh9I8RMmUWgXD98%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/58f28905663a4901a740d1f29ad7219c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=DN7PWEfAEQVjnh9I8RMmUWgXD98%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 941,
+      "shareCount": 18,
+      "playCount": 21600,
+      "collectCount": 39,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [
+        "@NYX Professional Makeup"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6702510442546398214",
+          "name": "nyxcosmetics",
+          "nickName": "NYX Professional Makeup",
+          "profileUrl": "https://www.tiktok.com/@6702510442546398214"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectbynyxcosmetics",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nyxcosmeticsromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "smushysos",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/58f28905663a4901a740d1f29ad7219c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=DN7PWEfAEQVjnh9I8RMmUWgXD98%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/58f28905663a4901a740d1f29ad7219c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=DN7PWEfAEQVjnh9I8RMmUWgXD98%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/7536baa43beb462cbf34dcb17d8b643c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=BWdcd5kjKY0AUkcsoM5snzRK1P4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/7536baa43beb462cbf34dcb17d8b643c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=BWdcd5kjKY0AUkcsoM5snzRK1P4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/2f8a0c91a7f84dbf91b633181b3d086f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=YFDrRFpMFMAabl8inul4MYV8SvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/2f8a0c91a7f84dbf91b633181b3d086f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=YFDrRFpMFMAabl8inul4MYV8SvA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/60b6da073f6840269049d8a5c96b6ce4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=t2G5s5dS52lP4eny55yyGk8zQcs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/60b6da073f6840269049d8a5c96b6ce4~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=t2G5s5dS52lP4eny55yyGk8zQcs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/f963cc6e6daf4f88bc6a77ab21d89545~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=Zs%2FxzLtV9gZ9h6F3GSaJz3MOOSQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/f963cc6e6daf4f88bc6a77ab21d89545~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=Zs%2FxzLtV9gZ9h6F3GSaJz3MOOSQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/6b78f03c057548d6908de2cb595a709d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=u96AonnFNOF75tKlgBlKUZT0F8E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/6b78f03c057548d6908de2cb595a709d~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=u96AonnFNOF75tKlgBlKUZT0F8E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/68fab363260b4599ad0785940d140234~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=zuasBLGpH0HN%2FVcNngAec%2FWrLBc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/68fab363260b4599ad0785940d140234~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=zuasBLGpH0HN%2FVcNngAec%2FWrLBc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/51a2f691b86442078deed470f0e44330~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iGLsrltmdZJfVeb2UnoBqastYWE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/51a2f691b86442078deed470f0e44330~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=iGLsrltmdZJfVeb2UnoBqastYWE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7695426971244711200",
+      "text": "Disclaimer: asta a fost o situatie rara, but still a quick slap back to reality\n #romania #fy #relatable #model #fyp ",
+      "textLanguage": "ro",
+      "createTime": 1791731219,
+      "createTimeISO": "2026-10-11T15:06:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Click_Mouse_Click_02(864360)",
+        "musicAuthor": "Destiny",
+        "musicOriginal": false,
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/bfda46339cf7457eb0c6eb7f37c544d2",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/43faa110cb7545508bcb8448e005da2d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6873506883139799041"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7695426971244711200",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 113,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oMAKAfKzDDDqFAfERLEp6WEhyCmI99MQ2FRoYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=D2PjUOa8GwPISCnrbL9RkzRKOXc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20261011150659-7695426971244711200-eng-US.vtt?signature=1pSIEqgscdQ5lPljo10CH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/fa68292bf10fafeb76703506150dd6d7/6b201310/video/tos/useast2a/tos-useast2a-v-0037-euttp/b483b5a014fd4f7db0d513b62489da83/?a=1988&bti=ODszNWYuMDE6&&bt=2617&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=M2h0d285cjZ0ZTMzZjczNUBpM2h0d285cjZ0ZTMzZjczNUBzc2tkMmRjYDJhLS1kMTNzYSNzc2tkMmRjYDJhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20261011150659-7695426971244711200-ron-RO.vtt?signature=nmviXo8s9nMjiSodcw8w",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/0ded062e994e762616d68d713ee2fe4b/6b201310/video/tos/useast2a/tos-useast2a-v-0037-euttp/ca58f34eb5e646fdb53cab92bfeed0ed/?a=1988&bti=ODszNWYuMDE6&&bt=2617&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=M2h0d285cjZ0ZTMzZjczNUBpM2h0d285cjZ0ZTMzZjczNUBzc2tkMmRjYDJhLS1kMTNzYSNzc2tkMmRjYDJhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oMAKAfKzDDDqFAfERLEp6WEhyCmI99MQ2FRoYA~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=D2PjUOa8GwPISCnrbL9RkzRKOXc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 12500,
+      "shareCount": 233,
+      "playCount": 116900,
+      "collectCount": 557,
+      "commentCount": 66,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "model",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7694363590442159392",
+      "text": "#fy #relatable #romania #fyp #swag ",
+      "textLanguage": "un",
+      "createTime": 1791483632,
+      "createTimeISO": "2026-10-08T18:20:32.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Alex Simion",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/14bb4aaef658de62830b0564da2cdf0b/6b1dc419/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/592c3febe47a44b4a26aee9fc2ea4136/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mp4&rc=M2t0cWU6ZnNnZjMzNzU8M0BpM2t0cWU6ZnNnZjMzNzU8M0AtMmktcjQwZWFgLS1kMTZzYSMtMmktcjQwZWFgLS1kMTZzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/42bb6805bfdbd0a60fc10ab0e374a518~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4b912dc1&x-expires=1797264000&x-signature=tSNhtKYWGdOo0qZ%2BrV68TzoxSbo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/42bb6805bfdbd0a60fc10ab0e374a518~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4b912dc1&x-expires=1797264000&x-signature=tSNhtKYWGdOo0qZ%2BrV68TzoxSbo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7141258612374063877"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7694363590442159392",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oIeqCH5Ai7uipD3AHQ1Exi2ARe2MBDA4Ev5Ivm~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=VmPyQcB53pJIuG5ptdjjv%2Bey7Dc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oIeqCH5Ai7uipD3AHQ1Exi2ARe2MBDA4Ev5Ivm~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=VmPyQcB53pJIuG5ptdjjv%2Bey7Dc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 10600,
+      "shareCount": 633,
+      "playCount": 103900,
+      "collectCount": 513,
+      "commentCount": 51,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "swag",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693864999797706016",
+      "text": "#fy #fyp #relatable #swag ",
+      "textLanguage": "un",
+      "createTime": 1791367548,
+      "createTimeISO": "2026-10-07T10:05:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "user96681698858",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/78897701e202d3133b92282ed230ad57/6b1dc41b/video/tos/useast5/tos-useast5-v-27dcd7-tx/ooXQ9dVEAwJfAE2EWBFqCNCDgNSwAD5XfDkUT3/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=anF3aHU5cnk2ZDMzZzU8NEBpanF3aHU5cnk2ZDMzZzU8NEAzMzBrMmRjXjVhLS1kMS9zYSMzMzBrMmRjXjVhLS1kMS9zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=52a6a3c0&x-expires=1797264000&x-signature=fRcjCc5miIVzurw8VKeafabw9GE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=52a6a3c0&x-expires=1797264000&x-signature=fRcjCc5miIVzurw8VKeafabw9GE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7678696164132227853"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7693864999797706016",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYiIXxIG5DNnAuB0BovSiHATAyEuXAoeBwY1GC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=g2WaniGjtqfz4b%2BX6996T4TagIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYiIXxIG5DNnAuB0BovSiHATAyEuXAoeBwY1GC~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=g2WaniGjtqfz4b%2BX6996T4TagIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2307,
+      "shareCount": 32,
+      "playCount": 58500,
+      "collectCount": 135,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "swag",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691671557151788321",
+      "text": "Ready to Smushy with @nyxcosmetics\n#nyxcosmetics #romania #nyx #nyxprofessionalmakeup #ad",
+      "textLanguage": "en",
+      "createTime": 1790856844,
+      "createTimeISO": "2026-10-01T12:14:04.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Pablo",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1235f915ddb3c5f12de0a7cdef86b8aa/6b1dc43b/video/tos/useast5/tos-useast5-v-27dcd7-tx/oYAvEHiJAPpAtGOXBABBEs60Ei0wrADKAeisvy/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=ajlsNm45cjN0OjMzZzU8NEBpajlsNm45cjN0OjMzZzU8NEAwcnFlMmRrbF9hLS1kMS9zYSMwcnFlMmRrbF9hLS1kMS9zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/6728161459eb06c9022e7d2951737149~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7fbd4c01&x-expires=1797264000&x-signature=IFBR1Iw%2B0%2BgUKqR5EwfEGwjMy%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/6728161459eb06c9022e7d2951737149~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7fbd4c01&x-expires=1797264000&x-signature=IFBR1Iw%2B0%2BgUKqR5EwfEGwjMy%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7626753546926574349"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7691671557151788321",
+      "videoMeta": {
+        "height": 576,
+        "width": 1024,
+        "duration": 32,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o8RAm6nVAe0RJLYqGHgKN2BeRIQMIAL8AFAfeG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=fe0KiWnvC3xq%2FbxjmiWuy3FOtnM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20261001121404-7691671557151788321-eng-US.vtt?signature=1nuxz0ZuTVDk18wNbYgdL",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8693fa004b5536d423196d8368b275b6/6b2012bf/video/tos/useast2a/tos-useast2a-v-0037-euttp/94b5ffcaf2284de586c2bc19a207508d/?a=1988&bti=ODszNWYuMDE6&&bt=2638&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=M3Q8b2s5cjQ3ZDMzZjczNUBpM3Q8b2s5cjQ3ZDMzZjczNUBzbGFeMmRzcXNhLS1kMTNzYSNzbGFeMmRzcXNhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20261001121404-7691671557151788321-ron-RO.vtt?signature=iXSNNtaR5UlMqtOGGCIi",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/edeaf88ac6b50924cab16986ec689737/6b2012bf/video/tos/useast2a/tos-useast2a-v-0037-euttp/4bc2c3accc5d4f0290b471e8b30e31c2/?a=1988&bti=ODszNWYuMDE6&&bt=2638&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=M3Q8b2s5cjQ3ZDMzZjczNUBpM3Q8b2s5cjQ3ZDMzZjczNUBzbGFeMmRzcXNhLS1kMTNzYSNzbGFeMmRzcXNhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o8RAm6nVAe0RJLYqGHgKN2BeRIQMIAL8AFAfeG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=fe0KiWnvC3xq%2FbxjmiWuy3FOtnM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1283,
+      "shareCount": 31,
+      "playCount": 1200000,
+      "collectCount": 99,
+      "commentCount": 27,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "nyxcosmetics",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nyx",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nyxprofessionalmakeup",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7689503797118274848",
+      "text": "I’m exactly where I want to be #fy #fyp #romania ",
+      "textLanguage": "en",
+      "createTime": 1790352121,
+      "createTimeISO": "2026-09-25T16:02:01.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "LAȘUETĂ",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ab010ce3991450a7c1eae88cc31cf0f0/6b1dc409/video/tos/no1a/tos-no1a-v-2370-no/oQsjKqADEIefG3ALHOUowGVDYEM1IuAeAERLAT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=anh5OnQ5cm42OzMzbzU8NUBpanh5OnQ5cm42OzMzbzU8NUAuYl9mMmRjZmxhLS1kMTFzYSMuYl9mMmRjZmxhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/4acc34c6214c9d1d8b410b673cb3d549~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e7e383db&x-expires=1797264000&x-signature=CfihhgR7%2FbAD7rCVjXKrh5xesgs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/4acc34c6214c9d1d8b410b673cb3d549~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=e7e383db&x-expires=1797264000&x-signature=CfihhgR7%2FbAD7rCVjXKrh5xesgs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7651678746496813846"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7689503797118274848",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYvIGbfMQQATIM2XS9mF2fCwGgEjLDDOVQ6jfF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=1I3iwwAzocv8PxBwa0kCXN74kb4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260925160201-7689503797118274848-eng-US.vtt?signature=fQQW2l3OVy30DfbdV0rv",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/dd6b4e4e33e5c8b24d26d52bde3247e7/6b2012a6/video/tos/useast2a/tos-useast2a-v-0037-euttp/5a1db4756146421a917a10f5a6027802/?a=1988&bti=ODszNWYuMDE6&&bt=1374&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajdudGs5cmk8ZDMzZjczNUBpajdudGs5cmk8ZDMzZjczNUAuZnNmMmRzZW9hLS1kMTNzYSMuZnNmMmRzZW9hLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260925160201-7689503797118274848-ron-RO.vtt?signature=22ViWgFxBMllOmblblzc",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/3f8d556950c0931755d5b75988e5bc05/6b2012a6/video/tos/useast2a/tos-useast2a-v-0037-euttp/750814204937483596e5f2bec8996ed2/?a=1988&bti=ODszNWYuMDE6&&bt=1374&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajdudGs5cmk8ZDMzZjczNUBpajdudGs5cmk8ZDMzZjczNUAuZnNmMmRzZW9hLS1kMTNzYSMuZnNmMmRzZW9hLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYvIGbfMQQATIM2XS9mF2fCwGgEjLDDOVQ6jfF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=1I3iwwAzocv8PxBwa0kCXN74kb4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3775,
+      "shareCount": 186,
+      "playCount": 32500,
+      "collectCount": 175,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "romania",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7689209046301232416",
+      "text": "#fy #fyp #ro ",
+      "textLanguage": "un",
+      "createTime": 1790283495,
+      "createTimeISO": "2026-09-24T20:58:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Antonio Tufaru",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0cbf029422916a5f870c145ca57d00d3/6b1dc43b/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/b54a651377a84e4e80c1f75dfa623c7b/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=video_mp4&rc=ajs3PDM6ZnE1ZDMzNzU8M0Bpajs3PDM6ZnE1ZDMzNzU8M0BoMXI1cjRnYG1gLS1kMTZzYSNoMXI1cjRnYG1gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/27aec6be5ab3fb8153df0c0da53b5d34~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ef15ebbf&x-expires=1797264000&x-signature=PVwQjyC7SKKS1YrhrN0xSkYf2IE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/27aec6be5ab3fb8153df0c0da53b5d34~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ef15ebbf&x-expires=1797264000&x-signature=PVwQjyC7SKKS1YrhrN0xSkYf2IE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7111788932307716869"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7689209046301232416",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o4SdGX8MMgffjhVIuOeA7avxWD6AcQbrWEdNgg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=EkyxJ3m6%2FIrIGc8QcDEz4XsqLG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o4SdGX8MMgffjhVIuOeA7avxWD6AcQbrWEdNgg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=EkyxJ3m6%2FIrIGc8QcDEz4XsqLG4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1255,
+      "shareCount": 30,
+      "playCount": 22700,
+      "collectCount": 43,
+      "commentCount": 10,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7685828838638587169",
+      "text": "New addition @GretaLion #fy #fyp #ro #grwmmakeup ",
+      "textLanguage": "en",
+      "createTime": 1789496481,
+      "createTimeISO": "2026-09-15T18:21:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Massive lustt",
+        "musicAuthor": "Patrul.Az",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6eb054e0d14067135f834f627d1a0796/6b1dc40e/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/o0BUXCACtDIGKMAERAiiWABZiFE2v9YAYlYCi/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M3FyanA5cmZycDMzODU8NEBpM3FyanA5cmZycDMzODU8NEBgXmZyMmRrZC1gLS1kMS1zYSNgXmZyMmRrZC1gLS1kMS1zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/49634a9b94c8f17df99c0028ec79d73a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=75e6f462&x-expires=1797264000&x-signature=Gpby%2FuNRdQGVg%2B25Lx6tb0qOFJ4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/49634a9b94c8f17df99c0028ec79d73a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=75e6f462&x-expires=1797264000&x-signature=Gpby%2FuNRdQGVg%2B25Lx6tb0qOFJ4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7314277013735377665"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7685828838638587169",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o8TNgUDAAQVAFFmkzMfFjEfbT0LfGxIuAEGkZI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=R%2F%2FIXdOCTQI2My3sQZA8CS%2BET0E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o8TNgUDAAQVAFFmkzMfFjEfbT0LfGxIuAEGkZI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=R%2F%2FIXdOCTQI2My3sQZA8CS%2BET0E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 408,
+      "shareCount": 11,
+      "playCount": 14300,
+      "collectCount": 22,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [
+        "@GretaLion"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7147192753746150405",
+          "name": "gretalion",
+          "nickName": "GretaLion",
+          "profileUrl": "https://www.tiktok.com/@7147192753746150405"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "grwmmakeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7682526566496128288",
+      "text": "Brand new pair of legs",
+      "textLanguage": "en",
+      "createTime": 1788727609,
+      "createTimeISO": "2026-09-06T20:46:49.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "༒✯༒",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/f5e6b55eaa4231473e93300799b0b99b/6b1dc40b/video/tos/useast2a/tos-useast2a-v-2370-euttp/oAOAiBBi4EA2CEAobUKyxYE7nzb6BfNAzH40qX/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=amt1dHA5cndwOTMzZjU8NUBpamt1dHA5cndwOTMzZjU8NUBtZWVhMmRjbF9hLS1kMTNzYSNtZWVhMmRjbF9hLS1kMTNzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/ec9e3b8307696223842f4f40a1a8dce7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c8a2429c&x-expires=1797264000&x-signature=jRmYwqqdG5aaCRlC%2FOGevNvSg%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/ec9e3b8307696223842f4f40a1a8dce7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=c8a2429c&x-expires=1797264000&x-signature=jRmYwqqdG5aaCRlC%2FOGevNvSg%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7608669324710103840"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7682526566496128288",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oUCEmI0aQAEcD4fLRFftdqDCcAnXGEEgTAw3Ad~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=qk8yZJyOufIKzZOgCk9BgOxI6%2Bc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oUCEmI0aQAEcD4fLRFftdqDCcAnXGEEgTAw3Ad~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=qk8yZJyOufIKzZOgCk9BgOxI6%2Bc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 569,
+      "shareCount": 7,
+      "playCount": 12500,
+      "collectCount": 31,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7682150018513521952",
+      "text": "Just me, my iPad and speech impediment #fy #fyp #ro ",
+      "textLanguage": "en",
+      "createTime": 1788639936,
+      "createTimeISO": "2026-09-05T20:25:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "li",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/0f0d312dd70c5e4bdc03cdd337023706/6b1dc4f3/video/tos/alisg/tos-alisg-v-27dcd7/oUDJAQBdEBdSjEERxfJDU0gBB8YTQgfTAvCAFq/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=ank5dGo5cjpqPDMzODU8NEBpank5dGo5cjpqPDMzODU8NEA2cWJfMmRjcjFhLS1kMS1zYSM2cWJfMmRjcjFhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00058000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3bff2bd61184f79cac7c4ef915058dd7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2610e8b8&x-expires=1797264000&x-signature=LlaFpRsk7gCmuw67YLG%2FOB3lsk8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3bff2bd61184f79cac7c4ef915058dd7~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2610e8b8&x-expires=1797264000&x-signature=LlaFpRsk7gCmuw67YLG%2FOB3lsk8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7658669258685008661"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7682150018513521952",
+      "videoMeta": {
+        "height": 576,
+        "width": 1024,
+        "duration": 27,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oMM6O2wjMI7aI9BGEVPg4VDmFefAAFXAEQf4A2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=ZEueyofHO5awqfh3k52zxgy%2Fo00%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260905202536-7682150018513521952-eng-US.vtt?signature=1qKAoQfYm91ZwSBzyTfky",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/e31deb3851e982d1379b6d6536a2eaeb/6b2012ba/video/tos/useast2a/tos-useast2a-v-0037-euttp/9b68660488034b7a8b1d4047d80ec8cb/?a=1988&bti=ODszNWYuMDE6&&bt=2259&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ampyNXA5cjU6ZDMzZjczNUBpampyNXA5cjU6ZDMzZjczNUBnamQtMmRrZ2JhLS1kMTNzYSNnamQtMmRrZ2JhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260905202536-7682150018513521952-ron-RO.vtt?signature=qI7IgvoEmGnyNlt8N5t",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9b97dcd29029556d22eceb22168d3d37/6b2012ba/video/tos/useast2a/tos-useast2a-v-0037-euttp/05caa813a5b14cb3a673c66f4b488b26/?a=1988&bti=ODszNWYuMDE6&&bt=2259&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ampyNXA5cjU6ZDMzZjczNUBpampyNXA5cjU6ZDMzZjczNUBnamQtMmRrZ2JhLS1kMTNzYSNnamQtMmRrZ2JhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oMM6O2wjMI7aI9BGEVPg4VDmFefAAFXAEQf4A2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=ZEueyofHO5awqfh3k52zxgy%2Fo00%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3762,
+      "shareCount": 60,
+      "playCount": 41100,
+      "collectCount": 160,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7680920682330443040",
+      "text": "Wearing Shape and Sculpt lip liner and Phantom Blur balm @Hourglass Cosmetics ",
+      "textLanguage": "en",
+      "createTime": 1788353710,
+      "createTimeISO": "2026-09-02T12:55:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "ELEGANCE GIRL",
+        "musicAuthor": "Baby thug",
+        "musicOriginal": false,
+        "musicAlbum": "ELEGANCE GIRL",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oYCBgl6gnDmYfBXFxfDI4QSdQ4hZEZFg96qtCx",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oQNo7ugEErDC6QvFHOBfDncEoA8BZtAAEIS4fn~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oQNo7ugEErDC6QvFHOBfDncEoA8BZtAAEIS4fn~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7413072649311045633"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7680920682330443040",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oQEYIABAIKjTAoB17iCWvX70qQ4CeiAoTxBHB2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=geLTow%2BzE51YLUxFdR%2BApWAQ%2Brw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oQEYIABAIKjTAoB17iCWvX70qQ4CeiAoTxBHB2~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=geLTow%2BzE51YLUxFdR%2BApWAQ%2Brw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 672,
+      "shareCount": 7,
+      "playCount": 14900,
+      "collectCount": 39,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [
+        "@Hourglass Cosmetics"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6813060960044712965",
+          "name": "hourglasscosmetics",
+          "nickName": "Hourglass Cosmetics",
+          "profileUrl": "https://www.tiktok.com/@6813060960044712965"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7674303653125066016",
+      "text": "#fy #girlhood #relatable ",
+      "textLanguage": "un",
+      "createTime": 1786813063,
+      "createTimeISO": "2026-08-15T16:57:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "vic ⁷ ⋆𐙚 ˚",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/e68f46f74317011d0ce746bb6c8867b7/6b1dc40a/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/62cf54fb9fe746cda9a36d7793e2474b/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=video_mp4&rc=anE3cjY6Zm45ZDMzNzU8M0BpanE3cjY6Zm45ZDMzNzU8M0A1bWgxcjQwLl9gLS1kMTZzYSM1bWgxcjQwLl9gLS1kMTZzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/825af0977ed7488104e01e30ee7e81c8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4b2a3ef6&x-expires=1797264000&x-signature=AlRkm%2FXNN6JtQ4DvaNfEw2aiBNk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/825af0977ed7488104e01e30ee7e81c8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=4b2a3ef6&x-expires=1797264000&x-signature=AlRkm%2FXNN6JtQ4DvaNfEw2aiBNk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7103971888623405829"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7674303653125066016",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oAFqQAeqgAl0D9FAE9JJERNCmtBfQ67AErUQID~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=cANWCzrBSoRlh7pMM1%2F%2BNKswEcc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260815165743-7674303653125066016-eng-US.vtt?signature=1ys08YmotM5mme2uWL1Il",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7d4687d7ab7d2c48889fcf0ec08ce848/6b2012a4/video/tos/useast2a/tos-useast2a-v-0037-euttp/8fcf03e93949492aab2504ebd0d03e63/?a=1988&bti=ODszNWYuMDE6&&bt=4902&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajRuZHk5cnM8ZDMzZjczNUBpajRuZHk5cnM8ZDMzZjczNUBlYTNjMmRraC1hLS1kMTNzYSNlYTNjMmRraC1hLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oAFqQAeqgAl0D9FAE9JJERNCmtBfQ67AErUQID~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=cANWCzrBSoRlh7pMM1%2F%2BNKswEcc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1246,
+      "shareCount": 12,
+      "playCount": 18000,
+      "collectCount": 59,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "girlhood",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "relatable",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7667914764298800416",
+      "text": "Getting ready with @ance gria \n#fyp #xcyzbca #virall #grwm ",
+      "textLanguage": "en",
+      "createTime": 1785325534,
+      "createTimeISO": "2026-07-29T11:45:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Originalton",
+        "musicAuthor": "HuanFanecho",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/54699967f3e8048abe0d251e30b7a44e/6b1dc410/video/tos/useast2a/tos-useast2a-v-2370-euttp/ocFe4AlUaEYHGyIAEuGhATDDMj1fE7fAohGgED/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M2x2O3E5cjVqOzMzZjU8NUBpM2x2O3E5cjVqOzMzZjU8NUAwY281MmQ0c25hLS1kMTNzYSMwY281MmQ0c25hLS1kMTNzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/5dd2432a3dcb5c83c54a49c8a285e8e0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f1b4c504&x-expires=1797264000&x-signature=Ab8LAHCregPFAurlGg%2FOKrg6Gi8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/5dd2432a3dcb5c83c54a49c8a285e8e0~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f1b4c504&x-expires=1797264000&x-signature=Ab8LAHCregPFAurlGg%2FOKrg6Gi8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7653040204005034784"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7667914764298800416",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 10,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oI5CpiCBoaABsPBifA1IBAA6EUpX9NI7PtsBVT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=wfzYy%2F1ZAU1XaUV8PYchsrx50sY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oI5CpiCBoaABsPBifA1IBAA6EUpX9NI7PtsBVT~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=wfzYy%2F1ZAU1XaUV8PYchsrx50sY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 869,
+      "shareCount": 19,
+      "playCount": 17600,
+      "collectCount": 48,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@ance gria"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7300337449116713985",
+          "name": "ance.gria",
+          "nickName": "ance gria",
+          "profileUrl": "https://www.tiktok.com/@7300337449116713985"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "xcyzbca",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "virall",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "grwm",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7667695994733153569",
+      "text": "My +1’s #fy #fyp #ro ",
+      "textLanguage": "en",
+      "createTime": 1785274604,
+      "createTimeISO": "2026-07-28T21:36:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - el",
+        "musicAuthor": "el",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/95cc51d34aebad0496d9744ec992d350/6b1dc409/video/tos/alisg/tos-alisg-v-27dcd7/oMaAiABiiEAyAEAwIgKAkzEfOU8OBPoAozT1pH/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=MzdkZGw5cmh5OzMzODU8NEBpMzdkZGw5cmh5OzMzODU8NEBeMl8xMmQ0MzBhLS1kMS1zYSNeMl8xMmQ0MzBhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bc65b8abeb6861fefddf0c77d9329aed~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=df72b2ae&x-expires=1797264000&x-signature=Q8Y3P8HIW1e5l%2FQmR2SLxssz0Xc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bc65b8abeb6861fefddf0c77d9329aed~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=df72b2ae&x-expires=1797264000&x-signature=Q8Y3P8HIW1e5l%2FQmR2SLxssz0Xc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7640342712364944135"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7667695994733153569",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ogEEpFqMSCAGDODkIfmCAmAQEoIwaaeZ9BDARN~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=tdD3MF%2FAw7xplhWBiGJS5XzOrx0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/ogEEpFqMSCAGDODkIfmCAmAQEoIwaaeZ9BDARN~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=tdD3MF%2FAw7xplhWBiGJS5XzOrx0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 530,
+      "shareCount": 9,
+      "playCount": 13700,
+      "collectCount": 27,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7667624393505377569",
+      "text": "@giannehillary ",
+      "textLanguage": "un",
+      "createTime": 1785257928,
+      "createTimeISO": "2026-07-28T16:58:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound - Elias",
+        "musicAuthor": "Elias",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fcc6a78ef35399500aa9532c24ff7404/6b1dc40d/video/tos/no1a/tos-no1a-v-2370-no/oQS1J0IpiklUBiWvyDyIowCCHFbfA8B5KMRvEl/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=Ojo1ODU6NzQ3NDo1M2QzN0BpMzhlbHM5cjhqOjMzbzU8NUBiXjE2YzAtNWIxLy9fNWM0YSNyMi9oMmRrZm5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e000b0000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0c55886ded55576d3b91b67a52170ab8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9fbe35e2&x-expires=1797264000&x-signature=PhE5SwlxLmsNjCwsMv2KeVf7Uvo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/0c55886ded55576d3b91b67a52170ab8~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=9fbe35e2&x-expires=1797264000&x-signature=PhE5SwlxLmsNjCwsMv2KeVf7Uvo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7635018734008748822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7667624393505377569",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o4QjfMUAbU43fHCRDGItj0FDFAAFugf1EvIAC4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=5rsFk8nXor5s4mVKEfA3TB6ff%2BU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o4QjfMUAbU43fHCRDGItj0FDFAAFugf1EvIAC4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=5rsFk8nXor5s4mVKEfA3TB6ff%2BU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1042,
+      "shareCount": 16,
+      "playCount": 14500,
+      "collectCount": 45,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@giannehillary"
+      ],
+      "detailedMentions": [
+        {
+          "id": "5854162",
+          "name": "hillahatesyou",
+          "nickName": "giannehillary",
+          "profileUrl": "https://www.tiktok.com/@5854162"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7666604105732803872",
+      "text": "Quick vlog #fy #fyp #model ",
+      "textLanguage": "en",
+      "createTime": 1785020373,
+      "createTimeISO": "2026-07-25T22:59:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Pablo",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/1235f915ddb3c5f12de0a7cdef86b8aa/6b1dc43b/video/tos/useast5/tos-useast5-v-27dcd7-tx/oYAvEHiJAPpAtGOXBABBEs60Ei0wrADKAeisvy/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=ajlsNm45cjN0OjMzZzU8NEBpajlsNm45cjN0OjMzZzU8NEAwcnFlMmRrbF9hLS1kMS9zYSMwcnFlMmRrbF9hLS1kMS9zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/6728161459eb06c9022e7d2951737149~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7fbd4c01&x-expires=1797264000&x-signature=IFBR1Iw%2B0%2BgUKqR5EwfEGwjMy%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/6728161459eb06c9022e7d2951737149~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7fbd4c01&x-expires=1797264000&x-signature=IFBR1Iw%2B0%2BgUKqR5EwfEGwjMy%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7626753546926574349"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7666604105732803872",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 58,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYkI8MiBjAmPTlT9CUf1PWoEBPA8iBAI4BA1pI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=8yxUUPCOV7kIvYdtoMYXwKFmwT4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260725225933-7666604105732803872-eng-US.vtt?signature=1DVBkPWN2CNrAx4zZGlBH",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/5b75f37aefc618bd2450b6273cc4c289/6b2012d9/video/tos/useast2a/tos-useast2a-v-0037-euttp/f2eb29564e6a4d90997cca1f32ddaf0c/?a=1988&bti=ODszNWYuMDE6&&bt=2645&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajlpOHY5cm5tPDMzZjczNUBpajlpOHY5cm5tPDMzZjczNUA0ZDFnMmRrc2ZhLS1kMTNzYSM0ZDFnMmRrc2ZhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/bpjnQIHC0SbKiDSc5/records/subtitle-bellaeften-20260725225933-7666604105732803872-ron-RO.vtt?signature=7sw3nWUVXNgzxQ90NMmX",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c310848de511a03e292b93b8ee9e3ef2/6b2012d9/video/tos/useast2a/tos-useast2a-v-0037-euttp/618955e7f2aa49f2b3405196b9c7f319/?a=1988&bti=ODszNWYuMDE6&&bt=2645&ft=4KLMeMzm8Zmo0qpKEC4jVnqadpWrKsd.&mime_type=video_mp4&rc=ajlpOHY5cm5tPDMzZjczNUBpajlpOHY5cm5tPDMzZjczNUA0ZDFnMmRrc2ZhLS1kMTNzYSM0ZDFnMmRrc2ZhLS1kMTNzcw%3D%3D&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYkI8MiBjAmPTlT9CUf1PWoEBPA8iBAI4BA1pI~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=8yxUUPCOV7kIvYdtoMYXwKFmwT4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 11300,
+      "shareCount": 213,
+      "playCount": 100600,
+      "collectCount": 427,
+      "commentCount": 21,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "model",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7666090047694753056",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1784900684,
+      "createTimeISO": "2026-07-24T13:44:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "⫷🔹️ℙ𝒍𝒂𝒚𝒍𝒊𝒔𝒕𝕎𝒍𝒅🔹️⫸",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c18be6d4a49def3696bea33c9066a74c/6b1dc43b/video/tos/no1a/tos-no1a-v-2370-no/oMVL0xA8Eirr5hACFdzKxBCAfEDCyAAvwBMiDE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M2VmM2s5cmVxeTMzbzU8NUBpM2VmM2s5cmVxeTMzbzU8NUByLmkzMmRrNWxgLS1kMTFzYSNyLmkzMmRrNWxgLS1kMTFzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00050000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/cae36e6416fb927f88c4636c5194da0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d0573cf6&x-expires=1797264000&x-signature=DvVrsWlxuXkls0Vz7gLsqofUzok%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/cae36e6416fb927f88c4636c5194da0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d0573cf6&x-expires=1797264000&x-signature=DvVrsWlxuXkls0Vz7gLsqofUzok%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7489895366000298774"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7666090047694753056",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 5,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYlMzICIB6XYbAbGoifFAHCLuil831BCZ9iItj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=LWs7zsjkQAoDyWPFhi1DXxENPy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oYlMzICIB6XYbAbGoifFAHCLuil831BCZ9iItj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=LWs7zsjkQAoDyWPFhi1DXxENPy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2006,
+      "shareCount": 38,
+      "playCount": 23000,
+      "collectCount": 57,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7665319367294405921",
+      "text": "Both🫱🏻‍🫲🏼 #fyp #trend #makeup ",
+      "textLanguage": "en",
+      "createTime": 1784721246,
+      "createTimeISO": "2026-07-22T11:54:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "ℳ",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/c786de6819d0e614870ddac91cfd45d0/6b1dc416/video/tos/no1a/tos-no1a-v-2370-no/o0ff1yA4QI48fiAWt3jQaGXGmQvOQIAeAJpLOm/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=M2h2N3Y5cnFlNjMzbzU8NUBpM2h2N3Y5cnFlNjMzbzU8NUA0MXFpMmRzYmdhLS1kMTFzYSM0MXFpMmRzYmdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/176a1aa1d61b07c9e03e27434dc1ec6c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d3321873&x-expires=1797264000&x-signature=L70usQ0Tb%2BYVZ%2Bfu8OcYmgzCubA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/176a1aa1d61b07c9e03e27434dc1ec6c~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d3321873&x-expires=1797264000&x-signature=L70usQ0Tb%2BYVZ%2Bfu8OcYmgzCubA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7558930604190944022"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7665319367294405921",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/a01209f2411e43b78d7c816dfed4768c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=9W6b38Cutl4mmdPY%2Bcz2R3TWHpw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/a01209f2411e43b78d7c816dfed4768c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=9W6b38Cutl4mmdPY%2Bcz2R3TWHpw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 12200,
+      "shareCount": 140,
+      "playCount": 78700,
+      "collectCount": 515,
+      "commentCount": 37,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "trend",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "makeup",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/a01209f2411e43b78d7c816dfed4768c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=9W6b38Cutl4mmdPY%2Bcz2R3TWHpw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/a01209f2411e43b78d7c816dfed4768c~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=9W6b38Cutl4mmdPY%2Bcz2R3TWHpw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/5408132e99174067aee65bed2f57d954~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ei%2F4ANxxEIOACVp1dM8Nj1CxFrI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/5408132e99174067aee65bed2f57d954~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=ei%2F4ANxxEIOACVp1dM8Nj1CxFrI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/14d931e29db54a96a05749faefd6c88a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FtpNt8pZSfEWpMaqh3IZRe%2Fw6OQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-i-photomode-euttp/14d931e29db54a96a05749faefd6c88a~tplv-photomode-image.jpeg?dr=9616&x-expires=1797264000&x-signature=FtpNt8pZSfEWpMaqh3IZRe%2Fw6OQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7663929792038849824",
+      "text": "In and out #fy #fyp #ro ",
+      "textLanguage": "en",
+      "createTime": 1784397710,
+      "createTimeISO": "2026-07-18T18:01:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Starry 9",
+        "musicAuthor": "$uicideboy$",
+        "musicOriginal": false,
+        "musicAlbum": "YIN YANG TAPES: Summer Season (1989-1990)",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/osFhGA5oECJSBLgAE16jAZOBQBSfER1At8egED~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=7ee227ab&x-expires=1797112800&x-signature=%2BITB6iSXxi0Gwy%2BXAOtvIkwoQ1s%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-v-2774/osFhGA5oECJSBLgAE16jAZOBQBSfER1At8egED~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9640&refresh_token=7ee227ab&x-expires=1797112800&x-signature=%2BITB6iSXxi0Gwy%2BXAOtvIkwoQ1s%3D&t=4d5b0474&ps=13740610&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7229091366960416769"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7663929792038849824",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 37,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEbq1LfjAAAwARySQEiEWvmBGfWYh47iDECBbI~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/osEAbUzIXF3AWgjgrJIABFEGevD9etAu1fQL4M.image?dr=9634&x-expires=1797264000&x-signature=0LW5Jk9buPH9jQ%2FxubgsnplewFw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oEbq1LfjAAAwARySQEiEWvmBGfWYh47iDECBbI~tplv-tiktokx-dmt-logom:tos-useast2a-i-0068-euttp/osEAbUzIXF3AWgjgrJIABFEGevD9etAu1fQL4M.image?dr=9634&x-expires=1797264000&x-signature=0LW5Jk9buPH9jQ%2FxubgsnplewFw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 844,
+      "shareCount": 4,
+      "playCount": 15000,
+      "collectCount": 34,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7663594509263015201",
+      "text": "#fy #fyp #ro ",
+      "textLanguage": "un",
+      "createTime": 1784319645,
+      "createTimeISO": "2026-07-17T20:20:45.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "kaylee",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9281b54c9d5a9cabbb75bf69d3780f4c/6b1dc40f/video/tos/useast5/tos-useast5-v-27dcd7-tx/oMHNDKfBSE5FJunUDLzjDelh0BrCGidAiAAYEg/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=ajhkbXM5cmY1eTMzZzU8NEBpajhkbXM5cmY1eTMzZzU8NEBlcTYuMmRjcW5gLS1kMS9zYSNlcTYuMmRjcW5gLS1kMS9zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/644235610d2064fd23434c31cf850db9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7fee0d14&x-expires=1797260400&x-signature=%2BU5zqzt5glZQXTdWkgH72oNm3NY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/644235610d2064fd23434c31cf850db9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=7fee0d14&x-expires=1797260400&x-signature=%2BU5zqzt5glZQXTdWkgH72oNm3NY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7490663362281360170"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7663594509263015201",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oAZoTTQK3EkfhyaqAyBMQHQ1f6EixBDmlDzRWF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=I4pv7P20gS3w0UNdOWcH1MQxtlM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/oAZoTTQK3EkfhyaqAyBMQHQ1f6EixBDmlDzRWF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=I4pv7P20gS3w0UNdOWcH1MQxtlM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 4582,
+      "shareCount": 215,
+      "playCount": 46700,
+      "collectCount": 248,
+      "commentCount": 32,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7663561633154813216",
+      "text": "👁️👄👁️ #fy #fyp #ro ",
+      "textLanguage": "un",
+      "createTime": 1784311991,
+      "createTimeISO": "2026-07-17T18:13:11.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Song Transitions",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/27e28491378f400d4ddf5e64d3c1bf94/6b1dc413/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oEbQOI6GAGAFQreLeAlmGAJoIheyXfI0NlKD5A/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=ajZqOnQ5cnY5ODMzODU8NEBpajZqOnQ5cnY5ODMzODU8NEBicjExMmRrbnNhLS1kMS1zYSNicjExMmRrbnNhLS1kMS1zcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/be2b99214a78185c4b592465deb73c36~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2d9e4022&x-expires=1797264000&x-signature=mtdS2LlHgni%2FU4ck4n8KRCtrxhM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/be2b99214a78185c4b592465deb73c36~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2d9e4022&x-expires=1797264000&x-signature=mtdS2LlHgni%2FU4ck4n8KRCtrxhM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7601633554467932935"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7663561633154813216",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 7,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/okTC2LDxpi20AAzij14YI4oRhiIafB7BIacLoL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=5no3ESEzKKISrMtCqWmgAM1pC7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/okTC2LDxpi20AAzij14YI4oRhiIafB7BIacLoL~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=5no3ESEzKKISrMtCqWmgAM1pC7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2213,
+      "shareCount": 27,
+      "playCount": 24600,
+      "collectCount": 80,
+      "commentCount": 19,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7663194873092197664",
+      "text": "My two personalities in one video #fy #fyp #ro ",
+      "textLanguage": "en",
+      "createTime": 1784226598,
+      "createTimeISO": "2026-07-16T18:29:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "209066895138922496",
+        "name": "bellaeftene",
+        "profileUrl": "https://www.tiktok.com/@bellaeftene",
+        "nickName": "Bella",
+        "verified": false,
+        "signature": "insta: @bellaeftene\n🤍\neftene.isa@gmail.com",
+        "bioLink": "https://www.instagram.com/bellaeftene?igsh=MXhqaHZzZnQzdHZjMg%3D%3D&utm_source=qr",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1490216969,
+        "hasActiveStory": false,
+        "following": 1168,
+        "friends": 172,
+        "fans": 45100,
+        "heart": 1300000,
+        "video": 96,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "som original",
+        "musicAuthor": "️",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/6f69f01912a8def52dbb68fd80130f03/6b1dc41c/video/tos/useast5/tos-useast5-v-27dcd7c799-tx/oYzEjKUACia2Byi3qvl4AEgsKQCAS6PuDALmM/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThIsYcVXq8Zmo&mime_type=audio_mpeg&rc=amxlaHA5cjVsNjMzNzU8M0BpamxlaHA5cjVsNjMzNzU8M0BrYy5xMmQ0aDJhLS1kMTZzYSNrYy5xMmQ0aDJhLS1kMTZzcw%3D%3D&vvpl=1&l=20261212160031F4131BBEF4C2FF72F1FD&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ae7675735f45b715e943cf06106e3ee9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a87b700e&x-expires=1797264000&x-signature=uT%2FTnqoAaoUSdi6Fk8auhSvM8%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ae7675735f45b715e943cf06106e3ee9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=a87b700e&x-expires=1797264000&x-signature=uT%2FTnqoAaoUSdi6Fk8auhSvM8%2Fk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7551175389859629880"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@bellaeftene/video/7663194873092197664",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o4y8ELI0hBzgmA74qvCZv8IBiBliaIIyZ0kFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=AIqK53leMr735YMikk63MgnyP%2Fs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast2a-p-0037-euttp/o4y8ELI0hBzgmA74qvCZv8IBiBliaIIyZ0kFB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797264000&x-signature=AIqK53leMr735YMikk63MgnyP%2Fs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1094,
+      "shareCount": 30,
+      "playCount": 17600,
+      "collectCount": 41,
+      "commentCount": 29,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fy",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fyp",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ro",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2630866874",
+          "name": "aries",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "bellaeftene",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

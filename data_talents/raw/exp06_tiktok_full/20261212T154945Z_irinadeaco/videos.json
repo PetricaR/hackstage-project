@@ -1,0 +1,2954 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "irinadeaco"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "m4oBw7oohk7bEiXDk",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7717350184086228246",
+      "text": "😩😩😩",
+      "textLanguage": "un",
+      "createTime": 1796835616,
+      "createTimeISO": "2026-12-09T17:00:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/708d39db1149fa8d9e3110ba77e692fd/6b1dc18b/video/tos/no1a/tos-no1a-v-2370-no/oofJEUkfa1hJAAAZiwBFEgVigAFSFrCYGxDkAE/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=MzVxanQ5cjtyZjMzbzU8NUBpMzVxanQ5cjtyZjMzbzU8NUBhMC9zMmRjZmBhLS1kMTFzYSNhMC9zMmRjZmBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7717350200834476822"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7717350184086228246",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocQBxBADvJiGvIxoEJByHkHIaZIP9YJSmiiZG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mpkITueROiqKNF4HlWl1c7F7Tw4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261209170016-7717350184086228246-ron-RO.vtt?signature=R6edeH47KoSpuF0cn4FQ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/a98654a7c113c3a027657e37b826fcc9/6b20102b/video/tos/useast5/tos-useast5-v-0068c799-tx/08f32be309ab4ebf994703188b30cfa7/?a=1988&bti=ODszNWYuMDE6&&bt=6599&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ajs6ZGs5cjpyZjMzbzczNUBpajs6ZGs5cjpyZjMzbzczNUBrbi4wMmQ0ZmBhLS1kMTFzYSNrbi4wMmQ0ZmBhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00070000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocQBxBADvJiGvIxoEJByHkHIaZIP9YJSmiiZG~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mpkITueROiqKNF4HlWl1c7F7Tw4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 11000,
+      "shareCount": 2034,
+      "playCount": 107100,
+      "collectCount": 173,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717255195599719702",
+      "text": "on today’s beauty agenda: piele fină, puțin self-care și produsele mele Gillette Venus ✨Because smooth is always in season ✨ @Gillette Venus #GilletteVenus  #GilletteVenusEverythingShower #ColdSeasonSelfCare #SelfCareRoutine #ad\n\nalt text:\nIrina ia parte la un interviu imaginar pentru o revistă de beauty în timp ce se pregătește să meargă la sală. Cât timp se pregătește, vorbește despre rutina ei de îngrijire în sezonul rece și prezintă rutina de epilare cu Gillette Venus, arată diferențele dintre Gillette Venus pentru zona intimă și Gillette Venus ComfortGlide şi povestește că le ia în geanta de sală când e pe grabă.",
+      "textLanguage": "ro",
+      "createTime": 1796813503,
+      "createTimeISO": "2026-12-09T10:51:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/8142a46971e0014998944b9bc3212d7c/6b1dc1ba/video/tos/no1a/tos-no1a-v-2370-no/oILEsjO0CBMj1yEZkWiAwlEiEB9GAsgfKAA1AJ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M2hud3c5cmptZjMzbzU8NUBpM2hud3c5cmptZjMzbzU8NUBfNTMyMmRjMmBhLS1kMTFzYSNfNTMyMmRjMmBhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7717255225416878870"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7717255195599719702",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8EuN6IgksAF4ETMscRNhGffmKDIFBdIgDsrpZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=bvTVP0BI6CaI0STEbJ1QbfwZjg0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261209105143-7717255195599719702-ron-RO.vtt?signature=6dl8uewopA6FYMt1t5RU",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/c3c178c23360fdcc4014a7638cc5f44f/6b20105a/video/tos/useast5/tos-useast5-v-0068c799-tx/3e87ae17c70744c6b9d82b12f7056a14/?a=1988&bti=ODszNWYuMDE6&&bt=1512&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M2d0aWo5cmhtZjMzbzczNUBpM2d0aWo5cmhtZjMzbzczNUBwLXFuMmRrMmBhLS1kMTFzYSNwLXFuMmRrMmBhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o8EuN6IgksAF4ETMscRNhGffmKDIFBdIgDsrpZ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=bvTVP0BI6CaI0STEbJ1QbfwZjg0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 217,
+      "shareCount": 42,
+      "playCount": 8963,
+      "collectCount": 12,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [
+        "@Gillette Venus"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6906493837049709573",
+          "name": "gillettevenus",
+          "nickName": "Gillette Venus",
+          "profileUrl": "https://www.tiktok.com/@6906493837049709573"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gillettevenus",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gillettevenuseverythingshower",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "coldseasonselfcare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "selfcareroutine",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716876478864198914",
+      "text": "o iubesc rău ",
+      "textLanguage": "ro",
+      "createTime": 1796725335,
+      "createTimeISO": "2026-12-08T10:22:15.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Copines",
+        "musicAuthor": "Aya Nakamura",
+        "musicOriginal": false,
+        "musicAlbum": "NAKAMURA (Deluxe Edition)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oESam3W5LgMevGRFGYfA8fQbTkwOzVbDgnbCIC",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/1eff3bcceb0a42b39d05a7e352a7522a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/1eff3bcceb0a42b39d05a7e352a7522a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7587452073274592022"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7716876478864198914",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEECV9IgkSAFuE920lR66FffxnDwFBSIHIlr2X~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=jUQ8oYXoPafCozaCJHiFrOHolJ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEECV9IgkSAFuE920lR66FffxnDwFBSIHIlr2X~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=jUQ8oYXoPafCozaCJHiFrOHolJ8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 22400,
+      "shareCount": 447,
+      "playCount": 163400,
+      "collectCount": 217,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716287430759845142",
+      "text": "mom first, baddie immediately after.",
+      "textLanguage": "en",
+      "createTime": 1796588176,
+      "createTimeISO": "2026-12-06T20:16:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Wish Bright",
+        "musicAuthor": "Dennis Krol",
+        "musicOriginal": false,
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/ooBiOVwCfH0QaqWzfsw9KeFaRGA8Q9XuoKVgoM",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oAf1GvsCWkBV6rkimRiPsEA9gjAiEQAyaqAhBB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oAf1GvsCWkBV6rkimRiPsEA9gjAiEQAyaqAhBB~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7686385021477521418"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7716287430759845142",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 48,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogDAAhdKxWAkHI4GQWQMES8aQnRfASeeLIrv9j~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VesZA80%2Fs7AAOLKkJIxGCCTjdxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261206201616-7716287430759845142-ron-RO.vtt?signature=1GDhNdD09ZBC2FK9qOc56",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9c03d97062dc344b08c9b6886b02a01d/6b20104e/video/tos/useast5/tos-useast5-v-0068c799-tx/d5fc0e3d84bc404ab3b44cef3ed5f083/?a=1988&bti=ODszNWYuMDE6&&bt=2218&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=amh3aWo5cm92ZjMzbzczNUBpamh3aWo5cm92ZjMzbzczNUBqcXFkMmRzMV5hLS1kMTFzYSNqcXFkMmRzMV5hLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogDAAhdKxWAkHI4GQWQMES8aQnRfASeeLIrv9j~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=VesZA80%2Fs7AAOLKkJIxGCCTjdxM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3895,
+      "shareCount": 54,
+      "playCount": 56800,
+      "collectCount": 87,
+      "commentCount": 11,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715839784387611926",
+      "text": "nu știu să schiez 😩",
+      "textLanguage": "ro",
+      "createTime": 1796483950,
+      "createTimeISO": "2026-12-05T15:19:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/7321bd1b679b7ec4ecda0fd76d745c20/6b1dc1d6/video/tos/no1a/tos-no1a-v-2370-no/oQTHELDWLAAEEATeAIx3eAYEUj7GKLWbFImKfo/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M2Z5Zm85cnY1ZjMzbzU8NUBpM2Z5Zm85cnY1ZjMzbzU8NUBjM2NmMmRjal5hLS1kMTFzYSNjM2NmMmRjal5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715839810585234198"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7715839784387611926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 88,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okRBtFFCDqTfcfFh3r3vALkUXGIEIJS8DCKvEg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=C1%2F83v2HaJRmCU223qrX%2Fszg8Rg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261205151910-7715839784387611926-ron-RO.vtt?signature=1e3U7K94YTNEOB48tH51N",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/af465e26b6219dac040049823d279e9f/6b201076/video/tos/useast5/tos-useast5-v-0068c799-tx/efbd40c021004e539c5d2cd9d57fc34a/?a=1988&bti=ODszNWYuMDE6&&bt=2137&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=amlrdHk5cm41ZjMzbzczNUBpamlrdHk5cm41ZjMzbzczNUAyMmtkMmRzal5hLS1kMTFzYSMyMmtkMmRzal5hLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okRBtFFCDqTfcfFh3r3vALkUXGIEIJS8DCKvEg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=C1%2F83v2HaJRmCU223qrX%2Fszg8Rg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1127,
+      "shareCount": 36,
+      "playCount": 24000,
+      "collectCount": 48,
+      "commentCount": 4,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715514773324008726",
+      "text": "😩😩",
+      "textLanguage": "un",
+      "createTime": 1796408277,
+      "createTimeISO": "2026-12-04T18:17:57.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a7d992ecabe9da2738662c78b05cc9bb/6b1dc195/video/tos/no1a/tos-no1a-v-2370-no/oM9gE0icAEyrnNETCABBEHi2EK1wAAAKAYiufS/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M2d0NHA5cm9qZjMzbzU8NUBpM2d0NHA5cm9qZjMzbzU8NUBuLTIyMmRzNDZhLS1kMTFzYSNuLTIyMmRzNDZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715514798561102594"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7715514773324008726",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 23,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ZkicCiwHzIAEQ914Ic9RiECjCTyYfAADBhBF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=nvWJaCUFWef5NZEfUIjhgk9ZgDI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261204181757-7715514773324008726-ron-RO.vtt?signature=hCgnRHUZGL6Gy1kSjDsT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/40ce83ad77dd323dcead99541db81b56/6b201035/video/tos/useast5/tos-useast5-v-0068c799-tx/d42a67e28481408c82ad414859699403/?a=1988&bti=ODszNWYuMDE6&&bt=3489&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ajY1aW05cmZqZjMzbzczNUBpajY1aW05cmZqZjMzbzczNUBkM15iMmRzNDZhLS1kMTFzYSNkM15iMmRzNDZhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0ZkicCiwHzIAEQ914Ic9RiECjCTyYfAADBhBF~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=nvWJaCUFWef5NZEfUIjhgk9ZgDI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 24700,
+      "shareCount": 6013,
+      "playCount": 237800,
+      "collectCount": 490,
+      "commentCount": 33,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715443388165786902",
+      "text": "girl math ",
+      "textLanguage": "en",
+      "createTime": 1796391658,
+      "createTimeISO": "2026-12-04T13:40:58.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/089c4219dcc721f2b34f0d7452ac8bd9/6b1dc1e3/video/tos/no1a/tos-no1a-v-2370-no/oYhsrFIpLAD4g0CuI1AUBOplgkFdJE7EeAiKfA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M3c8b245cnVmZjMzbzU8NUBpM3c8b245cnVmZjMzbzU8NUBsbDRmMmRrMjZhLS1kMTFzYSNsbDRmMmRrMjZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715443413356759830"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7715443388165786902",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 101,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oISArPSCIIWAuyof9YEBiiB1uoziiCsWAw5Fwi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JX9OCaLjBmfChDe8qFmYIHD5y0E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261204134058-7715443388165786902-ron-RO.vtt?signature=pCoRkOwDh2QvN25BaCno",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/4406849d2c8ebb07a4fb037945c97b1e/6b201083/video/tos/useast5/tos-useast5-v-0068c799-tx/a7e62d34136d4253a062a0928474c096/?a=1988&bti=ODszNWYuMDE6&&bt=2095&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=amU7O3c5cnBmZjMzbzczNUBpamU7O3c5cnBmZjMzbzczNUBtLmhfMmRjMjZhLS1kMTFzYSNtLmhfMmRjMjZhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oISArPSCIIWAuyof9YEBiiB1uoziiCsWAw5Fwi~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=JX9OCaLjBmfChDe8qFmYIHD5y0E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 969,
+      "shareCount": 18,
+      "playCount": 23200,
+      "collectCount": 62,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715112147537218838",
+      "text": "anul acesta știm sigur că îl cucerim pe Moșu’…🎅🏻 avem combo-ul perfect: biscuiți fragezi și Laptele Pilos pentru🥛🍪 Știi că merită! ❤️ @Lidl Romania #LidlRomania #Pilos #ad",
+      "textLanguage": "ro",
+      "createTime": 1796314533,
+      "createTimeISO": "2026-12-03T16:15:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/a950819e185309989ac2cade02b06e5d/6b1dc1b1/video/tos/no1a/tos-no1a-v-2370-no/osDeEKqImLAA2oyAIWIGl1e0IAB2AtedLIjRlT/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M293c3M5cmRzZjMzbzU8NUBpM293c3M5cmRzZjMzbzU8NUBhMm9iMmQ0XzVhLS1kMTFzYSNhMm9iMmQ0XzVhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7715112167808305942"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7715112147537218838",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 51,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okDmAleI6WImSIyBEWQMea8aImaxAp8dLIRrfj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OCkyZ6oo1pe50MYryWlLoNi429k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261203161533-7715112147537218838-ron-RO.vtt?signature=1keo4Me7DutiDMEJUseAp",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/9a3db87483311147eb78826c7d18afbd/6b201051/video/tos/useast5/tos-useast5-v-0068c799-tx/7a53af204a774070b33c8206bb473910/?a=1988&bti=ODszNWYuMDE6&&bt=2442&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M3h2PHE5cmdzZjMzbzczNUBpM3h2PHE5cmdzZjMzbzczNUBhc29mMmRjXjVhLS1kMTFzYSNhc29mMmRjXjVhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261203161533-7715112147537218838-eng-US.vtt?signature=15OOLeLkMRDBOVkQphe2E",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/6ed49145841c87cca807a9892c2e62c6/6b201051/video/tos/useast5/tos-useast5-v-0068c799-tx/d570ff6239cf458faed921780eb80917/?a=1988&bti=ODszNWYuMDE6&&bt=2442&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M3h2PHE5cmdzZjMzbzczNUBpM3h2PHE5cmdzZjMzbzczNUBhc29mMmRjXjVhLS1kMTFzYSNhc29mMmRjXjVhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/okDmAleI6WImSIyBEWQMea8aImaxAp8dLIRrfj~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OCkyZ6oo1pe50MYryWlLoNi429k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2229,
+      "shareCount": 107,
+      "playCount": 36700,
+      "collectCount": 71,
+      "commentCount": 9,
+      "repostCount": 0,
+      "mentions": [
+        "@Lidl Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7418477900061869089",
+          "name": "lidlromania",
+          "nickName": "Lidl Romania",
+          "profileUrl": "https://www.tiktok.com/@7418477900061869089"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "lidlromania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pilos",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715074536647068950",
+      "text": "😩😩😩",
+      "textLanguage": "un",
+      "createTime": 1796305776,
+      "createTimeISO": "2026-12-03T13:49:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "fpl_lads8",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/211468a4cbc6011bda9c34a68f550c17/6b1dc184/video/tos/no1a/tos-no1a-v-2370-no/oIBEAEumV6AABE7tC5vlaQAXCiYDciAEkZZL4/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M29sOnI5cmU3ZTMzbzU8NUBpM29sOnI5cmU3ZTMzbzU8NUAvbi1xMmRrLWdhLS1kMTFzYSMvbi1xMmRrLWdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/983d1639436fdd3c3b4a380911e8fb0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f12e3136&x-expires=1797260400&x-signature=joe8lAmE80YKnIByjLo5Ql3Buxs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-euttp/983d1639436fdd3c3b4a380911e8fb0f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f12e3136&x-expires=1797260400&x-signature=joe8lAmE80YKnIByjLo5Ql3Buxs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702914756029516566"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7715074536647068950",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owRBNFFEBflfw2Ej3rZsAIkRXmEEIjnXDXc8Eg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=A%2BF28qk79sI81pw%2FR%2F7bVdEk75U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261203134936-7715074536647068950-ron-RO.vtt?signature=1jBbsJmlk0WW5mhlWexa3",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1b7dbda639df2c9f08fa3aebb5b3f485/6b201031/video/tos/useast5/tos-useast5-v-0068c799-tx/bab5ecaec36549e1bdc9eee19df969b4/?a=1988&bti=ODszNWYuMDE6&&bt=11990&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M3Z4eXU5cnNxZjMzbzczNUBpM3Z4eXU5cnNxZjMzbzczNUAxY241MmRjMzVhLS1kMTFzYSMxY241MmRjMzVhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owRBNFFEBflfw2Ej3rZsAIkRXmEEIjnXDXc8Eg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=A%2BF28qk79sI81pw%2FR%2F7bVdEk75U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 33000,
+      "shareCount": 2748,
+      "playCount": 247200,
+      "collectCount": 605,
+      "commentCount": 34,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713898316911643906",
+      "text": "Nu cred că există femeie care să nu recunoască ambalajul albastru și mirosul iconic NIVEA Creme ✨ \n\nDe generații întregi are grijă de pielea noastră în zeci de moduri şi tot descoperim trucuri noi de a o folosi 💌 \n\n#ad #NIVEACreme #100ways @NIVEA ",
+      "textLanguage": "ro",
+      "createTime": 1796031921,
+      "createTimeISO": "2026-11-30T09:45:21.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/cc6ba3b51a447192f0203a22f8bb6beb/6b1dc1b1/video/tos/no1a/tos-no1a-v-2370-no/oERUrFEfWADHgPCzEOAUBqSNDkFbJDzELAWjfA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=am12bnk5cmZuZjMzbzU8NUBpam12bnk5cmZuZjMzbzU8NUAuY2VlMmRzXzNhLS1kMTFzYSMuY2VlMmRzXzNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713898361522309910"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7713898316911643906",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 51,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUkDSSfwEoxGQ2Fgr3SAaiUfBW6RBtEDaQFlzB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=8uupIpwZYp%2BZCj%2B8HsSRaUrkUP0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261130094521-7713898316911643906-ron-RO.vtt?signature=1aqa57SMAv93gxonTpfue",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/919bb0f8bb297a194e5537d5ee583423/6b201051/video/tos/useast5/tos-useast5-v-0068c799-tx/d2604c4c2b2d42a593fce9cc704f91bd/?a=1988&bti=ODszNWYuMDE6&&bt=3128&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ajxuaHc5cmVuZjMzbzczNUBpajxuaHc5cmVuZjMzbzczNUAxLmEtMmRjXzNhLS1kMTFzYSMxLmEtMmRjXzNhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUkDSSfwEoxGQ2Fgr3SAaiUfBW6RBtEDaQFlzB~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=8uupIpwZYp%2BZCj%2B8HsSRaUrkUP0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 15700,
+      "shareCount": 216,
+      "playCount": 2100000,
+      "collectCount": 670,
+      "commentCount": 24,
+      "repostCount": 0,
+      "mentions": [
+        "@NIVEA"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7018070951305446405",
+          "name": "nivea",
+          "nickName": "NIVEA",
+          "profileUrl": "https://www.tiktok.com/@7018070951305446405"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "niveacreme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "100ways",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7713247579382811926",
+      "text": "Anul acesta, Moș Nicolae vine cu un little upgrade pentru rutina de periaj: Oral-B iO Kids cu design Disney Angel ✨💌 Un cadou simpatic și util pentru cei mici 🪥\nPoate îl puneți și voi pe lista de cadouri de Moș Nicolae. 🎁\n@Oral-B Romania #ad #oralbio\n\nAlt text:\nIrina împachetează un cadou de Moș Nicolae pentru Victoria, dezvăluind că este o periuță electrică Oral-B iO Kids cu design Disney Angel. Prezintă periuța și beneficiile ei, apoi surprinde momentul în care Victoria descoperă cadoul și îl folosește pentru prima dată.",
+      "textLanguage": "ro",
+      "createTime": 1795880405,
+      "createTimeISO": "2026-11-28T15:40:05.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/67f3001814cb3d9f879f1a84966c8ff0/6b1dc1c1/video/tos/no1a/tos-no1a-v-2370-no/oMAEKAvEiiBQdhAwEERByrFVXO9Arw1K3CVfAd/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M2hvOGo5cm9pZjMzbzU8NUBpM2hvOGo5cm9pZjMzbzU8NUAvXjU1MmRzXzJhLS1kMTFzYSMvXjU1MmRzXzJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7713247590128667414"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7713247579382811926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owkBCxUAQvcDfxwIGQ5R61fVE3FFV6ErgQsQ46~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3bYihbVERSHiTuOJTJEJxf2CbtY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261128154005-7713247579382811926-ron-RO.vtt?signature=1bfrOizt5fPbjW8ko7vx2",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ef593189344f9f5d3641d73ce9f154a8/6b201061/video/tos/useast5/tos-useast5-v-0068c799-tx/9119247e8c884d4da5116db1d89aa315/?a=1988&bti=ODszNWYuMDE6&&bt=2221&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M3VzZHI5cndpZjMzbzczNUBpM3VzZHI5cndpZjMzbzczNUBvbGVgMmRjXjJhLS1kMTFzYSNvbGVgMmRjXjJhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/owkBCxUAQvcDfxwIGQ5R61fVE3FFV6ErgQsQ46~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=3bYihbVERSHiTuOJTJEJxf2CbtY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 3848,
+      "shareCount": 36,
+      "playCount": 272600,
+      "collectCount": 217,
+      "commentCount": 5,
+      "repostCount": 0,
+      "mentions": [
+        "@Oral-B Romania"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7420340857171821601",
+          "name": "oralb.ro",
+          "nickName": "Oral-B Romania",
+          "profileUrl": "https://www.tiktok.com/@7420340857171821601"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "oralbio",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712833359470136598",
+      "text": "✨ astăzi și mâine poți folosi codul: selfmadeblack pentru 30% reducere la varianta single @Self Made Project ",
+      "textLanguage": "ro",
+      "createTime": 1795783963,
+      "createTimeISO": "2026-11-27T12:52:43.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9fd1a979e93c296887f5c336f6318600/6b1dc1ba/video/tos/no1a/tos-no1a-v-2370-no/oIRUifXS7g1JDLAIAgiECdBkfFCFIKTRrA0NAA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=ajM0ZGs5cjpxZjMzbzU8NUBpajM0ZGs5cjpxZjMzbzU8NUA1bzMwMmRjbjFhLS1kMTFzYSM1bzMwMmRjbjFhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7712833385378417430"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7712833359470136598",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocrofv5HMQgRqSfmAFWGIGjVfD8pWjLQQCAMIE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=RR975zs%2F6ezvpSJUYabPct%2F33C4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261127125243-7712833359470136598-ron-RO.vtt?signature=1rnLWtgDpW7nrWCDjywRi",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/b5f5212da01c142085f6d5892e5b0a7c/6b20105a/video/tos/useast5/tos-useast5-v-0068c799-tx/4d5b2e48ce404f21b166d7dbfc74ad02/?a=1988&bti=ODszNWYuMDE6&&bt=2208&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ank7dnE5cmxxZjMzbzczNUBpank7dnE5cmxxZjMzbzczNUBuL21sMmRrbTFhLS1kMTFzYSNuL21sMmRrbTFhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocrofv5HMQgRqSfmAFWGIGjVfD8pWjLQQCAMIE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=RR975zs%2F6ezvpSJUYabPct%2F33C4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 358,
+      "shareCount": 6,
+      "playCount": 17000,
+      "collectCount": 17,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [
+        "@Self Made Project"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7598087824717956118",
+          "name": "self.madeproject",
+          "nickName": "Self Made Project",
+          "profileUrl": "https://www.tiktok.com/@7598087824717956118"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711404404418563350",
+      "text": "🧘🏻‍♀️🧘🏻‍♀️🧘🏻‍♀️",
+      "textLanguage": "un",
+      "createTime": 1795451257,
+      "createTimeISO": "2026-11-23T16:27:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Beat Goes On",
+        "musicAuthor": "The All Seeing I",
+        "musicOriginal": false,
+        "musicAlbum": "Pickled Eggs and Sherbet",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o8AW1xhAD6KhWKfsTpUOYZBoXJwNZUMkJO0IUz",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oYNa7EJDAeACAfZFfAPzDAFwEiAX9AEBGRHC2g~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/oYNa7EJDAeACAfZFfAPzDAFwEiAX9AEBGRHC2g~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "6705085093213374465"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7711404404418563350",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 58,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEr4kRECjBdIGAFRfFAIxYKCPBEsgHfk5iaDEo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=psLUafkQ7dDfCy6ZpXSF%2FNJ5PP4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oEr4kRECjBdIGAFRfFAIxYKCPBEsgHfk5iaDEo~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=psLUafkQ7dDfCy6ZpXSF%2FNJ5PP4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 696,
+      "shareCount": 2,
+      "playCount": 19900,
+      "collectCount": 14,
+      "commentCount": 2,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7711077372572798230",
+      "text": "🧘🏻‍♀️🧘🏻‍♀️",
+      "textLanguage": "un",
+      "createTime": 1795375115,
+      "createTimeISO": "2026-11-22T19:18:35.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/96615d58d4172aeb6c964971e6678800/6b1dc1bc/video/tos/no1a/tos-no1a-v-2370-no/ok1AEDoKBBi2DwAA9QvAfiAwACy7GEy8EagEPA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=ajtqZmo5cjZuZjMzbzU8NUBpajtqZmo5cjZuZjMzbzU8NUByNGRyMmRjLS5hLS1kMTFzYSNyNGRyMmRjLS5hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7711077387129408278"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7711077372572798230",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 62,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0hfHDIDWDQol0bFEH3nEAIfIL8DfB2AhjIAs4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9nawBLo3LjB3Etz0VBzlqxoXT4M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261122191835-7711077372572798230-ron-RO.vtt?signature=rVilUWS7ULcd6RpKj2SY",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/8b1cfa4214d1ef9b4a519ea813d9601a/6b20105c/video/tos/useast5/tos-useast5-v-0068c799-tx/053b41612df148baae0b45f0c6b6bcb6/?a=1988&bti=ODszNWYuMDE6&&bt=1516&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ajhrcm45cnhtZjMzbzczNUBpajhrcm45cnhtZjMzbzczNUBka2NjMmQ0cy5hLS1kMTFzYSNka2NjMmQ0cy5hLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o0hfHDIDWDQol0bFEH3nEAIfIL8DfB2AhjIAs4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=9nawBLo3LjB3Etz0VBzlqxoXT4M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 541,
+      "shareCount": 10,
+      "playCount": 23400,
+      "collectCount": 11,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710697200090631446",
+      "text": "😂😂😂",
+      "textLanguage": "un",
+      "createTime": 1795286598,
+      "createTimeISO": "2026-11-21T18:43:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "i woke up",
+        "musicAuthor": "Testicuz",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/4208895d46af6d88714c4ead20d0267e/6b1dc18a/video/tos/useast5/tos-useast5-v-27dcd7-tx/147180cc84f8411780854b29d516d5f0/?a=1233&bti=ODszNWYuMDE6&&bt=126&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mp4&rc=M2lydTk6ZnloPDMzZzU8NEBpM2lydTk6ZnloPDMzZzU8NEBuLmBqcjRvY2tgLS1kMS9zYSNuLmBqcjRvY2tgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00070000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7343260750695104555~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2a83751e&x-expires=1797260400&x-signature=T%2F5hmZJzo0Pg%2FZlO5nYia%2BepVwQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/7343260750695104555~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=2a83751e&x-expires=1797260400&x-signature=T%2F5hmZJzo0Pg%2FZlO5nYia%2BepVwQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7092861514540993323"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7710697200090631446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 6,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMFXkIFWAAp4LBCDEegeUj5DIgBfIgibIFGAID~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UDaIQu1xYom1H6XB7zwd80Utumw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMFXkIFWAAp4LBCDEegeUj5DIgBfIgibIFGAID~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=UDaIQu1xYom1H6XB7zwd80Utumw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 28700,
+      "shareCount": 607,
+      "playCount": 394600,
+      "collectCount": 248,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710684699508837655",
+      "text": "Swipe pentru big sis advice 🎀 Câteva lucruri pe care mi-aș fi dorit să le știu mai devreme despre epilarea zonei intime și rutina mea cu Gillette Venus🫧💗\n\n@Gillette Venus #GilletteVenus  #GilletteVenusEverythingShower #ColdSeasonSelfCare #SelfCareRoutine #ad\n\nAlt text:\nSlide 1: Irina stă pe un pat, într-un decor feminin, cu lenjerie roz. Lângă ea se află produsele Gillette Venus pentru zona intimă. Imaginea introduce o serie de sfaturi despre îngrijirea personală.\n\nSlide 2: Irina poartă un halat de baie și se privește în oglindă, într-un cadru relaxat, după duș. Imaginea însoțește un mesaj despre iritațiile și punctele roșii care pot apărea după epilare.\n\nSlide 3: Produsele Gillette Venus pentru zona intimă sunt așezate pe o tăviță. Cadrul pune accent pe produsele dedicate îngrijirii zonei bikinilor.\n\nSlide 4: Prim-plan cu textura gelului 2 în 1 Gillette Venus pentru zona intimă, folosit pentru curățarea pielii și pregătirea acesteia înainte de ras.\n\nSlide 5: Produsul Gillette Venus pentru scurtarea părului din zona intimă este așezat pe un prosop. Imaginea ilustrează etapa de pregătire a părului înainte de ras.\n\nSlide 6: Prim-plan cu aparatul de ras Gillette Venus pentru zona intimă, evidențiind capul de ras de dimensiuni reduse și bara anti-iritații.\n\nSlide 7: Cadru final dedicat rutinei de îngrijire a zonei intime, cu produsele Gillette Venus și mesajul „Mai multă grijă, mai puține iritații”.",
+      "textLanguage": "ro",
+      "createTime": 1795283687,
+      "createTimeISO": "2026-11-21T17:54:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Gillette Venus",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/9e9158ac64156bd8af43f00014018809/6b1dc19c/video/tos/useast5/tos-useast5-v-27dcd7-tx/os0HP5MMQ6ZDDCfMAZk2ZfEUFoET4He0FhAgWI/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=NGg1ZTpkNjc6ZDk0OzozOkBpanN2OnQ5cnBzczMzZzU8NEAzYi8yYy0uXmExMWNeLV4uYSNkLV81MmRjcHBgLS1kMS9zcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00088000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5b8b5fbc023746daf21a3f73d4378f9a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=589c588f&x-expires=1797260400&x-signature=SqtJjgBLPfZT%2BLnGNl%2BzXcBReKQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/5b8b5fbc023746daf21a3f73d4378f9a~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=589c588f&x-expires=1797260400&x-signature=SqtJjgBLPfZT%2BLnGNl%2BzXcBReKQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7384107166426336043"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7710684699508837655",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbc7942340534fd7ae9de1776842a567~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=zKgUcI4VMKjDNv0gGTOKvdFnaRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbc7942340534fd7ae9de1776842a567~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=zKgUcI4VMKjDNv0gGTOKvdFnaRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 170,
+      "shareCount": 17,
+      "playCount": 21500,
+      "collectCount": 20,
+      "commentCount": 3,
+      "repostCount": 0,
+      "mentions": [
+        "@Gillette Venus"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6906493837049709573",
+          "name": "gillettevenus",
+          "nickName": "Gillette Venus",
+          "profileUrl": "https://www.tiktok.com/@6906493837049709573"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gillettevenus",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gillettevenuseverythingshower",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "coldseasonselfcare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "selfcareroutine",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbc7942340534fd7ae9de1776842a567~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=zKgUcI4VMKjDNv0gGTOKvdFnaRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbc7942340534fd7ae9de1776842a567~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=zKgUcI4VMKjDNv0gGTOKvdFnaRs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/699ead3a6d5848558d37d142bfbf39bb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=X17TVigCF%2FnjxtDdOVw0AYt%2BAuA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/699ead3a6d5848558d37d142bfbf39bb~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=X17TVigCF%2FnjxtDdOVw0AYt%2BAuA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dacf09cac7f649bf935c7eb2597e9c91~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Uc9oOiukddf5%2FLK9LcSOl9kM7N0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dacf09cac7f649bf935c7eb2597e9c91~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=Uc9oOiukddf5%2FLK9LcSOl9kM7N0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/5a881eb490524acbbadba3765bc454ef~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=5kQEEyD30AJyc3xyPqgoLasz3XE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/5a881eb490524acbbadba3765bc454ef~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=5kQEEyD30AJyc3xyPqgoLasz3XE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/064757a61025447b9edb3aac28707468~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=io%2Fk76N5772zmFZ9lOpziNgKYZ4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/064757a61025447b9edb3aac28707468~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=io%2Fk76N5772zmFZ9lOpziNgKYZ4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/3d62450e6e2e46b9b851544ba478351b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=3Owt%2Bx8VO4FkKgKvR%2Fv54pXRaxw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/3d62450e6e2e46b9b851544ba478351b~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=3Owt%2Bx8VO4FkKgKvR%2Fv54pXRaxw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/58d1c97d3e904074903d77e8441757bd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BnNU2I461Qxuyr2bvZwrlv7R1U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/58d1c97d3e904074903d77e8441757bd~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=BnNU2I461Qxuyr2bvZwrlv7R1U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710565508034153750",
+      "text": "👯‍♀️👯‍♀️👯‍♀️",
+      "textLanguage": "un",
+      "createTime": 1795255938,
+      "createTimeISO": "2026-11-21T10:12:18.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Copines",
+        "musicAuthor": "Aya Nakamura",
+        "musicOriginal": false,
+        "musicAlbum": "NAKAMURA (Deluxe Edition)",
+        "playUrl": "https://sf19.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oESam3W5LgMevGRFGYfA8fQbTkwOzVbDgnbCIC",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/1eff3bcceb0a42b39d05a7e352a7522a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/1eff3bcceb0a42b39d05a7e352a7522a~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7587452073274592022"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7710565508034153750",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4AFRzrTM3RqEBSEFWAYEQQDCgekAGiBOifmQ4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=TAdsxytP4lBZo73lW6XqbMoyA%2FU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/o4AFRzrTM3RqEBSEFWAYEQQDCgekAGiBOifmQ4~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=TAdsxytP4lBZo73lW6XqbMoyA%2FU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 71000,
+      "shareCount": 2229,
+      "playCount": 500600,
+      "collectCount": 1132,
+      "commentCount": 44,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7710260118469971202",
+      "text": "🕺",
+      "textLanguage": "un",
+      "createTime": 1795184832,
+      "createTimeISO": "2026-11-20T14:27:12.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Shotta's",
+        "musicAuthor": "Season 25",
+        "musicOriginal": false,
+        "musicAlbum": "Shotta's.",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o4TiIYBqBgmMtLZJ1iXPfOKCj6DB4iy5eQ536t",
+        "coverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/osDA8PL3EEWUYPyCZYairzBU1BiOAAvhUA7Av~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common.tiktokcdn-us.com/tos-alisg-v-2774/osDA8PL3EEWUYPyCZYairzBU1BiOAAvhUA7Av~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7688648852359251969"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7710260118469971202",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 13,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQW3WF7EEQMQgBAHFAfiwe8ARo7PrDk3FFCMBO~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OKdAQkptUqIP1jk%2BRk33h5WCWyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQW3WF7EEQMQgBAHFAfiwe8ARo7PrDk3FFCMBO~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=OKdAQkptUqIP1jk%2BRk33h5WCWyk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 15900,
+      "shareCount": 407,
+      "playCount": 259600,
+      "collectCount": 412,
+      "commentCount": 15,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7709586716327169302",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1795028045,
+      "createTimeISO": "2026-11-18T18:54:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "-",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/fee68eadfe270b5d561a06f964982c8e/6b1dc199/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oQltCjaBi62QZRAdAAoANdREaFDvDuiAVAE0s/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=Mzs4OnQ5cmtuZTMzaTU8NEBpMzs4OnQ5cmtuZTMzaTU8NEAtb19vMmRrM2VhLS1kMTJzYSMtb19vMmRrM2VhLS1kMTJzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3630b371&x-expires=1797260400&x-signature=gS8M%2BkVriGx4Axw4AmPOwxZPdro%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3630b371&x-expires=1797260400&x-signature=gS8M%2BkVriGx4Axw4AmPOwxZPdro%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702073721468635934"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7709586716327169302",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b1a75fb96432469090599fe04b0ceed3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=eFKOXcUxw16DRfHOFjeipBcS80M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b1a75fb96432469090599fe04b0ceed3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=eFKOXcUxw16DRfHOFjeipBcS80M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 9259,
+      "shareCount": 105,
+      "playCount": 86000,
+      "collectCount": 150,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b1a75fb96432469090599fe04b0ceed3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=eFKOXcUxw16DRfHOFjeipBcS80M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/b1a75fb96432469090599fe04b0ceed3~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=eFKOXcUxw16DRfHOFjeipBcS80M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/822c77ebfc384fa8bc32949735d74df9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=cCOCWt3pDv42Q1JkHToFzN9e1fM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/822c77ebfc384fa8bc32949735d74df9~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=cCOCWt3pDv42Q1JkHToFzN9e1fM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cbe4bd58282741b2a3afb8718da72855~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=GZVzoQciklpz2sBLbEFg6QwuEDM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/cbe4bd58282741b2a3afb8718da72855~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=GZVzoQciklpz2sBLbEFg6QwuEDM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708837942613085462",
+      "text": "💌✨",
+      "textLanguage": "un",
+      "createTime": 1794853706,
+      "createTimeISO": "2026-11-16T18:28:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Candle & Cream",
+        "musicAuthor": "bullbeauty",
+        "musicOriginal": false,
+        "musicAlbum": "Candle & Cream",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/oEC7BtVpQidQCZTMCkbfBi4GYBc2qfI65C95Bg",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o0WAAEY6OsBhvAwUJAAprEaK4GbUTAsiT9iRv~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/o0WAAEY6OsBhvAwUJAAprEaK4GbUTAsiT9iRv~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7573894036047562769"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7708837942613085462",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 67,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUfjteEH1ZV3r7I0IqsYSwAEDfAPFLBKUDRV0I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FEDybv%2FrGHOsbEHgUc4nH7Tq38s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261116182826-7708837942613085462-ron-RO.vtt?signature=1cCQy10AVXkZudl1URYoa",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/1986721c781b92a22c137c3aae960190/6b201061/video/tos/useast5/tos-useast5-v-0068c799-tx/8d13e53af51649258526f14ee49921a0/?a=1988&bti=ODszNWYuMDE6&&bt=2159&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ajhkZ3A5cjluZTMzbzczNUBpajhkZ3A5cjluZTMzbzczNUBjaF9pMmQ0anFhLS1kMTFzYSNjaF9pMmQ0anFhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oUfjteEH1ZV3r7I0IqsYSwAEDfAPFLBKUDRV0I~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FEDybv%2FrGHOsbEHgUc4nH7Tq38s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 6350,
+      "shareCount": 278,
+      "playCount": 92600,
+      "collectCount": 496,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708471472859352342",
+      "text": "👩🏻‍🍳👩🏻‍🍳",
+      "textLanguage": "un",
+      "createTime": 1794768382,
+      "createTimeISO": "2026-11-15T18:46:22.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Teacup After Rain",
+        "musicAuthor": "Bike Bell Whisper",
+        "musicOriginal": false,
+        "musicAlbum": "Nightsong Melodies",
+        "playUrl": "https://sf16.tiktokcdn-us.com/obj/tos-alisg-ve-2774/o0YGf4g0QE3wGNFBN3UakD6CpYevEtAfAFAF6z",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYFRGA5TeFCOBAlAEoADDzNCGV4fE9jAabfAED~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oYFRGA5TeFCOBAlAEoADDzNCGV4fE9jAabfAED~tplv-tiktokx-cropcenter:200:200.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast5",
+        "musicId": "7661308675801942026"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7708471472859352342",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 149,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocIDSRlSEnFIQhFAVMZAmfff921jD6I8zQLZNQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=G7MejuAp0deuXnm1wPQdDyDBdvo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261115184622-7708471472859352342-ron-RO.vtt?signature=1DaXfJ1V1TF7MnBTZso2V",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/ac3e938060246e34b609d40655931ca5/6b2010b3/video/tos/useast5/tos-useast5-v-0068c799-tx/30ad90602a944fa6838462b3da5afbed/?a=1988&bti=ODszNWYuMDE6&&bt=2050&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=amZmPHQ5cmh5ZTMzbzczNUBpamZmPHQ5cmh5ZTMzbzczNUBoZGpzMmRrb3BhLS1kMTFzYSNoZGpzMmRrb3BhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocIDSRlSEnFIQhFAVMZAmfff921jD6I8zQLZNQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=G7MejuAp0deuXnm1wPQdDyDBdvo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 36300,
+      "shareCount": 7433,
+      "playCount": 334300,
+      "collectCount": 1125,
+      "commentCount": 94,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708348116604439830",
+      "text": "nu mi-e dor de blond, dar am învățat că indiferent de look, părul meu merită aceeași grijă: GLISS Ultimate Repair For Every You ✨💌 @schwarzkopf global #ad #Schwarzkopf #ForEveryYou #GlissUltimateRepair",
+      "textLanguage": "ro",
+      "createTime": 1794739665,
+      "createTimeISO": "2026-11-15T10:47:45.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/ef0d25fae8b2fce4c70483e884abb462/6b1dc1b7/video/tos/no1a/tos-no1a-v-2370-no/osdYjiacA59RDiiPZNvAvx6BWBo1CdEHAElAm/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M3c1aGs5cm9yZTMzbzU8NUBpM3c1aGs5cm9yZTMzbzU8NUBfMmliMmQ0b3BhLS1kMTFzYSNfMmliMmQ0b3BhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7708348166864718614"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7708348116604439830",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 57,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oI0IUexm9AejGf4gKXQIAPDINL8LgiJ3VyuS2P~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mbR0JhwWEn6dC2FYQgHmb4BpOcQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261115104745-7708348116604439830-ron-RO.vtt?signature=DVo5wXOloJsKDLH4Eqz3",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/d5eb74281426ecd3b90609ea9b6fa612/6b201057/video/tos/useast5/tos-useast5-v-0068c799-tx/5788ea9df983406cbc9aa6f9e4ab4a3f/?a=1988&bti=ODszNWYuMDE6&&bt=2437&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=anZxZW45cmtyZTMzbzczNUBpanZxZW45cmtyZTMzbzczNUBmcmIvMmRzb3BhLS1kMTFzYSNmcmIvMmRzb3BhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oI0IUexm9AejGf4gKXQIAPDINL8LgiJ3VyuS2P~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=mbR0JhwWEn6dC2FYQgHmb4BpOcQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1543,
+      "shareCount": 61,
+      "playCount": 53600,
+      "collectCount": 169,
+      "commentCount": 13,
+      "repostCount": 0,
+      "mentions": [
+        "@schwarzkopf global"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6749067982453130245",
+          "name": "schwarzkopf_global",
+          "nickName": "schwarzkopf global",
+          "profileUrl": "https://www.tiktok.com/@6749067982453130245"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "schwarzkopf",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "foreveryyou",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "glissultimaterepair",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7707275133731212566",
+      "text": "✨skincare girlies, avem o nouă obsesie - Revitalift Filler PDRN+ Serum de la L’Oréal Paris, cu PDRN+ vegan și 3 tipuri de acid hialuronic. \nten hidratat, neted și luminos. the GLOW???🤌🏻🤍\n@L’Oréal Paris #skincare #pdrn #revitaliftfiller #paidprojectbylorealparis",
+      "textLanguage": "ro",
+      "createTime": 1794489836,
+      "createTimeISO": "2026-11-12T13:23:56.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/74d2d1212dde1b009763409b2dc0fc3a/6b1dc1b2/video/tos/no1a/tos-no1a-v-2370-no/oMYvSAIGVDepgpALIAA34EQ0oLTWe67AVTQePd/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=Mztta3Q5cnV1ZTMzbzU8NUBpMztta3Q5cnV1ZTMzbzU8NUAwLV5iMmRrb25hLS1kMTFzYSMwLV5iMmRrb25hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7707275142304631554"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7707275133731212566",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMIq6s4jVgfuIePLQV3AwsMjXz8NADeQPg2WKg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FLapHQwqa6N%2FSCkoQMAuTbCE8CM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261112132356-7707275133731212566-ron-RO.vtt?signature=quTeKP6d8mdDrvgxilvT",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/79f3deb195241a9839a812059eda3fe0/6b201052/video/tos/useast5/tos-useast5-v-0068c799-tx/8c32601c1cce414490dd2749c7fd460e/?a=1988&bti=ODszNWYuMDE6&&bt=2543&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=ajhodnY5cjl1ZTMzbzczNUBpajhodnY5cjl1ZTMzbzczNUBhaXNjMmRjb25hLS1kMTFzYSNhaXNjMmRjb25hLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oMIq6s4jVgfuIePLQV3AwsMjXz8NADeQPg2WKg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=%2FLapHQwqa6N%2FSCkoQMAuTbCE8CM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 1768,
+      "shareCount": 27,
+      "playCount": 170400,
+      "collectCount": 176,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [
+        "@L’Oréal Paris"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6836085430951101446",
+          "name": "lorealparis",
+          "nickName": "L’Oréal Paris",
+          "profileUrl": "https://www.tiktok.com/@6836085430951101446"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "skincare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "pdrn",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "revitaliftfiller",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "paidprojectbylorealparis",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706596838975245591",
+      "text": "✨🕺",
+      "textLanguage": "un",
+      "createTime": 1794331910,
+      "createTimeISO": "2026-11-10T17:31:50.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/956220633e92db0b91210ecc2a7b8564/6b1dc1df/video/tos/no1a/tos-no1a-v-2370-no/o4tfLfeGIECdT5VoDVzsD52qzDQEOIoALAAXEA/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M3B5aWo5cjVvZTMzbzU8NUBpM3B5aWo5cjVvZTMzbzU8NUBqZ3NkMmRzXm1hLS1kMTFzYSNqZ3NkMmRzXm1hLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7706596874542746390"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7706596838975245591",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 97,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocq8nmiVIW1eBtaEI01zsFA6CRFQhkfCjgdDTE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=300SOZ4dHYQxKRf9hcC%2Btx2Fd78%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261110173150-7706596838975245591-ron-RO.vtt?signature=1Mw47Af7F2End0td6XsQ9",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/79bd4d11dc321a0e2c5b1e5f52d6b1fe/6b20107f/video/tos/useast5/tos-useast5-v-0068c799-tx/1837669a1a5a482bad974944e5b3b359/?a=1988&bti=ODszNWYuMDE6&&bt=2443&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M2t1am05cndvZTMzbzczNUBpM2t1am05cndvZTMzbzczNUBjYTYzMmQ0Nm1hLS1kMTFzYSNjYTYzMmQ0Nm1hLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ocq8nmiVIW1eBtaEI01zsFA6CRFQhkfCjgdDTE~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=300SOZ4dHYQxKRf9hcC%2Btx2Fd78%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 2149,
+      "shareCount": 65,
+      "playCount": 41000,
+      "collectCount": 332,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704613708160355606",
+      "text": "@Gina ",
+      "textLanguage": "un",
+      "createTime": 1793870176,
+      "createTimeISO": "2026-11-05T09:16:16.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "ChildhoodNostalgia",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/09fd0ad90de1c654e30a2e4ce853eae6/6b1dc1ba/video/tos/useast2a/tos-useast2a-v-2370-euttp/oEAriIvVDEDjuEqoCTFAPmJ7EBfRmADEEoQeUx/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=MzdnaW85cmg7dTMzZjU8M0BpMzdnaW85cmg7dTMzZjU8M0BrM2kyMmRzaC9gLS1kMWNzYSNrM2kyMmRzaC9gLS1kMWNzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00050000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cb7c85b07182c42d6660dbf890681d37~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3ebac83e&x-expires=1797260400&x-signature=zmIYS%2FM0AwBmf54d5gWbRUAnXug%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/cb7c85b07182c42d6660dbf890681d37~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=3ebac83e&x-expires=1797260400&x-signature=zmIYS%2FM0AwBmf54d5gWbRUAnXug%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7405195664927607584"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7704613708160355606",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbb967536f8c461cb0ea295503aef73f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0h%2Br3aOlm58u%2FMCLpRx%2FLXv497E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbb967536f8c461cb0ea295503aef73f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=0h%2Br3aOlm58u%2FMCLpRx%2FLXv497E%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+      },
+      "diggCount": 5760,
+      "shareCount": 167,
+      "playCount": 71300,
+      "collectCount": 122,
+      "commentCount": 6,
+      "repostCount": 0,
+      "mentions": [
+        "@Gina"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6698449462313010182",
+          "name": "ginabala",
+          "nickName": "Gina",
+          "profileUrl": "https://www.tiktok.com/@6698449462313010182"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbb967536f8c461cb0ea295503aef73f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=PBt71DrIzxNp2jXLRAmlmziReZs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/dbb967536f8c461cb0ea295503aef73f~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=PBt71DrIzxNp2jXLRAmlmziReZs%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/253b475f939e4e6db4d578e775fbdf5e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=mAZOqtWDd84d%2FqF917fHlueZobE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-i-photomode-no/253b475f939e4e6db4d578e775fbdf5e~tplv-photomode-image.jpeg?dr=9616&x-expires=1797260400&x-signature=mAZOqtWDd84d%2FqF917fHlueZobE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7704350382973127958",
+      "text": "chiar dacă e frig, nu renunț la pielea fină 🐬 \n\n3 pași simpli pentru piele de delfin cu Gillette Venus Pro ComfortGlide 🫧\n@Gillette Venus #GilletteVenus  #GilletteVenusEverythingShower #ColdSeasonSelfCare #SelfCareRoutine #ad\n\nAlt text: În videoclip, Irina prezintă rutina ei în 3 pași pentru o piele fină, chiar și în sezonul rece. La început, vorbește în fața camerei și arată un cadru cu picioarele neepilate. Apoi prezintă cei 3 pași: exfolierea pielii cu o zi înainte de epilare, îndepărtarea părului cu aparatul de ras Gillette Venus Pro ComfortGlide, ale cărui bare hidratante se activează la contactul cu apa, și aplicarea unei creme hidratante. Videoclipul se încheie cu un prim-plan al pielii fine și hidratate, rezultatul rutinei pe care Irina o numește „dolphin skin”.",
+      "textLanguage": "ro",
+      "createTime": 1793808865,
+      "createTimeISO": "2026-11-04T16:14:25.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/71e654ad74067d3a8a56205a210b6d4c/6b1dc1b1/video/tos/no1a/tos-no1a-v-2370-no/o8JH6FjNC3AIDAeqO1kFEnq6IBqfZAOWogDsUc/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=ajR1OHU5cnJvZTMzbzU8NUBpajR1OHU5cnJvZTMzbzU8NUBnXjVrMmRzZ2lhLS1kMTFzYSNnXjVrMmRzZ2lhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7704350392746822422"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7704350382973127958",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 51,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oojGrQS5WfVAknOsVwI8DL1IjLeGDAOIDQe38x~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6vsAVbdEKP%2BLRV%2FjFwiD2RNww6A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261104161425-7704350382973127958-eng-US.vtt?signature=SilIvyaBa5J3CAXObzCc",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/7ff9e6aa9e2665ab0f629b4f19748a60/6b201051/video/tos/useast5/tos-useast5-v-0068c799-tx/bcd893e42d9f4ce18074d02b0ec76cdb/?a=1988&bti=ODszNWYuMDE6&&bt=1763&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M3I6dHk5cnFvZTMzbzczNUBpM3I6dHk5cnFvZTMzbzczNUBtcGhkMmQ0Z2lhLS1kMTFzYSNtcGhkMmQ0Z2lhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261104161425-7704350382973127958-ron-RO.vtt?signature=XOB1C45YCRfgZFic3upL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/45afeb35eec5a6e823734b4c97a03a80/6b201051/video/tos/useast5/tos-useast5-v-0068c799-tx/a736e1cc19334a2bb604f3efe1acd015/?a=1988&bti=ODszNWYuMDE6&&bt=1763&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M3I6dHk5cnFvZTMzbzczNUBpM3I6dHk5cnFvZTMzbzczNUBtcGhkMmQ0Z2lhLS1kMTFzYSNtcGhkMmQ0Z2lhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oojGrQS5WfVAknOsVwI8DL1IjLeGDAOIDQe38x~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=6vsAVbdEKP%2BLRV%2FjFwiD2RNww6A%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 460,
+      "shareCount": 25,
+      "playCount": 23100,
+      "collectCount": 58,
+      "commentCount": 7,
+      "repostCount": 0,
+      "mentions": [
+        "@Gillette Venus"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6906493837049709573",
+          "name": "gillettevenus",
+          "nickName": "Gillette Venus",
+          "profileUrl": "https://www.tiktok.com/@6906493837049709573"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "gillettevenus",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "gillettevenuseverythingshower",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "coldseasonselfcare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "selfcareroutine",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ad",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703303139666971926",
+      "text": "camitzuuuuu 🐈‍⬛",
+      "textLanguage": "eu",
+      "createTime": 1793565033,
+      "createTimeISO": "2026-11-01T20:30:33.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "⦻.𝖘𝖈𝖆𝖗𝖑𝖞.⦻",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/12ec4fa18d015063916f5f528f1a00ae/6b1dc18c/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oIFiTAfnuCPCELYAEihYFJEBVBzfI87AUDaAID/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=ajhwdms5cjlyeDMzaTU8NEBpajhwdms5cjlyeDMzaTU8NEBqLzQtMmQ0ZXBgLS1kMTJzYSNqLzQtMmQ0ZXBgLS1kMTJzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00078000",
+        "coverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/fdcbc3dcbe36309d274cfff9b04d22f6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1ab41ac8&x-expires=1797260400&x-signature=x4JpKBCOt7UcdVHniwnkGdBmFiI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/fdcbc3dcbe36309d274cfff9b04d22f6~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=1ab41ac8&x-expires=1797260400&x-signature=x4JpKBCOt7UcdVHniwnkGdBmFiI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7474155050458172190"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7703303139666971926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 14,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osADniBOhcpWBoYkIPwAeuCxwyitCjuIX15XIN~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=eS9tQtTGCuUukhOVLPKtMofA4PI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/osADniBOhcpWBoYkIPwAeuCxwyitCjuIX15XIN~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=eS9tQtTGCuUukhOVLPKtMofA4PI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 39900,
+      "shareCount": 443,
+      "playCount": 333200,
+      "collectCount": 461,
+      "commentCount": 32,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7703116524877352214",
+      "text": "un așa truc nu are cum să rămână secret… 🤭 dacă ai goluri în păr, fire albe sau rădăcini crescute, try Magic Retouch de la L’Oréal Paris ✨ #paidprojectbylorealparis #haircare #magicretouch @L’Oréal Paris ",
+      "textLanguage": "ro",
+      "createTime": 1793521592,
+      "createTimeISO": "2026-11-01T08:26:32.000Z",
+      "isAd": true,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/cd8c6bcf282a794f040154348bfbc8e8/6b1dc1a5/video/tos/no1a/tos-no1a-v-2370-no/oYQm9QrJef6Xf3AbGWQuLmLOTAAGbAepI3QARu/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=MzV1d3Q5cmhpZTMzbzU8NUBpMzV1d3Q5cmhpZTMzbzU8NUBsay9eMmRzY2dhLS1kMTFzYSNsay9eMmRzY2dhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7703116543483235094"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7703116524877352214",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQRebpEQQFgqBO5fC9FkmrzaE7d2QEAHDBvRH3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=M6JqghpJu9du%2BHJqPFOb%2BPzmH2s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261101082632-7703116524877352214-eng-US.vtt?signature=5PpEOWT8pdDyDOrBkaYl",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/f4f12ac7d5259fe23905e058019fbe9c/6b201045/video/tos/useast5/tos-useast5-v-0068c799-tx/d92adb807e494a37b1d23da2b863a9a0/?a=1988&bti=ODszNWYuMDE6&&bt=2470&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M2dmcnU5cmppZTMzbzczNUBpM2dmcnU5cmppZTMzbzczNUBlbl9lMmRjYmdhLS1kMTFzYSNlbl9lMmRjYmdhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/z4cPSseHTlMEQ97aV/records/subtitle-irinadeaco-20261101082632-7703116524877352214-ron-RO.vtt?signature=vOxnd1Qpd7SAqb1ZDr6z",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16m-webapp.tiktokcdn-us.com/10d5862b3b1b72998aa9b9ac48251051/6b201045/video/tos/useast5/tos-useast5-v-0068c799-tx/a7875d16ad0946fe8734205287cca48f/?a=1988&bti=ODszNWYuMDE6&&bt=2470&ft=aEKq_qT0mIoPD12SzF4S3wUyAmAbMeF~O5&mime_type=video_mp4&rc=M2dmcnU5cmppZTMzbzczNUBpM2dmcnU5cmppZTMzbzczNUBlbl9lMmRjYmdhLS1kMTFzYSNlbl9lMmRjYmdhLS1kMTFzcw%3D%3D&l=20261212154950F6914F500CD2B75C3AFF&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oQRebpEQQFgqBO5fC9FkmrzaE7d2QEAHDBvRH3~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=M6JqghpJu9du%2BHJqPFOb%2BPzmH2s%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 13900,
+      "shareCount": 1065,
+      "playCount": 4000000,
+      "collectCount": 2293,
+      "commentCount": 66,
+      "repostCount": 0,
+      "mentions": [
+        "@L’Oréal Paris"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6836085430951101446",
+          "name": "lorealparis",
+          "nickName": "L’Oréal Paris",
+          "profileUrl": "https://www.tiktok.com/@6836085430951101446"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "paidprojectbylorealparis",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "haircare",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "magicretouch",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": true,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7702761910437203203",
+      "text": "🤫🤫🤫",
+      "textLanguage": "un",
+      "createTime": 1793439021,
+      "createTimeISO": "2026-10-31T09:30:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "sunet original",
+        "musicAuthor": "Irina Manea 𝜗𝜚˚⋆",
+        "musicOriginal": true,
+        "playUrl": "https://v16m.tiktokcdn-us.com/cb07f159190eba38d7e1c3101cfa68f1/6b1dc197/video/tos/no1a/tos-no1a-v-2370-no/ocaOlQNWCzLtYuAE4AvBltuS4i1A7iABD5ZEd/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=GSDrKInz7ThVLYcVXq8Zmo&mime_type=audio_mpeg&rc=M2c2cXM5cmV1ZTMzbzU8NUBpM2c2cXM5cmV1ZTMzbzU8NUBwM15qMmRrXmZhLS1kMTFzYSNwM15qMmRrXmZhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212154950F6914F500CD2B75C3AFF&btag=e00078000",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-maliva-avt-0068/3341f24768f3d05b49eeba99ac25fe6f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=ff5d00e9&x-expires=1797260400&x-signature=lAIDhEizbI4Ti9g9ragwJnNZbYY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+        "musicId": "7702761927641959190"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7702761910437203203",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 25,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIfiFafDkQtDRBqEvakK358bLBlAqET9FJJjQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=M9LLCg2Byd2pwMK%2Bd6AS5G9e8eA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/oIfiFafDkQtDRBqEvakK358bLBlAqET9FJJjQg~tplv-tiktokx-origin.image?dr=9636&x-expires=1797260400&x-signature=M9LLCg2Byd2pwMK%2Bd6AS5G9e8eA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5"
+      },
+      "diggCount": 5946,
+      "shareCount": 524,
+      "playCount": 75900,
+      "collectCount": 98,
+      "commentCount": 14,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708399509352566038",
+      "text": "",
+      "textLanguage": "un",
+      "createTime": 1794751626,
+      "createTimeISO": "2026-11-15T14:07:06.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6628993583692251142",
+        "name": "irinadeaco",
+        "profileUrl": "https://www.tiktok.com/@irinadeaco",
+        "nickName": "Irina Manea 𝜗𝜚˚⋆",
+        "verified": true,
+        "signature": "28🇷🇴\n🔗content creator \n💌adriana@lionessmedia.me",
+        "bioLink": "https://selfmadeproject.ro/",
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1543404936,
+        "hasActiveStory": false,
+        "following": 1230,
+        "friends": 248,
+        "fans": 761500,
+        "heart": 37800000,
+        "video": 962,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "pluto projector",
+        "musicAuthor": "Gigante",
+        "musicOriginal": false,
+        "musicAlbum": "pluto projector",
+        "playUrl": "https://sf19-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/o01CEDFFnIAexzQAVbamIJMxTLifDfnCgUyQWN",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oIYyiAaiB3A4JsN3ETUdWAiErFPvkAbEA2B6A.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oIYyiAaiB3A4JsN3ETUdWAiErFPvkAbEA2B6A.jpeg",
+        "musicId": "7515813766191335425"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@irinadeaco/video/7708399509352566038",
+      "videoMeta": {
+        "height": 0,
+        "width": 0,
+        "duration": 0,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/48d432f149d4441887fb52416e924eae~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=3FZdDNbP3jN5%2FFQyOo25zMFTtt0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/48d432f149d4441887fb52416e924eae~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=3FZdDNbP3jN5%2FFQyOo25zMFTtt0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+      },
+      "diggCount": 31700,
+      "shareCount": 896,
+      "playCount": 365600,
+      "collectCount": 676,
+      "commentCount": 39,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [],
+      "isSlideshow": true,
+      "slideshowImageLinks": [
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/48d432f149d4441887fb52416e924eae~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=3FZdDNbP3jN5%2FFQyOo25zMFTtt0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/48d432f149d4441887fb52416e924eae~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=3FZdDNbP3jN5%2FFQyOo25zMFTtt0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/53399bcb76344556bd1255d4e1c46cd9~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=VN4Zquxh9557BYpCldj3F49%2BOvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/53399bcb76344556bd1255d4e1c46cd9~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=VN4Zquxh9557BYpCldj3F49%2BOvQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/7f54f76a9da94ee18cbc13dc9028a5dc~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=XKoXCMSyiPsb14HgUPeG3KzOKd0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/7f54f76a9da94ee18cbc13dc9028a5dc~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=XKoXCMSyiPsb14HgUPeG3KzOKd0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/3b799cae32d7453cb9285813cc02c45a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=PkaOWXp3zGO3Z79a%2FhsD6mEoYDw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/3b799cae32d7453cb9285813cc02c45a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=PkaOWXp3zGO3Z79a%2FhsD6mEoYDw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/705a095eb4e9444cb859ba6118cd87ba~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=8E0REQN0MtV8KFHWJNLG6rcyi3Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/705a095eb4e9444cb859ba6118cd87ba~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=8E0REQN0MtV8KFHWJNLG6rcyi3Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/19819ea26a724085abb15f2fd01b2a74~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=a0xD364FOqyFCPHlAuS%2Bjnq1cnk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/19819ea26a724085abb15f2fd01b2a74~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=a0xD364FOqyFCPHlAuS%2Bjnq1cnk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a5e72f46ca22447281f43e95a5972405~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ATfld9LOYcUByDc%2FDGxCs%2FVZaS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a5e72f46ca22447281f43e95a5972405~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=ATfld9LOYcUByDc%2FDGxCs%2FVZaS4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d777ad294d654c539d43c68770ec6af7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=mHC4zO1F3iNt4y%2BSZYKIkjd2amg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/d777ad294d654c539d43c68770ec6af7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=mHC4zO1F3iNt4y%2BSZYKIkjd2amg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/846e12492c64472f82705d1819d4f676~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=mYNXBfVG6gNCBuD4hmQhvhDj0T4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/846e12492c64472f82705d1819d4f676~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=mYNXBfVG6gNCBuD4hmQhvhDj0T4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a8b625c7363344f4b086a910b1fd2dbe~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=FQSm6hkDrNe1p1FYlMWvpabSvrw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a8b625c7363344f4b086a910b1fd2dbe~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=FQSm6hkDrNe1p1FYlMWvpabSvrw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/67b4b019d95147a5aef821f3cc20e5c7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=l97%2BPVsOstc9QuvtGz%2BLAMBPpaw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/67b4b019d95147a5aef821f3cc20e5c7~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=l97%2BPVsOstc9QuvtGz%2BLAMBPpaw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c2c4af71343a45629a20c353b93c60ca~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=N5gKKdLFfXS67YFLeR6pBQ%2FM6%2FY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/c2c4af71343a45629a20c353b93c60ca~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=N5gKKdLFfXS67YFLeR6pBQ%2FM6%2FY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8341df23ee434853b7a4c91f0afc4e27~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=W%2BfrDA8vdEgnXj1RbZ9MYgYyPig%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/8341df23ee434853b7a4c91f0afc4e27~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=W%2BfrDA8vdEgnXj1RbZ9MYgYyPig%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a61d2cdea18948a8b7f4f85de4d30203~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=AmT29L%2BSoOeMhdjRNYZTzjnVTmc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a61d2cdea18948a8b7f4f85de4d30203~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=AmT29L%2BSoOeMhdjRNYZTzjnVTmc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/99c7296d71cd4794825f330c23b1a507~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=S5Iitt6z5kOT%2FdRV%2BYK%2FaN4oK8Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/99c7296d71cd4794825f330c23b1a507~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=S5Iitt6z5kOT%2FdRV%2BYK%2FaN4oK8Y%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/62324981980341638a553d2703a9ff85~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=9JVXfhhPQBf83%2F8v1jRveIym8H8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/62324981980341638a553d2703a9ff85~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=9JVXfhhPQBf83%2F8v1jRveIym8H8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a86887ff78aa4bc89670857e33c61b6a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=pZPo7FY%2B0Wmz%2FajwDHC%2BcQTVBy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/a86887ff78aa4bc89670857e33c61b6a~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=pZPo7FY%2B0Wmz%2FajwDHC%2BcQTVBy4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        },
+        {
+          "tiktokLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b2abdaef4e194c1ca6c7f785fe32a04f~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=lvnBjc8z%2BMUi1BVzyviwzUIn2%2B4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1",
+          "downloadLink": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-i-photomode-no/b2abdaef4e194c1ca6c7f785fe32a04f~tplv-photomode-image.jpeg?dr=10375&x-expires=1797260400&x-signature=lvnBjc8z%2BMUi1BVzyviwzUIn2%2B4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=no1a&ftpl=1"
+        }
+      ],
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "irinadeaco",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

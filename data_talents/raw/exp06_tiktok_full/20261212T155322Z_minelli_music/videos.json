@@ -1,0 +1,4278 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "profiles": [
+      "minelli_music"
+    ],
+    "profileScrapeSections": [
+      "videos"
+    ],
+    "profileSorting": "latest",
+    "resultsPerPage": 30,
+    "excludePinnedPosts": false,
+    "downloadSubtitlesOptions": "DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false,
+    "commentsPerPost": 0
+  },
+  "run_id": "xTRWdNflON2TmfgSn",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 30,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 0,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "items": [
+    {
+      "id": "7239302652616641818",
+      "text": "Always happy to get closer to my audience ❤️❤️❤️🤘… but the girl at the end tried to hold me by force for a selfie😅 ",
+      "textLanguage": "en",
+      "createTime": 1685531507,
+      "createTimeISO": "2023-05-31T11:11:47.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Minelli",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/8326083d5703d372b2470c28ae61ea85/6b1ebf87/video/tos/no1a/tos-no1a-v-2370c710-no/865fa731b4c54a7d86d3a8cecfd58dc5/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHsdcp9GZmo0P&mime_type=audio_mpeg&rc=amZ0eWY6ZndsazMzZjU8M0BpamZ0eWY6ZndsazMzZjU8M0AzbWhgcjRnam9gLS1kMWNzYSMzbWhgcjRnam9gLS1kMWNzcw%3D%3D&vvpl=1&l=2026121215532783A5F6FF7F1B5A69524E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7239302649525406490"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7239302652616641818",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 16,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-aiso/ogRDgDvzADMQnEukcyP8DtKdIBfbFMRufQnVEX~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=TT8fMIH%2FNjVabWGuEdRD%2FicIp80%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-aiso/ogRDgDvzADMQnEukcyP8DtKdIBfbFMRufQnVEX~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=TT8fMIH%2FNjVabWGuEdRD%2FicIp80%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 7421,
+      "shareCount": 67,
+      "playCount": 331600,
+      "collectCount": 398,
+      "commentCount": 62,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7248001317421993243",
+      "text": "Amazing night in Poland ❤️ Thank you @Polsat for having me and to all these beautiful ladies who shared the stage with me❤️🤘 \n\n❤️my team",
+      "textLanguage": "en",
+      "createTime": 1687556825,
+      "createTimeISO": "2023-06-23T21:47:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "MMM",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "MMM",
+        "playUrl": "https://sf19-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/f1d58cd7832f458cb4b977ded56b10f8",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/60c3edc3b3eb4089ad9963197fd954ad.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/60c3edc3b3eb4089ad9963197fd954ad.jpeg",
+        "musicId": "7080610536798324737"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7248001317421993243",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 20,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/c92c0eca54394ee89f8ec349e2ee0d58_1687556828~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=mBFylr2gk7m4mKgIf5%2FbBJ0xrXo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-useast2a-p-0037-euttp/c92c0eca54394ee89f8ec349e2ee0d58_1687556828~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=mBFylr2gk7m4mKgIf5%2FbBJ0xrXo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 1488,
+      "shareCount": 30,
+      "playCount": 47500,
+      "collectCount": 96,
+      "commentCount": 26,
+      "repostCount": 0,
+      "mentions": [
+        "@Polsat"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6961842114665645062",
+          "name": "polsatbox",
+          "nickName": "Polsat",
+          "profileUrl": "https://www.tiktok.com/@6961842114665645062"
+        }
+      ],
+      "hashtags": [],
+      "effectStickers": [
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7148047849983397126",
+      "text": "Forever in my heart ❤️ #karklefest #lithuania #magical  @LL @Razvan Staicut @Mircea Steriu @Joh de Turzansky Emikui",
+      "textLanguage": "en",
+      "createTime": 1664284587,
+      "createTimeISO": "2022-09-27T13:16:27.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Minelli",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/db9cc7d74009380e429344eca85973d4/6b1ebf94/video/tos/useast2a/tos-useast2a-v-27dcd7/88cd9d12f1aa4a2c91c4290fc94e6e7b/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHsdcp9GZmo0P&mime_type=audio_mpeg&rc=PGk0NGQ5Nzg5M2Q7NDdkNUBpM2xva2Y6ZmVpZjMzNzU8M0A1MDE0Y15gNWAxYmM2NjFgYSNkaGw0cjRvY21gLS1kMTZzcw%3D%3D&vvpl=1&l=2026121215532783A5F6FF7F1B5A69524E&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7148047882472557317"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7148047849983397126",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 29,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/4c576aecd0d04149a2cdc12d8bfc14b7~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=KSdm47aQEfKXyxovU%2Bwrf%2BK1OdQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-maliva-p-0068/4c576aecd0d04149a2cdc12d8bfc14b7~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=KSdm47aQEfKXyxovU%2Bwrf%2BK1OdQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 4254,
+      "shareCount": 89,
+      "playCount": 240000,
+      "collectCount": 253,
+      "commentCount": 67,
+      "repostCount": 0,
+      "mentions": [
+        "@LL",
+        "@Razvan Staicut",
+        "@Mircea Steriu",
+        "@Joh de Turzansky"
+      ],
+      "detailedMentions": [
+        {
+          "id": "19146213",
+          "name": "lucianluca",
+          "nickName": "LL",
+          "profileUrl": "https://www.tiktok.com/@19146213"
+        },
+        {
+          "id": "6807605408762479621",
+          "name": "razvanstaicut",
+          "nickName": "Razvan Staicut",
+          "profileUrl": "https://www.tiktok.com/@6807605408762479621"
+        },
+        {
+          "id": "199858750139375616",
+          "name": "mirceasteriu",
+          "nickName": "Mircea Steriu",
+          "profileUrl": "https://www.tiktok.com/@199858750139375616"
+        },
+        {
+          "id": "6783005167933326342",
+          "name": "jahoooness",
+          "nickName": "Joh de Turzansky",
+          "profileUrl": "https://www.tiktok.com/@6783005167933326342"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "karklefest",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "lithuania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "magical",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": true,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7717664706223262998",
+      "text": "New series unlocked! Written by me. Sung by others! Which one is ur favorite? ❤️ #minelli #songwritter #youdontloveme #up #loveonrepeat ",
+      "textLanguage": "en",
+      "createTime": 1796908848,
+      "createTimeISO": "2026-12-10T13:20:48.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Mariola",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Mariola",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oQhs7wM8FxpWgKzGAwNPfHBoOPId510NAmPyxW",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/5db20de21c9242548d48ec7db359874d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/5db20de21c9242548d48ec7db359874d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "musicId": "6709398602009020418"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7717664706223262998",
+      "videoMeta": {
+        "height": 720,
+        "width": 576,
+        "duration": 68,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okEEaFr5qBsAFoDBIf5hpkAgEdp6eGmFOkbARz~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ku3do5ITV9Aql2bfIltDIfStTNI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/okEEaFr5qBsAFoDBIf5hpkAgEdp6eGmFOkbARz~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ku3do5ITV9Aql2bfIltDIfStTNI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 147,
+      "shareCount": 2,
+      "playCount": 1004,
+      "collectCount": 8,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "minelli",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "songwritter",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "youdontloveme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "up",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "loveonrepeat",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716965033544109334",
+      "text": "Si ce daca orasul asta e gri? Noi ascultam doar “CERURI AURII” de vineri 11 decembrie ❤️ @Florian Rus 🤘#minelli #florianrus #ceruriaurii",
+      "textLanguage": "ro",
+      "createTime": 1796745944,
+      "createTimeISO": "2026-12-08T16:05:44.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Ceruri Aurii",
+        "musicAuthor": "Minelli & Florian Rus",
+        "musicOriginal": false,
+        "musicAlbum": "Ceruri Aurii",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/ogoBW1pkicTOMJiw1goBUwWfpB4sAIWiSIACsO",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ogAAI4gzAaLfgADnDAAF2Lr5IffOWyEClA6svF.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ogAAI4gzAaLfgADnDAAF2Lr5IffOWyEClA6svF.jpeg",
+        "musicId": "7715439422552508417"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7716965033544109334",
+      "videoMeta": {
+        "height": 1026,
+        "width": 576,
+        "duration": 12,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oo1sIYhCABitcwSX6KZAfit7TCyusICgIBjAsC~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=1qB2PuFdzr6%2B8zk1MPGHZuDEnqg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oo1sIYhCABitcwSX6KZAfit7TCyusICgIBjAsC~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=1qB2PuFdzr6%2B8zk1MPGHZuDEnqg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 114,
+      "shareCount": 9,
+      "playCount": 934,
+      "collectCount": 4,
+      "commentCount": 17,
+      "repostCount": 0,
+      "mentions": [
+        "@Florian Rus"
+      ],
+      "detailedMentions": [
+        {
+          "id": "218204937745571840",
+          "name": "florianrusmusic",
+          "nickName": "Florian Rus",
+          "profileUrl": "https://www.tiktok.com/@218204937745571840"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "minelli",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "florianrus",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "ceruriaurii",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7716519126113455382",
+      "text": "Vine vine piesaa Ceruri Auriu  cu @Florian Rus ❤️ Abia astept sa vedeti clipul, 11 decembrie 🤘 #ceruriaurii #minelli #florianrus #soon ",
+      "textLanguage": "ro",
+      "createTime": 1796642123,
+      "createTimeISO": "2026-12-07T11:15:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Ceruri Aurii",
+        "musicAuthor": "Minelli & Florian Rus",
+        "musicOriginal": false,
+        "musicAlbum": "Ceruri Aurii",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/ogoBW1pkicTOMJiw1goBUwWfpB4sAIWiSIACsO",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ogAAI4gzAaLfgADnDAAF2Lr5IffOWyEClA6svF.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/ogAAI4gzAaLfgADnDAAF2Lr5IffOWyEClA6svF.jpeg",
+        "musicId": "7715439422552508417"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7716519126113455382",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owdWfjAIQTMALI0WS5DM0WllftHLjIEcIiUY8e~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=VJfVJepnnB912NdG7%2Btvk1zQljo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261207111523-7716519126113455382-ron-RO.vtt?signature=1uKjdyR0uPpADpdWeYG2H",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/3b946b02e8ffb9f2eda89304b6e83927/6b201122/video/tos/no1a/tos-no1a-v-0037-no/87a0d47f82e84b83acf6c89302f20810/?a=1988&bti=ODszNWYuMDE6&&bt=6197&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=amY2dnE5cmQ8ZjMzbzczNUBpamY2dnE5cmQ8ZjMzbzczNUBjcm1sMmRjNl9hLS1kMTFzYSNjcm1sMmRjNl9hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owdWfjAIQTMALI0WS5DM0WllftHLjIEcIiUY8e~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=VJfVJepnnB912NdG7%2Btvk1zQljo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 1294,
+      "shareCount": 12,
+      "playCount": 29700,
+      "collectCount": 86,
+      "commentCount": 34,
+      "repostCount": 0,
+      "mentions": [
+        "@Florian Rus"
+      ],
+      "detailedMentions": [
+        {
+          "id": "218204937745571840",
+          "name": "florianrusmusic",
+          "nickName": "Florian Rus",
+          "profileUrl": "https://www.tiktok.com/@218204937745571840"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ceruriaurii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "minelli",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "florianrus",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "soon",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7715459023960591638",
+      "text": "Vine vineeee Ceruri Aurii impreuna cu the one and only @Florian Rus ❤️ #ceruriaurii #minelli  #florianrus @sickotoy ",
+      "textLanguage": "ro",
+      "createTime": 1796395297,
+      "createTimeISO": "2026-12-04T14:41:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Minelli",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/6f6d935ee34f11c1cabd8a2cab4a083e/6b1ebfb1/video/tos/no1a/tos-no1a-v-2370-no/oQrAk6ScjBmEtCFJrFeEcSMAAEUkgjfA4E0DE3/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHsdcp9GZmo0P&mime_type=audio_mpeg&rc=ajk8Nm85cjtnZjMzbzU8NUBpajk8Nm85cjtnZjMzbzU8NUBvcWZrMmRzLzZhLS1kMTFzYSNvcWZrMmRzLzZhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215532783A5F6FF7F1B5A69524E&btag=e0004d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7715459033158716182"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7715459023960591638",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 58,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oY0IxBXAEElEiBFBAAJjAIMSpYPAaORS3Bi0L~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0%2FDZ0weg%2FOQxzEY4T%2Fi1yITwhRQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261204144137-7715459023960591638-ron-RO.vtt?signature=ggM7NhWO3vpOhWIB5YiL",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/6d34c0200b1a43498fe2f45877393224/6b201132/video/tos/no1a/tos-no1a-v-0037-no/6d26a8ff2cbf4325884b9a98c2d6381d/?a=1988&bti=ODszNWYuMDE6&&bt=1438&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=ajVzaGs5cnVnZjMzbzczNUBpajVzaGs5cnVnZjMzbzczNUAwbmViMmRzLTZhLS1kMTFzYSMwbmViMmRzLTZhLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oY0IxBXAEElEiBFBAAJjAIMSpYPAaORS3Bi0L~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0%2FDZ0weg%2FOQxzEY4T%2Fi1yITwhRQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 212,
+      "shareCount": 8,
+      "playCount": 1704,
+      "collectCount": 17,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@Florian Rus",
+        "@sickotoy"
+      ],
+      "detailedMentions": [
+        {
+          "id": "218204937745571840",
+          "name": "florianrusmusic",
+          "nickName": "Florian Rus",
+          "profileUrl": "https://www.tiktok.com/@218204937745571840"
+        },
+        {
+          "id": "6990343687457293317",
+          "name": "sickotoy",
+          "nickName": "sickotoy",
+          "profileUrl": "https://www.tiktok.com/@6990343687457293317"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ceruriaurii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "minelli",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "florianrus",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7714303948231806230",
+      "text": "De 1 decembrie las aici o piesa pentru AI MEI, in romana, pe care urmeaza sa o lansez (care apropos este o colaborare😉). Sper ca va ramane ceva in cap din piesa cu video-ul asta 🤪 #ceruriaurii #soon @sickotoy la butoane 🤘LA MULTI ANI, ROMANIA❤️",
+      "textLanguage": "ro",
+      "createTime": 1796126360,
+      "createTimeISO": "2026-12-01T11:59:20.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Minelli",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f38d28aeda208ebf31379bd414fa81bc/6b1ebf9e/video/tos/no1a/tos-no1a-v-2370-no/okBZOIBCkp26xmiIoJiiJwOaAhM7v7wAclY8t/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHsdcp9GZmo0P&mime_type=audio_mpeg&rc=PGRkPDkzOmg1ZTM7OTk1ZkBpM2g5eXU5cjllZjMzbzU8NUA1Ni8yNGNgNjExMl5gMzQuYSNiLy5xMmRrYTRhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215532783A5F6FF7F1B5A69524E&btag=e0008d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7714303986723031830"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7714303948231806230",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ospCEwni2BTBaAA34GAOv9EAiBwiaItlpY6AY~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=73oTy2wzHXnvA31%2FnQSQ9zwW2mQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261201115920-7714303948231806230-ron-RO.vtt?signature=fZhqROpqSWG72194rszy",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/5b0c04f70fffaaccd2a0451f2463c598/6b20111f/video/tos/no1a/tos-no1a-v-0037-no/474620d3aba54c77a34236f013d022c6/?a=1988&bti=ODszNWYuMDE6&&bt=1190&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=M3AzOW45cjVlZjMzbzczNUBpM3AzOW45cjVlZjMzbzczNUBjY2ZyMmRrYTRhLS1kMTFzYSNjY2ZyMmRrYTRhLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ospCEwni2BTBaAA34GAOv9EAiBwiaItlpY6AY~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=73oTy2wzHXnvA31%2FnQSQ9zwW2mQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 320,
+      "shareCount": 6,
+      "playCount": 2180,
+      "collectCount": 12,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [
+        "@sickotoy"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6990343687457293317",
+          "name": "sickotoy",
+          "nickName": "sickotoy",
+          "profileUrl": "https://www.tiktok.com/@6990343687457293317"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "ceruriaurii",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "soon",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7712850062212123926",
+      "text": "As cam avea pofta de gözleme (sau cum se numeau😅) acum, nu @eusuntyulea 🐝 🤪 ? Some turkish experience right here ❤️ #turkishdrama #experience #bazar ",
+      "textLanguage": "ro",
+      "createTime": 1795787851,
+      "createTimeISO": "2026-11-27T13:57:31.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7712850062212123926",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUOGKG9OroFieTdTBvFEguDrECARpDhQQJfJkY~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=nLW%2FFDxxFEITBnrrmf%2Feef79t%2Bo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oUOGKG9OroFieTdTBvFEguDrECARpDhQQJfJkY~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=nLW%2FFDxxFEITBnrrmf%2Feef79t%2Bo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 160,
+      "shareCount": 3,
+      "playCount": 1212,
+      "collectCount": 9,
+      "commentCount": 12,
+      "repostCount": 0,
+      "mentions": [
+        "@eusuntyulea 🐝"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6709634534772737029",
+          "name": "eusuntyulea",
+          "nickName": "eusuntyulea 🐝",
+          "profileUrl": "https://www.tiktok.com/@6709634534772737029"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "turkishdrama",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "experience",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bazar",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7708772647177407766",
+      "text": "Getting ready to hit the studio, casual and comfy 🤘 Some 2026 Rampampam listeners in here? Much love for all of u ❤️ #studio  #getreadywithme #rampampam  #love ",
+      "textLanguage": "en",
+      "createTime": 1794838505,
+      "createTimeISO": "2026-11-16T14:15:05.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Rampampam",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Rampampam",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/dd1e076458c944d38866af37b933c69f",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/3aef4e2e81ca47bba55ef2cc7b5d090a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/3aef4e2e81ca47bba55ef2cc7b5d090a.jpeg",
+        "musicId": "6939799140717905922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7708772647177407766",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 17,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooeIYfw20AkjDtWQCwoEAHDIHLeFIWkrV58WJn~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xHh0xe%2FABpU6QB8uttw1SdHD3bQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ooeIYfw20AkjDtWQCwoEAHDIHLeFIWkrV58WJn~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=xHh0xe%2FABpU6QB8uttw1SdHD3bQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 1570,
+      "shareCount": 27,
+      "playCount": 31000,
+      "collectCount": 116,
+      "commentCount": 77,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "studio",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "getreadywithme",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rampampam",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "love",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706616136888012054",
+      "text": "U’re just DISTURBIA for my head and heart 👀 #disturbia #mixedfeelings #album ",
+      "textLanguage": "en",
+      "createTime": 1794336401,
+      "createTimeISO": "2026-11-10T18:46:41.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Disturbia",
+        "musicAuthor": "Minelli & R. City",
+        "musicOriginal": false,
+        "musicAlbum": "Disturbia",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/o0FHd1wn4Cd4BVUOErgsHZwBQgifMHWst9fgID",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/o8x2soA5EEdfaJABBGntQDzBkEm0QmAfgCxFCZ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/o8x2soA5EEdfaJABBGntQDzBkEm0QmAfgCxFCZ~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "musicId": "7459761034266740737"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7706616136888012054",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 39,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYsq8IDhQFBEeXoDfEAgQTqF72zykARYpxWRkZ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=F9UzvMUIhJOohp6Oa5pr49eWAA4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYsq8IDhQFBEeXoDfEAgQTqF72zykARYpxWRkZ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=F9UzvMUIhJOohp6Oa5pr49eWAA4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 763,
+      "shareCount": 13,
+      "playCount": 9676,
+      "collectCount": 45,
+      "commentCount": 38,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "disturbia",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mixedfeelings",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "album",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7706528234145320214",
+      "text": "Words of wisdom 😅 #wordsofwisdom #therapytok #mixedfeelings ",
+      "textLanguage": "en",
+      "createTime": 1794315937,
+      "createTimeISO": "2026-11-10T13:05:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "luckygactor",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/f757e7fec7ff539d030058f9779275d2/6b1ebf8a/video/tos/useast2a/tos-useast2a-v-2370-euttp/oQUTKtINTArcepMuomrvewgQGeEgLGAV4DAVPQ/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHsdcp9GZmo0P&mime_type=audio_mpeg&rc=ajhtaGw5cnc6ZTMzZjU8NUBpajhtaGw5cnc6ZTMzZjU8NUBecGBpMmRzbmFhLS1kMTNzYSNecGBpMmRzbmFhLS1kMTNzcw%3D%3D&vvpl=1&l=2026121215532783A5F6FF7F1B5A69524E&btag=e0007d000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/02d7eea0f439e044b81029bc80ddd273~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=20e16399&x-expires=1797260400&x-signature=xQLR9aYX2rejWkuPIU%2BSRQ5%2BCGo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/02d7eea0f439e044b81029bc80ddd273~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=20e16399&x-expires=1797260400&x-signature=xQLR9aYX2rejWkuPIU%2BSRQ5%2BCGo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7699604442811386657"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7706528234145320214",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 15,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owMZVBOFzYyRNI9iEEzBD7BviaGPAv8qIrI3C~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=aXkcwzHNGagS94QFPkTSU0S5YXA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261110130537-7706528234145320214-eng-US.vtt?signature=1dVH1WlonoF9FuKtsUCNU",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/28f431d1e8833fcd9d749fe96fb84a19/6b201107/video/tos/no1a/tos-no1a-v-0037-no/9ba5e2c82f5e4d96a107dfca85abb2b3/?a=1988&bti=ODszNWYuMDE6&&bt=3030&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=amlkd3Y5cndrZTMzbzczNUBpamlkd3Y5cndrZTMzbzczNUAzamwuMmRrX21hLS1kMTFzYSMzamwuMmRrX21hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00078000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owMZVBOFzYyRNI9iEEzBD7BviaGPAv8qIrI3C~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=aXkcwzHNGagS94QFPkTSU0S5YXA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 220,
+      "shareCount": 4,
+      "playCount": 2335,
+      "collectCount": 13,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "wordsofwisdom",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "therapytok",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mixedfeelings",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7695452105364000022",
+      "text": "O placere sa revin la Oradea, multumesc @Festifall Oradea de invitatie si multumesc tuturor pentru energia frumoasa ❤️ #oradea #festifall ",
+      "textLanguage": "ro",
+      "createTime": 1791737074,
+      "createTimeISO": "2026-10-11T16:44:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Sun Goes Down",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Sun Goes Down",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oEAX1Oy8MtWBYrLXjPUaQIoGLgMVkii9dA7sr",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o87FIgcXZGFVIfAhASLmDzUAAaBAJCfGIEeIZI.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o87FIgcXZGFVIfAhASLmDzUAAaBAJCfGIEeIZI.jpeg",
+        "musicId": "7641640656696739841"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7695452105364000022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 73,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMSmQeIjeIT3TXG0LdALKlPEQev4V5IDGFLWLA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=WTEGp854kGZe0rlSvcl0HOZXTFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oMSmQeIjeIT3TXG0LdALKlPEQev4V5IDGFLWLA~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=WTEGp854kGZe0rlSvcl0HOZXTFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 272,
+      "shareCount": 4,
+      "playCount": 3358,
+      "collectCount": 21,
+      "commentCount": 40,
+      "repostCount": 0,
+      "mentions": [
+        "@Festifall Oradea"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6984241057354793989",
+          "name": "oradeavisit",
+          "nickName": "Festifall Oradea",
+          "profileUrl": "https://www.tiktok.com/@6984241057354793989"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "oradea",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "festifall",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693554765501975830",
+      "text": "Second day unlocked 🇹🇷 #turkey🇹🇷 #promo #tour #fulloption ",
+      "textLanguage": "en",
+      "createTime": 1791295320,
+      "createTimeISO": "2026-10-06T14:02:00.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7693554765501975830",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8gMrEIZfh3fRGUCGd4WW73AQcQrTfTggA8XGf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Mhj9AI%2BGqNGBhp6lvmvxyC48xE0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261006140200-7693554765501975830-eng-US.vtt?signature=ztfHF8AadKyxdYhaZmEQ",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:big_caption",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/2e2721a94d2d11f8688716829243779b/6b201134/video/tos/no1a/tos-no1a-v-0037-no/5edeb600d99c46baace2844c5254975f/?a=1988&bti=ODszNWYuMDE6&&bt=2230&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=anlqOHU5cjlpZTMzbzczNUBpanlqOHU5cjlpZTMzbzczNUBuci0xMmRzci9hLS1kMTFzYSNuci0xMmRzci9hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o8gMrEIZfh3fRGUCGd4WW73AQcQrTfTggA8XGf~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=Mhj9AI%2BGqNGBhp6lvmvxyC48xE0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 135,
+      "shareCount": 0,
+      "playCount": 2372,
+      "collectCount": 9,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "turkey🇹🇷",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "promo",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tour",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7693236562246536470",
+      "text": "Off we go 🇹🇷 Had few beautiful days in Istanbul with beautiful people 🤘🫶#turkey🇹🇷 #promo #tour #on @johhh @eusuntyulea 🐝 @Global Records @LL ",
+      "textLanguage": "en",
+      "createTime": 1791221227,
+      "createTimeISO": "2026-10-05T17:27:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7693236562246536470",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 60,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/os06IqHEjIGfooW4uAD72QChQATV98DGZfeLFD~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=54gdGJ90DQV%2FvxZjz1qiu519510%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261005172707-7693236562246536470-eng-US.vtt?signature=x7GlCpNiYmlvQ1dpMfso",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/0b114a069cbf0342fa37e60adc752aee/6b201134/video/tos/no1a/tos-no1a-v-0037-no/c5e62c1a60344c5ebba58baa2d66882d/?a=1988&bti=ODszNWYuMDE6&&bt=2158&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=M3d1cng5cjp3ZTMzbzczNUBpM3d1cng5cjp3ZTMzbzczNUBiNW8xMmRzbi5hLS1kMTFzYSNiNW8xMmRzbi5hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00050000"
+          },
+          {
+            "language": "spa-ES",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261005172707-7693236562246536470-spa-ES.vtt?signature=1jyun8QGSTgvnjl8Zf3ZH",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/baee47acabe5d505ac053c7de7cd5b3f/6b201134/video/tos/no1a/tos-no1a-v-0037-no/de6d7fe3c96c45849922cac1db5932a0/?a=1988&bti=ODszNWYuMDE6&&bt=2158&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=M3d1cng5cjp3ZTMzbzczNUBpM3d1cng5cjp3ZTMzbzczNUBiNW8xMmRzbi5hLS1kMTFzYSNiNW8xMmRzbi5hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/os06IqHEjIGfooW4uAD72QChQATV98DGZfeLFD~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=54gdGJ90DQV%2FvxZjz1qiu519510%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 326,
+      "shareCount": 11,
+      "playCount": 4206,
+      "collectCount": 17,
+      "commentCount": 28,
+      "repostCount": 0,
+      "mentions": [
+        "@johhh",
+        "@eusuntyulea 🐝",
+        "@Global Records",
+        "@LL"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7197446819768353797",
+          "name": "johturzz",
+          "nickName": "johhh",
+          "profileUrl": "https://www.tiktok.com/@7197446819768353797"
+        },
+        {
+          "id": "6709634534772737029",
+          "name": "eusuntyulea",
+          "nickName": "eusuntyulea 🐝",
+          "profileUrl": "https://www.tiktok.com/@6709634534772737029"
+        },
+        {
+          "id": "6714609000639661061",
+          "name": "globalrecords",
+          "nickName": "Global Records",
+          "profileUrl": "https://www.tiktok.com/@6714609000639661061"
+        },
+        {
+          "id": "19146213",
+          "name": "lucianluca",
+          "nickName": "LL",
+          "profileUrl": "https://www.tiktok.com/@19146213"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "turkey🇹🇷",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "promo",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "tour",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "on",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7692131682345913602",
+      "text": "Criza de ras e on 🤣 This was sooooo much fun, in the turkish bazar, what a memory 🤣🤣🤣🤣 #turkey🇹🇷 #bazar #memory @eusuntyulea 🐝 ",
+      "textLanguage": "en",
+      "createTime": 1790963976,
+      "createTimeISO": "2026-10-02T17:59:36.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7692131682345913602",
+      "videoMeta": {
+        "height": 1026,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQQfQIWMG8zfApDqAFVpf05DOfmRzExAQX9QG0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ncQMbCUdtOB%2F29lRvrH5RxERNpU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQQfQIWMG8zfApDqAFVpf05DOfmRzExAQX9QG0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=ncQMbCUdtOB%2F29lRvrH5RxERNpU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 153,
+      "shareCount": 6,
+      "playCount": 2156,
+      "collectCount": 13,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [
+        "@eusuntyulea 🐝"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6709634534772737029",
+          "name": "eusuntyulea",
+          "nickName": "eusuntyulea 🐝",
+          "profileUrl": "https://www.tiktok.com/@6709634534772737029"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "turkey🇹🇷",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bazar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "memory",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691670050197015830",
+      "text": "Da-mi un cuvant si il cant imediat 🤣 @eusuntyulea 🐝 😎\ngive me a word and Imma sing a song faster than u think 😅 #karaoke  #car #challange #turkey🇹🇷 ",
+      "textLanguage": "en",
+      "createTime": 1790856499,
+      "createTimeISO": "2026-10-01T12:08:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7691670050197015830",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 58,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQToQ2LSYfQRGVgeWCGAQpf1G8qATG1RbJIIeZ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=TnY5sqZMJcWjOzVf3GKUc%2F6RkIA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261001120819-7691670050197015830-eng-US.vtt?signature=yoWAPGIxBnlC3pTL75u4",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/d16cc0577ebd261031d5b1939c35aeaf/6b201132/video/tos/no1a/tos-no1a-v-0037-no/d177eb1a043e48608b09dae6e6f6ecd5/?a=1988&bti=ODszNWYuMDE6&&bt=1906&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=amRrbXc5cmQ3ZDMzbzczNUBpamRrbXc5cmQ3ZDMzbzczNUBxNXBjMmQ0bnNhLS1kMTFzYSNxNXBjMmQ0bnNhLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20261001120819-7691670050197015830-ron-RO.vtt?signature=ZS5R61y7oPEkMhRMbp7g",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v19-webapp.tiktokcdn-eu.com/1c4f2a400031126b21d7c717372b5d0d/6b201132/video/tos/no1a/tos-no1a-v-0037-no/ad6332776ab644ff85a93342d18daa5f/?a=1988&bti=ODszNWYuMDE6&&bt=1906&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=amRrbXc5cmQ3ZDMzbzczNUBpamRrbXc5cmQ3ZDMzbzczNUBxNXBjMmQ0bnNhLS1kMTFzYSNxNXBjMmQ0bnNhLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oQToQ2LSYfQRGVgeWCGAQpf1G8qATG1RbJIIeZ~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=TnY5sqZMJcWjOzVf3GKUc%2F6RkIA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 109,
+      "shareCount": 2,
+      "playCount": 2645,
+      "collectCount": 11,
+      "commentCount": 20,
+      "repostCount": 0,
+      "mentions": [
+        "@eusuntyulea 🐝"
+      ],
+      "detailedMentions": [
+        {
+          "id": "6709634534772737029",
+          "name": "eusuntyulea",
+          "nickName": "eusuntyulea 🐝",
+          "profileUrl": "https://www.tiktok.com/@6709634534772737029"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "karaoke",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "car",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "challange",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "turkey🇹🇷",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7691005680966176022",
+      "text": "Full Option Bazar in 🇹🇷, a real challenge to film a tiktok in this crowded place 😅 #turkey🇹🇷 #bazar #fulloption ",
+      "textLanguage": "en",
+      "createTime": 1790701810,
+      "createTimeISO": "2026-09-29T17:10:10.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7691005680966176022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 52,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oU6hHUA8QQTLHeAWewqRvMeK7gRdQfA8AAzXLG~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=UXyd3GEiz4W%2FpBtdzbtksbDXtC8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oU6hHUA8QQTLHeAWewqRvMeK7gRdQfA8AAzXLG~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=UXyd3GEiz4W%2FpBtdzbtksbDXtC8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 621,
+      "shareCount": 29,
+      "playCount": 12900,
+      "collectCount": 33,
+      "commentCount": 31,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "turkey🇹🇷",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "bazar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7682418242920582402",
+      "text": "At least I tried 😎…Imma try more cuz today was not my best german day 🙈🤘 #fulloption #german #version ",
+      "textLanguage": "en",
+      "createTime": 1788702394,
+      "createTimeISO": "2026-09-06T13:46:34.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "original sound",
+        "musicAuthor": "Minelli",
+        "musicOriginal": true,
+        "playUrl": "https://v45.tiktokcdn-eu.com/d2a30b12fe2d6d3a13edd04b97aaf777/6b1ebfb2/video/tos/no1a/tos-no1a-v-2370-no/ooAEgE2AJ6tEqCbfdAGnCWrgL7UDUBF8kfyFRp/?a=1233&bti=ODszNWYuMDE6&&bt=125&ft=cD1VS7z7ThWHsdcp9GZmo0P&mime_type=audio_mpeg&rc=M3VwbHU5cmlwZDMzbzU8NUBpM3VwbHU5cmlwZDMzbzU8NUAwZ3FjMmQ0cWJhLS1kMTFzYSMwZ3FjMmQ0cWJhLS1kMTFzcw%3D%3D&vvpl=1&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00055000&sp_exp=hash_v0",
+        "coverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/5982ecdd0f012202fbbe45a7f20e3fd9~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&refresh_token=d9d61728&x-expires=1797260400&x-signature=NLquljwm62QIG4lJTmMLRTdr9Tk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast2b",
+        "musicId": "7682418268006583063"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7682418242920582402",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 59,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYX3IkBQkDArbCa0sWFfFRqDKEFggBAnImfzdE~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=u2qUhKmXVmwnFBKcTPbykSPRUjc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "deu-DE",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20260906134634-7682418242920582402-deu-DE.vtt?signature=YfqvPxo1GyoomHiBDvW7",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/ab7f03126059165ccfbcedde0bda9170/6b201133/video/tos/no1a/tos-no1a-v-0037-no/e420aa6f444e4c249833030b8d9be84b/?a=1988&bti=ODszNWYuMDE6&&bt=3810&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=ajNyM3k5cnNwZDMzbzczNUBpajNyM3k5cnNwZDMzbzczNUAtX2g1MmQ0b2JhLS1kMTFzYSMtX2g1MmQ0b2JhLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00050000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oYX3IkBQkDArbCa0sWFfFRqDKEFggBAnImfzdE~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=u2qUhKmXVmwnFBKcTPbykSPRUjc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 360,
+      "shareCount": 9,
+      "playCount": 7297,
+      "collectCount": 14,
+      "commentCount": 49,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "german",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "version",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7681709043034918166",
+      "text": "Oyeme RITITI 🤘🫶 #rititi #mixedfeelings #album #minelli ",
+      "textLanguage": "it",
+      "createTime": 1788537266,
+      "createTimeISO": "2026-09-04T15:54:26.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "RiTiTi - Tiktok Version",
+        "musicAuthor": "Minelli & Guaynaa",
+        "musicOriginal": false,
+        "musicAlbum": "RiTiTi - Tiktok Version",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oUPzDEAuIVNJejaGMCDOFgFO5hvPaDft0aFHCf",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oANAgSGevCrItFWz9DZIwK7AAhaeAJ8GeC0MQA.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/oANAgSGevCrItFWz9DZIwK7AAhaeAJ8GeC0MQA.jpeg",
+        "musicId": "7404865868172822529"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7681709043034918166",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 18,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIDLr6D7Nedf8g9Pa9v1IKeEI2oFQEVuLQAA6I~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0eQ7hNhVPt8EbQcNtu%2FJHPKaqzI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIDLr6D7Nedf8g9Pa9v1IKeEI2oFQEVuLQAA6I~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0eQ7hNhVPt8EbQcNtu%2FJHPKaqzI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 692,
+      "shareCount": 14,
+      "playCount": 7602,
+      "collectCount": 44,
+      "commentCount": 38,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rititi",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "mixedfeelings",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "album",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "minelli",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7678381562504711446",
+      "text": "Fancy, fancy, but when I have to take them of is no fun 😅 #fulloption ",
+      "textLanguage": "en",
+      "createTime": 1787762527,
+      "createTimeISO": "2026-08-26T16:42:07.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7678381562504711446",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 57,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osiIaHACbFhnAFIAnVvejGAA6EEPfLfDIPF17x~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=oN0FkMk9PdzPhyoYkv3eBY%2BATMc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osiIaHACbFhnAFIAnVvejGAA6EEPfLfDIPF17x~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=oN0FkMk9PdzPhyoYkv3eBY%2BATMc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 359,
+      "shareCount": 8,
+      "playCount": 5390,
+      "collectCount": 18,
+      "commentCount": 35,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7677565681092644118",
+      "text": "Work in progress 😅😎🤘 @Dru #fulloption #outnow ",
+      "textLanguage": "en",
+      "createTime": 1787572568,
+      "createTimeISO": "2026-08-24T11:56:08.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7677565681092644118",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 24,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0fYKV3QQdnGAX4cHGIgeALYfb3GDQM9Igr8jv~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2Fw%2FhqaOmHh93UZUH8OeJ01X9F08%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0fYKV3QQdnGAX4cHGIgeALYfb3GDQM9Igr8jv~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=%2Fw%2FhqaOmHh93UZUH8OeJ01X9F08%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 188,
+      "shareCount": 0,
+      "playCount": 3882,
+      "collectCount": 11,
+      "commentCount": 16,
+      "repostCount": 0,
+      "mentions": [
+        "@Dru"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7069174017328006150",
+          "name": "drudrums_",
+          "nickName": "Dru",
+          "profileUrl": "https://www.tiktok.com/@7069174017328006150"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outnow",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7675419505358605590",
+      "text": "❤️ #fulloption #outnow #nibiru ",
+      "textLanguage": "un",
+      "createTime": 1787072871,
+      "createTimeISO": "2026-08-18T17:07:51.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7675419505358605590",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIEEfWFh9IDmDvCAEm7gfTE7qEIoRkUFkvWJkB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=tw8XOiuCXImJUuyHUKb8HeSP90U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20260818170751-7675419505358605590-ron-RO.vtt?signature=NJxkTjjCZ8cL2yfOvid0",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/a7f59dee7238b697a7437a466ebaf7c1/6b201122/video/tos/no1a/tos-no1a-v-0037-no/74eab5aa63db48de9cfd03dfaf0af2b0/?a=1988&bti=ODszNWYuMDE6&&bt=2894&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=M3c8dHE5cjM8ZDMzbzczNUBpM3c8dHE5cjM8ZDMzbzczNUBnc2FyMmRzLy9hLS1kMTFzYSNnc2FyMmRzLy9hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          },
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20260818170751-7675419505358605590-eng-US.vtt?signature=13ltDrgMdxT0DyieJ5FgK",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/3e9646d9fe9a23bf37f80684e7539149/6b201122/video/tos/no1a/tos-no1a-v-0037-no/de8f47c4910c4770af8c6ca2e84d072c/?a=1988&bti=ODszNWYuMDE6&&bt=2894&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=M3c8dHE5cjM8ZDMzbzczNUBpM3c8dHE5cjM8ZDMzbzczNUBnc2FyMmRzLy9hLS1kMTFzYSNnc2FyMmRzLy9hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIEEfWFh9IDmDvCAEm7gfTE7qEIoRkUFkvWJkB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=tw8XOiuCXImJUuyHUKb8HeSP90U%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 204,
+      "shareCount": 11,
+      "playCount": 4133,
+      "collectCount": 17,
+      "commentCount": 25,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outnow",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nibiru",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7674313987370061078",
+      "text": "Let me see an emoji in the comments if u do remember this song 🤘🫶 #rampampam #nibiru ",
+      "textLanguage": "en",
+      "createTime": 1786815474,
+      "createTimeISO": "2026-08-15T17:37:54.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Rampampam",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Rampampam",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/dd1e076458c944d38866af37b933c69f",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/3aef4e2e81ca47bba55ef2cc7b5d090a.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/3aef4e2e81ca47bba55ef2cc7b5d090a.jpeg",
+        "musicId": "6939799140717905922"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7674313987370061078",
+      "videoMeta": {
+        "height": 772,
+        "width": 576,
+        "duration": 25,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osOETcFghQDyl1FAN48gfVEIqBQVRkbFkAfKRB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=kJoPWt5zWe%2FmEwkXVx7WOww8b7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osOETcFghQDyl1FAN48gfVEIqBQVRkbFkAfKRB~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=kJoPWt5zWe%2FmEwkXVx7WOww8b7I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 568,
+      "shareCount": 8,
+      "playCount": 8895,
+      "collectCount": 32,
+      "commentCount": 45,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "rampampam",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nibiru",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7673928844209933590",
+      "text": "@Nibiru tonight with them giiiirlzzz 🤌🫶 #fulloption #outnow #nibiru\n\n🤘 @Ruxxandra T  @Carina @Gody @hs_sherinn @Sara Alexia @nicola.nastase",
+      "textLanguage": "en",
+      "createTime": 1786725801,
+      "createTimeISO": "2026-08-14T16:43:21.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7673928844209933590",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 19,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogITdjFUpffRWF0Wm2DDaAAIIALfAnrAkQAGE0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=GiSm278325pym6KyXvwHSxHAW7Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/ogITdjFUpffRWF0Wm2DDaAAIIALfAnrAkQAGE0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=GiSm278325pym6KyXvwHSxHAW7Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 284,
+      "shareCount": 6,
+      "playCount": 4669,
+      "collectCount": 16,
+      "commentCount": 18,
+      "repostCount": 0,
+      "mentions": [
+        "@Nibiru",
+        "@Ruxxandra T",
+        "@Carina",
+        "@Gody",
+        "@Sara Alexia"
+      ],
+      "detailedMentions": [
+        {
+          "id": "7530615631696380950",
+          "name": "nibiru",
+          "nickName": "Nibiru",
+          "profileUrl": "https://www.tiktok.com/@7530615631696380950"
+        },
+        {
+          "id": "6777937393908679685",
+          "name": "ruxxandra.t",
+          "nickName": "Ruxxandra T",
+          "profileUrl": "https://www.tiktok.com/@6777937393908679685"
+        },
+        {
+          "id": "57655494105931776",
+          "name": "carina.cosma",
+          "nickName": "Carina",
+          "profileUrl": "https://www.tiktok.com/@57655494105931776"
+        },
+        {
+          "id": "14496058",
+          "name": "godyyyy_",
+          "nickName": "Gody",
+          "profileUrl": "https://www.tiktok.com/@14496058"
+        },
+        {
+          "id": "6883882560452396037",
+          "name": "sara_.alexia",
+          "nickName": "Sara Alexia",
+          "profileUrl": "https://www.tiktok.com/@6883882560452396037"
+        }
+      ],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outnow",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "nibiru",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7673582262125972758",
+      "text": "From rehearsals to the actual track 🤘#azucar #rehearsals ",
+      "textLanguage": "en",
+      "createTime": 1786645103,
+      "createTimeISO": "2026-08-13T18:18:23.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Azucar",
+        "musicAuthor": "Minelli & Busta Rhymes",
+        "musicOriginal": false,
+        "musicAlbum": "Mixed Feelings",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/okmIb1DgQFFzYaCeqdEgPGarD74efzc3R0cPAd",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o4NETx5XBDnDPQfMhpFAg0EEZCxmAm5ftABpAJ.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o4NETx5XBDnDPQfMhpFAg0EEZCxmAm5ftABpAJ.jpeg",
+        "musicId": "7558035463371655184"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7673582262125972758",
+      "videoMeta": {
+        "height": 1032,
+        "width": 576,
+        "duration": 44,
+        "coverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEGaACefjL7oCRBEQpIG6neUQQGrAQyFWQe31G~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=YFE4ZrH6M%2FOky3mmSlqx5iB1%2B04%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oEGaACefjL7oCRBEQpIG6neUQQGrAQyFWQe31G~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=YFE4ZrH6M%2FOky3mmSlqx5iB1%2B04%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 2279,
+      "shareCount": 8,
+      "playCount": 50600,
+      "collectCount": 70,
+      "commentCount": 39,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "azucar",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "rehearsals",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7672421901947424022",
+      "text": "Who remembers this tune 🔥? Imi aduc aminte cum toaaaata lumea era Mariola in 2019 👹😅 #mariola #2019 #banger ",
+      "textLanguage": "ro",
+      "createTime": 1786374939,
+      "createTimeISO": "2026-08-10T15:15:39.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Mariola",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Mariola",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/oQhs7wM8FxpWgKzGAwNPfHBoOPId510NAmPyxW",
+        "coverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/5db20de21c9242548d48ec7db359874d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "originalCoverMediumUrl": "https://p16-common.tiktokcdn-eu.com/tos-alisg-v-2774/5db20de21c9242548d48ec7db359874d~tplv-tiktokx-cropcenter:200:200.jpeg?dr=10427&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=81f88b70&idc=useast2b",
+        "musicId": "6709398602009020418"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7672421901947424022",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 42,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owDmA6I8SF1AnIeBEUEDuxfOIHy3Ane8LI5NTj~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=h9zEv60BDwTdX%2BGWrR7T5TgRdBY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/owDmA6I8SF1AnIeBEUEDuxfOIHy3Ane8LI5NTj~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=h9zEv60BDwTdX%2BGWrR7T5TgRdBY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 325,
+      "shareCount": 8,
+      "playCount": 4913,
+      "collectCount": 14,
+      "commentCount": 46,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "mariola",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "2019",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "banger",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7671324978754620694",
+      "text": "We turned Nibiru stage into a Full Option one 🔥 #nibiru #fulloption #outnow ",
+      "textLanguage": "en",
+      "createTime": 1786119539,
+      "createTimeISO": "2026-08-07T16:18:59.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7671324978754620694",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 50,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osBCTivBw9VAyJ7ifi1ICCAyIZ2sXOI0wxYpLy~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=yCLmAKG8QyQ0HuwInjOJqNl%2FCSk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/osBCTivBw9VAyJ7ifi1ICCAyIZ2sXOI0wxYpLy~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=yCLmAKG8QyQ0HuwInjOJqNl%2FCSk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 215,
+      "shareCount": 13,
+      "playCount": 3770,
+      "collectCount": 11,
+      "commentCount": 22,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "nibiru",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outnow",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7670941946264784150",
+      "text": "Much love for all my lithuanian fans 🫶🫶🫶 #lithuania #concert #fulloption ",
+      "textLanguage": "en",
+      "createTime": 1786030357,
+      "createTimeISO": "2026-08-06T15:32:37.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7670941946264784150",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 40,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIhdkI7QDF4UKBqZgEfRAUBfOFM2sqFEr26Rm0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0eyuq4xkQSQ878L2cvadsll14U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": [
+          {
+            "language": "eng-US",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20260806153237-7670941946264784150-eng-US.vtt?signature=jvcJYHoO5IB2hdbzRwUz",
+            "source": "MT",
+            "sourceUnabbreviated": "machine translation",
+            "version": "4",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/e28dcd2b1a5efd14ef1e40abc447c083/6b201120/video/tos/no1a/tos-no1a-v-0037-no/921f7208f6d54d00a726ca4d6d0043db/?a=1988&bti=ODszNWYuMDE6&&bt=3044&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=amZkOXU5cmhkPDMzbzczNUBpamZkOXU5cmhkPDMzbzczNUByYmwwMmRzXm5hLS1kMTFzYSNyYmwwMmRzXm5hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          },
+          {
+            "language": "ron-RO",
+            "downloadLink": "https://api.apify.com/v2/key-value-stores/hJPXQAzTiUtUoPMnz/records/subtitle-minelli_mu-20260806153237-7670941946264784150-ron-RO.vtt?signature=S3JDhKoRZvnRcioWBkx4",
+            "source": "ASR",
+            "sourceUnabbreviated": "automatic speech recognition",
+            "version": "1:whisper_lid",
+            "tiktokLink": "https://v16-webapp.tiktokcdn-eu.com/86cfe916ea218ac3d6eaea111e4cf1ee/6b201120/video/tos/no1a/tos-no1a-v-0037-no/628fa7a5012c48b280cf9247a9b65928/?a=1988&bti=ODszNWYuMDE6&&bt=3044&ft=ISpIcAjAD9wUxRK_zTb6~OzgB-whPHCfxtyMALYGY84ka&mime_type=video_mp4&rc=amZkOXU5cmhkPDMzbzczNUBpamZkOXU5cmhkPDMzbzczNUByYmwwMmRzXm5hLS1kMTFzYSNyYmwwMmRzXm5hLS1kMTFzcw%3D%3D&l=2026121215532783A5F6FF7F1B5A69524E&btag=e00048000"
+          }
+        ],
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/oIhdkI7QDF4UKBqZgEfRAUBfOFM2sqFEr26Rm0~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=0eyuq4xkQSQ878L2cvadsll14U0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 207,
+      "shareCount": 1,
+      "playCount": 3472,
+      "collectCount": 6,
+      "commentCount": 36,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "lithuania",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "concert",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    },
+    {
+      "id": "7668711756880973058",
+      "text": "Days off in Florance 😍 All I can say is 🤌🤌🤌🤌 Italy I love u ❤️  #fulloption #outnow #florance ",
+      "textLanguage": "en",
+      "createTime": 1785511099,
+      "createTimeISO": "2026-07-31T15:18:19.000Z",
+      "isAd": false,
+      "hasTikTokShopProduct": false,
+      "authorMeta": {
+        "id": "6694463452725117958",
+        "name": "minelli_music",
+        "profileUrl": "https://www.tiktok.com/@minelli_music",
+        "nickName": "Minelli",
+        "verified": true,
+        "signature": "\"MIXED FEELINGS\" OUT NOW\nARTIST/ SONGWRITER",
+        "bioLink": null,
+        "commerceUserInfo": {
+          "commerceUser": false
+        },
+        "privateAccount": false,
+        "roomId": "",
+        "ttSeller": false,
+        "createTime": 1566269883,
+        "hasActiveStory": false,
+        "following": 708,
+        "friends": 97,
+        "fans": 125700,
+        "heart": 1300000,
+        "video": 1178,
+        "digg": 0,
+        "followDatasetUrl": null
+      },
+      "musicMeta": {
+        "musicName": "Full Option",
+        "musicAuthor": "Minelli",
+        "musicOriginal": false,
+        "musicAlbum": "Full Option",
+        "playUrl": "https://sf16-music.tiktokcdn-eu.com/obj/tos-alisg-ve-2774/osItgLGLzaDZmYfhCGIQiFCFQdJALHqEjUeeLR",
+        "coverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "originalCoverMediumUrl": "https://p77-sg.tiktokcdn.com/aweme/200x200/tos-alisg-v-2774/o8HCEQAhqDCKQeAoAkF9BZqABt0gUBTRE4fGGE.jpeg",
+        "musicId": "7655774182376212497"
+      },
+      "webVideoUrl": "https://www.tiktok.com/@minelli_music/video/7668711756880973058",
+      "videoMeta": {
+        "height": 1024,
+        "width": 576,
+        "duration": 27,
+        "coverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0I92ljIgLAeXgGyYUHAgsPTIDLkXe2GXfSbsa~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=SHkY4JPsbvEtFnO%2BufW7c6K3WcM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b",
+        "definition": "540p",
+        "format": "mp4",
+        "subtitleLinks": null,
+        "transcriptionLink": null,
+        "aiVideoDescription": null,
+        "aiVideoSummary": null,
+        "originalCoverUrl": "https://p16-common-sign.tiktokcdn-eu.com/tos-no1a-p-0037-no/o0I92ljIgLAeXgGyYUHAgsPTIDLkXe2GXfSbsa~tplv-tiktokx-origin.image?dr=10395&x-expires=1797260400&x-signature=SHkY4JPsbvEtFnO%2BufW7c6K3WcM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast2b"
+      },
+      "diggCount": 418,
+      "shareCount": 5,
+      "playCount": 5953,
+      "collectCount": 17,
+      "commentCount": 36,
+      "repostCount": 0,
+      "mentions": [],
+      "detailedMentions": [],
+      "hashtags": [
+        {
+          "id": null,
+          "name": "fulloption",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "outnow",
+          "title": null,
+          "cover": null
+        },
+        {
+          "id": null,
+          "name": "florance",
+          "title": null,
+          "cover": null
+        }
+      ],
+      "effectStickers": [
+        {
+          "ID": "284936541",
+          "name": "beauty",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "1418462",
+          "name": "sing a song with the word",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "3657064937",
+          "name": "Dark Mood★",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606214",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        },
+        {
+          "ID": "2087606336",
+          "name": "influencer",
+          "stickerStats": {
+            "useCount": 0
+          }
+        }
+      ],
+      "isSlideshow": false,
+      "isPinned": false,
+      "isSponsored": false,
+      "isAiGenerated": false,
+      "shortDramaSeriesInfo": null,
+      "mediaUrls": [],
+      "input": "minelli_music",
+      "fromProfileSection": "videos",
+      "isStory": false,
+      "commentsDatasetUrl": null
+    }
+  ]
+}

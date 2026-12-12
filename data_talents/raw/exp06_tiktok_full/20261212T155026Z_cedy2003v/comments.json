@@ -1,0 +1,493 @@
+{
+  "actor": "clockworks~tiktok-scraper",
+  "input": {
+    "postURLs": [
+      "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "https://www.tiktok.com/@cedy2003v/video/7713751195227278614"
+    ],
+    "commentsPerPost": 10,
+    "resultsPerPage": 1,
+    "downloadSubtitlesOptions": "NEVER_DOWNLOAD_SUBTITLES",
+    "shouldDownloadVideos": false,
+    "shouldDownloadCovers": false,
+    "shouldDownloadAvatars": false,
+    "shouldDownloadSlideshowImages": false,
+    "shouldDownloadMusicCovers": false
+  },
+  "run_id": "YGnpdrdOpxA0ANafi",
+  "run_status": "SUCCEEDED",
+  "charged_events": {
+    "result": 5,
+    "filter-applied": 0,
+    "popularity-filter-applied": 0,
+    "follower-dataset-item": 0,
+    "mobile-filter-sorting-applied": 0,
+    "video-download": 0,
+    "comment-dataset-item": 45,
+    "scrape-as-in-country": 0,
+    "transcription-minute": 0,
+    "ai-video-description": 0,
+    "ai-video-summary": 0,
+    "actor-start": 1
+  },
+  "errors": [],
+  "comment_datasets": [
+    "Mb1FnpUpGvdYL73tV"
+  ],
+  "posts_rescraped": 5,
+  "items": [
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716256033232782102",
+      "text": "Lângă 2 huse mai merg 2...",
+      "created": "2026-12-06T18:15:06.000Z",
+      "likes": 0,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716180193936737046",
+      "text": "Primu",
+      "created": "2026-12-06T13:20:35.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7717297501417538326",
+      "text": "Da",
+      "created": "2026-12-09T13:36:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716180299557929750",
+      "text": "Primi",
+      "created": "2026-12-06T13:21:33.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716180405447787286",
+      "text": "al doileaaa",
+      "created": "2026-12-06T13:21:24.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716180383335088918",
+      "text": "A doua",
+      "created": "2026-12-06T13:21:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716186137991496470",
+      "text": "bunaaa",
+      "created": "2026-12-06T13:43:43.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716635420943827734",
+      "text": "peimu",
+      "created": "2026-12-07T18:47:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716179876717268246",
+      "comment_id": "7716192927393415959",
+      "text": "😂😂😂😂",
+      "created": "2026-12-06T14:10:25.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7716957482668917526",
+      "text": "cedy imi doresc o inima de la tine si un mesaj 8n comentari",
+      "created": "2026-12-08T15:36:54.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7716957375127651094",
+      "text": "A doua",
+      "created": "2026-12-08T15:36:43.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7716956745868903190",
+      "text": "Prima",
+      "created": "2026-12-08T15:34:20.000Z",
+      "likes": 0,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7717285266524472086",
+      "text": "Cedy te rog poți să îmi dai o poza cu autograful tău te rog",
+      "created": "2026-12-09T12:48:55.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7716964833685406486",
+      "text": "A venit Moș Mobilfox 🎅🏻",
+      "created": "2026-12-08T16:05:12.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7716966070737208086",
+      "text": "Craciun fericit,Regee!!",
+      "created": "2026-12-08T16:10:09.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7716962794973692694",
+      "text": "nu mi pasă de huse,ce pijama fromasă ai ai,de e Ai",
+      "created": "2026-12-08T15:57:45.000Z",
+      "likes": 1,
+      "replies": 2,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7716956598110833942",
+      "comment_id": "7717043488310952727",
+      "text": "Ce ți-a adus moș Nicolae?Carbuni și ceapă? :)))(știu ca nu există)",
+      "created": "2026-12-08T21:10:31.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706278083574006550",
+      "text": "Mi-am cumpărat husă cu codul cedy",
+      "created": "2026-11-09T20:55:14.000Z",
+      "likes": 3,
+      "replies": 4,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706091717351932694",
+      "text": "N-am auzit eu bine sau husa e 70 la sutaaaaaaa regucereeee baaaaaa🫨🫨🫨🫨🫨🫨🫨🫨🫨🫨",
+      "created": "2026-11-09T08:52:56.000Z",
+      "likes": 6,
+      "replies": 3,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7707002832481698582",
+      "text": "BINE BINE MA DUC SA IAU NU MAI ARUNCA",
+      "created": "2026-11-11T19:47:24.000Z",
+      "likes": 11,
+      "replies": 1,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706084902755959574",
+      "text": "Ghiza între timp",
+      "created": "2026-11-09T08:25:44.000Z",
+      "likes": 13,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706121066230858518",
+      "text": "felicitari pt munca depusa si succes in continuare respect",
+      "created": "2026-11-09T10:47:13.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706081601645921046",
+      "text": "imi place sa ajut creatorii mici 😘",
+      "created": "2026-11-09T08:13:05.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7710484369605575456",
+      "text": "si eu am luat cu codul cedy sunt foarte rezistente",
+      "created": "2026-11-21T04:59:05.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7708668878070940438",
+      "text": "nu se mai sparge..",
+      "created": "2026-11-16T07:33:02.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706480643026682646",
+      "text": "e 60% nu 70%",
+      "created": "2026-11-10T10:01:30.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706080687656324374",
+      "comment_id": "7706257924331864854",
+      "text": "ba cedy ai speriat pisica baa😂😂",
+      "created": "2026-11-09T19:36:54.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7714660209709335318",
+      "text": "Te adorrrr 😝😝😝😝",
+      "created": "2026-12-02T11:53:05.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7715116105029223170",
+      "text": "avem tricou la fel",
+      "created": "2026-12-03T16:31:34.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7715048081282646787",
+      "text": "Tric de unde e",
+      "created": "2026-12-03T12:08:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7713751607867704086",
+      "text": "primu",
+      "created": "2026-11-30T00:17:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7713752018033033987",
+      "text": "primul",
+      "created": "2026-11-30T00:18:35.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7713923149951386390",
+      "text": "rege poți să îmi răspunzi și mie în privat",
+      "created": "2026-11-30T11:22:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7713921239156704022",
+      "text": "îmi dai follow pe contul asta? @twyzy™",
+      "created": "2026-11-30T11:14:37.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7713751195227278614",
+      "comment_id": "7716695971211920150",
+      "text": "🥰",
+      "created": "2026-12-07T22:42:45.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7707198592565838614",
+      "text": "rege am luat o husa cu codu tau",
+      "created": "2026-11-12T08:27:45.000Z",
+      "likes": 10,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7709591282734318358",
+      "text": "dreeeeeeq valley📍",
+      "created": "2026-11-18T19:12:01.000Z",
+      "likes": 1,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706553053939532566",
+      "text": "Cumpărați-vă husă mobilfox cu codul cedy [Lacrimi de bucurie]",
+      "created": "2026-11-10T14:42:12.000Z",
+      "likes": 2,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706876434653676290",
+      "text": "Na na na 😂😂😂",
+      "created": "2026-11-11T11:37:27.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7713549215129994006",
+      "text": "și eu am rege",
+      "created": "2026-11-29T11:11:14.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706956460249137942",
+      "text": "Respect bro",
+      "created": "2026-11-11T16:47:41.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706412861951083286",
+      "text": "rupete regeee",
+      "created": "2026-11-10T05:40:08.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706499539112968982",
+      "text": "dzai regeeee",
+      "created": "2026-11-10T11:14:53.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706412800171803414",
+      "text": "Primaaa",
+      "created": "2026-11-10T05:39:06.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    },
+    {
+      "video_url": "https://www.tiktok.com/@cedy2003v/video/7706412836850896150",
+      "comment_id": "7706662029541212950",
+      "text": "",
+      "created": "2026-11-10T21:45:11.000Z",
+      "likes": 0,
+      "replies": 0,
+      "reply_to": null,
+      "by_talent": false
+    }
+  ]
+}
