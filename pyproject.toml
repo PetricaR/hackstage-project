@@ -1,0 +1,15 @@
+# Tooling config only: the app is run from source (src/ on PYTHONPATH), not installed.
+[project]
+name = "wbt-influence-room"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py312"
+src = ["src"]
+extend-exclude = ["data", "hackenv", "src/web/node_modules"]
