@@ -106,7 +106,7 @@ def main() -> None:
     H.rows.append(new_row(H, talent_id=INNA, brand_id="brand:samsung", brand_name="Samsung", brand_category="Electronics & telecom",
                           brand_subcategory="smartphones", partnership_type="campaign",
                           campaign_name="Bilet doar dus – A Christmas Song for Everyone Far From Home (MMB 2026 Bronze)",
-                          start_date="2026", end_date="2026", is_competitor_of_campaign_brand="no", overlaps_campaign_period="unknown",
+                          start_date="2024-11-29", end_date="2024-12-31", is_competitor_of_campaign_brand="no", overlaps_campaign_period="no",
                           evidence_url=MMB, evidence_type="award_credit", confidence="CONFIRMED"))
     upsert(E, "entity_id", "brand:samsung", name="Samsung", entity_type="Brand", category="Electronics & telecom",
            subcategory="smartphones", evidence_url=MMB, evidence_type="award_credit", confidence="CONFIRMED")

@@ -39,7 +39,7 @@ const STORAGE_SESSION_KEY = 'wbt_studio_session_id';
 const DEFAULT_TITLE = 'Conversație nouă';
 const supportsInitialTarget = cssSupports('scroll-initial-target', 'nearest');
 const STORAGE_CHAT_COLLAPSED = 'wbt_studio_chat_collapsed';
-const STORAGE_CHAT_WIDTH = 'wbt_studio_chat_width';
+const STORAGE_CHAT_WIDTH = 'wbt_studio_chat_px';
 
 // Files travel base64-encoded (+33%) inline to Gemini, whose request limit is
 // 20 MB, so limits are checked on the encoded size with headroom for the text.
@@ -138,8 +138,12 @@ export default function App() {
   const [streaming, setStreaming] = useState(null); // { sessionId, agentMsgId } of the in-flight turn
 
   const [chatCollapsed, setChatCollapsed] = useState(() => storage.get(STORAGE_CHAT_COLLAPSED) === '1');
-  const [chatWidth, setChatWidth] = useState(() => clampChatWidth(storage.get(STORAGE_CHAT_WIDTH)));
+  const [chatWidth, setChatWidth] = useState(() => {
+    const saved = storage.get(STORAGE_CHAT_WIDTH);
+    return saved ? clampChatWidth(saved) : null; // null: a share of the window
+  });
   const [historyOpen, setHistoryOpen] = useState(false); // past conversations, over the chat
+  const [graphSelection, setGraphSelection] = useState(null); // { id, label } clicked by the user in the graph
   const [graphOpen, setGraphOpen] = useState(false); // graph drawer (small screens; always visible on desktop)
   const [workflow, setWorkflow] = useState(null); // the seven steps, from brief to report
   const [graphFocus, setGraphFocus] = useState(null); // { nodes, label, mode, seq } from the agent's last graph_focus
@@ -204,6 +208,7 @@ export default function App() {
 
   const clearConversation = () => {
     setGraphFocus(null);
+    setGraphSelection(null);
     setWorkflow(null);
     setMessages([]);
     setSessionTitle('');
@@ -496,10 +501,11 @@ export default function App() {
     if (evt.type === 'error') announce('Agentul a întâmpinat o eroare.');
   };
 
-  const sendPrompt = useStableCallback(async (overrideText, { files: overrideFiles } = {}) => {
+  const sendPrompt = useStableCallback(async (overrideText, { files: overrideFiles, selection: overrideSelection } = {}) => {
     const fromComposer = overrideText === undefined;
     const text = String(fromComposer ? composerText : overrideText).trim();
     const files = fromComposer ? attachments : overrideFiles || [];
+    const selection = (fromComposer ? graphSelection : overrideSelection) || null;
     if (!text && files.length === 0) return;
     if (streamRef.current) {
       showSnack('Agentul încă lucrează la răspunsul anterior.');
@@ -521,6 +527,7 @@ export default function App() {
       role: 'user',
       text,
       attachments: files.map(({ name, mime_type }) => ({ name, mime_type })),
+      graph_selection: selection,
     };
     const viewAtSend = loadSeqRef.current; // changes when the user opens another view
     const live = {
@@ -530,7 +537,7 @@ export default function App() {
       controller: new AbortController(),
       reset: false,
     };
-    requestsRef.current.set(live.agent.id, { text, files });
+    requestsRef.current.set(live.agent.id, { text, files, selection });
     while (requestsRef.current.size > MAX_RETAINED_REQUESTS) {
       requestsRef.current.delete(requestsRef.current.keys().next().value);
     }
@@ -559,6 +566,7 @@ export default function App() {
         userId: uidRef.current,
         message: text,
         attachments: files.map(({ name, mime_type, data_base64 }) => ({ name, mime_type, data_base64 })),
+        graphSelection: selection?.id,
         signal: live.controller.signal,
         onEvent: (evt) => handleStreamEvent(live, evt),
       });
@@ -603,11 +611,11 @@ export default function App() {
     const idx = messages.findIndex((m) => m.id === agentMsgId);
     if (idx === -1) return;
     const prevUser = idx > 0 && messages[idx - 1].role === 'user' ? messages[idx - 1] : null;
-    const req = requestsRef.current.get(agentMsgId) || { text: prevUser?.text || '', files: [] };
+    const req = requestsRef.current.get(agentMsgId) || { text: prevUser?.text || '', files: [], selection: prevUser?.graph_selection };
     if (!req.text && req.files.length === 0) return;
     requestsRef.current.delete(agentMsgId);
     setMessages((prev) => prev.filter((m) => m.id !== agentMsgId && m.id !== prevUser?.id));
-    sendPrompt(req.text, { files: req.files });
+    sendPrompt(req.text, { files: req.files, selection: req.selection });
   });
 
   const handleAppraise = useStableCallback((idOrUrl) => {
@@ -1048,17 +1056,19 @@ export default function App() {
             busyElsewhere={busyElsewhere}
             readingFiles={readingFiles}
             onNotify={showSnack}
+            selection={graphSelection}
+            onClearSelection={() => setGraphSelection(null)}
           />
           </ChatPanel>
         </div>
 
         {isDesktop && (
-          <GraphPanel mode="main" focus={graphFocus} stats={agentInfo?.graph} />
+          <GraphPanel mode="main" onSelect={setGraphSelection} focus={graphFocus} />
         )}
         </div>
         {!isDesktop && (
 <SwipeDrawer side="right" open={graphOpen} onClose={() => setGraphOpen(false)} label="Graful de cunoștințe" width="92dvw">
-            <GraphPanel mode="modal" stats={agentInfo?.graph} onClose={() => setGraphOpen(false)} focus={graphFocus} />
+            <GraphPanel mode="modal" onSelect={setGraphSelection} onClose={() => setGraphOpen(false)} focus={graphFocus} />
           </SwipeDrawer>
         )}
 

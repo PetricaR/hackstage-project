@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 7 |
+| `accounts.csv` | 4 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 4 |
@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 0 |
 | `people.csv` | 3 |
-| `relationships.csv` | 33 |
+| `relationships.csv` | 30 |
 | `songs.csv` | 1 |
 | `sources.csv` | 7 |
 | `talent_brand_history.csv` | 13 |
@@ -37,12 +37,15 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talents.csv: talent:marius-moga (https://www.viberate.com/artist/marius-moga/)
 - songs.csv: song:irina-rimes-in-palme youtube_url removed, not a valid link (https://adia.ro/ecstasy/oxipum)
 
-## Rows excluded (13) – full rows in excluded_rows.csv
+## Rows excluded (16) – full rows in excluded_rows.csv
 - financials.csv: financial item without a value
 - kpis.csv: proxy figure from another edition/campaign, not a result of this one
 - kpis.csv: proxy figure from another edition/campaign, not a result of this one
 - people.csv: person with no role in this campaign
 - people.csv: person with no role in this campaign
+- accounts.csv: platform ID is not a valid YouTube/Spotify ID (invented or from a tracker)
+- accounts.csv: platform ID is not a valid YouTube/Spotify ID (invented or from a tracker)
+- accounts.csv: platform ID is not a valid YouTube/Spotify ID (invented or from a tracker)
 - talents.csv: talent not part of this campaign (context only)
 - relationships.csv: edge of an excluded person/event/song/content item
 - relationships.csv: edge of an excluded person/event/song/content item

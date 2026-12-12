@@ -37,6 +37,12 @@ GRAPH_JSON = PROJECT_ROOT / "graph" / "data" / "wbt" / "kg_bq" / "kg_graph.json"
 SOCIAL_CSV = PROJECT_ROOT / "graph" / "data" / "wbt" / "wbt_talent_social.csv"
 GRAPH_REF = "internal:graph/data/wbt/kg_bq/kg_graph.json"
 LABEL_ID, MGMT_ID = "company:global-records", "agency:wbt"
+# Same company under two prefixes in different campaigns: keep one ID.
+ID_ALIASES = {"agency:loops-production": "company:loops-production", "agency:loops": "company:loops-production"}
+PLATFORM_ID_RE = {"youtube": re.compile(r"UC[\w-]{22}"), "spotify": re.compile(r"[A-Za-z0-9]{22}")}
+# Crew roles in video credits: the person worked on the shoot, not necessarily for the production company.
+CREW_RE = re.compile(r"\b(dop|director of photography|1st ad|assistant director|gaffer|key grip|focus puller|photographer|"
+                     r"styl(ing|ist)|make-?up|hair|editor|colou?rist|costume|set design|casting)", re.I)
 SONG_LINK_RE = {
     "youtube_url": re.compile(r"//((www|m|music)\.)?(youtube\.com/(watch\?|shorts/|playlist\?|embed/|live/)|youtu\.be/)", re.I),
     "spotify_url": re.compile(r"//open\.spotify\.com/(intl-\w+/)?(track|album)/[A-Za-z0-9]{22}(?![A-Za-z0-9.])"),
@@ -360,6 +366,10 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
         if gid and gid != eid:
             mapping[eid] = gid
             rep.mapping.append((eid, gid, "name/alias match"))
+    for a, b in ID_ALIASES.items():
+        if any(a in (v or "") for t in tables.values() for r in t.rows for v in r.values()):
+            mapping[a] = b
+            rep.mapping.append((a, b, "alias"))
     for t in tables.values():
         for r in t.rows:
             for h in t.header:
@@ -433,6 +443,19 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
     exclude("content.csv", lambda r: _blank(r.get("content_url")), "content item without URL")
     exclude("content.csv", lambda r: bool(PROFILE_URL_RE.search(r.get("content_url") or "")),
             "profile/channel URL, not an individual content item")
+    exclude("relationships.csv", lambda r: r["relationship_type"] == "WORKS_AT" and bool(CREW_RE.search(r.get("properties") or "")),
+            "shoot crew credited on a video, not an employee of the company")
+    for r in tables["people.csv"].rows if "people.csv" in tables else []:
+        if CREW_RE.search(r.get("title") or ""):
+            r["organization_id"] = U
+
+    def bad_platform_id(r: Dict[str, str]) -> bool:
+        ok_re = PLATFORM_ID_RE.get((r.get("platform") or "").lower())
+        return bool(ok_re) and not _blank(r.get("platform_id")) and not ok_re.fullmatch(r["platform_id"])
+
+    bad_accounts = {r["account_id"] for r in tables["accounts.csv"].rows if bad_platform_id(r)} if "accounts.csv" in tables else set()
+    exclude("accounts.csv", lambda r: r["account_id"] in bad_accounts, "platform ID is not a valid YouTube/Spotify ID (invented or from a tracker)")
+    exclude("relationships.csv", lambda r: r["target_id"] in bad_accounts, "edge to an account with an invalid platform ID")
     # Facts about other campaigns belong to those campaigns' datasets (kept in raw_tables).
     exclude("relationships.csv", lambda r: r.get("campaign_id", U).startswith("campaign:") and r["campaign_id"] != campaign_id,
             "relationship belongs to another campaign")
@@ -569,6 +592,12 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
                               "evidence_type": "other", "confidence": "CONFIRMED" if a.get("verified") == "yes" else "UNVERIFIED",
                               "notes": U})
             rel_keys.add(key)
+
+    # Accounts live in accounts.csv only; graph accounts may have replaced the agent's rows above.
+    acc_ids = {r["account_id"] for r in acc.rows}
+    exclude("relationships.csv", lambda r: r["relationship_type"] == "HAS_ACCOUNT" and r["target_id"] not in acc_ids,
+            "edge to an account that is not in accounts.csv (replaced by the graph account)")
+    ents.rows = [r for r in ents.rows if not r["entity_id"].startswith("account:")]
 
     # 6. Referenced-but-undefined IDs ------------------------------------------
     referenced = set()
@@ -728,3 +757,37 @@ def set_rel(t: Table, s: str, typ: str, o: str, **kw) -> None:
     """Replace any (s, typ, o) relationship with a single row built from kw."""
     drop(t, lambda r: (r["source_id"], r["relationship_type"], r["target_id"]) == (s, typ, o))
     t.rows.append(new_row(t, source_id=s, relationship_type=typ, target_id=o, **kw))
+
+
+def set_sources(t: Table, campaign_id: str, verified: str, items: Iterable[tuple]) -> None:
+    """Add or replace source rows by URL. items: (title, url, publisher, date, evidence_type, evidence, confidence)."""
+    for i, (title, url, pub, d, et, ev, conf) in enumerate(items, start=1):
+        drop(t, lambda r: r.get("url") == url)
+        t.rows.append(new_row(t, source_id=f"SRC-V{i:02d}", title=title, url=url, publisher=pub, publication_date=d, evidence_type=et,
+                              evidence=ev, confidence=conf, related_entity_ids=campaign_id, last_verified=verified))
+
+
+def set_timeline(t: Table, items: Iterable[tuple]) -> None:
+    """Replace the timeline. items: (date, activity, location, entity_ids, description, source_url); all dates confirmed."""
+    t.rows = [new_row(t, date=d, date_status="CONFIRMED", activity=a, location=loc, entity_ids=ids, description=desc, source_url=url)
+              for d, a, loc, ids, desc, url in items]
+
+
+def set_youtube(t: Table, campaign_id: str, checked: str, items: Iterable[tuple]) -> None:
+    """Add or replace YouTube rows read from the video page. items: (video_id, date, views, account_id, creator_id, brand_id, promotion, song_id)."""
+    for vid, d, views, acc, creator, brand, promo, song in items:
+        url = f"https://www.youtube.com/watch?v={vid}"
+        drop(t, lambda r: vid in (r.get("content_url") or ""))
+        t.rows.append(new_row(t, content_id=f"content:youtube:{vid.lower()}", platform="youtube", account_id=acc, creator_id=creator,
+                              content_url=url, publication_date=d, format="youtube_video", brand_id=brand, campaign_id=campaign_id,
+                              promotion_type=promo, song_id=song, views=str(views), metrics_checked_at=checked, evidence_type="music_platform"))
+
+
+def set_period(tables: Dict[str, Table], campaign_id: str, start: str, end: str) -> None:
+    """Set the verified campaign period on campaign-level edges and recompute the brand-history overlap flags."""
+    for r in tables["relationships.csv"].rows:
+        if campaign_id in (r["source_id"], r["target_id"]) and r["relationship_type"] in (
+                "FOR_BRAND", "RUN_BY", "CREDITED_ON", "CREDITED_PERSON_ON", "PARTICIPATED_IN", "IN_MARKET", "USED_IN"):
+            r.update(campaign_id=campaign_id, valid_from=start, valid_to=end)
+    for r in tables["talent_brand_history.csv"].rows:
+        r["overlaps_campaign_period"] = _dates_overlap(r["start_date"], r["end_date"], start, end)

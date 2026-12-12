@@ -4,9 +4,11 @@ import { inertProps } from '../lib/hooks.js';
 import { Sidebar } from './Sidebar.jsx';
 import { IconButton, cx } from './ui.jsx';
 
-export const CHAT_WIDTH = { min: 340, max: 640, initial: 440 };
+export const CHAT_WIDTH = { min: 340, max: 640 };
 export const clampChatWidth = (px) =>
-  Math.round(Math.min(CHAT_WIDTH.max, Math.max(CHAT_WIDTH.min, Number(px) || CHAT_WIDTH.initial)));
+  Math.round(Math.min(CHAT_WIDTH.max, Math.max(CHAT_WIDTH.min, Number(px) || CHAT_WIDTH.min)));
+// Until the user drags the edge: 30% of the window, so chat and graph keep their proportions.
+const autoChatWidth = () => clampChatWidth(Math.min(window.innerWidth * 0.3, 540));
 
 // Same order as STEPS in wbt_agent/workflow.py.
 const STEP_ORDER = ['brief', 'audit', 'influence_map', 'talents', 'strategy', 'campaign', 'report'];
@@ -93,7 +95,7 @@ function ResizeHandle({ width, onResize }) {
           e.preventDefault();
           setDragging(true);
         }}
-        onDoubleClick={() => onResize(CHAT_WIDTH.initial)}
+        onDoubleClick={() => onResize(null)}
         onKeyDown={(e) => {
           const step = { ArrowLeft: -24, ArrowRight: 24 }[e.key];
           if (!step) return;
@@ -120,7 +122,7 @@ export function ChatPanel({
   docked,
   collapsed,
   onToggleCollapsed,
-  width,
+  width: chosenWidth,
   onResize,
   title,
   workflow,
@@ -135,6 +137,14 @@ export function ChatPanel({
   const historyButtonRef = useRef(null);
   const wasOpen = useRef(false);
   const hidden = docked && collapsed;
+  const [autoWidth, setAutoWidth] = useState(autoChatWidth);
+  const width = chosenWidth ?? autoWidth;
+
+  useEffect(() => {
+    const measure = () => setAutoWidth(autoChatWidth());
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, []);
 
   useEffect(() => {
     if (historyOpen) historyRef.current?.querySelector('button')?.focus();

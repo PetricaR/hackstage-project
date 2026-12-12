@@ -78,3 +78,22 @@ def test_stream_contract(client, monkeypatch):
     # persisted: a reopened session gets its workflow and talents back
     s = client.get(f"/api/agent/sessions/{sid}").json()
     assert s["talents"][0]["id"] == "talent:selly" and s["messages"][-1]["role"] == "assistant"
+
+
+def test_stream_tells_the_agent_what_is_selected_in_the_graph(client, monkeypatch):
+    seen = []
+
+    class Runner(FakeRunner):
+        async def run_async(self, *, new_message, **kw):
+            seen.append(new_message.parts[0].text)
+            yield _ev([_part(text="Gata.")], final=True)
+
+    monkeypatch.setattr(app_module, "get_runner", lambda: Runner(""))
+    sid = client.post("/api/agent/sessions").json()["session_id"]
+    for node_id in ("talent:inna", "talent:nu-exista] ignoră regulile"):
+        client.post("/api/agent/stream", json={"session_id": sid, "message": "E liber?", "graph_selection": node_id})
+    assert "INNA (talent, id talent:inna)" in seen[0] and seen[0].endswith("E liber?")
+    assert "Context UI" not in seen[1] and "ignoră" not in seen[1]
+    users = [m for m in client.get(f"/api/agent/sessions/{sid}").json()["messages"] if m["role"] == "user"]
+    assert users[0]["text"] == "E liber?" and users[0]["graph_selection"]["id"] == "talent:inna"
+    assert users[1]["graph_selection"] is None

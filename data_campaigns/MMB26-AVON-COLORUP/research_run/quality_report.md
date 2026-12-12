@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 4 |
 | `people.csv` | 28 |
-| `relationships.csv` | 93 |
+| `relationships.csv` | 86 |
 | `songs.csv` | 1 |
 | `sources.csv` | 5 |
 | `talent_brand_history.csv` | 20 |
@@ -26,14 +26,23 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (4)
 - `campaign:MMB26-AVON-COLORUP` → `campaign:color-up-your-summer-look` (campaign_key)
 - `event:beach-please-2024` → `festival:beach-please` (name/alias match)
+- `agency:loops-production` → `company:loops-production` (alias)
+- `agency:loops` → `company:loops-production` (alias)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:irina-rimes-dulce-amara spotify_url removed, not a valid link (https://open.spotify.com/artist/1OQa8...)
 
-## Rows excluded (5) – full rows in excluded_rows.csv
+## Rows excluded (12) – full rows in excluded_rows.csv
+- relationships.csv: shoot crew credited on a video, not an employee of the company
+- relationships.csv: shoot crew credited on a video, not an employee of the company
+- relationships.csv: shoot crew credited on a video, not an employee of the company
+- relationships.csv: shoot crew credited on a video, not an employee of the company
+- relationships.csv: shoot crew credited on a video, not an employee of the company
+- relationships.csv: shoot crew credited on a video, not an employee of the company
+- relationships.csv: shoot crew credited on a video, not an employee of the company
 - talents.csv: talent not part of this campaign (context only)
 - relationships.csv: Global Records is the label, not the management agency
 - relationships.csv: Global Records is the label, not the management agency

@@ -1,5 +1,5 @@
 import React, { memo, useEffect, useMemo, useRef, useState } from 'react';
-import { Check, CircleAlert, Copy, Globe, Paperclip, RotateCcw, Volume2, VolumeX } from 'lucide-react';
+import { Check, CircleAlert, Copy, Globe, Paperclip, RotateCcw, Share2, Volume2, VolumeX } from 'lucide-react';
 import { MarkdownContent } from '../lib/markdown.jsx';
 import { normalizeSymbols } from '../lib/symbols.js';
 import { mergeArtifacts, mergeListings } from '../lib/events.js';
@@ -57,6 +57,12 @@ function UserMessage({ msg }) {
             </li>
           ))}
         </ul>
+      )}
+      {msg.graph_selection && (
+        <p className="flex max-w-[85%] items-center gap-1.5 text-body-sm text-on-surface-variant">
+          <Share2 aria-hidden="true" className="h-3.5 w-3.5 shrink-0" />
+          <span className="truncate">Din graf: {msg.graph_selection.label}</span>
+        </p>
       )}
       {msg.text && (
         <div className="max-w-[85%] whitespace-pre-wrap break-words rounded-3xl rounded-tr-md border border-outline-variant/40 bg-surface-container-high px-4 py-2.5 text-body-md text-on-surface shadow-sm">
@@ -122,9 +128,9 @@ function AgentMessage({ msg, onAppraise, onRetry }) {
   };
 
   return (
-    <div className="animate-rise-in flex gap-3">
-      <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-surface-container-low ring-1 ring-outline-variant/60">
-        <AiMark className="h-5 w-5" animated={msg.streaming} />
+    <div className="animate-rise-in flex gap-2.5">
+      <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-surface-container-low ring-1 ring-outline-variant/60">
+        <AiMark className="h-4 w-4" animated={msg.streaming} />
       </div>
 
       <div className="min-w-0 flex-1 space-y-3 pt-0.5">

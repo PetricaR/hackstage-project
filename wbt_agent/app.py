@@ -244,6 +244,7 @@ class StreamBody(BaseModel):
     user_id: str | None = None
     message: str = ""
     attachments: list[Attachment] = Field(default_factory=list)
+    graph_selection: str = ""  # id of the entity the user clicked in the graph
 
 
 @router.post("/api/agent/stream")
@@ -255,13 +256,20 @@ async def stream_turn(body: StreamBody) -> StreamingResponse:
     if not prompt and not body.attachments:
         raise HTTPException(status_code=400, detail="Mesajul nu poate fi gol.")
     return StreamingResponse(
-        _turn(uid, sid, prompt, body.attachments),
+        _turn(uid, sid, prompt, body.attachments, _graph_selection(body.graph_selection)),
         media_type="text/event-stream",
         headers={"Cache-Control": "no-cache, no-transform", "X-Accel-Buffering": "no", "Connection": "keep-alive"},
     )
 
 
-async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment]):
+def _graph_selection(node_id: str) -> dict[str, str] | None:
+    """The clicked entity, with name and type from the graph itself; None when the id is not in it."""
+    kg = get_kg()
+    node = kg.nodes.get(node_id.strip())
+    return {"id": node["id"], "label": kg.name(node["id"]), "type": node["type"]} if node else None
+
+
+async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], selection: dict[str, str] | None = None):
     from google.adk.agents.run_config import RunConfig, StreamingMode
     from google.genai import types
 
@@ -281,6 +289,9 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment]):
     try:
         persisted = await store.get(uid, sid, create=True)
         prefix = await _ensure_adk_session(uid, sid, persisted)
+        if selection:
+            prefix += (f"[Context UI: utilizatorul are selectat în graf {selection['label']} ({selection['type']}, id {selection['id']}). "
+                       "Dacă mesajul nu numește altă entitate, la aceasta se referă.]\n\n")
         parts = [types.Part(text=f"{prefix}{prompt}")] if (prompt or prefix) else []
         for att in attachments:
             parts.extend(_attachment_parts(att.model_dump()))
@@ -363,7 +374,8 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment]):
         if sess is not None and sess.state.get("wbt"):
             workflow = normalize_workflow(sess.state["wbt"])
         user_rec = {"id": f"{turn_id}-u", "role": "user", "text": prompt,
-                    "attachments": [{"name": a.name, "mime_type": a.mime_type} for a in attachments], "timestamp": now_iso}
+                    "attachments": [{"name": a.name, "mime_type": a.mime_type} for a in attachments],
+                    "graph_selection": selection, "timestamp": now_iso}
         agent_rec = {
             "id": f"{turn_id}-a", "role": "assistant", "text": final_text or "Am terminat pașii solicitați.", "thoughts": thoughts,
             "tool_calls": tool_log, "listings": [], "talents": talents, "artifacts": artifacts, "citations": citations,

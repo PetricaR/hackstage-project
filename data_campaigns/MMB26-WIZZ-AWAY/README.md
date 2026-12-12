@@ -40,7 +40,7 @@ Detalii despre brandurile INNEI:
 
 | Brand | Campanie | Ce se știe |
 |---|---|---|
-| Samsung | „Bilet doar dus” | Bronze la MMB 2026 |
+| Samsung | „Bilet doar dus” | noiembrie–decembrie 2024; Bronze la MMB 2026 |
 | Lidl | „Plusul care contează” | octombrie 2025, cu McCann |
 | Coca-Cola Zero Sugar | INNA Music Cans | cu McCann; anul nu e cunoscut |
 | Maybelline | — | adus din graf |

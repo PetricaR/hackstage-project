@@ -59,14 +59,14 @@ export function WelcomeHero({ userName, onSelectPrompt, disabled, workspace = tr
   const name = firstName(userName);
   const cards = workspace ? WORKFLOW_CARDS : WORKFLOW_CARDS.filter((c) => !c.workspace);
   return (
-    <div className="flex w-full flex-col px-4 pb-6 pt-5">
-      <h2 className="animate-rise-in text-[1.75rem] font-normal leading-9 tracking-tight">
+    <div className="flex w-full flex-col px-4 pb-4 pt-4">
+      <h2 className="animate-rise-in text-[1.5rem] font-normal leading-8 tracking-tight">
         <span className="ai-gradient-text font-medium">{name ? `Bună, ${name}` : 'Bună'}</span>
         <span className="block text-on-surface-variant/75">Cu ce te ajut azi?</span>
       </h2>
 
       <h3 className="sr-only">Sugestii</h3>
-      <div className="mt-5 flex flex-col gap-2.5">
+      <div className="mt-4 flex flex-col gap-2">
         {cards.map((card) => {
           const Icon = card.icon;
           return (
@@ -75,9 +75,9 @@ export function WelcomeHero({ userName, onSelectPrompt, disabled, workspace = tr
               type="button"
               disabled={disabled}
               onClick={() => onSelectPrompt(card.prompt)}
-              className="group flex items-start gap-3 rounded-2xl border border-outline-variant/60 bg-surface-container-low p-3 text-left transition-all duration-200 ease-standard hover:border-outline-variant hover:bg-surface-container hover:shadow-elevation-1 disabled:pointer-events-none disabled:opacity-60"
+              className="group flex items-start gap-3 rounded-2xl border border-outline-variant/60 bg-surface-container-low p-2.5 text-left transition-all duration-200 ease-standard hover:border-outline-variant hover:bg-surface-container hover:shadow-elevation-1 disabled:pointer-events-none disabled:opacity-60"
             >
-              <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${card.tone}`}>
+              <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${card.tone}`}>
                 <Icon aria-hidden="true" className="h-5 w-5" />
               </span>
               <span className="min-w-0 flex-1">
@@ -85,7 +85,7 @@ export function WelcomeHero({ userName, onSelectPrompt, disabled, workspace = tr
                   <span className="text-title-sm font-medium text-on-surface transition-colors group-hover:text-primary">{card.title}</span>
                   <span className="rounded-full bg-surface-container-high px-2 py-0.5 text-label-sm text-on-surface-variant">{card.badge}</span>
                 </span>
-                <span className="mt-1 block text-body-sm leading-relaxed text-on-surface-variant">{card.desc}</span>
+                <span className="mt-0.5 block text-body-sm text-on-surface-variant">{card.desc}</span>
               </span>
             </button>
           );

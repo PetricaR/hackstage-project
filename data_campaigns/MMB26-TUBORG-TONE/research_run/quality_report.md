@@ -10,13 +10,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 2 |
-| `entities.csv` | 42 |
+| `entities.csv` | 40 |
 | `events.csv` | 3 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
 | `kpis.csv` | 0 |
 | `people.csv` | 4 |
-| `relationships.csv` | 34 |
+| `relationships.csv` | 33 |
 | `songs.csv` | 2 |
 | `sources.csv` | 8 |
 | `talent_brand_history.csv` | 13 |
@@ -35,7 +35,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: talent:irina-rimes (https://www.nexlev.io/youtube-stats/@irinarimesofficial)
 - relationships.csv: talent:irina-rimes (https://chartmetric.com/artist/93483)
 
-## Rows excluded (8) – full rows in excluded_rows.csv
+## Rows excluded (9) – full rows in excluded_rows.csv
 - financials.csv: financial item without a value
 - kpis.csv: KPI without a value
 - talents.csv: talent not part of this campaign (context only)
@@ -43,6 +43,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: talent not part of this campaign (context only)
 - relationships.csv: Global Records is the label, not the management agency
 - relationships.csv: Global Records is the label, not the management agency
+- relationships.csv: edge to an account that is not in accounts.csv (replaced by the graph account)
 - entities.csv: orphan context entity (referenced by no other row)
 
 ## Added from the graph (14)

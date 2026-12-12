@@ -11,19 +11,19 @@ const THEMES = {
 /** Product bar across the chat and the graph. */
 export function AppBar({ agentInfo, theme, onCycleTheme, onOpenGraph }) {
   const themeMeta = THEMES[theme] || THEMES.system;
-  const roster = agentInfo?.graph?.wbt_roster;
+  const graph = agentInfo?.graph;
   return (
-    <header className="flex h-16 shrink-0 items-center gap-3 border-b border-outline-variant/60 bg-surface px-4">
-      <AiMark className="h-7 w-7 shrink-0" />
+    <header className="flex h-14 shrink-0 items-center gap-3 border-b border-outline-variant/60 bg-surface px-4">
+      <AiMark className="h-6 w-6 shrink-0" />
       <div className="min-w-0">
         <p className="truncate text-title-md font-medium text-on-surface">WBT Influence Room</p>
         <p className="truncate text-body-sm text-on-surface-variant">
           {['Agent de influencer marketing', agentInfo?.model?.name].filter(Boolean).join(' · ')}
         </p>
       </div>
-      {roster ? (
+      {graph?.nodes ? (
         <span className="ml-2 hidden h-7 shrink-0 items-center rounded-full bg-success-container px-3 text-label-md text-on-success-container md:inline-flex">
-          {roster} talente WBT în graf
+          {graph.nodes} noduri · {graph.edges} relații · {graph.wbt_roster} talente WBT
         </span>
       ) : null}
       <span className="flex-1" />
