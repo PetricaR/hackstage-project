@@ -10,13 +10,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 2 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 2 |
-| `entities.csv` | 30 |
+| `entities.csv` | 27 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 3 |
 | `kpis.csv` | 2 |
 | `people.csv` | 5 |
-| `relationships.csv` | 33 |
+| `relationships.csv` | 30 |
 | `songs.csv` | 1 |
 | `sources.csv` | 5 |
 | `talent_brand_history.csv` | 5 |
@@ -37,7 +37,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - sources.csv: source:66 (https://music.youtube.com/search?q=Inna+Wizz+Away)
 - talent_brand_history.csv: talent:inna (https://bookingagentinfo.com/celebrity/inna/endorsements/)
 
-## Rows excluded (48) – full rows in excluded_rows.csv
+## Rows excluded (54) – full rows in excluded_rows.csv
 - financials.csv: company turnover/profit, not a campaign financial
 - events.csv: event not part of this campaign (e.g. award gala)
 - events.csv: event not part of this campaign (e.g. award gala)
@@ -50,12 +50,18 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talents.csv: talent not part of this campaign (context only)
 - talents.csv: talent not part of this campaign (context only)
 - talents.csv: talent not part of this campaign (context only)
+- relationships.csv: edge of an excluded person/event/song/content item
+- relationships.csv: edge of an excluded person/event/song/content item
 - awards.csv: award not linked to this campaign or its brand/talents
 - awards.csv: award not linked to this campaign or its brand/talents
 - awards.csv: award not linked to this campaign or its brand/talents
 - awards.csv: award not linked to this campaign or its brand/talents
 - awards.csv: award not linked to this campaign or its brand/talents
 - awards.csv: award not linked to this campaign or its brand/talents
+- relationships.csv: Global Records is the label, not the management agency
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
+- entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)

@@ -36,6 +36,12 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 GRAPH_JSON = PROJECT_ROOT / "graph" / "data" / "wbt" / "kg_bq" / "kg_graph.json"
 SOCIAL_CSV = PROJECT_ROOT / "graph" / "data" / "wbt" / "wbt_talent_social.csv"
 GRAPH_REF = "internal:graph/data/wbt/kg_bq/kg_graph.json"
+LABEL_ID, MGMT_ID = "company:global-records", "agency:wbt"
+SONG_LINK_RE = {
+    "youtube_url": re.compile(r"//((www|m|music)\.)?(youtube\.com/(watch\?|shorts/|playlist\?|embed/|live/)|youtu\.be/)", re.I),
+    "spotify_url": re.compile(r"//open\.spotify\.com/(intl-\w+/)?(track|album)/[A-Za-z0-9]{22}(?![A-Za-z0-9.])"),
+}
+WBT_URL_RE = re.compile(r"//(www\.)?(wbt\.ro|globaltalentunited\.com)", re.I)
 SOCIAL_REF = "internal:graph/data/wbt/wbt_talent_social.csv"
 
 U = "UNKNOWN"
@@ -386,6 +392,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
                 rep.downgraded.append(f"{name}: {r.get(t.header[0])} ({r.get(url_col, '')[:60]})")
 
     # 4. Exclusions ---------------------------------------------------------------
+    removed_ids: set = set()  # keys of excluded people/events/songs/content: their edges go too
+
     def exclude(name: str, pred, reason: str) -> None:
         t = tables.get(name)
         if not t:
@@ -394,6 +402,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
         for r in t.rows:
             if pred(r):
                 rep.excluded.append((name, reason, json.dumps(r, ensure_ascii=False)))
+                if name in ("people.csv", "events.csv", "songs.csv", "content.csv") and t.header:
+                    removed_ids.add(r.get(t.header[0], ""))
             else:
                 keep.append(r)
         t.rows = keep
@@ -402,6 +412,16 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             "company turnover/profit, not a campaign financial")
     exclude("financials.csv", lambda r: r.get("applies_to_id", "").startswith(("talent:", "person:")),
             "money attached to a talent/person, not to the campaign")
+    exclude("financials.csv", lambda r: _blank(r.get("value")), "financial item without a value")
+    exclude("kpis.csv", lambda r: _blank(r.get("value")), "KPI without a value")
+    for r in tables["songs.csv"].rows if "songs.csv" in tables else []:  # links must go to the named platform
+        for h, ok_re in SONG_LINK_RE.items():
+            v = r.get(h)
+            if not _blank(v) and not ok_re.search(v):
+                rep.downgraded.append(f"songs.csv: {r.get('song_id')} {h} removed, not a valid link ({v[:60]})")
+                r[h] = U
+    exclude("kpis.csv", lambda r: "proxy" in (r.get("kpi") or "").lower(),
+            "proxy figure from another edition/campaign, not a result of this one")
     exclude("kpis.csv", lambda r: bool(PROFILE_URL_RE.search(r.get("source_url") or "")),
             "KPI sourced from a profile/channel page, not from the campaign")
     exclude("events.csv", lambda r: r.get("campaign_id") not in (campaign_id, *agent_campaign_ids),
@@ -428,8 +448,21 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
         exclude("accounts.csv", lambda r: r.get("owner_id", "").startswith("talent:") and r["owner_id"] not in core, why)
         exclude("talent_brand_history.csv", lambda r: r.get("talent_id") not in core, why)
         exclude("relationships.csv", lambda r: r["source_id"].startswith("talent:") and r["source_id"] not in core, why)
+    removed_ids.discard("")
+    exclude("relationships.csv", lambda r: r["source_id"] in removed_ids or r["target_id"] in removed_ids,
+            "edge of an excluded person/event/song/content item")
+    for t in tables.values():  # strip removed IDs from ID-list cells (timeline entity_ids, talent_ids…)
+        for h in [h for h in t.header if h.endswith("_ids")]:
+            for r in t.rows:
+                if any(x in (r.get(h) or "") for x in removed_ids):
+                    kept = [x for x in r[h].split(";") if x.strip() not in removed_ids]
+                    r[h] = ";".join(kept) or U
     won = {r["target_id"] for r in rels.rows if r["relationship_type"] == "WON_AWARD"}
     exclude("awards.csv", lambda r: r.get("award_id") not in won, "award not linked to this campaign or its brand/talents")
+
+    for r in tables["awards.csv"].rows if "awards.csv" in tables else []:
+        if (r.get("result") or "").upper() == "SHORTLIST":  # a shortlist has no Gold/Silver/Bronze
+            r["level"] = U
 
     # 5. Graph enrichment ------------------------------------------------------
     ent_ids = {r["entity_id"] for r in ents.rows}
@@ -510,6 +543,18 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             })
             tbh_pairs.add((t, b))
             rep.enriched.append(f"{t} WORKED_WITH {b}")
+    # Global Records is the label; talent management is WBT (former Global Talent United).
+    gr_rep = [r for r in rels.rows if r["relationship_type"] == "REPRESENTED_BY" and r["target_id"] == LABEL_ID]
+    wbt_reps = {r["source_id"] for r in rels.rows if r["relationship_type"] == "REPRESENTED_BY" and r["target_id"] == MGMT_ID}
+    for r in gr_rep:
+        if r["source_id"] not in wbt_reps and WBT_URL_RE.search(r.get("evidence_url") or ""):
+            r["target_id"] = MGMT_ID  # the cited page is the WBT/GTU roster
+            wbt_reps.add(r["source_id"])
+    exclude("relationships.csv", lambda r: r["relationship_type"] == "REPRESENTED_BY" and r["target_id"] == LABEL_ID,
+            "Global Records is the label, not the management agency")
+    for r in tables["talents.csv"].rows if "talents.csv" in tables else []:
+        if r.get("management_agency_id") == LABEL_ID or (_blank(r.get("management_agency_id")) and r["talent_id"] in wbt_reps):
+            r["management_agency_id"] = MGMT_ID if r["talent_id"] in wbt_reps else U
     # Recompute overlap/competitor flags for agent rows when blank.
     for r in tbh.rows:
         if r.get("overlaps_campaign_period") in (U, "unknown"):
@@ -531,9 +576,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
         if name in ("entities.csv", "accounts.csv", "sources.csv"):
             continue
         for r in t.rows:
-            for h in t.header:
-                if h.endswith("_id") or h.endswith("_ids") or h in ("source_id", "target_id", "entity_ids", "artist_ids_with_roles", "credited_entity_ids"):
-                    referenced.update(ID_RE.findall(r.get(h) or ""))
+            for h in t.header:  # every column: IDs also appear in e.g. competitor_campaigns.market
+                referenced.update(ID_RE.findall(r.get(h) or ""))
     for name in ("relationships.csv",):
         for r in tables[name].rows:
             referenced.update(ID_RE.findall(r["source_id"]) + ID_RE.findall(r["target_id"]))
@@ -547,6 +591,12 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             own_rows.setdefault(r.get(t.header[0], ""), (name, r))
     for rid in sorted(referenced - defined):
         if rid.startswith(("account:", "content:")):
+            continue
+        if rid == "market:ro":
+            ents.rows.append({h: U for h in ents.header} | {
+                "entity_id": rid, "name": "Romania", "entity_type": "Market", "subtype": "country",
+                "country": "Romania", "confidence": "CONFIRMED"})
+            rep.added_entities.append(f"{rid} (standard market)")
             continue
         if rid in graph.nodes:
             ents.rows.append(graph.entity_row(rid))

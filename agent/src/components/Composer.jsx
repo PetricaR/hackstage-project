@@ -170,11 +170,11 @@ export const Composer = forwardRef(function Composer(
     ? 'Agentul încă lucrează în altă conversație…'
     : recording
       ? 'Te ascult…'
-      : 'Întreabă agentul imobiliar';
+      : 'Întreabă despre un brand, un talent…';
 
   return (
-    <div ref={rootRef} className="shrink-0 bg-surface px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-1 sm:px-6">
-      <form aria-label="Compune mesajul" onSubmit={handleSubmit} className="mx-auto max-w-3xl">
+    <div ref={rootRef} className="shrink-0 bg-surface px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-1">
+      <form aria-label="Compune mesajul" onSubmit={handleSubmit}>
         <div
           {...dragProps}
           className={cx(
@@ -262,7 +262,7 @@ export const Composer = forwardRef(function Composer(
           </div>
         </div>
         <p className="mt-2 px-4 text-center text-body-sm text-on-surface-variant">
-          Agentul poate greși. Verifică prețurile, actele și datele juridice înainte de a decide.
+          Agentul poate greși. Verifică exclusivitățile și bugetele.
         </p>
       </form>
     </div>

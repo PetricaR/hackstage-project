@@ -16,6 +16,7 @@ export function TopBar({
   onOpenProfile,
   activeFilterCount = 0,
   workspace = true, // false on the public Studio: no Google Drive to connect
+  showAccount = true,
 }) {
   const modelName = agentInfo?.model?.name;
   const name = agentInfo?.user?.name || agentInfo?.oauth?.account_name || '';
@@ -47,7 +48,7 @@ export function TopBar({
       <div className="flex min-w-0 flex-1 items-center gap-2.5 pl-1">
         <span className="inline-flex items-center gap-2 whitespace-nowrap text-title-lg font-medium tracking-tight text-on-surface">
           <AiMark className="h-5 w-5 shrink-0" />
-          <span>Imobiliare AI</span>
+          <span>WBT Influence Room</span>
         </span>
         {modelName ? (
           <span
@@ -69,14 +70,14 @@ export function TopBar({
 
       <IconButton
         icon={workspaceOpen ? PanelRightClose : PanelRightOpen}
-        label={workspaceOpen ? 'Închide spațiul de lucru' : 'Deschide spațiul de lucru'}
+        label={workspaceOpen ? 'Ascunde graful' : 'Arată graful'}
         aria-expanded={workspaceOpen}
         variant={workspaceOpen ? 'selected' : 'standard'}
         badge={!workspaceOpen ? workspaceBadge : 0}
         onClick={onToggleWorkspace}
       />
 
-      {(agentInfo || name || email || picture) && (
+      {showAccount && (agentInfo || name || email || picture) && (
         <button
           type="button"
           onClick={onOpenProfile || onConnectDrive}

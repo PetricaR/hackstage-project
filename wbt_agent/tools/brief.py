@@ -6,6 +6,7 @@ is rewritten for an influencer-marketing agency instead of retail visuals.
 from __future__ import annotations
 
 import json
+from functools import lru_cache
 from typing import Any, Optional
 
 from pydantic import BaseModel, Field
@@ -32,9 +33,11 @@ Dacă un câmp nu se poate stabili, îl lași null și adaugi în `open_question
 concretă, la care un brand manager poate răspunde într-o propoziție. Nu inventezi, nu ghicești,
 nu pui valori implicite.
 
-Excepții care NU generează niciodată întrebări:
-- `objectives`: se pot deduce din ce cere brandul (awareness, lansare, vânzări, engagement, recrutare). Le scrii scurt.
-- `kpis`: dacă lipsesc, rămân listă goală; agenția le propune la pasul de campanie.
+Întrebările opresc lucrul și pun brief-ul înapoi în fața brandului, deci pui întrebări DOAR pentru
+câmpurile fără de care agenția nu poate lucra: `brand`, `target_audience`, `budget`, `period`.
+Maximum 4 întrebări. Toate celelalte câmpuri (produs, ton, canale, tipuri de conținut, KPI-uri,
+festivaluri, limbă) le lași null sau listă goală FĂRĂ întrebare: agenția le propune în pașii următori.
+`objectives` se pot deduce din ce cere brandul (awareness, lansare, vânzări, engagement); le scrii scurt.
 
 Categoria și subcategoria le alegi DOAR din taxonomia dată (exact cum e scrisă). Dacă brandul e în
 lista de branduri cunoscute, folosești categoria lui. Dacă nu se potrivește nimic, null fără întrebare.
@@ -62,7 +65,9 @@ class BriefExtraction(BaseModel):
     open_questions: list[str] = Field(default_factory=list, description="Întrebări pentru câmpurile nedeterminate")
 
 
+@lru_cache(maxsize=1)
 def _client():
+    # Kept alive: a Client closes its HTTP session when it is garbage-collected.
     from google import genai
 
     return genai.Client()

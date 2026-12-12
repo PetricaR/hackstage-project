@@ -1,0 +1,41 @@
+{
+  "campaign_id": "MMB26-POLIZU",
+  "campaign_title": "Cântec de leagăn pentru Polizu",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T17:22:34+00:00",
+  "interaction_id": "v1_ChczSUlkYS16dUQ3ck1rZFVQaU5xbWlBZxIXM0lJZGEtenVEN3JNa2RVUGlOcW1pQWc",
+  "finished_at": "2026-12-12T17:34:19+00:00",
+  "elapsed_seconds": 704.7,
+  "status": "completed",
+  "chars": 105737,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "postprocess": {
+    "graph_campaign_id": "campaign:cantec-de-leagan-pentru-polizu",
+    "ids_mapped": 2,
+    "rows_excluded": 10,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 35,
+    "entities_added": 8,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

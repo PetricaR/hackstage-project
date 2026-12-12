@@ -3,6 +3,7 @@ import { fireEvent, render, screen, waitFor, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App.jsx';
+import { WorkflowProgress } from './components/ChatPanel.jsx';
 import { goTo } from './lib/navigation.js';
 
 vi.mock('./lib/navigation.js', () => ({ goTo: vi.fn() }));
@@ -89,18 +90,45 @@ describe('Imobiliare AI — Agent UI', () => {
     window.localStorage.clear();
   });
 
-  it('greets the user, shows suggestions and the tool catalog in the workspace', async () => {
+  it('greets the user, shows the WBT workflow cards and the knowledge graph beside the chat', async () => {
     mockBackend();
     const user = userEvent.setup();
     render(<App />);
 
     expect(await screen.findByText('Bună, Petrica')).toBeInTheDocument();
-    expect(screen.getByText('Caută apartamente cu linkuri directe')).toBeInTheDocument();
-    expect(screen.getByText('Redactează o ofertă de achiziție')).toBeInTheDocument();
+    expect(screen.getByText('Pornește de la un brief')).toBeInTheDocument();
+    expect(screen.getByText('Verifică exclusivități')).toBeInTheDocument();
 
-    await user.click(screen.getByRole('button', { name: 'Deschide spațiul de lucru' }));
-    await user.click(screen.getByRole('tab', { name: /Unelte/ }));
-    expect(screen.getByText('Căutare Anunțuri Imobiliare.ro')).toBeInTheDocument();
+    // Desktop: the graph is the main area; the chat panel on the left can be folded away.
+    expect(screen.getByTitle('Graful de cunoștințe WBT').getAttribute('src')).toBe('/graph/kg/');
+    await user.click(screen.getByRole('button', { name: 'Ascunde chat-ul' }));
+    expect(screen.getByRole('textbox', { name: 'Mesaj către agent', hidden: true }).closest('[inert]')).not.toBeNull();
+    await user.click(screen.getByRole('button', { name: 'Arată chat-ul' }));
+    expect(screen.queryByRole('button', { name: 'Arată chat-ul' })).not.toBeInTheDocument();
+    expect(screen.getByRole('textbox', { name: 'Mesaj către agent' }).closest('[inert]')).toBeNull();
+    expect(screen.getByTitle('Graful de cunoștințe WBT')).toBeInTheDocument();
+  });
+
+  it('shows where the campaign is once the workflow has started', async () => {
+    const step = (id, title, status = 'todo') => [id, { id, title, status }];
+    const workflow = {
+      steps: Object.fromEntries([
+        step('brief', 'Brief', 'done'),
+        step('audit', 'Audit', 'needs_input'),
+        step('influence_map', 'Hartă de influență'),
+        step('talents', 'Talente'),
+        step('strategy', 'Strategie'),
+        step('campaign', 'Campanie'),
+        step('report', 'Raport'),
+      ]),
+    };
+    const { rerender } = render(<WorkflowProgress workflow={workflow} />);
+    const progress = screen.getByRole('region', { name: 'Progresul campaniei' });
+    expect(progress).toHaveTextContent('Pasul 2 din 7: Audit');
+    expect(within(progress).getByText('Brief: Gata')).toBeInTheDocument();
+    expect(within(progress).getByText('Așteaptă răspunsul tău')).toBeInTheDocument();
+    rerender(<WorkflowProgress workflow={{ steps: Object.fromEntries([step('brief', 'Brief')]) }} />);
+    expect(screen.queryByRole('region', { name: 'Progresul campaniei' })).not.toBeInTheDocument();
   });
 
   it('streams a turn: creates the session lazily, shows steps, answer and listings', async () => {
@@ -187,6 +215,7 @@ describe('Imobiliare AI — Agent UI', () => {
     const user = userEvent.setup();
     render(<App />);
 
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     await user.click(await screen.findByRole('button', { name: 'Opțiuni pentru „Analiză Tineretului”' }));
     await user.click(screen.getByRole('menuitem', { name: 'Redenumește' }));
     const input = screen.getByRole('textbox', { name: 'Titlu' });
@@ -208,8 +237,10 @@ describe('Imobiliare AI — Agent UI', () => {
       ],
     });
     render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     expect(await screen.findByRole('button', { name: 'Analiză Tineretului' })).toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: 'Conversație nouă', exact: true })).toBeInTheDocument(); // the new-chat action
+    const history = within(screen.getByRole('dialog', { name: 'Istoricul conversațiilor' }));
+    expect(history.getByRole('button', { name: 'Conversație nouă' })).toBeInTheDocument(); // the new-chat action
     expect(screen.queryByRole('button', { name: 'Opțiuni pentru „Conversație nouă”' })).not.toBeInTheDocument();
   });
 
@@ -246,14 +277,17 @@ describe('Imobiliare AI — Agent UI', () => {
     window.localStorage.setItem('imobiliare_studio_session_id', 's2');
     const user = userEvent.setup();
     render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     await screen.findByRole('button', { name: 'Unu' });
 
     await user.click(screen.getByRole('button', { name: 'Unu' }));
     await user.type(screen.getByRole('textbox', { name: 'Mesaj către agent' }), 'Întrebare unică{Enter}');
     await screen.findByRole('button', { name: 'Oprește răspunsul' });
     // Leave and come back while the turn is still open; the server already has it.
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     await user.click(screen.getByRole('button', { name: 'Doi' }));
     // While its turn streams, the item is announced as "Agentul lucrează: Unu".
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     await user.click(screen.getByRole('button', { name: /Unu$/ }));
     await screen.findByText('Răspuns salvat');
     expect(screen.getAllByText('Întrebare unică', { selector: 'div' })).toHaveLength(1);
@@ -292,6 +326,7 @@ describe('Imobiliare AI — Agent UI', () => {
     await user.keyboard('{Control>}{Shift>}o{/Shift}{/Control}');
     releaseCreate();
     await waitFor(() => expect(screen.getByText('Cu ce te ajut azi?')).toBeInTheDocument());
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     await waitFor(() => expect(screen.getByRole('button', { name: /Agentul lucrează: Primul mesaj/ })).toBeInTheDocument());
     // The new draft stays selected; the first turn continues in the background.
     expect(window.localStorage.getItem('imobiliare_studio_session_id')).toBeNull();
@@ -482,6 +517,7 @@ describe('Public Studio account', () => {
     const user = userEvent.setup();
     render(<App />);
 
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     const panel = await screen.findByRole('region', { name: 'Contul tău' });
     expect(within(panel).getByText('7 din 10 mesaje rămase azi')).toBeInTheDocument();
     expect(within(panel).getByText('1 credit')).toBeInTheDocument();
@@ -499,6 +535,7 @@ describe('Public Studio account', () => {
   it('offers no purchase while the shop is off', async () => {
     mockPublic({ info: { ...PUBLIC_INFO, account: { ...PUBLIC_INFO.account, can_buy: false, packs: [] } } });
     render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     const panel = await screen.findByRole('region', { name: 'Contul tău' });
     expect(within(panel).getByText(/Pachetele de credite vin în curând/)).toBeInTheDocument();
     expect(within(panel).queryByRole('button', { name: /Cumpără credite/ })).not.toBeInTheDocument();
@@ -524,6 +561,7 @@ describe('Public Studio account', () => {
     });
     const user = userEvent.setup();
     render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     const panel = await screen.findByRole('region', { name: 'Contul tău' });
 
     const box = screen.getByRole('textbox', { name: 'Mesaj către agent' });
@@ -539,6 +577,7 @@ describe('Public Studio account', () => {
     const calls = mockPublic();
     const user = userEvent.setup();
     render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Istoricul conversațiilor' }));
     await screen.findByRole('region', { name: 'Contul tău' });
     await user.click(screen.getByRole('button', { name: 'Ieși din cont' }));
     await waitFor(() => expect(goTo).toHaveBeenCalledWith('/studio'));

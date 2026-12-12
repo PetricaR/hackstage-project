@@ -9,6 +9,7 @@ Scripts resolve paths from this folder (`ROOT = graph/`), so keep the `scripts/`
 | Page | What it shows |
 |---|---|
 | `data/wbt/kg_bq/index.html` | Talent knowledge graph: talents, brands, campaigns, agencies, festivals, with the GQL behind every panel |
+| `data/wbt/kg_bq_competiton/index.html` | The same graph plus the roster of competitor Influence Room (influenceroom.ro) as a second agency hub |
 | `data/wbt/graph_bq/index.html` | Instagram follow network between talents, rebuilt on BigQuery Graph (shortest paths, metrics) |
 | `data/wbt/graph/index.html` | Original Instagram follow network between talents |
 | `data/instagram/artist_graph/index.html` | Artist-to-artist follow graph |
@@ -24,6 +25,7 @@ Scripts resolve paths from this folder (`ROOT = graph/`), so keep the `scripts/`
 | `talent_graph_data.py` | Collects who-follows-whom on Instagram between talents | instaloader + Instagram login |
 | `talent_graph_bq.py` | Loads the follow network into BigQuery Graph, runs GQL, renders `graph_bq/` (`--steps render` is offline) | BigQuery |
 | `artist_graph_data.py` / `artist_graph_render.py` | Same follow graph for an arbitrary list of artists | instaloader |
+| `kg_add_influenceroom.py` | Scrapes the Influence Room roster (bio, category, follower counts, social links) to `data/competitors/influenceroom/roster.json`, merges it onto `kg_bq/kg_graph.json` and renders `kg_bq_competiton/` (`--steps merge,render` is offline). Not loaded into BigQuery | network |
 | `campaign_report.py` | Report on what talents did for one brand (`--brand brand:coca-cola --since 2025`) | BigQuery, optional `YOUTUBE_API_KEY` |
 
 The dataset defaults to `warehouse_dev` (`--dataset` overrides it). Python dependencies: `google-cloud-bigquery`, `instaloader`, `requests`.

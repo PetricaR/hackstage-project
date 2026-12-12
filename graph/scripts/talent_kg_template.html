@@ -258,6 +258,7 @@ $('preds').innerHTML = presentPreds.map(k => { const [fam, out, , , why] = predO
   return head + `<label class="chk" title="${esc(k + (why ? ' · hidden at first: ' + why : ''))}"><input type="checkbox" data-p="${esc(k)}" ${S.preds.has(k) ? 'checked' : ''}><i class="sw${k === 'BRAND_TIE' ? '' : k === 'WORKED_WITH' ? ' dash' : ''}" style="border-color:${FAM[fam]}"></i>${esc(out)}<b>${predCount.get(k)}</b></label>`; }).join('');
 const hiddenNote = presentPreds.filter(k => !predOf(k)[3]).map(k => `${predOf(k)[1].toLowerCase()} (${predCount.get(k)})`);
 $('hint').textContent = hiddenNote.length ? `Hidden at first so hubs don't swamp the map: ${list(hiddenNote)}. Tick them to add them, then Re-arrange.` : '';
+if (DATA.page?.title) { $('h1').textContent = DATA.page.title; document.title = DATA.page.title + ' · BigQuery Graph'; }
 $('sub').textContent = `${nodes.length} entities and ${facts.length} evidence-backed relations: talents, brands, campaigns, agencies`;
 $('eng').lastChild.textContent = `BigQuery Graph · ${(BQ.graph || 'talent_knowledge_graph').split('.').pop()}`;
 const totalBytes = d3.sum(DATA.queries || [], q => q.bytes_processed), totalMs = d3.sum(DATA.queries || [], q => q.ms);
@@ -454,9 +455,9 @@ const tiles = n => {
   const out = p => n.out.filter(e => e.pred === p), inn = p => n.inn.filter(e => e.pred === p);
   const p = n.p, T2 = [];
   if (n.type === 'talent') {
-    const ties = out('BRAND_TIE'), rep = out('REPRESENTED_BY')[0];
+    const ties = out('BRAND_TIE'), reps = out('REPRESENTED_BY'), rep = reps.find(e => e.p.recency !== 'past') || reps[0];
     T2.push([ties.length, 'brand ties'], [d3.sum(ties, e => e.p.weight || 0).toFixed(1), 'weighted ties'], [out('PARTICIPATED_IN').length, 'campaigns'],
-      [rep ? (rep.p.recency === 'past' ? 'Past' : 'Current') : '—', rep ? `on ${rep.target.label} roster` : 'no roster link'],
+      [rep ? (rep.p.recency === 'past' ? 'Past' : 'Current') : '—', rep ? `on ${reps.map(e => e.target.label + (e.p.recency === 'past' ? ' (past)' : '')).join(' + ')} roster${reps.length > 1 ? 's' : ''}` : 'no roster link'],
       [p.ig_followers ? fmt(p.ig_followers) : '—', 'Instagram followers'], [p.youtube_subscribers ? fmt(p.youtube_subscribers) : '—', 'YouTube subscribers']);
   } else if (n.type === 'brand') {
     const ties = inn('BRAND_TIE');
@@ -479,6 +480,9 @@ const metaFor = n => {
   const p = n.p, bits = [...algoMeta(n)];
   if (p.gtu_categories?.length) bits.push(`<b>GTU categories</b> ${esc(p.gtu_categories.join(', '))}`);
   if (p.position_label) bits.push(`<b>Position</b> ${esc(p.position_label)}`);
+  if (p.roster_category) bits.push(`<b>Agency category</b> ${esc(p.roster_category)}`);
+  const soc = [['tiktok_followers', 'TikTok'], ['facebook_followers', 'Facebook']].filter(([k]) => p[k]).map(([k, l]) => `${fmt(p[k])} ${l}`);
+  if (soc.length) bits.push(`<b>Also</b> ${esc(soc.join(' · '))}${p.followers_as_of ? ` <small>(${esc(p.followers_as_of)})</small>` : ''}`);
   if (p.category) bits.push(`<b>Category</b> ${esc(p.category === 'Unknown' ? 'unknown' : p.category + ' · ' + p.subcategory)}`);
   if (p.parent_group) bits.push(`<b>Owner group</b> ${byId.has(p.group_id) ? lnk(byId.get(p.group_id)) : esc(p.parent_group)}`);
   if (p.same_as_brand_id) bits.push(`<b>Duplicate of</b> ${byId.has(p.same_as_brand_id) ? lnk(byId.get(p.same_as_brand_id)) : esc(p.same_as_brand_id)}`);
@@ -491,12 +495,13 @@ const metaFor = n => {
   if (p.ecosystem_credit) bits.push(`<b>Ecosystem credit</b> ${esc(p.ecosystem_credit)}`);
   if (p.description) bits.push(esc(p.description));
   if (p.youtube_topics?.length) bits.push(`<b>YouTube topics</b> ${esc(p.youtube_topics.join(', '))}`);
-  const bio = p.bio_gtu || p.bio_youtube;
-  return (bits.length ? `<p class="meta">${bits.join('<br>')}</p>` : '') + (bio ? `<details class="ev" style="margin-top:8px"><summary>Bio${p.bio_as_of ? ' · ' + esc(p.bio_as_of) : ''}</summary><ul><li>${esc(bio)}</li></ul></details>` : '');
+  const bio = p.bio_gtu || p.bio_youtube || p.bio_agency_site, bioAsOf = p.bio_gtu || p.bio_youtube ? p.bio_as_of : p.bio_agency_as_of;
+  return (bits.length ? `<p class="meta">${bits.join('<br>')}</p>` : '') + (bio ? `<details class="ev" style="margin-top:8px"><summary>Bio${bioAsOf ? ' · ' + esc(bioAsOf) : ''}</summary><ul><li>${esc(bio)}</li></ul></details>` : '');
 };
 const linksFor = n => {
   const L = [];
   const g = safeUrl(n.p.gtu_url); if (g) L.push(`<a href="${esc(g)}" target="_blank" rel="noopener">GTU profile ↗</a>`);
+  const ap = safeUrl(n.p.agency_profile_url); if (ap) L.push(`<a href="${esc(ap)}" target="_blank" rel="noopener">Agency profile ↗</a>`);
   for (const a of n.acc) { const u = safeUrl(a.url); if (u) L.push(`<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(a.source || '')}">${esc(a.platform)} ${esc(a.handle)} ${a.human_verified ? '✓' : '<small>unchecked</small>'} ↗</a>`); }
   return L.length ? `<div class="links">${L.join('')}</div>` : '';
 };
@@ -602,7 +607,9 @@ function renderInsp() {
       <div><b>${nodes.filter(x => x.type === 'brand').length}</b><span>brands</span></div><div><b>${nodes.filter(x => x.type === 'campaign').length}</b><span>campaigns</span></div><div><b>${Math.round(multiFacts / Math.max(1, facts.length) * 100)}%</b><span>facts with 2+ sources</span></div>
       <div><b>${disclosed}/${ww}</b><span>collaborations disclosed (L3+)</span></div><div><b>${groups.length}</b><span>group campaigns</span></div><div><b>${linked}</b><span>talents in the Instagram network</span></div></div>
       <ul class="ins">
-        <li><b>One agency, one hub.</b> ${esc(hubName)} represents ${cur + past} talents (${cur} current, ${past} with evidence only before 2025). Those links are hidden at first; tick <i>Represented by</i> to see the hub.</li>
+        <li><b>${(RES.competitors || []).length ? 'Main hub' : 'One agency, one hub'}.</b> ${esc(hubName)} represents ${cur + past} talents (${cur} current, ${past} with evidence only before 2025). Those links are hidden at first; tick <i>Represented by</i> to see the hub.</li>
+        ${(RES.competitors || []).map(c => { const w = (c.shared || []).filter(s => (s.also_with || []).includes(hubName));
+          return `<li><b>Competitor: ${lnkId(c.agency_id, c.agency)}.</b> ${c.talents} creators from its site (${c.current} on the roster grid, ${c.past} with a profile page only, likely former; site updated ${esc(c.site_last_update || '?')}, read ${esc(c.checked_at)}). ${c.new_talents} are new to the graph; ${plural(w.length, 'talent')} also sit on the ${esc(hubName)} roster: ${w.map(s => lnkId(s.talent_id, s.talent)).join(', ') || 'none'}.</li>`; }).join('')}
         ${groups.length && gap ? `<li><b>Group campaigns inflate brand reach.</b> ${esc(list(groups.map(g => g.campaign)))} put ${plural(d3.max(groups, g => g.participants), 'talent')} next to up to ${plural(d3.max(groups, g => g.brands || 0), 'sponsor')} at once, creating ${campOnly} campaign-only ties. Weighted, ${esc(gap[0].label)} counts ${gap[1].w.toFixed(1)} instead of ${gap[1].raw} talents.</li>` : ''}
         ${ww ? `<li><b>Evidence is mixed.</b> Of ${ww} direct collaborations, ${disclosed} carry disclosure or paid-partnership evidence (L3-L4), ${tier1} rest on agency posts alone (L1), and ${multi} have more than one source.</li>` : ''}
         <li><b>Coverage is thin beyond the roster.</b> ${withBrand} of ${talents.length} talents have any brand or campaign evidence; ${withAcc} have mapped social accounts.</li>

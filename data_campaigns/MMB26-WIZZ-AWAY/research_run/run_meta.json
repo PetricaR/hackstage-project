@@ -39,5 +39,12 @@
     "entities_added": 4,
     "unresolved_ids": [],
     "shape_repairs": []
+  },
+  "curation": {
+    "curated_at": "2026-12-12",
+    "data": "data/ = raw_tables -> services/kg_postprocess.py -> manual fixes in research_run/curate_data.py (web re-check of primary sources)",
+    "rebuild": "python data_campaigns/MMB26-WIZZ-AWAY/research_run/curate_data.py",
+    "quality_report": "research_run/quality_report.md",
+    "image_warning": "report/images/ecosystem_diagram.png shows Global Records as representative; representation is WBT"
   }
 }

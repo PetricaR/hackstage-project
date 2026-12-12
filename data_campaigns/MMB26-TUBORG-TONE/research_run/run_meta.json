@@ -1,0 +1,41 @@
+{
+  "campaign_id": "MMB26-TUBORG-TONE",
+  "campaign_title": "Setting the Tone, Season After Season",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T17:22:28+00:00",
+  "interaction_id": "v1_Chcxb0lkYTZqYkVOei12ZElQcXRUZ21BTRIXMW9JZGE2amJFTnotdmRJUHF0VGdtQU0",
+  "finished_at": "2026-12-12T17:32:10+00:00",
+  "elapsed_seconds": 581.8,
+  "status": "completed",
+  "chars": 63296,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "postprocess": {
+    "graph_campaign_id": "campaign:setting-the-tone-season-after-season",
+    "ids_mapped": 1,
+    "rows_excluded": 4,
+    "confidence_downgraded": 4,
+    "graph_enrichments": 14,
+    "entities_added": 12,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

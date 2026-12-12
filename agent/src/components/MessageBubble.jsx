@@ -59,7 +59,7 @@ function UserMessage({ msg }) {
         </ul>
       )}
       {msg.text && (
-        <div className="max-w-[85%] whitespace-pre-wrap break-words rounded-3xl rounded-tr-md border border-outline-variant/40 bg-surface-container-high px-4 py-2.5 text-body-lg text-on-surface shadow-sm">
+        <div className="max-w-[85%] whitespace-pre-wrap break-words rounded-3xl rounded-tr-md border border-outline-variant/40 bg-surface-container-high px-4 py-2.5 text-body-md text-on-surface shadow-sm">
           {msg.text}
         </div>
       )}
@@ -81,8 +81,9 @@ function Section({ title, children }) {
   );
 }
 
-function AgentMessage({ msg, onAppraise, onRetry, onShowAllListings }) {
+function AgentMessage({ msg, onAppraise, onRetry }) {
   const [copied, copy] = useCopy();
+  const [showAll, setShowAll] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const speakingRef = useRef(false);
 
@@ -121,7 +122,7 @@ function AgentMessage({ msg, onAppraise, onRetry, onShowAllListings }) {
   };
 
   return (
-    <div className="animate-rise-in flex gap-3 sm:gap-4">
+    <div className="animate-rise-in flex gap-3">
       <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-surface-container-low ring-1 ring-outline-variant/60">
         <AiMark className="h-5 w-5" animated={msg.streaming} />
       </div>
@@ -135,9 +136,13 @@ function AgentMessage({ msg, onAppraise, onRetry, onShowAllListings }) {
           durationMs={msg.duration_ms}
         />
 
-        {msg.streaming && !msg.text && !hasActivity && <p className="shimmer-text text-body-lg">Se gândește…</p>}
+        {msg.streaming && !msg.text && !hasActivity && <p className="shimmer-text text-body-md">Se gândește…</p>}
 
-        {msg.text && <MarkdownContent text={msg.text} />}
+        {msg.text && (
+          <div className="md-panel">
+            <MarkdownContent text={msg.text} />
+          </div>
+        )}
 
         {msg.error && (
           <div role="alert" className="flex items-start gap-3 rounded-2xl bg-error-container p-4 text-on-error-container">
@@ -158,7 +163,7 @@ function AgentMessage({ msg, onAppraise, onRetry, onShowAllListings }) {
 
         {artifacts.length > 0 && (
           <Section title={artifacts.length === 1 ? 'Document generat' : `Documente generate (${artifacts.length})`}>
-            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-2">
               {artifacts.map((art, idx) => (
                 <ArtifactCard key={art.url || idx} artifact={art} />
               ))}
@@ -169,12 +174,12 @@ function AgentMessage({ msg, onAppraise, onRetry, onShowAllListings }) {
         {listings.length > 0 && (
           <Section title={`Proprietăți găsite (${listings.length})`}>
             <div className="grid grid-cols-1 gap-2">
-              {listings.slice(0, INLINE_LISTINGS).map((item, idx) => (
+              {(showAll ? listings : listings.slice(0, INLINE_LISTINGS)).map((item, idx) => (
                 <PropertyCard key={item.id || item.url || idx} item={item} onAppraise={onAppraise} />
               ))}
             </div>
-            {listings.length > INLINE_LISTINGS && (
-              <Button variant="outlined" size="sm" onClick={onShowAllListings} className="mt-1">
+            {!showAll && listings.length > INLINE_LISTINGS && (
+              <Button variant="outlined" size="sm" onClick={() => setShowAll(true)} className="mt-1">
                 Vezi toate cele {listings.length} proprietăți
               </Button>
             )}
@@ -229,7 +234,7 @@ function AgentMessage({ msg, onAppraise, onRetry, onShowAllListings }) {
   );
 }
 
-export const MessageBubble = memo(function MessageBubble({ msg, onAppraise, onRetry, onShowAllListings }) {
+export const MessageBubble = memo(function MessageBubble({ msg, onAppraise, onRetry }) {
   if (msg.role === 'user') return <UserMessage msg={msg} />;
-  return <AgentMessage msg={msg} onAppraise={onAppraise} onRetry={onRetry} onShowAllListings={onShowAllListings} />;
+  return <AgentMessage msg={msg} onAppraise={onAppraise} onRetry={onRetry} />;
 });

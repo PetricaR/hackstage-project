@@ -26,6 +26,7 @@ MODEL = os.environ.get("WBT_MODEL", "gemini-3.8-flash")
 TOOL_MODEL = os.environ.get("WBT_TOOL_MODEL", MODEL)  # brief refinement / extraction
 MAX_LLM_CALLS = int(os.environ.get("WBT_MAX_LLM_CALLS", "30"))
 
+GRAPH_PAGE = Path(os.environ.get("WBT_GRAPH_PAGE", ROOT / "graph/data/wbt/kg_bq/index.html"))
 KG_PATH = Path(os.environ.get("WBT_KG_PATH", ROOT / "graph/data/wbt/kg_bq/kg_graph.json"))
 SOCIAL_CSV = ROOT / "graph/data/wbt/wbt_talent_social.csv"
 CAMPAIGNS_DIR = Path(os.environ.get("WBT_CAMPAIGNS_DIR", ROOT / "data_campaigns"))

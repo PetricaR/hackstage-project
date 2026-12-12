@@ -316,6 +316,25 @@
   }
 
   /* Compact variant for the agent's reasoning trace. */
+  /* Answers in the chat panel: one step down from the full-page scale. */
+  .md-panel .md {
+    font-size: 0.9375rem;
+    line-height: 1.5rem;
+  }
+  .md-panel .md :is(.md-h1, .md-h2) {
+    @apply text-title-md;
+    font-weight: 600;
+  }
+  .md-panel .md .md-h3 {
+    @apply text-title-sm;
+    font-weight: 600;
+  }
+  .md-panel .md :is(ul, ol) {
+    padding-left: 1.25rem;
+  }
+  .md-panel .md table {
+    @apply text-body-md;
+  }
   .md.md-compact {
     @apply text-body-md text-on-surface-variant;
   }
