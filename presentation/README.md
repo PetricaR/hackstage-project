@@ -4,12 +4,12 @@ Team **Formare AI** · Challenge 3: **Brand Partnerships** · [repository root](
 
 | File | What it is |
 |---|---|
-| [WBT-Influence-Room-pitch.pdf](WBT-Influence-Room-pitch.pdf) | **The presentation** (PDF, 15 slides) |
+| [WBT-Influence-Room-pitch.pdf](WBT-Influence-Room-pitch.pdf) | **The presentation** (PDF, 19 slides; slide 4 is the feature map) |
 | [WBT-Influence-Room-pitch.pptx](WBT-Influence-Room-pitch.pptx) | The same deck as editable PowerPoint, with speaker notes |
-| [submission.md](submission.md) | Description, "built with" disclosure (Art. 5.2), how to run |
+| [submission.md](submission.md) | Description, feature list for WBT, "built with" disclosure (Art. 5.2), how to run |
 | [appendix/campaign-report-avon-colorup.pdf](appendix/campaign-report-avon-colorup.pdf) | A real report the app generated: the Avon "Color Up" campaign, from the facts ledger |
-| [demo.gif](demo.gif) · [demo.md](demo.md) | The demo: one live run, brief → shortlist → plan → forecast → deck, and how to repeat it |
-| [screenshots/](screenshots) | The product in use, from the same run (its UI is in Romanian, like WBT's clients) |
+| [demo.gif](demo.gif) · [demo.md](demo.md) | The demo: live runs of brief → shortlist → plan → forecast → deck, agency benchmark, campaign results and radar, and how to repeat them |
+| [screenshots/](screenshots) | The product in use, from live runs (its UI is in Romanian, like WBT's clients) |
 | [pitch-script.md](pitch-script.md) | The 4-minute finalist pitch and the answers to likely questions |
 | [ai-conversation-history.md](ai-conversation-history.md) | The AI conversation history of the build, with secrets and personal data redacted |
 | [build/](build) | The scripts that rebuild everything above |

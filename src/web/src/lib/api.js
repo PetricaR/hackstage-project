@@ -256,7 +256,7 @@ export async function streamAgentTurn({ sessionId, userId, message, attachments,
 const RADAR_TIMEOUT_MS = 240000;
 
 export function fetchRadarMeta(platform) {
-  return request(`/api/radar/meta?${queryString({ platform })}`, { errorLabel: 'Nu am putut încărca Radarul' });
+  return request(`/api/radar/meta?${queryString({ platform })}`, { errorLabel: 'Nu am putut încărca Talent Scouting' });
 }
 
 const queryString = (params) => new URLSearchParams(Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== ''));

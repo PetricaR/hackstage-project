@@ -29,12 +29,12 @@
       "metrics": [
         {
           "label": "Entities in the knowledge graph",
-          "value": "8,073",
+          "value": "8,719",
           "note": "18 types: talents, brands, campaigns, posts, deals…"
         },
         {
           "label": "Relations between them",
-          "value": "13,206"
+          "value": "15,422"
         },
         {
           "label": "Past campaigns reconstructed",
@@ -43,15 +43,74 @@
         },
         {
           "label": "Talents mapped",
-          "value": "623"
+          "value": "695"
         }
       ],
       "takeaways": [
-        "Every fact keeps its source: 237 sources, 11,592 evidence rows, and 1,908 data gaps logged instead of hidden.",
-        "288 automated tests (backend and UI) run in CI on every pull request."
+        "Every fact keeps its source: 382 sources, 14,106 evidence rows, and 2,396 data gaps logged instead of hidden.",
+        "About 300 automated tests (backend and UI) run in CI on every pull request."
       ],
       "source": "presentation/build/facts.json — counted from data/graph/kg and data/campaigns",
-      "notes": "Functionality (25%). These are counts from the repository, not estimates."
+      "notes": "Functionality (25%). These are counts from the repository, not estimates. The app header shows 3,304 nodes: the connected core it draws; 8,719 is the full set of tables. The screenshots were recorded before the last graph update and show 2,675."
+    },
+    {
+      "id": "s3b",
+      "layout": "table",
+      "kicker": "WHAT WBT GETS",
+      "title": "Nine jobs an agency does every week, now in one room",
+      "columns": [
+        "WBT's job",
+        "What the Influence Room does",
+        "What WBT gains"
+      ],
+      "rows": [
+        [
+          "Win new business",
+          "Compares WBT with 5 agencies; lists brands that work with others",
+          "A call list, with reasons"
+        ],
+        [
+          "Answer a brief",
+          "Brief → audit → influence map → strategy → campaign plan",
+          "A pitch in one session"
+        ],
+        [
+          "Pick talent",
+          "Scores the roster in code and explains every score",
+          "A shortlist a brand can audit"
+        ],
+        [
+          "Avoid conflicts",
+          "Checks exclusivity against competitors in the same subcategory",
+          "No surprises after the pitch"
+        ],
+        [
+          "Forecast results",
+          "Estimates views from each creator's own post history",
+          "A range, not a promise"
+        ],
+        [
+          "Prove it worked",
+          "Compares campaign posts with the creator's normal; reads comments",
+          "Evidence for the renewal"
+        ],
+        [
+          "Sign new talent",
+          "YouTube and Instagram radars, checks, scouting pipeline",
+          "Rising creators, seen early"
+        ],
+        [
+          "Coach creators",
+          "Watches videos; checks them against Google's ABCD framework",
+          "Advice tied to real videos"
+        ],
+        [
+          "Report to clients",
+          "PowerPoint, Google Slides, A4 PDF, campaign and brand dossiers",
+          "Client-ready in seconds"
+        ]
+      ],
+      "notes": "This is the feature map. For the WBT judge: read only the left column, then pick the job they care about most and show it live."
     },
     {
       "id": "s4",
@@ -89,7 +148,7 @@
     {
       "id": "s5",
       "layout": "screenshot",
-      "kicker": "THE PRODUCT",
+      "kicker": "ANSWER A BRIEF · AVOID CONFLICTS",
       "title": "Live: a Garnier brief, shortlist and exclusivity check in 48 seconds",
       "image": "screenshots/02-shortlist-exclusivity.png",
       "takeaways": [
@@ -102,7 +161,7 @@
     {
       "id": "s6",
       "layout": "chart",
-      "kicker": "WHY YOU CAN TRUST THE SHORTLIST",
+      "kicker": "PICK TALENT",
       "title": "Talent scores are computed in code: the model cannot change a number",
       "chart": {
         "type": "donut",
@@ -134,17 +193,9 @@
       "notes": "Originality (20%): most AI tools let the LLM rank; ours cannot, so two runs give the same shortlist."
     },
     {
-      "id": "s7",
-      "layout": "statement",
-      "kicker": "WHEN THE EVIDENCE IS THIN",
-      "title": "“Insufficient evidence” is an answer our agent is allowed to give",
-      "subtitle": "A campaign verdict locks when there is no comparable target or baseline. Forecasts come as a P25–P75 range with their method, never as a promise to the brand.",
-      "notes": "This is what makes the output sellable to a brand: nothing in the deck is a number the model made up."
-    },
-    {
       "id": "s7b",
       "layout": "screenshot",
-      "kicker": "STRATEGY, PLAN AND FORECAST",
+      "kicker": "FORECAST RESULTS",
       "title": "The forecast gives a range and its method, and lists what it could not estimate",
       "image": "screenshots/03-forecast-p25-p75.png",
       "takeaways": [
@@ -152,13 +203,13 @@
         "2.29M estimated views, P25–P75 range 1.59M–4.59M, from each creator's own posts.",
         "Formats without history (Stories, new creators) are listed, not guessed."
       ],
-      "notes": "Same live session as slide 5 (Garnier SPF, summer 2027)."
+      "notes": "Same live session as slide 5 (Garnier SPF, summer 2027). Back-tested on 899 unseen posts from 11 creators; a model did not beat each creator's own history, so the app uses the history."
     },
     {
       "id": "s7c",
       "layout": "screenshot",
-      "kicker": "FROM PLAN TO DECK",
-      "title": "One request exports the plan as Markdown, PDF, PowerPoint and Google Slides",
+      "kicker": "REPORT TO CLIENTS",
+      "title": "One request exports the plan as PDF, PowerPoint and Google Slides",
       "image": "screenshots/05-export-insufficient-evidence.png",
       "takeaways": [
         "The deck you are reading was made with this same exporter.",
@@ -167,30 +218,80 @@
       "notes": "This is the proof for slide 7, live."
     },
     {
+      "id": "s8c",
+      "layout": "screenshot",
+      "kicker": "PROVE IT WORKED",
+      "title": "Samsung × INNA: posts reached over 7× the creator's usual views",
+      "image": "screenshots/09-campaign-effectiveness-dossier.png",
+      "takeaways": [
+        "Compared with INNA's own unpaid posts on the same platform and format: median of 3 posts.",
+        "646 comments classified: 88% positive. The app adds that tone is not proof of effectiveness.",
+        "The dossier holds team, results, research, awards, gaps and sources.",
+        "Of 46 campaigns, 10 have enough evidence for a verdict. The other 36 stay locked."
+      ],
+      "notes": "Live run, 25 seconds. The screenshot shows 7.42×; on the updated graph the figure is 7.25×. Only 3 posts, and no public targets or budget, so no ROI claim. Other campaigns came out at or below normal; the app says that too."
+    },
+    {
+      "id": "s7",
+      "layout": "statement",
+      "kicker": "WHEN THE EVIDENCE IS THIN",
+      "title": "“Insufficient evidence” is an answer our agent is allowed to give",
+      "subtitle": "A campaign verdict locks when there is no comparable target or baseline. Forecasts come as a P25–P75 range with their method, never as a promise to the brand.",
+      "notes": "This is what makes the output sellable to a brand: nothing in the deck is a number the model made up."
+    },
+    {
+      "id": "s8b",
+      "layout": "screenshot",
+      "kicker": "WIN NEW BUSINESS",
+      "title": "Which brands should WBT call next? The graph names them and says why",
+      "image": "screenshots/08-agency-benchmark-prospects.png",
+      "takeaways": [
+        "WBT against competing agencies in 20 seconds: roster, clients, awards, shared talents.",
+        "Brands active with other agencies' talents: Dove, La Roche-Posay, Notino, Dr.Max.",
+        "It warns before the call: Xiaomi competes with OPPO, a WBT client.",
+        "It says where our data covers rivals less than WBT."
+      ],
+      "notes": "Live run, 13 Dec, before the last graph update. NIVEA and Kaufland are in the screenshot but no longer on the list: the new data shows they already worked with WBT talents. Counts are what we found in our data, not market size. WBT has more sources in the graph than its competitors, and the agent says so."
+    },
+    {
+      "id": "s8d",
+      "layout": "screenshot",
+      "kicker": "SIGN NEW TALENT",
+      "title": "The radar finds rising creators outside the roster and says whom to contact",
+      "image": "screenshots/06-radar-youtube.png",
+      "takeaways": [
+        "One click: food creators with 1k–20k subscribers. 6 of the 10 channels read are worth contacting.",
+        "Checks activity, audience, safety, ad labels, and conflicts with all graph brands.",
+        "Growth trend and typical views, not just follower counts.",
+        "Then a pipeline from “new” to “signed”, with weekly changes. Names are blurred here."
+      ],
+      "notes": "Works on YouTube and Instagram. Casting mode looks for creators for a brief and removes exclusivity conflicts. If asked: tested against WBT's own roster it did not match (the roster is not YouTube-first), so we validate it forward on real pipeline decisions."
+    },
+    {
       "id": "s8",
       "layout": "points",
-      "kicker": "BEYOND THE ROSTER",
-      "title": "Scouting, forecasting and compliance in the same room",
+      "kicker": "PROTECT AND GROW",
+      "title": "After the signature: better content, fewer risks, feedback that isn't lost",
       "points": [
         {
-          "title": "Creator radar",
-          "text": "YouTube and Instagram radars find rising creators outside the roster and track them as prospects."
+          "title": "Content coach",
+          "text": "Gemini watches up to 8 of a creator's videos: what works, what to improve, new ideas, which brands fit. One more request makes a deck for the team, the creator or a brand."
         },
         {
-          "title": "Honest forecasts",
-          "text": "Back-tested on 899 unseen posts from 11 creators. A model didn't beat each creator's own history, so the app uses the history and shows ranges."
-        },
-        {
-          "title": "Content analysis",
-          "text": "Reads a creator's videos against the ABCD framework: what works, what to fix, where a brand fits naturally."
+          "title": "ABCD ad check",
+          "text": "Tests one video against Google's Attention, Branding, Connection, Direction framework, with the moment each criterion is met."
         },
         {
           "title": "Disclosure check",
-          "text": "Flags collaborations that look unmarked as advertising (ANPC rules), for a human to review before a brand is exposed."
+          "text": "Flags collaborations that look unmarked as advertising (ANPC rules), on prospects and on WBT's own roster, for a human to review."
+        },
+        {
+          "title": "Brand feedback",
+          "text": "Extracts what a client liked and disliked from a message. Quotes not found in the source are dropped, and nothing is saved as confirmed without a person."
         }
       ],
-      "source": "data/forecast/model_comparison.json · src/services/",
-      "notes": "Impact for talents and brands. If asked about the radar: we tested it against WBT's own roster and it did not match (the roster is YouTube-secondary); we chose not to over-fit and validate it forward on real pipeline decisions instead."
+      "source": "src/services/content_analysis.py · abcd.py · youtube_radar.py · src/wbt_agent/feedback.py",
+      "notes": "Impact for talents and brands. Brand feedback stays private on WBT's machine: never in git, never in the graph."
     },
     {
       "id": "s9",
@@ -256,6 +357,20 @@
           "Computed in code"
         ],
         [
+          "Campaign results",
+          "Manual, if at all",
+          "No",
+          "Own dashboards",
+          "Against creator's normal"
+        ],
+        [
+          "New-business leads",
+          "Personal network",
+          "No",
+          "No",
+          "Named brands, with reasons"
+        ],
+        [
           "Brief → plan → deck",
           "Days",
           "Text only",
@@ -288,7 +403,7 @@
         },
         {
           "title": "Tests as guardrails",
-          "text": "288 automated tests and CI on every pull request; no API key needed to run them."
+          "text": "About 300 automated tests and CI on every pull request; no API key needed to run them."
         },
         {
           "title": "Decisions on record",
@@ -305,11 +420,11 @@
       "points": [
         {
           "title": "For WBT",
-          "text": "A pitch-ready plan in one session instead of days; no exclusivity surprises; scouting beyond the roster."
+          "text": "A call list of brands, a pitch-ready plan in one session, no exclusivity surprises, scouting beyond the roster."
         },
         {
           "title": "For brands",
-          "text": "A shortlist they can audit, results measured against KPIs, and disclosure risks flagged early."
+          "text": "A shortlist they can audit, results compared with the creator's normal, and disclosure risks flagged early."
         },
         {
           "title": "For talents",
@@ -326,11 +441,11 @@
       "id": "s13",
       "layout": "closing",
       "kicker": "WBT INFLUENCE ROOM",
-      "title": "Brief to plan. Every number traceable.",
+      "title": "Win it, plan it, prove it. Every number traceable.",
       "takeaways": [
-        "One conversation from a brand brief to a campaign plan and deck.",
-        "Scores and forecasts computed in code, grounded in a graph of the Romanian market.",
-        "Honest by design: open questions, data gaps and locked verdicts."
+        "Win: brands to call, and a pitch from a brief in one conversation.",
+        "Plan: talents and forecasts computed in code, conflicts removed.",
+        "Prove: results against the creator's normal, or an honest “insufficient evidence”."
       ],
       "points": [
         {

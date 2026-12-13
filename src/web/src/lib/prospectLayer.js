@@ -62,11 +62,11 @@ export function createProspectLayer(win, { onOpen } = {}) {
       const seen = data.edges.filter((e) => e.s === p.id && e.pred === 'SEEN_WITH').map((e) => pageNodes.get(e.o)?.label || e.o);
       const what = [
         `${p.name}: prospect ${p.platform === 'instagram' ? 'Instagram' : 'YouTube'}, „${p.status}” în pipeline`,
-        p.decision && `radarul: ${p.decision}`,
+        p.decision && `Talent Scouting: ${p.decision}`,
         p.talent && `în graf ca ${pageNodes.get(p.talent)?.label || p.talent}`,
         seen.length && `văzut cu ${seen.join(', ')}`,
       ].filter(Boolean).join(' · ');
-      g.setAttribute('aria-label', `${what}. Deschide în radar.`);
+      g.setAttribute('aria-label', `${what}. Deschide în Talent Scouting.`);
       const title = doc.createElementNS(SVG, 'title');
       title.textContent = what;
       const circle = doc.createElementNS(SVG, 'circle');

@@ -297,7 +297,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
         <IconButton
           size="sm"
           icon={Radar}
-          label={layer.on ? 'Ascunde prospecții din radar' : 'Arată prospecții din radar pe graf (nu fac parte din graf)'}
+          label={layer.on ? 'Ascunde prospecții din Talent Scouting' : 'Arată prospecții din Talent Scouting pe graf (nu fac parte din graf)'}
           aria-pressed={layer.on}
           variant={layer.on ? 'selected' : 'standard'}
           disabled={status !== 'ready'}
@@ -334,7 +334,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
           {layer.loading ? 'Se încarcă prospecții…' : layer.error || (
             <>
               <span aria-hidden="true" className="mr-1.5 inline-block h-2.5 w-2.5 rounded-full border-2 border-dashed border-[#a15c00] align-middle" />
-              {layer.n === 0 ? 'Niciun prospect în pipeline încă.' : `${layer.n === 1 ? '1 prospect' : `${layer.n} prospecți`} din radar, lângă brandurile cu care au fost văzuți. Nu fac parte din graf.`}
+              {layer.n === 0 ? 'Niciun prospect în pipeline încă.' : `${layer.n === 1 ? '1 prospect' : `${layer.n} prospecți`} din Talent Scouting, lângă brandurile cu care au fost văzuți. Nu fac parte din graf.`}
               {layer.hidden > 0 && ` ${layer.hidden} fără branduri din graf (sau ascunși de filtre) nu apar.`}
               {layer.missing && <span className="mt-1 block text-on-surface-variant">{layer.missing}</span>}
             </>

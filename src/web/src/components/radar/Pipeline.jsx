@@ -57,8 +57,8 @@ export function Pipeline({ data, error, statuses, onMove, onNote, onOpen, onDisc
       )}
       <p className="text-body-sm text-on-surface-variant">
         {v?.precision != null
-          ? `Precizia Radarului: ${pct(v.precision, 0)} din ${v.decided} recomandări „Semnează”/„Propune” decise au mers mai departe.`
-          : 'Precizia Radarului apare după primele decizii ale agenților pe recomandări.'}
+          ? `Precizia Talent Scouting: ${pct(v.precision, 0)} din ${v.decided} recomandări „Semnează”/„Propune” decise au mers mai departe.`
+          : 'Precizia Talent Scouting apare după primele decizii ale agenților pe recomandări.'}
       </p>
     </div>
   );

@@ -50,7 +50,11 @@ export const ChannelCard = memo(function ChannelCard({ c, benchmark, statuses, o
       <Spark values={st.spark} short={isShorts} />
       <div className="space-y-0.5">
         <ChecksSummary checks={checks} />
-        {['competitor', 'wbt'].includes(agency.status) && <p className="text-body-sm text-on-surface">{agency.label}</p>}
+        {agency.label && (
+          <p className={cx('text-body-sm', ['competitor', 'wbt', 'possible'].includes(agency.status) ? 'font-medium text-on-surface' : 'text-on-surface-variant')}>
+            Agenție: {agency.label}
+          </p>
+        )}
         {c.conflict?.length > 0 && <p className="text-body-sm text-error">Conflict: {c.conflict.map((b) => b.brand).join(', ')}</p>}
         {c.brands?.length > 0 && <p className="truncate text-body-sm text-on-surface-variant">A lucrat cu {c.brands.map((b) => b.name).join(', ')}</p>}
       </div>

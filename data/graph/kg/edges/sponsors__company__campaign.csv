@@ -1,3 +1,3 @@
-fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
-company:lidl-romania|SPONSORS|campaign:cantec-de-leagan-pentru-polizu,company:lidl-romania,campaign:cantec-de-leagan-pentru-polizu,corporate_donor,2024-07-01,2025-04-30,month,1,1,CONFIRMED,news,high,,2024,2025,current,corporate_donor
-company:omv-petrom|SPONSORS|campaign:cantec-de-leagan-pentru-polizu,company:omv-petrom,campaign:cantec-de-leagan-pentru-polizu,corporate_donor,2024-07-01,2025-04-30,month,1,1,CONFIRMED,news,high,,2024,2025,current,corporate_donor
+fact_id,subject_id,object_id,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles,role
+company:lidl-romania|SPONSORS|campaign:cantec-de-leagan-pentru-polizu,company:lidl-romania,campaign:cantec-de-leagan-pentru-polizu,2024-07-01,2025-04-30,month,1,1,CONFIRMED,news,high,,2024,2025,current,corporate_donor,corporate_donor
+company:omv-petrom|SPONSORS|campaign:cantec-de-leagan-pentru-polizu,company:omv-petrom,campaign:cantec-de-leagan-pentru-polizu,2024-07-01,2025-04-30,month,1,1,CONFIRMED,news,high,,2024,2025,current,corporate_donor,corporate_donor

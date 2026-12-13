@@ -135,7 +135,7 @@ def content_facts(m: Market, campaign_id: str, brand_ids: list[str], unverified_
             items.append(it)
             continue
         if p.views is not None and p.creator:
-            b = m.creator_baseline(p.creator, p.platform, exclude=exclude, format_class=p.format_class)
+            b = m.creator_baseline(p.creator, p.platform, exclude=exclude, format_class=p.format_class, near=p.published)
             it["baseline_median"], it["baseline_n"], it["baseline_same_format"] = b["median"], b["n"], b["same_format"]
             if b["enough"] and b["median"]:
                 it["lift"] = round(p.views / b["median"], 2)
@@ -143,7 +143,7 @@ def content_facts(m: Market, campaign_id: str, brand_ids: list[str], unverified_
                     lifts.append(it["lift"])
             else:
                 it["lift"] = None
-                it["baseline_note"] = f"reper insuficient: {b['n']} postări ale creatorului în afara campaniei (minimum {MIN_BASELINE})"
+                it["baseline_note"] = f"reper insuficient: {b['n']} postări ale creatorului în afara campaniei, la cel mult 2 ani de ea (minimum {MIN_BASELINE})"
         if p.views is not None and how == "confirmat":
             reach[p.platform] = reach.get(p.platform, 0) + p.views
         items.append(it)

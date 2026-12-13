@@ -38,6 +38,13 @@ def main() -> None:
     tools = sorted(set(re.findall(r"^def ([a-z_]+)\(", "\n".join(p.read_text(encoding="utf-8") for p in (ROOT / "src/wbt_agent/tools").glob("*.py")), re.M)))
     commits = git("log", "--all", "--format=%ad", "--date=iso-strict").splitlines()
     authors = sorted(set(git("log", "--all", "--format=%an").splitlines()))
+    sys.path.insert(0, str(ROOT / "src"))
+    from wbt_agent.tools import insight_tools  # the same functions the agent calls
+
+    bench = insight_tools.agency_benchmark()
+    verdicts = {c["campaign_id"]: insight_tools.campaign_effectiveness(c["campaign_id"]) for c in campaigns}
+    samsung = verdicts["MMB26-SAMSUNG-BILET"]
+    lidl_pool = insight_tools.discover_talents(brand="Lidl")["pool"]
     facts = {
         "graph": {
             "entities": sum(nodes.values()),
@@ -54,6 +61,18 @@ def main() -> None:
         "forecast": {k: forecast[k] for k in ("n", "creators", "local_median_abs_pct_error", "model_median_abs_pct_error", "winner", "ci95")},
         "forecast_base": {k: forecast["variants"]["base"][k] for k in ("n", "creators", "local_median_abs_pct_error", "model_median_abs_pct_error", "winner")},
         "agent_functions_in_tools": len(tools),
+        "agency_benchmark": {
+            "competing_agencies": len(bench["agencies"]),
+            "wbt": {k: bench["wbt"][k] for k in ("roster", "clients")},
+            "agencies": {a["agency"]: {"roster": a["roster"], "clients": a["clients"]} for a in bench["agencies"]},
+            "prospect_brands_listed": [b["brand"] for b in bench["prospects"]],
+        },
+        "campaign_verdicts": {
+            "computed": sum(v["verdict"]["status"] == "ok" for v in verdicts.values()),
+            "locked_insufficient_evidence": sum(v["verdict"]["status"] != "ok" for v in verdicts.values()),
+            "samsung_bilet_doar_dus": {"median_lift": samsung["content"]["median_lift"], "posts": samsung["content"]["with_creator_baseline"]},
+        },
+        "discovery_pool_outside_roster": lidl_pool,
         "git": {"commits": len(commits), "first": min(commits), "last": max(commits), "authors": len(authors)},
     }
     out = ROOT / "presentation/build/facts.json"

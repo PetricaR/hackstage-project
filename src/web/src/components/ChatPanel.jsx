@@ -131,7 +131,7 @@ const ChatToolsContext = createContext(null);
 
 /**
  * The row under the message box: new chat and history on the left, the panel's
- * width and visibility on the right, the disclaimer in between.
+ * width on the right, the disclaimer in between.
  * Outside a ChatPanel it shows the disclaimer alone.
  */
 export function ChatToolbar({ note }) {
@@ -168,15 +168,12 @@ export function ChatToolbar({ note }) {
       {noteEl}
       <div className="flex items-center justify-end gap-0.5">
         {t.docked && (
-          <>
-            <IconButton
-              size="sm"
-              icon={t.wide ? ChevronsLeft : ChevronsRight}
-              label={t.wide ? 'Micșorează chat-ul' : 'Lărgește chat-ul'}
-              onClick={() => t.onResize(t.wide ? null : wideChatWidth())}
-            />
-            <IconButton size="sm" icon={PanelLeftClose} label="Ascunde chat-ul" aria-expanded onClick={t.onToggleCollapsed} />
-          </>
+          <IconButton
+            size="sm"
+            icon={t.wide ? ChevronsLeft : ChevronsRight}
+            label={t.wide ? 'Micșorează chat-ul' : 'Lărgește chat-ul'}
+            onClick={() => t.onResize(t.wide ? null : wideChatWidth())}
+          />
         )}
       </div>
     </div>
@@ -225,12 +222,13 @@ export function ChatPanel({
     wasOpen.current = historyOpen;
   }, [historyOpen]);
 
-  const tools = { docked, wide, historyOpen, onHistoryChange, onNewChat, newChatDisabled, onResize, onToggleCollapsed, historyButtonRef };
+  const tools = { docked, wide, historyOpen, onHistoryChange, onNewChat, newChatDisabled, onResize, historyButtonRef };
 
   return (
     <>
       {hidden && (
-        <div className="flex h-full w-14 shrink-0 flex-col items-center justify-end gap-1 border-r border-outline-variant/50 bg-surface-container-low py-2">
+        <div className="flex h-full w-14 shrink-0 flex-col items-center gap-1 border-r border-outline-variant/50 bg-surface-container-low py-1">
+          <IconButton icon={PanelLeftOpen} label="Arată chat-ul" aria-expanded={false} onClick={onToggleCollapsed} />
           <IconButton
             icon={SquarePen}
             label="Conversație nouă"
@@ -239,7 +237,6 @@ export function ChatPanel({
               onNewChat();
             }}
           />
-          <IconButton icon={PanelLeftOpen} label="Arată chat-ul" aria-expanded={false} onClick={onToggleCollapsed} />
         </div>
       )}
 
@@ -258,9 +255,10 @@ export function ChatPanel({
           {...inertProps(historyOpen)}
         >
           <div className="shrink-0 border-b border-outline-variant/40">
-            <div className="flex h-12 items-center pl-4 pr-4">
-              <MessageSquare aria-hidden="true" className="mr-2.5 h-[18px] w-[18px] shrink-0 text-on-surface-variant" />
+            <div className={cx('flex h-12 items-center gap-2 pl-4', docked ? 'pr-2' : 'pr-4')}>
+              <MessageSquare aria-hidden="true" className="mr-0.5 h-[18px] w-[18px] shrink-0 text-on-surface-variant" />
               <h1 className="min-w-0 flex-1 truncate text-title-sm font-semibold text-on-surface">{title || 'Asistent de campanie'}</h1>
+              {docked && <IconButton size="sm" icon={PanelLeftClose} label="Ascunde chat-ul" aria-expanded onClick={onToggleCollapsed} />}
             </div>
             <WorkflowProgress workflow={workflow} />
           </div>

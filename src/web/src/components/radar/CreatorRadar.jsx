@@ -24,7 +24,7 @@ const ASK = {
 const asked = (form) => Object.fromEntries(Object.entries(form).filter(([k, v]) => v !== '' && v !== EMPTY_FORM[k]));
 
 /**
- * The "Radar YouTube" and "Radar Instagram" tabs, one component each, with their own state: discover channels, open one, compare, and follow them in the pipeline.
+ * The "Talent Scouting YouTube" and "Talent Scouting Instagram" tabs, one component each, with their own state: discover channels, open one, compare, and follow them in the pipeline.
  *
  * `agentResult` is the radar result of the agent's last turn; `focusChannel` scrolls to one card; `openRequest` ({ ref, n }) opens one channel's page.
  * `onShowOnGraph(channelId)` points at a saved channel on the graph's prospect layer; `onPipelineChange()` follows every save. `onAsk(text)` puts a question
@@ -140,7 +140,7 @@ export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, 
   return (
     <PlatformContext.Provider value={site}>
     <section aria-label={site.title} className="flex h-full min-h-0 flex-col bg-surface">
-      <nav aria-label="Vederi Radar" className="flex shrink-0 items-center gap-1 overflow-x-auto border-b border-outline-variant/60 px-3 py-2">
+      <nav aria-label="Vederi Talent Scouting" className="flex shrink-0 items-center gap-1 overflow-x-auto border-b border-outline-variant/60 px-3 py-2">
         {VIEWS.map((v) => (
           <button key={v.id} type="button" aria-current={view === v.id ? 'page' : undefined} onClick={() => go(v.id)}
             className={cx('inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg px-3 text-label-lg transition-colors',

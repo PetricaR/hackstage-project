@@ -25,14 +25,16 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable, Iterable
-from urllib.parse import unquote
+from urllib.parse import unquote, urlparse
 from zoneinfo import ZoneInfo
 
+from services import radar_prefilter
 from services.taxonomy import CATEGORY_FIT, FAMILIES
 from services.youtube_discovery import (
     CACHE_DAYS,
     CHANNEL_RE,
     KEEP_DAYS,
+    QuotaExceeded,
     YouTubeClient,
     YouTubeError,
     iso_duration_s,
@@ -52,7 +54,8 @@ TIER_LABELS = {"emergent": "emergent", "mid": "mid", "mare": "mare"}
 SHORT_MAX_S = 180  # Shorts can be up to 3 minutes
 MIN_AGE = {True: timedelta(days=3), False: timedelta(days=7)}  # Shorts collect their views faster
 UPLOADS_READ = 50  # one playlistItems page: 1 unit, however many
-DEEP_PROFILES = 40  # channels read in depth per run (2 units each)
+DEEP_PROFILES = 250  # channels read in depth per run (2 units each): in practice everyone a run finds
+MAX_HANDLES = 100  # @handles from collaborations looked up per run (1 unit each)
 GROWTH_FLOOR = 0.9  # recent median views against the ones before: under this, the channel is going down
 SPARK_N = 20  # uploads in a card's small chart
 # How the platform's own things are called in reasons and labels. services/instagram_radar.py brings its own set.
@@ -66,18 +69,19 @@ SAFETY_WORKERS = 6  # brand-safety calls at the same time: one by one they were 
 class Cancelled(RuntimeError):
     """Raised from `progress` when nobody waits for the search any more."""
 
-# What to search for when a category's family fits; Romanian first, as Romanian audiences search.
+# What to search for when a category's family fits; Romanian first, as Romanian audiences search. The last two of each are phrases
+# only Romanian videos use: short or English words ("food review") bring mostly foreign channels.
 FAMILY_QUERIES = {
-    "food": ["rețete", "gătit acasă", "food review"],
-    "beauty & fashion": ["machiaj", "rutina skincare", "haul haine"],
-    "lifestyle": ["vlog o zi din viața mea", "vlog românia"],
-    "entertainment": ["vlog amuzant", "provocare", "podcast"],
-    "music": ["piesă nouă", "cover"],
-    "family": ["vlog de familie", "mămică"],
-    "sport": ["antrenament", "fotbal"],
-    "health & wellness": ["nutriție", "sport acasă"],
-    "business": ["bani", "antreprenor"],
-    "art": ["desen", "diy"],
+    "food": ["rețete", "gătit acasă", "mâncare tradițională românească", "ce gătesc azi"],
+    "beauty & fashion": ["machiaj", "rutina skincare", "haul haine românia", "rutina mea de îngrijire"],
+    "lifestyle": ["vlog o zi din viața mea", "vlog românia", "viața la țară", "vlog călătorie românia"],
+    "entertainment": ["vlog amuzant", "provocare", "podcast românesc", "gameplay în română"],
+    "music": ["piesă nouă", "cover", "cover în română", "muzică românească live"],
+    "family": ["vlog de familie", "mămică", "viața cu un bebeluș", "o zi cu copiii acasă"],
+    "sport": ["antrenament", "fotbal", "antrenament în română", "mașini review în română"],
+    "health & wellness": ["nutriție", "sport acasă", "rețete sănătoase pentru slăbit", "sfaturi de la nutriționist"],
+    "business": ["bani", "antreprenor", "investiții în românia", "telefon review în română"],
+    "art": ["desen", "diy", "cum se desenează", "idei handmade acasă"],
 }
 # Words in titles, descriptions and channel keywords that place a channel in a family.
 FAMILY_TERMS = {
@@ -187,6 +191,8 @@ class GraphIndex:
     """What the knowledge graph already knows about a channel: talent, roster, agency, brands."""
 
     def __init__(self, kg):
+        from wbt_agent.kg import WBT
+
         self.kg = kg
         self.by_channel: dict[str, str] = {}
         self.by_handle: dict[str, str] = {}
@@ -205,6 +211,9 @@ class GraphIndex:
         for e in kg.edges:
             if e["pred"] in ("REPRESENTED_BY", "SIGNED_TO") and not str(e["o"]).startswith("unclear:"):
                 self.agency_of.setdefault(e["s"], []).append(e["o"])
+        # The sites of the talent agencies: an email there names who represents the creator. Not the creative or media agencies.
+        self.agency_hosts = {n["id"]: urlparse(n["p"]["website"]).netloc.lower().removeprefix("www.") for n in kg.nodes.values()
+                             if n["type"] == "agency" and n["id"] != WBT and n["p"].get("agency_type") == "talent" and n["p"].get("website")}
         self.brands: list[tuple[re.Pattern, str]] = []
         for n in kg.nodes.values():
             if n["type"] != "brand":
@@ -303,6 +312,68 @@ def contacts_of(text: str) -> dict:
     sites = [u for u in URL_RE.findall(text or "") if not re.search(r"(youtube|youtu\.be|instagram|tiktok|facebook|bit\.ly)", u, re.I)]
     return {"instagram": ig[0].rstrip(".") if ig else None, "tiktok": tt[0] if tt else None,
             "email": emails[0] if emails else None, "website": sites[0] if sites else None}
+
+
+# Someone else answers for the creator: „Management: x@y", „reprezentată de …". Needs a contact or a name next to the word, and
+# skips the jobs creators have or sell (social media management, community manager) and „account managed by parents".
+MANAGED_RE = re.compile(r"(?<!media )(?<!community )(?<!project )(?<!brand )(?<!product )\b(?:management|manager|mgmt|impresar(?:iat)?)\b(?=[^\n]{0,60}(?:@|\+?\d[\d .-]{8,}))"
+                        r"|\b(?:reprezentat[aă]? (?:de|prin)|represented by)\s+\S+")
+AGENCY_MAIL_RE = re.compile(r"[\w.+-]+@[\w.-]*(?:agency|talent|management|mgmt|influencer|artists)[\w-]*\.[\w.-]+")
+
+
+def named_agency(gi: GraphIndex, text: str) -> str | None:
+    """The talent agency a text names through its account or its email domain (`ingrid@wbt.ro`), or by name on a management line."""
+    from services.instagram_leads import WBT_HANDLES
+    from wbt_agent.kg import WBT
+
+    f = fold(text)
+    if re.search(r"@wbt\.ro\b", f) or any(f"@{h}" in f or f"instagram.com/{h}" in f for h in WBT_HANDLES):
+        return WBT
+    said = {re.sub(r"[^a-z0-9]", "", x) for x in re.findall(r"(?:@|instagram\.com/)([a-z0-9][a-z0-9._-]+)", f)}
+    for key, owner in gi.by_handle.items():
+        if key.startswith("ig:") and str(owner).startswith("agency:") and re.sub(r"[^a-z0-9]", "", key[3:]) in said:
+            return owner
+    domains = set(re.findall(r"@((?:[a-z0-9-]+\.)+[a-z]{2,})", f))
+    for aid, host in gi.agency_hosts.items():
+        if any(d == host or d.endswith(f".{host}") for d in domains):
+            return aid
+    managed = [re.sub(r"[^a-z0-9]", "", line) for line in f.splitlines() if re.search(r"\b(?:management|manager|mgmt|impresar|reprezentat[a]?|represented|managed)\b", line)]
+    for aid in sorted({a for xs in gi.agency_of.values() for a in xs if str(a).startswith("agency:") and a != WBT}):
+        name = re.sub(r"[^a-z0-9]", "", fold(gi.kg.name(aid)))
+        if len(name) >= 6 and (any(x.startswith(name) for x in said) or any(name in line for line in managed)):
+            return aid
+    return None
+
+
+def agency_check(gi: GraphIndex, talent_id: str | None, text: str, where: str) -> dict:
+    """Is the creator already represented: the graph first, then what their own page says (`where`: "bio" / "descriere").
+
+    "possible" is a management contact we cannot tie to an agency: to ask about, never a verdict."""
+    from wbt_agent.kg import WBT
+
+    known = gi.agency_status(talent_id)
+    if known["status"] in ("wbt", "competitor"):
+        return known
+    aid = named_agency(gi, text)
+    if aid == WBT:
+        return {"status": "wbt", "label": f"La WBT (după {where})", "agencies": [aid]}
+    if aid:
+        return {"status": "competitor", "label": f"La concurență ({gi.kg.name(aid)}, după {where})", "agencies": [aid]}
+    for line in text.splitlines():
+        f = fold(line)
+        hit = MANAGED_RE.search(f) or AGENCY_MAIL_RE.search(f)
+        if hit:
+            line = line.strip()
+            at = 0 if len(line) <= 120 else max(0, hit.start() - 20)
+            return {"status": "possible", "label": f"Posibil reprezentat (contact de management în {where}; de verificat)", "agencies": [],
+                    "evidence": [f"„{line[at:at + 120].strip()}”"]}
+    return known
+
+
+def channel_text(description: str, videos: list[dict]) -> str:
+    """The channel's description plus the lines it repeats under its videos (its signature), where the contact often sits."""
+    lines = Counter(line for v in videos[:20] for line in {x.strip() for x in v["description"].splitlines()} if line)
+    return "\n".join([description, *[line for line, n in lines.items() if n >= 3]])
 
 
 def families_of(channel: dict, videos: list[dict]) -> Counter:
@@ -747,9 +818,9 @@ def _profile(kg, gi: GraphIndex, ch: dict, vids: list[dict], now: datetime, *, m
         "contacts": contacts, "graph_match": ({**match, "name": kg.name(tid)} if match else None),
         "roster": roster, "is_wbt": tid in kg.wbt_roster,
         "_checks": {"active": active_check(growth["last_upload_days"], growth["cadence_per_month"]), "disclosure": _public(disc),
-                    "agency": gi.agency_status(tid)},
+                    "agency": agency_check(gi, tid, channel_text(desc, vids), "descriere")},
         "_components": {"growth": growth["score"], "fit": fit, "performance": perf["score"], "commercial": commercial, "roster": roster["score"]},
-        "_vids": vids, "_collabs": disc["_collabs"], "_total_views": int(st.get("viewCount") or 0) or None,
+        "_vids": vids, "_bio": desc, "_collabs": disc["_collabs"], "_total_views": int(st.get("viewCount") or 0) or None,
     }
 
 
@@ -827,17 +898,21 @@ def radar(
     include_wbt: bool = False,
     deep_checks: bool = True,
     max_queries: int = 4,
-    max_seeds: int = 15,
+    max_seeds: int = 50,
     channel_ids: Iterable[str] | None = None,
     max_deep: int = DEEP_PROFILES,
     weights: dict[str, float] | None = None,
     progress: Callable[[str, int, int], None] | None = None,
+    prefilter_fn: Callable[[str], list[dict] | None] | None | str = "auto",
 ) -> dict[str, Any]:
-    """One scouting run. `progress(stage, done, total)` is called along the way (stages: find, read, check). `include_wbt` keeps WBT's own talents in the ranking and `deep_checks=False` skips the
+    """One scouting run. `progress(stage, done, total)` is called along the way (stages: find, read, filter, check).
+    `prefilter_fn` is the model that takes out TV shows, stations, brands and compilations (None = off). `include_wbt` keeps WBT's own talents in the ranking and `deep_checks=False` skips the
     comment sample (backtest only: the ranking does not depend on them)."""
     client = client or YouTubeClient()
     if safety_fn == "auto":
         safety_fn = cached_safety(client, gemini_safety)  # looked up now, so tests can replace it
+    if prefilter_fn == "auto":
+        prefilter_fn = radar_prefilter.gemini_ask
     step = progress or (lambda *_: None)
     now = client.clock()
     gi = GraphIndex(kg)
@@ -854,20 +929,22 @@ def radar(
     if model:
         queries.append(" ".join(model["terms"][:2]) or model["name"])
     for f in fit_fams[:2]:
-        queries += FAMILY_QUERIES.get(f, [])[:2]
+        queries += FAMILY_QUERIES.get(f, [])[:max_queries // len(fit_fams[:2])]
     if not queries:
         queries = ["vlog românia", "rețete"]
     queries = list(dict.fromkeys(q for q in queries if q))[:max_queries]
     cands: dict[str, dict] = {}
     if channel_ids is not None:  # a given list (backtest): no discovery
-        source = "given"
+        source, prefilter_fn = "given", None
         for cid in channel_ids:
             _sources_add(cands, cid, "Listă dată")
     if source in ("search", "both"):
-        for i, q in enumerate(queries):
-            step("find", i, len(queries))
-            for hit in client.search_videos(q):
-                _sources_add(cands, hit["channel_id"], f"În trend pe „{q}”: {html.unescape(hit['title'])[:80]}")
+        # The first query also by relevance, on a longer window: it finds smaller channels the most viewed list leaves out.
+        for i, (q, days, order) in enumerate([*[(q, 30, "viewCount") for q in queries], (queries[0], 90, "relevance")]):
+            step("find", i, len(queries) + 1)
+            found_by = "În trend" if order == "viewCount" else "Găsit"
+            for hit in client.search_videos(q, days=days, order=order):
+                _sources_add(cands, hit["channel_id"], f"{found_by} pe „{q}”: {html.unescape(hit['title'])[:80]}")
     known = gi.youtube_channels()
     if source in ("graph", "both"):
         if model:
@@ -890,7 +967,7 @@ def radar(
             for cid in client.featured_channels(sid):
                 if cid != sid:
                     _sources_add(cands, cid, f"Recomandat de {seed_name}")
-        for h, seed_name in list(handles.items())[:30]:
+        for h, seed_name in list(handles.items())[:MAX_HANDLES]:
             ch = client.channel_by_handle(h)
             if ch and ch["id"] not in seeds:
                 _sources_add(cands, ch["id"], f"Colaborare cu {seed_name}")
@@ -921,12 +998,19 @@ def radar(
 
     # 3. Read the best-supported channels in depth.
     out = []
-    for _, _, cid in shortlist[:max_deep]:
-        step("read", len(out), min(len(shortlist), max_deep))
+    stopped: str | None = None
+    for i, (_, _, cid) in enumerate(shortlist[:max_deep]):
+        step("read", i, min(len(shortlist), max_deep))
         ch = chans[cid]
         sn = ch.get("snippet") or {}
-        with client.reading() as read:
-            vids = _uploads(client, ch)
+        try:
+            with client.reading() as read:
+                vids = _uploads(client, ch)
+        except QuotaExceeded as exc:  # what was read is still worth showing
+            if not out:
+                raise
+            stopped = str(exc)
+            break
         if sn.get("country") != "RO" and romanian_share([v["title"] for v in vids[:20]]) < 0.3:
             excluded["language"] += 1
             continue
@@ -935,7 +1019,12 @@ def radar(
             continue
         out.append(_profile(kg, gi, ch, vids, now, model=model, fit_fams=fit_fams, query=query, bid=bid) | {"sources": cands[cid]["sources"], "read_at": read.at(now)})
 
-    # 4. Authenticity needs the tier's engagement; the comment sample and brand safety are read for the top only.
+    # 4. Take out what is not a person to sign, before anything is compared or ranked.
+    n_read = len(out)
+    theme = query or (", ".join(fit_fams) if fit_fams else None)
+    out, pre = radar_prefilter.prefilter(client, out, theme, "canale YouTube", prefilter_fn, lambda done, total: step("filter", done, total))
+
+    # 5. Authenticity needs the tier's engagement; the comment sample and brand safety are read for the top only.
     tier_eng: dict[str, float | None] = {}
     for t in TIERS:
         tier_eng[t] = median([c["performance"]["engagement"] for c in out if c["tier"] == t and c["performance"]["engagement"] is not None])
@@ -946,7 +1035,13 @@ def radar(
     texts = []
     for i, c in enumerate(top):
         step("check", i, 2 * len(top))
-        texts.append(_deep_checks(c, _comments(client, c) if deep_checks else [], tier_eng.get(c["tier"]), now))
+        comments: list[str] = []
+        if deep_checks and not stopped:
+            try:
+                comments = _comments(client, c)
+            except QuotaExceeded as exc:
+                stopped = str(exc)
+        texts.append(_deep_checks(c, comments, tier_eng.get(c["tier"]), now))
     with ThreadPoolExecutor(SAFETY_WORKERS) as pool:  # only the model runs in parallel: the YouTube client counts units in a file
         for i, (c, safety) in enumerate(zip(top, pool.map(lambda t: safety_check(t, safety_fn), texts))):
             step("check", len(top) + i, 2 * len(top))
@@ -959,8 +1054,8 @@ def radar(
         "status": "success", "mode": mode, "category": cat, "families": fit_fams, "query": query, "tier": tier,
         "like": {"talent_id": model["talent_id"], "name": model["name"]} if model else None,
         "brand": {"id": bid, "name": kg.name(bid)} if bid else None, "queries": queries if source != "graph" else [],
-        "source": source, "read_at": now.isoformat(), "candidates": top,
-        "n_found": len(chans), "n_read": len(out), "excluded": dict(excluded), "benchmarks": benchmarks,
+        "source": source, "read_at": now.isoformat(), "candidates": top, "partial": bool(stopped), "partial_reason": stopped,
+        "n_found": len(chans), "n_read": n_read, "prefilter": pre, "excluded": dict(excluded), "benchmarks": benchmarks,
         "units_spent": client.spent, "units_today": client.units_today(), "units_budget": client.daily_units,
         "disclaimer": DISCLAIMER,
     }
@@ -1075,6 +1170,8 @@ def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None, words:
     else:
         x = f"×{ratio:.2f}".replace(".", ",")
         bits.append(f"{words['views']} în creștere ({x})" if ratio >= 1.1 else f"{words['views']} stabile ({x})" if ratio >= GROWTH_FLOOR else f"dar {words['views_the'].lower()} scad ({x})")
+    if agency == "possible":
+        bits.append("dar pare să aibă deja management: întreabă întâi")
     return {"decision": "Propune" if mode == "casting" else "Semnează", "reason": ", ".join(bits)}
 
 
@@ -1137,7 +1234,7 @@ def weekly(kg, client: YouTubeClient | None = None, safety_fn=None) -> dict[str,
         growth, perf = growth_signal(vids, now, fmt_short), performance_signal(vids, subs, now, fmt_short)
         disc = disclosure_check(vids, gi, kg.ref_year)
         match = gi.match(ch, contacts_of(sn.get("description", "")))
-        agency = gi.agency_status((match or {}).get("talent_id"))
+        agency = agency_check(gi, (match or {}).get("talent_id"), channel_text(sn.get("description", ""), vids), "descriere")
         prev = p.get("last_read") or {}
         record_snapshot(p["channel_id"], subs, int(st.get("viewCount") or 0) or None, now)
         name = sn.get("title", p["channel_id"])
@@ -1146,7 +1243,7 @@ def weekly(kg, client: YouTubeClient | None = None, safety_fn=None) -> dict[str,
             if abs(d) >= 0.10:
                 changes.append({"channel_id": p["channel_id"], "name": name, "kind": "creștere" if d > 0 else "scădere",
                                 "label": f"Abonați {d:+.0%} de la {prev.get('at', '')[:10]} ({prev['subs']:,} → {subs:,})".replace(",", ".")})
-        if agency["status"] != prev.get("agency") and agency["status"] in ("competitor", "wbt"):
+        if agency["status"] != prev.get("agency") and agency["status"] in ("competitor", "wbt", "possible"):
             changes.append({"channel_id": p["channel_id"], "name": name, "kind": "agenție", "label": agency["label"]})
         if disc["unmarked"] > (prev.get("unmarked") or 0):
             changes.append({"channel_id": p["channel_id"], "name": name, "kind": "ANPC", "label": f"Colaborări noi posibil nemarcate: {disc['unmarked']}"})

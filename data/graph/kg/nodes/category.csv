@@ -2,35 +2,38 @@ entity_id,entity_type,name,level,parent
 category:automotive,category,Automotive,1,
 category:automotive--car-services,category,car services,2,Automotive
 category:automotive--cars,category,cars,2,Automotive
-category:banking,category,Banking,1,
-category:banking--digital-banking,category,Digital Banking,2,Banking
+category:automotive--motorcycles,category,motorcycles,2,Automotive
+category:automotive--tyres,category,tyres,2,Automotive
 category:beauty-personal-care,category,Beauty & personal care,1,
+category:beauty-personal-care--beauty-devices,category,beauty devices,2,Beauty & personal care
 category:beauty-personal-care--cosmetics,category,cosmetics,2,Beauty & personal care
 category:beauty-personal-care--feminine-care,category,feminine care,2,Beauty & personal care
 category:beauty-personal-care--hair-care,category,hair care,2,Beauty & personal care
 category:beauty-personal-care--men-s-grooming,category,men's grooming,2,Beauty & personal care
 category:beauty-personal-care--skincare,category,skincare,2,Beauty & personal care
+category:education,category,Education,1,
+category:education--university,category,university,2,Education
 category:electronics-telecom,category,Electronics & telecom,1,
 category:electronics-telecom--mobile-operator,category,mobile operator,2,Electronics & telecom
 category:electronics-telecom--smartphones,category,smartphones,2,Electronics & telecom
 category:fashion-accessories,category,Fashion & accessories,1,
 category:fashion-accessories--apparel,category,apparel,2,Fashion & accessories
+category:fashion-accessories--bags,category,bags,2,Fashion & accessories
+category:fashion-accessories--footwear,category,footwear,2,Fashion & accessories
 category:fashion-accessories--jewellery,category,jewellery,2,Fashion & accessories
 category:fashion-accessories--lingerie,category,lingerie,2,Fashion & accessories
 category:fashion-accessories--sportswear,category,sportswear,2,Fashion & accessories
+category:fashion-accessories--swimwear,category,swimwear,2,Fashion & accessories
 category:fashion-accessories--watches,category,watches,2,Fashion & accessories
 category:finance,category,Finance,1,
 category:finance--bank,category,bank,2,Finance
 category:finance--fintech-investing,category,fintech / investing,2,Finance
 category:finance--payments,category,payments,2,Finance
-category:financial-services,category,Financial Services,1,
-category:financial-services--banking,category,Banking,2,Financial Services
 category:food-drink,category,Food & drink,1,
 category:food-drink--beer,category,beer,2,Food & drink
 category:food-drink--bottled-water,category,bottled water,2,Food & drink
 category:food-drink--confectionery,category,confectionery,2,Food & drink
 category:food-drink--energy-drinks,category,energy drinks,2,Food & drink
-category:food-drink--fast-food,category,fast food,2,Food & drink
 category:food-drink--frozen-desserts,category,frozen desserts,2,Food & drink
 category:food-drink--juice,category,juice,2,Food & drink
 category:food-drink--packaged-food,category,packaged food,2,Food & drink
@@ -39,6 +42,8 @@ category:food-drink--snacks,category,snacks,2,Food & drink
 category:food-drink--soft-drinks,category,soft drinks,2,Food & drink
 category:food-drink--spirits,category,spirits,2,Food & drink
 category:food-drink--wine,category,wine,2,Food & drink
+category:gambling,category,Gambling,1,
+category:gambling--online-casino,category,online casino,2,Gambling
 category:healthcare,category,Healthcare,1,
 category:healthcare--private-clinics,category,private clinics,2,Healthcare
 category:home-appliances,category,Home appliances,1,
@@ -55,13 +60,10 @@ category:media-entertainment--streaming,category,streaming,2,Media & entertainme
 category:media-entertainment--tv,category,TV,2,Media & entertainment
 category:ngo,category,NGO,1,
 category:ngo--ngo,category,NGO,2,NGO
-category:non-profit,category,Non-Profit,1,
-category:non-profit--environment,category,Environment,2,Non-Profit
 category:restaurants,category,Restaurants,1,
 category:restaurants--casual-dining,category,casual dining,2,Restaurants
 category:restaurants--fast-food,category,fast food,2,Restaurants
 category:retail,category,Retail,1,
-category:retail--apparel,category,Apparel,2,Retail
 category:retail--beauty-retail,category,beauty retail,2,Retail
 category:retail--diy,category,DIY,2,Retail
 category:retail--electronics-e-commerce,category,electronics & e-commerce,2,Retail
@@ -69,11 +71,13 @@ category:retail--fashion-marketplace,category,fashion marketplace,2,Retail
 category:retail--grocery,category,grocery,2,Retail
 category:retail--pharmacy,category,pharmacy,2,Retail
 category:retail--phone-accessories,category,phone accessories,2,Retail
+category:retail--shopping-centres,category,shopping centres,2,Retail
 category:retail--sporting-goods,category,sporting goods,2,Retail
-category:retail--supermarkets,category,Supermarkets,2,Retail
 category:retail--toy-retail,category,toy retail,2,Retail
 category:services,category,Services,1,
 category:services--construction-materials,category,construction materials,2,Services
+category:services--energy,category,energy,2,Services
+category:services--food-delivery,category,food delivery,2,Services
 category:services--security,category,security,2,Services
 category:software-apps,category,Software & apps,1,
 category:software-apps--cybersecurity,category,cybersecurity,2,Software & apps
@@ -82,10 +86,8 @@ category:sustainability,category,Sustainability,1,
 category:sustainability--recycling,category,Recycling,2,Sustainability
 category:technology,category,Technology,1,
 category:technology--aerospace,category,aerospace,2,Technology
-category:technology--mobile-accessories,category,Mobile Accessories,2,Technology
-category:technology--music-technology,category,Music Technology,2,Technology
-category:telecom,category,Telecom,1,
-category:telecom--mobile,category,Mobile,2,Telecom
+category:technology--e-commerce,category,e-commerce,2,Technology
+category:technology--internet-services,category,internet services,2,Technology
 category:tobacco-nicotine,category,Tobacco & nicotine,1,
 category:tobacco-nicotine--heated-tobacco,category,heated tobacco,2,Tobacco & nicotine
 category:tobacco-nicotine--nicotine-pouches,category,nicotine pouches,2,Tobacco & nicotine
@@ -94,6 +96,7 @@ category:toys-kids,category,Toys & kids,1,
 category:toys-kids--toys,category,toys,2,Toys & kids
 category:travel-leisure,category,Travel & leisure,1,
 category:travel-leisure--airline,category,airline,2,Travel & leisure
+category:travel-leisure--festivals,category,festivals,2,Travel & leisure
 category:travel-leisure--hotels,category,hotels,2,Travel & leisure
 category:travel-leisure--leisure-venues,category,leisure venues,2,Travel & leisure
 category:travel-leisure--motorsport-entertainment,category,motorsport entertainment,2,Travel & leisure

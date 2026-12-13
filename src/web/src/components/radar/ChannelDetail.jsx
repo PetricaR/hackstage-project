@@ -187,7 +187,7 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
           <ul role="list" className="space-y-2 text-body-sm text-on-surface">
             {CHECKS.concat([['agency', 'Agenție']]).map(([k, label]) => {
               const ch = checks[k] || { status: 'unknown', label: 'Neverificat' };
-              const status = { competitor: 'yellow', wbt: 'green', none: 'unknown' }[ch.status] || ch.status;
+              const status = { competitor: 'yellow', possible: 'yellow', wbt: 'green', none: 'unknown' }[ch.status] || ch.status;
               return (
                 <li key={k} className="flex items-start gap-2">
                   <CheckIcon status={status} />
@@ -299,12 +299,13 @@ function AllConflicts({ r, onPick }) {
 }
 
 /**
- * Would this creator clash with a brand, or (the button) with any brand of the graph: the competitors (same subcategory, another group) among the graph brands seen in the
- * posts read, and the graph's own ties when it knows the creator. Calls neither YouTube nor Instagram: the brands are on the page already.
+ * Would this creator clash with a brand: the competitors (same subcategory, another group) among the graph brands seen in the
+ * posts read, and the graph's own ties when it knows the creator. Calls neither YouTube nor Instagram: the brands are on the page already,
+ * so it runs by itself when the channel opens: for the campaign's brand when the search had one, else for every graph brand.
  */
 function BrandConflict({ c, collabs, brands, initial }) {
   const p = usePlatform();
-  const start = brands.find((b) => b.id === initial || b.name === initial)?.id || '';
+  const start = brands.find((b) => b.id === initial || b.name === initial)?.id || ALL;
   const [brand, setBrand] = useState(start);
   const [run, setRun] = useState(0); // the button again: retries after an error
   const [state, setState] = useState({ busy: false, error: '', result: null });
@@ -318,7 +319,7 @@ function BrandConflict({ c, collabs, brands, initial }) {
       .then((result) => !ctrl.signal.aborted && setState({ busy: false, error: '', result }))
       .catch((e) => !ctrl.signal.aborted && setState({ busy: false, error: e.message, result: null }));
     return () => ctrl.abort();
-  }, [brand, run, c.channel_id, c.read_at]);
+  }, [brand, run, talentId, c.channel_id, c.read_at]);
 
   const groups = Object.entries(brands.reduce((acc, b) => ((acc[b.subcategory] ||= []).push(b), acc), {})).sort(([a], [b]) => a.localeCompare(b));
   // By the shape of the result, not by `brand`: it changes one render before the new result is asked for.

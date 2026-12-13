@@ -33,7 +33,7 @@ vi.mock('../lib/api.js', () => ({
   })),
   saveProspect: vi.fn(async (cid, body) => ({ channel_id: cid, status: body.status, notes: [] })),
   checkCreatorConflict: vi.fn(),
-  checkAllConflicts: vi.fn(),
+  checkAllConflicts: vi.fn(() => new Promise(() => {})),
   fetchProspectLayer: vi.fn(async () => ({ nodes: [], edges: [], unplaced: 0 })),
 }));
 
@@ -61,7 +61,7 @@ describe('RightPanel', () => {
     const view = render(<RightPanel mode="main" trace={null} radar={null} onAsk={() => {}} />);
     const frame = screen.getByTitle('Graful de cunoștințe WBT');
     view.rerender(<RightPanel mode="main" trace={null} radar={{ key: 'm1', data: result }} onAsk={() => {}} />);
-    const radarTab = screen.getByRole('tab', { name: /Radar YouTube/ });
+    const radarTab = screen.getByRole('tab', { name: /Talent Scouting YouTube/ });
     expect(radarTab).toHaveTextContent('rezultate noi de la agent');
     await user.click(radarTab);
     expect(radarTab).toHaveAttribute('aria-selected', 'true');
@@ -100,6 +100,7 @@ describe('YoutubeRadar', () => {
     const card = (await screen.findByRole('button', { name: 'Gusturi Noi' })).closest('article');
     expect(within(card).getByText('Semnează')).toBeInTheDocument();
     expect(within(card).getByText('Marcarea reclamelor (ANPC): 1 din 2 colaborări posibil nemarcată')).toBeVisible(); // in words, not only on hover
+    expect(within(card).getByText('Agenție: Fără agenție în date (de verificat)')).toBeVisible(); // unknown is said, not left out
     expect(within(card).queryByText(/Activitate/)).toBeNull(); // what passed stays quiet
     expect(screen.getByText('Scoruri calculate de WBT, nu de YouTube.')).toBeInTheDocument();
     await user.selectOptions(within(card).getByRole('combobox'), 'de urmărit');
@@ -116,6 +117,17 @@ describe('YoutubeRadar', () => {
     render(<YoutubeRadar agentResult={result} onAsk={onAsk} />);
     await user.click(await screen.findByRole('button', { name: 'Întreabă agentul despre „Gusturi Noi”' }));
     expect(onAsk).toHaveBeenCalledWith(expect.stringContaining('youtube:UCa'));
+  });
+
+  it('lists what the Gemini prefilter took out, with the reason, and says when it did not run', async () => {
+    const removed = [{ channel_id: 'UCtv', name: 'Chefi la cuțite', url: 'u', subs: 900000, why: 'emisiune TV', reason: 'clipuri din show' }];
+    const { unmount } = render(<YoutubeRadar agentResult={{ ...two, prefilter: { status: 'ok', checked: 3, unchecked: 0, removed } }} onAsk={() => {}} />);
+    expect(await screen.findByText('Scoase de prefiltrarea Gemini: 1')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Chefi la cuțite', hidden: true }).closest('li')).toHaveTextContent('emisiune TV · clipuri din show');
+    expect(screen.getByRole('checkbox', { name: /Prefiltrare Gemini/, hidden: true })).toBeChecked();
+    unmount();
+    render(<YoutubeRadar agentResult={{ ...two, prefilter: { status: 'unavailable', checked: 0, unchecked: 2, removed: [] } }} onAsk={() => {}} />);
+    expect(await screen.findByText(/Prefiltrarea Gemini nu a răspuns/)).toBeInTheDocument();
   });
 
   it('filters, sorts and compares the results', async () => {
@@ -166,7 +178,7 @@ describe('YoutubeRadar', () => {
     render(<YoutubeRadar agentResult={{ ...result, candidates: [withTies] }} onAsk={() => {}} onShowOnGraph={onShowOnGraph} />);
     await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
     const section = await screen.findByRole('region', { name: 'Conflict cu un brand' });
-    expect(section).toHaveTextContent('un brand e în graf');
+    expect(api.checkAllConflicts).toHaveBeenCalledWith(expect.objectContaining({ brandTies: [{ brand_id: 'brand:pepsi', year: 2026, videos: 1 }] })); // by itself
     await user.selectOptions(within(section).getByRole('combobox'), 'brand:coca-cola');
     expect(api.checkCreatorConflict).toHaveBeenCalledWith(expect.objectContaining({ brand: 'brand:coca-cola', brandTies: [{ brand_id: 'brand:pepsi', year: 2026, videos: 1 }] }));
     expect(await within(section).findByText('Conflict cu Coca-Cola')).toBeInTheDocument();
@@ -176,7 +188,7 @@ describe('YoutubeRadar', () => {
     await waitFor(() => expect(onShowOnGraph).toHaveBeenCalledWith('UCa'));
   });
 
-  it('checks every graph brand at once, and opens the check of one of them', async () => {
+  it('checks every graph brand by itself when a channel opens, and opens the check of one of them', async () => {
     const user = userEvent.setup();
     api.fetchRadarMeta.mockResolvedValueOnce({
       statuses: ['nou'], categories: [], tiers: [], key_configured: true, brands: [{ id: 'brand:coca-cola', name: 'Coca-Cola', subcategory: 'soft drinks' }],
@@ -191,9 +203,8 @@ describe('YoutubeRadar', () => {
     render(<YoutubeRadar agentResult={result} onAsk={() => {}} />);
     await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
     const section = within(await screen.findByRole('region', { name: 'Conflict cu un brand' }));
+    expect(await section.findByText(/Picat/)).toBeInTheDocument(); // no click needed
     const run = section.getByRole('button', { name: 'Verifică automat' });
-    await user.click(run);
-    expect(await section.findByText(/Picat/)).toBeInTheDocument();
     await user.click(run); // again after an error; nothing seen is not "no conflict"
     expect(await section.findByText(/Nu am cu ce compara/)).toBeInTheDocument();
     await user.click(run);
@@ -298,7 +309,7 @@ describe('YoutubeRadar', () => {
     await user.click(await screen.findByRole('button', { name: 'Pipeline 1' }));
     const group = await screen.findByRole('region', { name: 'contactat' });
     expect(within(group).getByRole('button', { name: 'Gusturi Noi' })).toBeInTheDocument();
-    expect(screen.getByText(/Precizia Radarului: 100%/)).toBeInTheDocument();
+    expect(screen.getByText(/Precizia Talent Scouting: 100%/)).toBeInTheDocument();
   });
 });
 
@@ -323,12 +334,12 @@ describe('InstagramRadar', () => {
     const user = userEvent.setup();
     const view = render(<RightPanel mode="main" trace={null} radar={null} instagram={null} onAsk={() => {}} />);
     view.rerender(<RightPanel mode="main" trace={null} radar={null} instagram={{ key: 'm1', data: igResult }} onAsk={() => {}} />);
-    const tab = screen.getByRole('tab', { name: /Radar Instagram/ });
+    const tab = screen.getByRole('tab', { name: /Talent Scouting Instagram/ });
     expect(tab).toHaveTextContent('rezultate noi de la agent');
-    expect(screen.getByRole('tab', { name: /Radar YouTube/ })).not.toHaveTextContent('rezultate noi');
+    expect(screen.getByRole('tab', { name: /Talent Scouting YouTube/ })).not.toHaveTextContent('rezultate noi');
     await user.click(tab);
     expect(tab).toHaveAttribute('aria-selected', 'true');
-    const panel = screen.getByRole('tabpanel', { name: /Radar Instagram/ });
+    const panel = screen.getByRole('tabpanel', { name: /Talent Scouting Instagram/ });
     expect(await within(panel).findByRole('button', { name: 'Gusturi Noi' })).toBeInTheDocument();
   });
 

@@ -9,15 +9,30 @@ The AI strategist for brand × creator partnerships that shows its work.
 
 ## Short description (about 50 words)
 
-WBT Influence Room takes a brand brief through audit, influence mapping, talent selection, strategy and campaign planning in one conversation. It is grounded in a knowledge graph of the Romanian talent market: 8,073 entities and 46 reconstructed campaigns. Talent scores and forecasts are computed in code, not by the model, and every figure keeps its source.
+WBT Influence Room takes a brand brief through audit, influence mapping, talent selection, strategy and campaign planning in one conversation. It is grounded in a knowledge graph of the Romanian talent market: 8,719 entities and 46 reconstructed campaigns. Talent scores and forecasts are computed in code, not by the model, and every figure keeps its source.
 
 ## Description (about 150 words)
 
 Agencies like WBT still plan brand–creator partnerships from spreadsheets, memory and gut feel. Three questions decide every pitch: who fits the brand, who just worked for a competitor, and whether the last campaign really worked. Answering them takes days, and the answers can't be checked.
 
-WBT Influence Room is an AI strategist that answers those questions with evidence. A Google ADK agent running on Gemini works through the agency's 7-step workflow: brief, audit, influence map, talent shortlist, strategy, campaign plan, report. It reads a knowledge graph of 8,073 entities and 13,206 relations, with 46 campaigns reconstructed through Gemini Deep Research. Every row keeps its source, and data gaps are logged, not hidden.
+WBT Influence Room is an AI strategist that answers those questions with evidence. A Google ADK agent running on Gemini works through the agency's 7-step workflow: brief, audit, influence map, talent shortlist, strategy, campaign plan, report. It reads a knowledge graph of 8,719 entities and 15,422 relations, with 46 campaigns reconstructed through Gemini Deep Research. Every row keeps its source, and data gaps are logged, not hidden.
 
-Talent ranking is computed in code: category fit 50%, graph influence 25%, recency 15%, audience 10%. Exclusivity conflicts are removed, and the reason is given for each. When the evidence is thin, the verdict locks as "insufficient evidence", and forecasts come as P25–P75 ranges. Plans export to PowerPoint, Google Slides or an A4 report. On top of the workflow there are creator radars for YouTube and Instagram, content analysis and a check for undisclosed advertising.
+Talent ranking is computed in code: category fit 50%, graph influence 25%, recency 15%, audience 10%. Exclusivity conflicts are removed, and the reason is given for each. When the evidence is thin, the verdict locks as "insufficient evidence", and forecasts come as P25–P75 ranges. Plans export to PowerPoint, Google Slides or an A4 report. The full feature list is below.
+
+## What it does for WBT
+
+| WBT's job | What the app does |
+|---|---|
+| Win new business | Compares WBT with 5 competing agencies and lists brands that work with other agencies' talents, with the reason and any conflict with current clients |
+| Answer a brief | Brief, audit, influence map, strategy and campaign plan in one conversation |
+| Pick talent, avoid conflicts | Explained scores computed in code; recent work for a competitor removes a talent, with the reason |
+| Forecast results | Expected views as a P25–P75 range, from each creator's own posts |
+| Prove it worked | Campaign posts against the creator's normal, audience reaction from comments, awards and gaps. The verdict locks when the evidence is thin |
+| Sign new talent | YouTube and Instagram radars with four checks (activity, audience authenticity, brand safety, ad disclosure), a conflict check of one creator against every brand in the graph, a scouting pipeline and weekly changes; talents in the graph outside the roster |
+| Coach creators | Gemini watches a creator's videos: what works, what to improve, ideas, brand fit; a check against Google's ABCD framework; a deck for the team, the creator or a brand |
+| Stay compliant | Flags collaborations that look unmarked as advertising (ANPC rules), for human review |
+| Keep what clients said | Brand feedback extracted from a message, confirmed by a person, kept private |
+| Report to clients | PowerPoint, Google Slides, A4 PDF, and campaign and brand dossiers with sources |
 
 ## Built with (Art. 5.2 disclosure)
 

@@ -6,7 +6,7 @@ import { ChannelTable } from './ChannelTable.jsx';
 import { FIELD, FILTERS, NICHES, SORTS, TIER_LABELS, dateTime, describeSearch, downloadCsv, isChannelRef, isRecommended, sortChannels, sortLabel, usePlatform } from './format.js';
 import { Chip, ErrorLine, Notice, Segmented } from './parts.jsx';
 
-export const EMPTY_FORM = { mode: 'recruit', category: '', query: '', like: '', tier: '', brand: '', source: 'both', k: 10 };
+export const EMPTY_FORM = { mode: 'recruit', category: '', query: '', like: '', tier: '', brand: '', source: 'both', k: 10, prefilter: true };
 export const MAX_COMPARE = 4;
 const startsFor = (p) => [
   { title: 'Food, la început de drum', text: `${p.id === 'youtube' ? 'Canale' : 'Conturi'} de gătit cu 1k–20k ${p.subsLow}`, params: { category: 'food', tier: 'emergent' } },
@@ -17,8 +17,9 @@ const startsFor = (p) => [
 const EXCLUDED = { wbt: 'deja la WBT', tier: 'de altă mărime', country: 'din altă țară', language: 'în altă limbă', business: 'firme sau organizații', unreadable: 'necitibile (personale sau restricționate)' };
 const STAGES = {
   find: { from: 0, to: 0.15, text: (_, site) => site.finding },
-  read: { from: 0.15, to: 0.7, text: (p, site) => `Citesc ${site.theMany}: ${p.done + 1} din ${p.total}` },
-  check: { from: 0.7, to: 1, text: (_, site) => site.checking },
+  read: { from: 0.15, to: 0.65, text: (p, site) => `Citesc ${site.theMany}: ${p.done + 1} din ${p.total}` },
+  filter: { from: 0.65, to: 0.72, text: () => 'Gemini scoate emisiunile, brandurile și compilațiile' },
+  check: { from: 0.72, to: 1, text: (_, site) => site.checking },
 };
 
 function Progress({ p, onCancel }) {
@@ -44,7 +45,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
   const p = usePlatform();
   const statuses = meta?.statuses || [];
   const set = (patch) => setForm((f) => ({ ...f, ...patch }));
-  const extra = [form.like, form.brand, form.source !== 'both', form.k !== 10, form.category && !NICHES.some(([id]) => id === form.category)].filter(Boolean).length;
+  const extra = [form.like, form.brand, form.source !== 'both', form.k !== 10, !form.prefilter, form.category && !NICHES.some(([id]) => id === form.category)].filter(Boolean).length;
   const [more, setMore] = useState(false);
   const text = form.query.trim();
   const asLink = isChannelRef(text, p.id);
@@ -120,6 +121,10 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
                   {[10, 15, 20].map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
               </label>
+              <label className="flex items-start gap-2 self-end pb-1 text-body-sm text-on-surface">
+                <input type="checkbox" checked={form.prefilter} onChange={(e) => set({ prefilter: e.target.checked })} className="mt-0.5 h-4 w-4 shrink-0 accent-primary" />
+                <span>Prefiltrare Gemini: doar creatori, fără emisiuni TV, branduri și compilații</span>
+              </label>
             </div>
           </>
         )}
@@ -128,7 +133,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
       <ErrorLine error={search.error} />
       {search.busy && <Progress p={progress} onCancel={onCancel} />}
       {result && !search.busy && (
-        <Results key={result.read_at} {...{ result, fromAgent, statuses, onOpen, onSave, onAsk, compared, onCompare, focusChannel }} />
+        <Results key={result.read_at} {...{ result, fromAgent, statuses, onOpenRef, onOpen, onSave, onAsk, compared, onCompare, focusChannel }} />
       )}
       {!result && !search.busy && (
         <>
@@ -175,7 +180,33 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
   );
 }
 
-function Results({ result, fromAgent, statuses, onOpen, onSave, onAsk, compared, onCompare, focusChannel }) {
+/** What the prefilter took out, with the reason: the model can be wrong, so each one can still be opened. */
+function Removed({ prefilter, onOpenRef }) {
+  const p = usePlatform();
+  if (!prefilter || prefilter.status === 'off') return null;
+  const { removed = [], status, unchecked } = prefilter;
+  return (
+    <>
+      {status === 'unavailable' && <Notice>Prefiltrarea Gemini nu a răspuns: lista poate conține și emisiuni sau branduri.</Notice>}
+      {status === 'partial' && <Notice>Prefiltrarea Gemini nu a verificat {unchecked} {p.many}: lista poate conține și emisiuni sau branduri.</Notice>}
+      {removed.length > 0 && (
+        <details className="rounded-2xl bg-surface-container-low px-4 py-2">
+          <summary className="cursor-pointer text-label-lg text-on-surface">Scoase de prefiltrarea Gemini: {removed.length}</summary>
+          <ul role="list" className="scroll-thin mt-2 max-h-72 divide-y divide-outline-variant/60 overflow-y-auto">
+            {removed.map((x) => (
+              <li key={x.channel_id} className="py-1.5 text-body-sm text-on-surface-variant">
+                <button type="button" onClick={() => onOpenRef(x.channel_id)} className="text-label-lg text-on-surface hover:text-primary hover:underline">{x.name}</button>
+                {' '}· {x.why}{x.reason && ` · ${x.reason}`}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </>
+  );
+}
+
+function Results({ result, fromAgent, statuses, onOpenRef, onOpen, onSave, onAsk, compared, onCompare, focusChannel }) {
   const p = usePlatform();
   const [sort, setSort] = useState({ key: 'score', dir: 'desc' });
   const [on, setOn] = useState([]);
@@ -201,6 +232,7 @@ function Results({ result, fromAgent, statuses, onOpen, onSave, onAsk, compared,
       <>
         {result.partial && <Notice>Listă parțială. {result.partial_reason}</Notice>}
         <EmptyState icon={Search} title={`Niciun ${p.one} potrivit`}>Încearcă altă mărime, altă nișă sau alte cuvinte.{excluded.length > 0 && ` Am scos ${excluded.join(', ')}.`}</EmptyState>
+        <Removed prefilter={result.prefilter} onOpenRef={onOpenRef} />
       </>
     );
   }
@@ -216,6 +248,7 @@ function Results({ result, fromAgent, statuses, onOpen, onSave, onAsk, compared,
         </p>
       </div>
       {result.partial && <Notice>Listă parțială. {result.partial_reason}</Notice>}
+      <Removed prefilter={result.prefilter} onOpenRef={onOpenRef} />
       <div className="flex flex-wrap items-center gap-1.5">
         {filters.map((f) => (
           <Chip key={f.id} selected={on.includes(f.id)} onClick={() => setOn((x) => (x.includes(f.id) ? x.filter((y) => y !== f.id) : [...x, f.id]))}>

@@ -25,6 +25,7 @@ from wbt_agent import config
 
 SOCIAL = {"instagram", "tiktok", "youtube", "facebook"}
 MIN_BASELINE = 5  # fewer posts than this and a creator has no normal level to compare with
+BASELINE_DAYS = 730  # posts further than this from the one measured are another era of the channel
 
 
 def _int(v: str | None) -> int | None:
@@ -117,14 +118,17 @@ class Market:
         return out
 
     def creator_baseline(self, creator: str, plat: str, *, exclude: Iterable[str] = (), metric: str = "views",
-                         format_class: str | None = None) -> dict[str, Any]:
+                         format_class: str | None = None, near: date | None = None) -> dict[str, Any]:
         """The creator's normal level on a platform: median of their unpaid posts outside `exclude`.
 
         Pass every post of the campaign in `exclude`, not only the one being measured, or a campaign is
         compared with itself. With `format_class`, only posts of that format count when there are at least
-        MIN_BASELINE of them; otherwise all formats, and `same_format` says so.
+        MIN_BASELINE of them; otherwise all formats, and `same_format` says so. With `near`, only posts within
+        BASELINE_DAYS of that date count: a 2019 ad says nothing about what is normal in 2026.
         """
         posts = self.creator_posts(creator, plat, exclude=exclude)
+        if near:
+            posts = [p for p in posts if p.published and abs((p.published - near).days) <= BASELINE_DAYS]
         same = [p for p in posts if format_class and p.format_class == format_class]
         use, same_format = (same, True) if len(same) >= MIN_BASELINE else (posts, not format_class)
 

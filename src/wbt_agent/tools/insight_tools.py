@@ -408,7 +408,7 @@ def audience_quality(talent: str, tool_context=None) -> dict[str, Any]:
 
     - engagement / followeri față de mediana nișei lui (din graf);
     - ponderea comentariilor generice (doar emoji, 1–3 cuvinte banale, duplicate), din comentariile colectate,
-      cu aceeași metodă ca Radarul YouTube (minimum 20 de comentarii).
+      cu aceeași metodă ca Talent Scouting YouTube (minimum 20 de comentarii).
     Fără date → „date insuficiente”. Prezintă-le ca avertismente de verificat, nu ca acuzație de fraudă.
 
     Args:

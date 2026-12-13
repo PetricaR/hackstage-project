@@ -1,4 +1,32 @@
 fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
+person:catalin-netcu|WORKS_AT|company:ssg-security-solutions,person:catalin-netcu,company:ssg-security-solutions,CEO,,,,2,2,CONFIRMED,news|trade_press,high,,,,,CEO
+person:ionut-burciu|WORKS_AT|company:ssg-security-solutions,person:ionut-burciu,company:ssg-security-solutions,Head of Legal,,,,2,1,CONFIRMED,trade_press,high,,,,,Head of Legal
+person:mihai-comsa|WORKS_AT|company:ssg-security-solutions,person:mihai-comsa,company:ssg-security-solutions,R&D Manager,,,,2,1,CONFIRMED,trade_press,high,,,,,R&D Manager
+person:corina-vilcu|WORKS_AT|company:global-records,person:corina-vilcu,company:global-records,Head of Marketing and Promotion,,,,2,1,CONFIRMED,trade_press,high,,,,,Head of Marketing
+person:alex-cotofana|WORKS_AT|company:global-records,person:alex-cotofana,company:global-records,Marketing and Promotion Manager,,,,3,2,CONFIRMED,trade_press,high,,,,,Marketing Manager
+person:malina-cojocaru|WORKS_AT|company:global-records,person:malina-cojocaru,company:global-records,Product Marketing Executive,,,,2,1,CONFIRMED,trade_press,high,,,,,Product Marketing
+person:alina-balan|WORKS_AT|company:global-records,person:alina-balan,company:global-records,PR Manager,,,,3,2,CONFIRMED,trade_press,high,,,,,PR Manager
+person:andrei-cojanu|WORKS_AT|company:global-records,person:andrei-cojanu,company:global-records,Artist Manager,,,,2,1,CONFIRMED,trade_press,high,,,,,Artist Manager
+person:diana-munteanu|WORKS_AT|company:global-records,person:diana-munteanu,company:global-records,Head of Global Records Group,,,,3,2,CONFIRMED,trade_press,high,,,,,Head of Group
+person:alice-halpert|WORKS_AT|company:global-records,person:alice-halpert,company:global-records,Label Manager,,,,3,2,CONFIRMED,trade_press,high,,,,,Label Manager
+person:cristina-hanganu|WORKS_AT|company:lidl-discount-srl,person:cristina-hanganu,company:lidl-discount-srl,Communication and CSR Director,2016-09-01,2016-09-01,day,2,1,CONFIRMED,news,high,,2016,2016,past,
+person:valeria-vdovii|WORKS_AT|company:global-records,person:valeria-vdovii,company:global-records,Booking Agent,,,,2,2,CONFIRMED,music_platform,high,,,,,
+person:cristi-ochiu|WORKS_AT|company:global-records,person:cristi-ochiu,company:global-records,Booking Agent,,,,2,2,CONFIRMED,music_platform,high,,,,,
+person:simona-panait|WORKS_AT|company:samsung-electronics-romania,person:simona-panait,company:samsung-electronics-romania,Marketing Director Samsung România & Bulgaria,2016-06-01,2022-12-31,day,5,3,CONFIRMED,press_release|trade_press,high,,2016,2022,past,title
+person:cosmin-dogaru|WORKS_AT|company:stay-sharp,person:cosmin-dogaru,company:stay-sharp,Producer,,,,1,1,CONFIRMED,trade_press,high,,,,,
+person:iustina-duta|WORKS_AT|company:global-records,person:iustina-duta,company:global-records,Talent Manager,,,,3,2,CONFIRMED,talent_post|trade_press,high,,,,,talent manager
+person:robert-chirita|WORKS_AT|company:loreal-romania-srl,person:robert-chirita,company:loreal-romania-srl,Product Manager L’Oréal Paris Colorare,2022-06-28,2022-08-31,day,2,1,CONFIRMED,trade_press,high,,2022,2022,past,
+person:daniela-craciun-mercas|WORKS_AT|company:loreal-romania-srl,person:daniela-craciun-mercas,company:loreal-romania-srl,Digital Manager Consumer Products,2022-06-28,2022-08-31,day,2,1,CONFIRMED,trade_press,high,,2022,2022,past,
+person:ana-maria-dumitrescu|WORKS_AT|company:loreal-romania-srl,person:ana-maria-dumitrescu,company:loreal-romania-srl,Jr. Community Manager L’Oréal Paris,2022-06-28,2022-08-31,day,2,1,CONFIRMED,trade_press,high,,2022,2022,past,
+person:adriana-popescu|WORKS_AT|company:global-records,person:adriana-popescu,company:global-records,Talent Agent,2022-06-28,2022-08-31,day,2,1,CONFIRMED,trade_press,high,,2022,2022,past,
+person:stefan-lucian|WORKS_AT|company:global-records,person:stefan-lucian,company:global-records,CEO,,,,1,1,CONFIRMED,trade_press,high,,,,,
+person:florin-babei|WORKS_AT|company:vidra-productions,person:florin-babei,company:vidra-productions,Director,,,,1,1,CONFIRMED,news,high,,,,,
+person:stela-toderascu|WORKS_AT|company:avon-romania,person:stela-toderascu,company:avon-romania,Senior Manager Commercial Marketing,2019-01-01,2019-12-31,day,2,1,CONFIRMED,news,high,,2019,2019,past,
+person:aida-caramidaru|WORKS_AT|company:avon-romania,person:aida-caramidaru,company:avon-romania,Beauty Fan,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
+person:tatiana-suciu|WORKS_AT|company:avon-romania,person:tatiana-suciu,company:avon-romania,Beauty Advisor,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
+person:ingrid-bianca-mihai|WORKS_AT|company:global-records,person:ingrid-bianca-mihai,company:global-records,Talent Agent,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
+person:roxana-andrei|WORKS_AT|company:omg-films,person:roxana-andrei,company:omg-films,Producer,2019-11-28,2019-11-28,day,2,2,CONFIRMED,brand_post|trade_press,high,,2019,2019,past,
+person:lupu-marian-iulian|WORKS_AT|company:koff-distribution,person:lupu-marian-iulian,company:koff-distribution,Administrator,2016-02-11,2016-02-11,day,2,1,CONFIRMED,company_register,high,,2016,2016,past,
 person:ana-nicolae|WORKS_AT|company:avon-romania,person:ana-nicolae,company:avon-romania,Head of Integrated Communications,2024-01-01,2024-01-01,day,2,1,CONFIRMED,trade_press,high,,2024,2024,past,
 person:cornelia-tone|WORKS_AT|company:avon-romania,person:cornelia-tone,company:avon-romania,PR Lead,2024-01-01,2024-01-01,day,2,1,CONFIRMED,trade_press,high,,2024,2024,past,
 person:cristina-avram|WORKS_AT|company:avon-romania,person:cristina-avram,company:avon-romania,Head of Marketing,2024-01-01,2024-01-01,day,2,1,CONFIRMED,trade_press,high,,2024,2024,past,
@@ -30,24 +58,18 @@ person:simona-macarie|WORKS_AT|company:studioset,person:simona-macarie,company:s
 person:ana-lazarescu|WORKS_AT|company:studioset,person:ana-lazarescu,company:studioset,Video Editor,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
 person:andrei-nechifor|WORKS_AT|company:studioset,person:andrei-nechifor,company:studioset,Sound Editor,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
 person:aurel-parocescu|WORKS_AT|company:studioset,person:aurel-parocescu,company:studioset,Graphics,,,,1,1,CONFIRMED,agency_portfolio,high,,,,,
-person:dmitrii-sergheev|WORKS_AT|company:bisconcert,person:dmitrii-sergheev,company:bisconcert,Administrator,1999-04-01,1999-04-01,day,2,1,CONFIRMED,company_register,high,,1999,1999,past,
-person:veaceslav-cretu|WORKS_AT|company:bisconcert,person:veaceslav-cretu,company:bisconcert,Administrator,,,,1,1,CONFIRMED,company_register,high,,,,,
-person:diana-munteanu|WORKS_AT|company:global-records,person:diana-munteanu,company:global-records,Head of Global Records Group,,,,1,1,CONFIRMED,trade_press,high,,,,,
-person:alice-halpert|WORKS_AT|company:global-records,person:alice-halpert,company:global-records,Label Manager,,,,1,1,CONFIRMED,trade_press,high,,,,,
-person:alex-cotofana|WORKS_AT|company:global-records,person:alex-cotofana,company:global-records,Marketing and Promotion Manager,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:andreea-ionescu|WORKS_AT|company:global-records,person:andreea-ionescu,company:global-records,Product Marketing Executive,,,,1,1,CONFIRMED,trade_press,high,,,,,
-person:alina-balan|WORKS_AT|company:global-records,person:alina-balan,company:global-records,PR Manager,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:andra-vasile|WORKS_AT|company:global-records,person:andra-vasile,company:global-records,Sync Manager and A&R Administrator,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:ana-gabriela-sachelarie|WORKS_AT|company:global-records,person:ana-gabriela-sachelarie,company:global-records,Licensing Manager & Senior Legal Advisor,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:denisa-boulescu|WORKS_AT|company:global-records,person:denisa-boulescu,company:global-records,Head of Project Management,,,,1,1,CONFIRMED,trade_press,high,,,,,
-person:iustina-duta|WORKS_AT|company:global-records,person:iustina-duta,company:global-records,Project Manager,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:greta-redeleanu|WORKS_AT|company:centrul-medical-unirea,person:greta-redeleanu,company:centrul-medical-unirea,Marketing Director,,,,2,2,CONFIRMED,news|trade_press,high,,,,,
 person:lidia-rusu|WORKS_AT|company:centrul-medical-unirea,person:lidia-rusu,company:centrul-medical-unirea,Psychotherapist,,,,1,1,CONFIRMED,news,high,,,,,
 person:oana-nicolau|WORKS_AT|company:centrul-medical-unirea,person:oana-nicolau,company:centrul-medical-unirea,"Psychotherapist, co-founder of Oana Nicolau clinics (Regina Maria network)",,,,1,1,CONFIRMED,news,high,,,,,
 person:dana-paun|WORKS_AT|company:aerwear,person:dana-paun,company:aerwear,Head of Design,,,,1,1,CONFIRMED,news,high,,,,,
-person:simona-panait|WORKS_AT|company:samsung-electronics-romania,person:simona-panait,company:samsung-electronics-romania,"Director de Marketing, Samsung România & Bulgaria (2022)",2022-01-01,2022-12-31,year,2,1,CONFIRMED,trade_press,high,,2022,2022,past,
 person:simona-potecu|WORKS_AT|company:united-romanian-breweries-bereprod,person:simona-potecu,company:united-romanian-breweries-bereprod,"Vicepreședinte Marketing, Tuborg România (2024)",,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:sorin-buzea|WORKS_AT|company:united-romanian-breweries-bereprod,person:sorin-buzea,company:united-romanian-breweries-bereprod,"Marketing Manager, Tuborg România (2026; Senior Brand Manager in 2024)",,,,1,1,CONFIRMED,news,high,,,,,
+person:tilo-hall|WORKS_AT|company:hospital-records,person:tilo-hall,company:hospital-records,"Head of Publishing, Hospital Records",,,,1,1,CONFIRMED,platform,high,,,,,
+person:tj-campbell|WORKS_AT|company:hospital-records,person:tj-campbell,company:hospital-records,"A&R, Hospital Records",,,,1,1,CONFIRMED,platform,high,,,,,
 person:bogdan-moldoveanu|WORKS_AT|company:2029-productions,person:bogdan-moldoveanu,company:2029-productions,Director,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:marius-erhan|WORKS_AT|company:2029-productions,person:marius-erhan,company:2029-productions,Executive Producer,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:vlad-coman|WORKS_AT|company:2029-productions,person:vlad-coman,company:2029-productions,Videographer,,,,1,1,CONFIRMED,trade_press,high,,,,,
@@ -56,3 +78,7 @@ person:daniel-soare|WORKS_AT|company:2029-productions,person:daniel-soare,compan
 person:sabina-frunza|WORKS_AT|company:2029-productions,person:sabina-frunza,company:2029-productions,Production Designer,,,,1,1,CONFIRMED,trade_press,high,,,,,
 person:marcel-botezan|WORKS_AT|company:global-records,person:marcel-botezan,company:global-records,,,,,1,1,UNVERIFIED,music_platform,low,,,,,
 person:sebastian-barac|WORKS_AT|company:global-records,person:sebastian-barac,company:global-records,,,,,1,1,UNVERIFIED,music_platform,low,,,,,
+person:george-carabelea|WORKS_AT|company:urban-nights,person:george-carabelea,company:urban-nights,Director/Administrator,,,,1,1,CONFIRMED,company_register,high,,,,,
+person:corina-sandu|WORKS_AT|company:samsung-electronics-romania,person:corina-sandu,company:samsung-electronics-romania,Campaign & Category Manager,,,,1,1,CONFIRMED,award_credit,high,,,,,
+person:ioana-sigarteu|WORKS_AT|company:samsung-electronics-romania,person:ioana-sigarteu,company:samsung-electronics-romania,Corporate Communications,,,,1,1,CONFIRMED,award_credit,high,,,,,
+person:irina-folea|WORKS_AT|company:samsung-electronics-romania,person:irina-folea,company:samsung-electronics-romania,Corporate Communications,,,,1,1,CONFIRMED,award_credit,high,,,,,

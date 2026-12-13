@@ -50,7 +50,8 @@ def youtube_radar(
     Fluxul unei agenții: găsește (videoclipuri RO în trend + colaborări ale canalelor din graf) → verificări obligatorii
     (activ, autenticitate estimată, siguranța brandului, marcarea reclamelor ANPC, statut de agenție) → scor de potrivire
     (creștere constantă, potrivire, performanță reală, istoric comercial, rosterul WBT) → recomandare
-    Semnează / Propune / Nu încă / Refuză. Talentele WBT nu apar; cele de la alte agenții sunt marcate.
+    Semnează / Propune / Nu încă / Refuză. Înainte de scor, o prefiltrare cu Gemini scoate emisiunile TV, posturile, brandurile și
+    compilațiile (`prefilter.removed`). Talentele WBT nu apar; cele de la alte agenții sunt marcate.
     Cifrele vin din YouTube Data API, citite acum; scorurile și verificările sunt calculate de WBT, nu de YouTube.
 
     Args:
@@ -63,7 +64,7 @@ def youtube_radar(
         k: Câți candidați să întorci (implicit 8, maximum 12).
 
     Returns:
-        {"status", "candidates": [...], "read_at", "units_spent", "disclaimer", ...}. "error" = cheie lipsă sau cotă atinsă: spune-i utilizatorului.
+        {"status", "candidates": [...], "prefilter", "read_at", "partial", "partial_reason", "units_spent", "disclaimer", ...}. "error" = cheie lipsă sau cotă atinsă: spune-i utilizatorului.
     """
     return _scout("youtube", mode, brand, category, query, like_talent, tier, k, tool_context)
 
@@ -82,7 +83,7 @@ def instagram_radar(
 
     Același flux și același scor ca youtube_radar, cu datele pe care le dă API-ul oficial Meta: doar conturi Business și
     Creator, ultimele 50 de postări, vizualizări doar la Reels (inclusiv cele plătite), fără comentarii și fără eticheta
-    „Parteneriat plătit”. Candidații vin din etichetările din datele noastre și din Google. Durează 1–3 minute.
+    „Parteneriat plătit”. Candidații vin din etichetările din datele noastre și din Google. Durează câteva minute.
     Meta limitează citirile pe oră: `partial` = true înseamnă că lista e incompletă, spune-i utilizatorului.
 
     Args:
@@ -135,12 +136,14 @@ def _scout(platform: str, mode: str, brand: Optional[str], category: Optional[st
     ui: dict[str, Any] = {found_key: {k2: v for k2, v in res.items() if k2 != "candidates"} | {"candidates": cands}}
     if linked or seeds or res.get("brand"):
         nodes = [*([res["brand"]["id"]] if res.get("brand") else []), *seeds, *linked]
-        ui["graph_focus"] = focus(nodes, mode="talents", label=f"Radar {'Instagram' if platform == 'instagram' else 'YouTube'} · legături cu graful", primary=seeds + linked)
+        ui["graph_focus"] = focus(nodes, mode="talents", label=f"Talent Scouting {'Instagram' if platform == 'instagram' else 'YouTube'} · legături cu graful", primary=seeds + linked)
     return {
         "status": "success", "mode": res["mode"], "category": res["category"], "like": res["like"], "brand": res["brand"], "tier": res["tier"],
         "read_at": res["read_at"], "n_found": res["n_found"], "n_read": res["n_read"], "excluded": res["excluded"],
         "units_spent": res["units_spent"], "disclaimer": res["disclaimer"],
-        **({"partial": res["partial"], "partial_reason": res["partial_reason"]} if platform == "instagram" else {}),
+        "partial": res["partial"], "partial_reason": res["partial_reason"],
+        "prefilter": {"status": res["prefilter"]["status"], "n_removed": len(res["prefilter"]["removed"]),
+                      "removed": [{"name": x["name"], "why": x["why"]} for x in res["prefilter"]["removed"][:8]]},
         "candidates": [_model_view(c, prefix) for c in cands],
         "_ui": ui,
     }

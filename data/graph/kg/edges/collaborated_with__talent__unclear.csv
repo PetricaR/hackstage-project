@@ -1,6 +1,6 @@
-fact_id,subject_id,object_id,n_items,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
-talent:cojo|COLLABORATED_WITH|unclear:dan-opris,talent:cojo,unclear:dan-opris,1,,,,1,0,platform,song,high,,,,,
-talent:cojo|COLLABORATED_WITH|unclear:vama-veche,talent:cojo,unclear:vama-veche,1,,,,1,0,platform,song,high,,,,,
-talent:tudor-chirila|COLLABORATED_WITH|unclear:dan-opris,talent:tudor-chirila,unclear:dan-opris,1,,,,1,0,platform,song,high,,,,,
-talent:tudor-chirila|COLLABORATED_WITH|unclear:vama-veche,talent:tudor-chirila,unclear:vama-veche,1,,,,1,0,platform,song,high,,,,,
-talent:cojo|COLLABORATED_WITH|unclear:ironic-distors,talent:cojo,unclear:ironic-distors,2,,,,1,0,platform,song,high,,,,,
+fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles,n_items
+talent:cojo|COLLABORATED_WITH|unclear:dan-opris,talent:cojo,unclear:dan-opris,,,,,1,0,platform,song,high,,,,,,1
+talent:cojo|COLLABORATED_WITH|unclear:vama-veche,talent:cojo,unclear:vama-veche,,,,,1,0,platform,song,high,,,,,,1
+talent:tudor-chirila|COLLABORATED_WITH|unclear:dan-opris,talent:tudor-chirila,unclear:dan-opris,,,,,1,0,platform,song,high,,,,,,1
+talent:tudor-chirila|COLLABORATED_WITH|unclear:vama-veche,talent:tudor-chirila,unclear:vama-veche,,,,,1,0,platform,song,high,,,,,,1
+talent:cojo|COLLABORATED_WITH|unclear:ironic-distors,talent:cojo,unclear:ironic-distors,,,,,1,0,platform,song,high,,,,,,1

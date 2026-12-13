@@ -9,8 +9,8 @@ import { cx } from './ui.jsx';
 // The right side's tabs. A new tab is one entry here and one block in the body below.
 export const TABS = [
   { id: 'graph', label: 'Graf', icon: Share2 },
-  { id: 'radar', label: 'Radar YouTube', icon: Radar },
-  { id: 'instagram', label: 'Radar Instagram', icon: Radar },
+  { id: 'radar', label: 'Talent Scouting YouTube', icon: Radar },
+  { id: 'instagram', label: 'Talent Scouting Instagram', icon: Radar },
   { id: 'dossier', label: 'Dosar', icon: BookOpen },
 ];
 
@@ -82,7 +82,7 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, instagram, t
   const isModal = mode === 'modal';
   return (
     <div className={cx('flex h-full min-h-0 flex-col bg-surface', !isModal && 'min-w-0 flex-1 border-l border-outline-variant/60')}>
-      <div role="tablist" aria-label="Panoul din dreapta" onKeyDown={onKeyDown} className="flex h-12 shrink-0 items-end gap-1 border-b border-outline-variant/60 px-3">
+      <div role="tablist" aria-label="Panoul din dreapta" onKeyDown={onKeyDown} className="flex h-12 shrink-0 items-end gap-1 overflow-x-auto border-b border-outline-variant/60 px-3">
         {TABS.map((t) => (
           <button
             key={t.id}
@@ -95,7 +95,7 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, instagram, t
             tabIndex={tab === t.id ? 0 : -1}
             onClick={() => open(t.id)}
             className={cx(
-              'relative inline-flex h-11 items-center gap-2 px-3 text-label-lg transition-colors',
+              'relative inline-flex h-11 shrink-0 items-center whitespace-nowrap gap-2 px-3 text-label-lg transition-colors',
               tab === t.id ? 'text-primary' : 'text-on-surface-variant hover:text-on-surface'
             )}
           >

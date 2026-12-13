@@ -156,8 +156,8 @@ describe('the prospect layer', () => {
     const onOpenProspect = vi.fn();
     const { doc } = mount({ onOpenProspect });
     expect(doc.querySelectorAll('.pl-n')).toHaveLength(0);
-    await userEvent.click(screen.getByRole('button', { name: /Arată prospecții din radar/ }));
-    expect(await screen.findByText(/2 prospecți din radar/)).toHaveTextContent('1 fără branduri din graf');
+    await userEvent.click(screen.getByRole('button', { name: /Arată prospecții din Talent Scouting/ }));
+    expect(await screen.findByText(/2 prospecți din Talent Scouting/)).toHaveTextContent('1 fără branduri din graf');
     const [placed, unplaced] = doc.querySelectorAll('.pl-n');
     await wait(50);
     const [x] = placed.getAttribute('transform').match(/[-\d.]+/g).map(Number);
@@ -167,12 +167,12 @@ describe('the prospect layer', () => {
     placed.dispatchEvent(new MouseEvent('click', { bubbles: true })); // the page's document has no window of its own
     expect(onOpenProspect).toHaveBeenCalledWith(expect.objectContaining({ channel_id: 'UCa', platform: 'youtube' }));
     await userEvent.click(screen.getByRole('button', { name: /Ascunde prospecții/ }));
-    expect(screen.queryByText(/prospecți din radar/)).toBeNull();
+    expect(screen.queryByText(/prospecți din Talent Scouting/)).toBeNull();
   });
 
   it('points at one prospect from the radar, and says why one is not on the map', async () => {
     const { doc, onStage, update } = mount({ focusProspect: { id: 'prospect:yt:UCa', n: 1 } });
-    await screen.findByText(/2 prospecți din radar/);
+    await screen.findByText(/2 prospecți din Talent Scouting/);
     await wait(2000);
     expect(onStage()).toEqual(['brand:avon']);
     expect(doc.querySelector('.pl-n.pl-focus')).not.toBeNull();

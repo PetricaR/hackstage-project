@@ -328,6 +328,9 @@ def load_talent_graph(kg: KG) -> dict:
                      ecosystem_credit=clean(r["ecosystem_credit"]), industry=clean(r["industry"]))
         elif et == "festival":
             p.update(event_type="festival")
+        elif et == "agency":  # the generic columns: industry = agency type, brand_contact_domain = its site
+            domain = clean(r["brand_contact_domain"])
+            p.update(agency_type=clean(r["industry"]), website=f"https://{domain}/" if domain else None)
         kg.node(eid, t, r["canonical_name"], **p)
         for a in [r["canonical_name"], *aliases]:
             ctx["aliases"][norm(a)].add(eid)

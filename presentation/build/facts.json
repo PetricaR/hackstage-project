@@ -1,32 +1,32 @@
 {
   "graph": {
-    "entities": 8073,
-    "relations": 13206,
+    "entities": 8719,
+    "relations": 15422,
     "entity_types": 18,
-    "relation_files": 93,
+    "relation_files": 108,
     "nodes": {
-      "account": 1060,
-      "agency": 51,
-      "audience": 1003,
-      "award": 43,
-      "brand": 166,
-      "brand_group": 53,
-      "campaign": 74,
-      "category": 99,
-      "company": 40,
-      "content": 4440,
-      "deal": 100,
-      "event": 29,
-      "market": 18,
-      "person": 207,
-      "song": 29,
-      "talent": 623,
-      "topic": 30,
+      "account": 1090,
+      "agency": 77,
+      "audience": 1005,
+      "award": 57,
+      "brand": 209,
+      "brand_group": 67,
+      "campaign": 94,
+      "category": 102,
+      "company": 65,
+      "content": 4514,
+      "deal": 262,
+      "event": 57,
+      "market": 25,
+      "person": 308,
+      "song": 55,
+      "talent": 695,
+      "topic": 29,
       "unclear": 8
     },
-    "sources": 237,
-    "evidence_rows": 11592,
-    "data_gaps_logged": 1908
+    "sources": 382,
+    "evidence_rows": 14106,
+    "data_gaps_logged": 2396
   },
   "campaigns": {
     "listed": 46,
@@ -57,10 +57,71 @@
     "winner": "local"
   },
   "agent_functions_in_tools": 55,
+  "agency_benchmark": {
+    "competing_agencies": 5,
+    "wbt": {
+      "roster": 211,
+      "clients": 23
+    },
+    "agencies": {
+      "Influence Room (influenceroom.ro)": {
+        "roster": 124,
+        "clients": 0
+      },
+      "Iconic Talents United": {
+        "roster": 75,
+        "clients": 4
+      },
+      "Squad Influencers": {
+        "roster": 69,
+        "clients": 45
+      },
+      "Romanian Artists Agency": {
+        "roster": 40,
+        "clients": 18
+      },
+      "It Girls Media": {
+        "roster": 14,
+        "clients": 8
+      }
+    },
+    "prospect_brands_listed": [
+      "Fuze Tea",
+      "Schweppes",
+      "Sprite",
+      "Carrefour",
+      "Milka",
+      "Ploom",
+      "Xiaomi",
+      "Budureasca",
+      "Dove",
+      "Dr.Max",
+      "La Roche-Posay",
+      "Ninja Kitchen",
+      "Notino",
+      "Nuii",
+      "Pandora"
+    ]
+  },
+  "campaign_verdicts": {
+    "computed": 10,
+    "locked_insufficient_evidence": 36,
+    "samsung_bilet_doar_dus": {
+      "median_lift": 7.25,
+      "posts": 3
+    }
+  },
+  "discovery_pool_outside_roster": {
+    "total": 173,
+    "unrepresented": 162,
+    "former_wbt": 11,
+    "competitor": 0,
+    "matching_category": 38
+  },
   "git": {
-    "commits": 39,
+    "commits": 41,
     "first": "2026-12-12T13:38:00+02:00",
-    "last": "2026-12-13T06:28:34+02:00",
+    "last": "2026-12-13T09:04:57+02:00",
     "authors": 2
   }
 }

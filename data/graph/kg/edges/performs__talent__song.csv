@@ -1,18 +1,49 @@
 fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
-talent:irina-rimes|PERFORMS|song:irina-rimes-dulce-amara,talent:irina-rimes,song:irina-rimes-dulce-amara,main,2024-07-05,2024-07-05,day,1,1,CONFIRMED,music_platform,high,,2024,2024,past,
-talent:alex-cotoi|PERFORMS|song:irina-rimes-dulce-amara,talent:alex-cotoi,song:irina-rimes-dulce-amara,songwriter,2024-07-05,2024-07-05,day,1,1,CONFIRMED,music_platform,high,,2024,2024,past,
+talent:erika-isac|PERFORMS|song:erika-isac-macarena,talent:erika-isac,song:erika-isac-macarena,main,2024-02-14,2024-02-14,day,5,4,CONFIRMED|CORROBORATED|UNVERIFIED,music_platform|news|other,high,,2024,2024,past,main
+talent:delia|PERFORMS|song:delia-de-azi-paaaana-de-craciun,talent:delia,song:delia-de-azi-paaaana-de-craciun,main; composer; lyricist,2019-10-21,2019-10-21,day,2,1,CONFIRMED,trade_press,high,,2019,2019,past,main; composer; lyricist
+talent:oana-matache|PERFORMS|song:delia-de-azi-paaaana-de-craciun,talent:oana-matache,song:delia-de-azi-paaaana-de-craciun,main,2019-10-21,2019-10-21,day,2,1,CONFIRMED,trade_press,high,,2019,2019,past,main
+talent:alex-cotoi|PERFORMS|song:delia-de-azi-paaaana-de-craciun,talent:alex-cotoi,song:delia-de-azi-paaaana-de-craciun,composer; lyricist,2019-10-21,2019-10-21,day,2,1,CONFIRMED,trade_press,high,,2019,2019,past,composer; lyricist
+talent:the-motans|PERFORMS|song:the-motans-poem,talent:the-motans,song:the-motans-poem,main; composer; lyricist,2019-04-11,2019-04-11,day,2,1,CONFIRMED,music_platform|platform,high,,2019,2019,past,main; composer; lyricist
+talent:irina-rimes|PERFORMS|song:the-motans-poem,talent:irina-rimes,song:the-motans-poem,featured; composer; lyricist,2019-04-11,2019-04-11,day,2,1,CONFIRMED,music_platform|platform,high,,2019,2019,past,featured; composer; lyricist
+talent:sebastian-barac|PERFORMS|song:the-motans-poem,talent:sebastian-barac,song:the-motans-poem,composer,2019-04-11,2019-04-11,day,1,1,CONFIRMED,platform,high,,2019,2019,past,
+talent:marcel-botezan|PERFORMS|song:the-motans-poem,talent:marcel-botezan,song:the-motans-poem,composer,2019-04-11,2019-04-11,day,1,1,CONFIRMED,platform,high,,2019,2019,past,
+talent:inna|PERFORMS|song:lidl-povesti-in-timp-mashup,talent:inna,song:lidl-povesti-in-timp-mashup,main,2026-07-01,2026-07-31,month,1,1,CONFIRMED,news,high,,2026,2026,current,
+talent:irina-rimes|PERFORMS|song:lidl-povesti-in-timp-mashup,talent:irina-rimes,song:lidl-povesti-in-timp-mashup,main,2026-07-01,2026-07-31,month,1,1,CONFIRMED,news,high,,2026,2026,current,
+talent:the-motans|PERFORMS|song:lidl-povesti-in-timp-mashup,talent:the-motans,song:lidl-povesti-in-timp-mashup,main,2026-07-01,2026-07-31,month,1,1,CONFIRMED,news,high,,2026,2026,current,
+talent:irina-rimes|PERFORMS|song:irina-rimes-carlas-dreams-3-inimi,talent:irina-rimes,song:irina-rimes-carlas-dreams-3-inimi,main,2020-04-04,2020-04-04,day,2,2,CONFIRMED,news|trade_press,high,,2020,2020,past,main
+talent:carlas-dreams|PERFORMS|song:irina-rimes-carlas-dreams-3-inimi,talent:carlas-dreams,song:irina-rimes-carlas-dreams-3-inimi,featured,2020-04-04,2020-04-04,day,2,2,CONFIRMED,news|trade_press,high,,2020,2020,past,featured
+talent:vlad-neamtu|PERFORMS|song:buzz-house-bifa,talent:vlad-neamtu,song:buzz-house-bifa,featured,2022-07-18,2022-07-18,day,2,1,CONFIRMED|UNVERIFIED,music_platform,high,,2022,2022,past,featured
+talent:cezara-cristescu|PERFORMS|song:buzz-house-bifa,talent:cezara-cristescu,song:buzz-house-bifa,featured,2022-07-18,2022-07-18,day,2,1,CONFIRMED|UNVERIFIED,music_platform,high,,2022,2022,past,featured
+talent:claudisky|PERFORMS|song:buzz-house-bifa,talent:claudisky,song:buzz-house-bifa,featured,2022-07-18,2022-07-18,day,2,1,CONFIRMED|UNVERIFIED,music_platform,high,,2022,2022,past,featured
+talent:jasmine-saraj|PERFORMS|song:buzz-house-bifa,talent:jasmine-saraj,song:buzz-house-bifa,featured,2022-07-18,2022-07-18,day,2,1,CONFIRMED|UNVERIFIED,music_platform,high,,2022,2022,past,featured
+talent:denis-matros|PERFORMS|song:buzz-house-bifa,talent:denis-matros,song:buzz-house-bifa,featured,2022-07-18,2022-07-18,day,2,1,CONFIRMED|UNVERIFIED,music_platform,high,,2022,2022,past,featured
+talent:alexas-story|PERFORMS|song:buzz-house-bifa,talent:alexas-story,song:buzz-house-bifa,featured,2022-07-18,2022-07-18,day,2,1,CONFIRMED|UNVERIFIED,music_platform,high,,2022,2022,past,featured
+talent:irina-rimes|PERFORMS|song:irina-rimes-acasa,talent:irina-rimes,song:irina-rimes-acasa,main,2022-06-18,2022-08-19,day,4,2,CONFIRMED,music_platform,high,,2022,2022,past,main
+talent:irina-rimes|PERFORMS|song:irina-rimes-pentru-totdeauna,talent:irina-rimes,song:irina-rimes-pentru-totdeauna,main,2022-08-19,2022-08-19,day,1,1,CONFIRMED,news,high,,2022,2022,past,
+talent:grasu-xxl|PERFORMS|song:irina-rimes-pentru-totdeauna,talent:grasu-xxl,song:irina-rimes-pentru-totdeauna,featured,2022-08-19,2022-08-19,day,1,1,CONFIRMED,news,high,,2022,2022,past,
+talent:irina-rimes|PERFORMS|song:irina-rimes-navsegda,talent:irina-rimes,song:irina-rimes-navsegda,main,2022-08-19,2022-08-19,day,1,1,CONFIRMED,news,high,,2022,2022,past,
+talent:jah-khalib|PERFORMS|song:irina-rimes-navsegda,talent:jah-khalib,song:irina-rimes-navsegda,featured,2022-08-19,2022-08-19,day,1,1,CONFIRMED,news,high,,2022,2022,past,
+talent:irina-rimes|PERFORMS|song:irina-rimes-taie,talent:irina-rimes,song:irina-rimes-taie,main,2022-08-19,2022-08-19,day,1,1,CONFIRMED,music_platform,high,,2022,2022,past,
+talent:irina-rimes|PERFORMS|song:irina-rimes-un-altfel-de-ieri,talent:irina-rimes,song:irina-rimes-un-altfel-de-ieri,main,2022-08-19,2022-08-19,day,1,1,CONFIRMED,music_platform,high,,2022,2022,past,
+talent:irina-rimes|PERFORMS|song:irina-rimes-outro,talent:irina-rimes,song:irina-rimes-outro,main,2022-08-19,2022-08-19,day,1,1,CONFIRMED,music_platform,high,,2022,2022,past,
+talent:adi-istrate|PERFORMS|song:adi-istrate-buzz-buzz,talent:adi-istrate,song:adi-istrate-buzz-buzz,main,2023-07-27,2023-07-27,day,2,2,CONFIRMED|UNVERIFIED,music_platform,high,,2023,2023,past,main
+talent:micutzu|PERFORMS|song:pablofonic-micutzu-fac-masline,talent:micutzu,song:pablofonic-micutzu-fac-masline,main,2019-11-28,2019-11-28,day,2,1,CONFIRMED,brand_post,high,,2019,2019,past,main
+talent:pablo-the-alpaca|PERFORMS|song:pablofonic-micutzu-fac-masline,talent:pablo-the-alpaca,song:pablofonic-micutzu-fac-masline,main,2019-11-28,2019-11-28,day,1,1,CONFIRMED,brand_post,high,,2019,2019,past,
+talent:vlad-flueraru|PERFORMS|song:pablofonic-micutzu-fac-masline,talent:vlad-flueraru,song:pablofonic-micutzu-fac-masline,"producer,songwriter",2019-11-28,2019-11-28,day,1,1,CONFIRMED,brand_post,high,,2019,2019,past,
+talent:irina-rimes|PERFORMS|song:irina-rimes-dulce-amara,talent:irina-rimes,song:irina-rimes-dulce-amara,main,2024-07-05,2024-07-12,day,3,2,CONFIRMED,music_platform|trade_press,high,,2024,2024,past,main
+talent:alex-cotoi|PERFORMS|song:irina-rimes-dulce-amara,talent:alex-cotoi,song:irina-rimes-dulce-amara,songwriter,2024-07-05,2024-07-12,day,2,2,CONFIRMED,music_platform|trade_press,high,,2024,2024,past,
 talent:tudor-chirila|PERFORMS|song:tudor-chirila-cojo-generatii,talent:tudor-chirila,song:tudor-chirila-cojo-generatii,main,2025-12-15,2025-12-15,day,2,2,CONFIRMED,brand_post|music_platform,high,,2025,2025,current,main
 talent:cojo|PERFORMS|song:tudor-chirila-cojo-generatii,talent:cojo,song:tudor-chirila-cojo-generatii,main,2025-12-15,2025-12-15,day,2,2,CONFIRMED,brand_post|music_platform,high,,2025,2025,current,main
-talent:cojo|PERFORMS|song:cojo-latent,talent:cojo,song:cojo-latent,main,2025-11-10,2025-11-10,day,2,1,CONFIRMED,music_platform,high,,2025,2025,current,main
-talent:cojo|PERFORMS|song:cojo-latent-instrumental,talent:cojo,song:cojo-latent-instrumental,main,2026-10-15,2026-10-15,day,1,1,CONFIRMED,music_platform,high,,2026,2026,current,
-talent:zennyth|PERFORMS|song:zennyth-gary,talent:zennyth,song:zennyth-gary,main,2025-12-05,2025-12-05,day,2,1,CONFIRMED,music_platform,high,,2025,2025,current,main
-talent:zennyth|PERFORMS|song:zennyth-suppressed,talent:zennyth,song:zennyth-suppressed,main,2026-01-01,2026-01-01,day,2,1,CONFIRMED,music_platform,high,,2026,2026,current,main
+talent:cojo|PERFORMS|song:cojo-latent,talent:cojo,song:cojo-latent,main; lyricist,2025-11-09,2025-11-09,day,2,2,CONFIRMED,platform|trade_press,high,,2025,2025,current,main; lyricist
+talent:zennyth|PERFORMS|song:zennyth-gary,talent:zennyth,song:zennyth-gary,main,2025-12-05,2025-12-05,day,2,1,CONFIRMED,brand_site,high,,2025,2025,current,main
 talent:rares-maris|PERFORMS|song:dar-ar-naiba-dragoste-in-tine,talent:rares-maris,song:dar-ar-naiba-dragoste-in-tine,main,,,,2,1,UNVERIFIED,third_party_tracker,low,,,,,main
 talent:erika-isac|PERFORMS|song:dar-ar-naiba-dragoste-in-tine,talent:erika-isac,song:dar-ar-naiba-dragoste-in-tine,main,,,,2,1,UNVERIFIED,third_party_tracker,low,,,,,main
 talent:idk|PERFORMS|song:idk-nr-1,talent:idk,song:idk-nr-1,main,,,,2,1,UNVERIFIED,third_party_tracker,low,,,,,main
 talent:idk|PERFORMS|song:idk-cleopatra,talent:idk,song:idk-cleopatra,main,,,,2,1,UNVERIFIED,third_party_tracker,low,,,,,main
-talent:erika-isac|PERFORMS|song:erika-isac-macarena,talent:erika-isac,song:erika-isac-macarena,main,,,,2,1,UNVERIFIED,other,low,,,,,main
 talent:mira|PERFORMS|song:wanta-fanta-mira,talent:mira,song:wanta-fanta-mira,main,2025-07-08,2025-07-08,day,2,1,CONFIRMED,talent_post,high,,2025,2025,current,main
+talent:vunk|PERFORMS|song:vunk-un-sarut-sarat-si-un-rasarit,talent:vunk,song:vunk-un-sarut-sarat-si-un-rasarit,main,2024-06-21,2024-06-21,day,2,1,CONFIRMED,music_platform,high,,2024,2024,past,main
+talent:cornel-ilie|PERFORMS|song:vunk-un-sarut-sarat-si-un-rasarit,talent:cornel-ilie,song:vunk-un-sarut-sarat-si-un-rasarit,songwriter,2024-06-21,2024-06-21,day,2,1,CONFIRMED,music_platform,high,,2024,2024,past,songwriter
+talent:gabriel-maga|PERFORMS|song:vunk-un-sarut-sarat-si-un-rasarit,talent:gabriel-maga,song:vunk-un-sarut-sarat-si-un-rasarit,producer,2024-06-21,2024-06-21,day,2,1,CONFIRMED,music_platform,high,,2024,2024,past,producer
 talent:irina-rimes|PERFORMS|song:irina-rimes-cat-face-un-zambet,talent:irina-rimes,song:irina-rimes-cat-face-un-zambet,main,2025-06-06,2025-06-06,day,2,1,CONFIRMED,brand_post,high,,2025,2025,current,main
 talent:irina-rimes|PERFORMS|song:irina-rimes-vara-asta,talent:irina-rimes,song:irina-rimes-vara-asta,main,2025-08-16,2025-08-16,day,2,2,CONFIRMED,brand_post,high,,2025,2025,current,main
 talent:alina-eremia|PERFORMS|song:sa-fim-supereroi,talent:alina-eremia,song:sa-fim-supereroi,songwriter,2024-08-30,2024-08-30,day,1,1,CONFIRMED,music_platform,high,,2024,2024,past,
@@ -57,7 +88,16 @@ talent:unglued|PERFORMS|song:the-fire-water,talent:unglued,song:the-fire-water,m
 talent:azotix|PERFORMS|song:the-fire-water,talent:azotix,song:the-fire-water,main,2025-10-10,2025-10-10,day,1,1,CONFIRMED,news,high,,2025,2025,current,
 talent:blocksberg|PERFORMS|song:feeling-quite-lucky,talent:blocksberg,song:feeling-quite-lucky,main,2026-06-19,2026-06-19,day,1,1,CONFIRMED,news,high,,2026,2026,current,
 talent:azotix|PERFORMS|song:feeling-quite-lucky,talent:azotix,song:feeling-quite-lucky,main,2026-06-19,2026-06-19,day,1,1,CONFIRMED,news,high,,2026,2026,current,
-talent:goldcher|PERFORMS|song:goldcher-irina-rimes-dudadu-flip,talent:goldcher,song:goldcher-irina-rimes-dudadu-flip,producer,2024-01-01,2024-01-01,day,1,1,CONFIRMED,news,high,,2024,2024,past,
-talent:irina-rimes|PERFORMS|song:goldcher-irina-rimes-dudadu-flip,talent:irina-rimes,song:goldcher-irina-rimes-dudadu-flip,featured,2024-01-01,2024-01-01,day,1,1,CONFIRMED,news,high,,2024,2024,past,
 talent:dimitris-bats|PERFORMS|song:dimitris-bats-kitchen-arrangement,talent:dimitris-bats,song:dimitris-bats-kitchen-arrangement,main,,,,2,1,CONFIRMED,agency_portfolio,high,,,,,main
-talent:inna|PERFORMS|song:inna-wizz-away,talent:inna,song:inna-wizz-away,main,2026-06-12,2026-06-12,day,3,2,CONFIRMED,music_platform,high,,2026,2026,current,main|songwriter
+talent:inna|PERFORMS|song:inna-wizz-away,talent:inna,song:inna-wizz-away,main,2026-06-12,2026-06-12,day,4,3,CONFIRMED,brand_site|music_platform,high,,2026,2026,current,main|songwriter
+talent:future|PERFORMS|song:future-ran-to-atlanta,talent:future,song:future-ran-to-atlanta,main,,,,1,1,CONFIRMED,brand_post,high,,,,,
+talent:future|PERFORMS|song:future-bugatti,talent:future,song:future-bugatti,main,,,,1,1,CONFIRMED,brand_post,high,,,,,
+talent:bogdan-mercore|PERFORMS|song:gustul-de-miere-al-batranilor,talent:bogdan-mercore,song:gustul-de-miere-al-batranilor,main,,,,1,1,UNVERIFIED,talent_post,low,,,,,
+talent:mircea-dinescu|PERFORMS|song:gustul-de-miere-al-batranilor,talent:mircea-dinescu,song:gustul-de-miere-al-batranilor,songwriter,,,,1,1,UNVERIFIED,talent_post,low,,,,,
+talent:irina-rimes|PERFORMS|song:irina-rimes-easy,talent:irina-rimes,song:irina-rimes-easy,main,2025-02-01,2025-02-01,day,1,1,CONFIRMED,trade_press,high,,2025,2025,current,
+talent:irina-rimes|PERFORMS|song:irina-rimes-alina-eremia-surprize-pe-fundal,talent:irina-rimes,song:irina-rimes-alina-eremia-surprize-pe-fundal,main,2024-04-08,2024-04-08,day,1,1,CONFIRMED,news,high,,2024,2024,past,
+talent:alina-eremia|PERFORMS|song:irina-rimes-alina-eremia-surprize-pe-fundal,talent:alina-eremia,song:irina-rimes-alina-eremia-surprize-pe-fundal,main,2024-04-08,2024-04-08,day,1,1,CONFIRMED,news,high,,2024,2024,past,
+talent:sebastian-barac|PERFORMS|song:irina-rimes-alina-eremia-surprize-pe-fundal,talent:sebastian-barac,song:irina-rimes-alina-eremia-surprize-pe-fundal,"producer,songwriter",2024-04-08,2024-04-08,day,1,1,CONFIRMED,news,high,,2024,2024,past,
+talent:marcel-botezan|PERFORMS|song:irina-rimes-alina-eremia-surprize-pe-fundal,talent:marcel-botezan,song:irina-rimes-alina-eremia-surprize-pe-fundal,"producer,songwriter",2024-04-08,2024-04-08,day,1,1,CONFIRMED,news,high,,2024,2024,past,
+talent:irina-rimes|PERFORMS|song:carla-s-dreams-irina-rimes-3-inimi,talent:irina-rimes,song:carla-s-dreams-irina-rimes-3-inimi,main,,,,1,1,CONFIRMED,trade_press,high,,,,,
+talent:irina-rimes|PERFORMS|song:inna-irina-rimes-carla-s-dreams-the-motans-aici,talent:irina-rimes,song:inna-irina-rimes-carla-s-dreams-the-motans-aici,main,,,,1,1,CONFIRMED,trade_press,high,,,,,

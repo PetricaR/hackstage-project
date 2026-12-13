@@ -328,7 +328,7 @@ def render_markdown(wf: dict[str, Any]) -> str:
                 lines += ["", f"**Shortlist:** {', '.join(ext[i]['name'] + f' ({where[i]}, din afara rosterului, de contactat)' if i in ext else kg.name(i) for i in data['shortlist'])}"]
                 if ext:
                     for site in sorted(set(where.values()), reverse=True):
-                        lines += ["", f"_Talente externe găsite cu Radarul {site}: scoruri calculate de WBT din date publice {site}, nu de {site}._"]
+                        lines += ["", f"_Talente externe găsite cu Talent Scouting {site}: scoruri calculate de WBT din date publice {site}, nu de {site}._"]
                     lines += [*[f"- [{x['name']}]({x['url']})" for x in ext.values()]]
             lines.append("")
         elif data and sid != "report":

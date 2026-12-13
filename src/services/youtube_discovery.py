@@ -134,7 +134,7 @@ class YouTubeClient:
 
     def _get(self, endpoint: str, params: dict[str, Any]) -> dict[str, Any]:
         if not self.key:
-            raise MissingKey("Lipsește YOUTUBE_API_KEY în .env: Radarul YouTube nu poate citi canale.")
+            raise MissingKey("Lipsește YOUTUBE_API_KEY în .env: Talent Scouting YouTube nu poate citi canale.")
         clean = {k: v for k, v in sorted(params.items()) if v not in (None, "")}
         h = hashlib.sha256(json.dumps([endpoint, clean], sort_keys=True).encode()).hexdigest()[:24]
         path = self.cache_dir / "api" / endpoint / f"{h}.json"
@@ -184,12 +184,14 @@ class YouTubeClient:
 
     # ------------------------------------------------------------------------------ calls
 
-    def search_videos(self, q: str, days: int = 30, max_results: int = 50, region: str = "RO", lang: str = "ro") -> list[dict]:
-        """Recent videos for `q` in Romania, most viewed first: who is growing now, not who has the biggest name."""
+    def search_videos(self, q: str, days: int = 30, max_results: int = 50, region: str = "RO", lang: str = "ro", order: str = "viewCount") -> list[dict]:
+        """Recent videos for `q` in Romania, most viewed first: who is growing now, not who has the biggest name.
+
+        `order="relevance"` reaches smaller channels that the most viewed list leaves out."""
         # Rounded to the day, so the same search on the same day is answered from the cache.
         after = (self.clock() - timedelta(days=days)).strftime("%Y-%m-%dT00:00:00Z")
         data = self._get("search", {"part": "snippet", "type": "video", "q": q, "regionCode": region, "relevanceLanguage": lang,
-                                    "publishedAfter": after, "order": "viewCount", "maxResults": max_results})
+                                    "publishedAfter": after, "order": order, "maxResults": max_results})
         out = []
         for it in data.get("items", []):
             sn = it.get("snippet") or {}

@@ -50,7 +50,7 @@ export function AgentTrace({ steps: all, live, currentId, note, onNote, onPlay, 
             ))}
             {channelHits.map((c) => (
               <li key={c.channel_id}>
-                <button type="button" onClick={() => onChannel?.(c.channel_id, ...(c.platform ? [c.platform] : []))} data-tooltip={`Deschide în Radar ${c.platform === 'instagram' ? 'Instagram' : 'YouTube'}`}
+                <button type="button" onClick={() => onChannel?.(c.channel_id, ...(c.platform ? [c.platform] : []))} data-tooltip={`Deschide în Talent Scouting ${c.platform === 'instagram' ? 'Instagram' : 'YouTube'}`}
                   className="inline-flex h-7 max-w-[11rem] items-center gap-1 rounded-full border border-outline-variant px-2 text-label-md text-on-surface hover:bg-on-surface/8">
                   <Radar aria-hidden="true" className="h-3.5 w-3.5 shrink-0 text-primary" />
                   <span className="truncate">{c.name}</span>

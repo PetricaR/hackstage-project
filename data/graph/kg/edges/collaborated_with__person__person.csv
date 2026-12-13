@@ -1,5 +1,5 @@
-fact_id,subject_id,object_id,n_items,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles
-person:mario-dorian|COLLABORATED_WITH|person:razvan-dragan,person:mario-dorian,person:razvan-dragan,1,,,,1,0,platform,song,high,,,,,
-person:mario-dorian|COLLABORATED_WITH|person:tudor-bastien,person:mario-dorian,person:tudor-bastien,1,,,,1,0,platform,song,high,,,,,
-person:razvan-dragan|COLLABORATED_WITH|person:tudor-bastien,person:razvan-dragan,person:tudor-bastien,1,,,,1,0,platform,song,high,,,,,
-person:marcel-botezan|COLLABORATED_WITH|person:sebastian-barac,person:marcel-botezan,person:sebastian-barac,1,,,,1,0,platform,song,high,,,,,
+fact_id,subject_id,object_id,role,valid_from,valid_to,period_precision,n_evidence,n_sources,evidence_levels,evidence_types,confidence,max_evidence_tier,year_min,year_max,recency,roles,n_items
+person:mario-dorian|COLLABORATED_WITH|person:razvan-dragan,person:mario-dorian,person:razvan-dragan,,,,,1,0,platform,song,high,,,,,,1
+person:mario-dorian|COLLABORATED_WITH|person:tudor-bastien,person:mario-dorian,person:tudor-bastien,,,,,1,0,platform,song,high,,,,,,1
+person:razvan-dragan|COLLABORATED_WITH|person:tudor-bastien,person:razvan-dragan,person:tudor-bastien,,,,,1,0,platform,song,high,,,,,,1
+person:marcel-botezan|COLLABORATED_WITH|person:sebastian-barac,person:marcel-botezan,person:sebastian-barac,,,,,1,0,platform,song,high,,,,,,1

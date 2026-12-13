@@ -31,7 +31,7 @@ from datetime import datetime, timedelta
 from typing import Any
 from urllib.parse import unquote
 
-from services import instagram_leads
+from services import instagram_leads, radar_prefilter
 from services.instagram_discovery import (
     POSTS_READ,
     InstagramClient,
@@ -43,7 +43,6 @@ from services.instagram_discovery import (
 )
 from services.instagram_leads import BARE_RE, NOT_ACCOUNTS, Leads, company_names, graph_leads, is_company, search_leads
 from services.youtube_radar import (
-    DEEP_PROFILES,
     FAMILY_QUERIES,
     MIN_AGE,
     SAFETY_WORKERS,
@@ -56,6 +55,7 @@ from services.youtube_radar import (
     _public,
     _score,
     active_check,
+    agency_check,
     authenticity_check,
     cached_safety,
     category_fit,
@@ -98,7 +98,9 @@ REEL_REFS = {"emergent": (0.80, 0.06), "mid": (0.60, 0.045), "mare": (0.25, 0.03
 FEED_REFS = {"emergent": 0.06, "mid": 0.03, "mare": 0.012}
 USAGE_STOP = 95  # percent of Meta's hourly limit: past it, a search stops starting new reads
 MAX_CACHED = 400  # accounts already on disk that one search looks at
-TRIAGE = 150  # candidates per search whose username is sorted into person / company
+DEEP_PROFILES = 150  # accounts read from Meta per search; its hourly limit (USAGE_STOP) usually ends the reading first
+AUDIT_PROFILES = 40  # WBT accounts one roster check reads, so it leaves room for searches
+TRIAGE = 200  # candidates per search whose username is sorted into person / company
 BUSINESS_RE = re.compile(r"(magazin online|shop online|online shop|online store|showroom|livrare (?:gratuita|in toata|rapida)|rezervari|pagina oficiala a|"
                          r"official (?:page|account) of|brand romanesc|producator|post(?:ul)? tv|agentie|\bagency\b|\bs\.?r\.?l\b|suntem (?:o|un|cea|cel)\b|deschis (?:zilnic|de)|program:)")
 RO_PLACE_RE = re.compile(r"🇷🇴|\b(?:romania|romanian|bucuresti|bucharest|cluj|timisoara|iasi|constanta|brasov|sibiu|oradea|craiova|chisinau|moldova)\b|\.ro\b")
@@ -162,38 +164,6 @@ def match(gi: GraphIndex, handle: str, contacts: dict) -> dict | None:
     return None
 
 
-def bio_agency(gi: GraphIndex, bio: str) -> str | None:
-    """The talent agency a bio names through its account or its email domain (`ingrid@wbt.ro`)."""
-    from wbt_agent.kg import WBT
-
-    f = fold(bio)
-    if re.search(r"@wbt\.ro\b", f) or any(f"@{h}" in f for h in instagram_leads.WBT_HANDLES):
-        return WBT
-    said = {re.sub(r"[^a-z0-9]", "", x) for x in re.findall(r"@([a-z0-9][a-z0-9._-]+)", f)}
-    for key, owner in gi.by_handle.items():
-        if key.startswith("ig:") and str(owner).startswith("agency:") and re.sub(r"[^a-z0-9]", "", key[3:]) in said:
-            return owner
-    for aid in {a for xs in gi.agency_of.values() for a in xs if str(a).startswith("agency:") and a != WBT}:
-        name = re.sub(r"[^a-z0-9]", "", fold(gi.kg.name(aid)))
-        if len(name) >= 6 and any(x.startswith(name) for x in said):
-            return aid
-    return None
-
-
-def agency_status(gi: GraphIndex, talent_id: str | None, bio: str) -> dict:
-    from wbt_agent.kg import WBT
-
-    known = gi.agency_status(talent_id)
-    if known["status"] in ("wbt", "competitor"):
-        return known
-    aid = bio_agency(gi, bio)
-    if not aid:
-        return known
-    if aid == WBT:
-        return {"status": "wbt", "label": "La WBT (după bio)", "agencies": [aid]}
-    return {"status": "competitor", "label": f"La concurență ({gi.kg.name(aid)}, după bio)", "agencies": [aid]}
-
-
 def is_romanian(acc: dict, posts: list[dict]) -> bool:
     """Romanian creators often write in English here, so a place in the bio or a couple of Romanian captions is enough."""
     if RO_PLACE_RE.search(fold(acc.get("biography") or "")) or sum(bool(RO_LETTERS_RE.search(v["description"])) for v in posts) >= 2:
@@ -255,7 +225,7 @@ def _profile(kg, gi: GraphIndex, acc: dict, posts: list[dict], now: datetime, *,
     if bid:
         comp = set(kg.competitors(bid))
         conflict = [{"brand_id": b, "brand": kg.name(b)} for b in sorted(disc["_recent_brands"] & comp)]
-    agency = agency_status(gi, tid, bio)
+    agency = agency_check(gi, tid, f"{bio}\n{acc.get('website') or ''}", "bio")
     stats = channel_stats(_as_channel(acc), metric, now, reels, POSTS_READ)
     stats["shorts_share"] = round(sum(v["short"] for v in posts) / len(posts), 2) if posts else None  # `metric` hides the reels of a feed account
     return {
@@ -371,6 +341,7 @@ def radar(
     progress: Callable[[str, int, int], None] | None = None,
     search_fn: Callable[[str], str | None] | str = "auto",
     kinds_fn: Callable | None | str = "auto",
+    prefilter_fn: Callable[[str], list[dict] | None] | None | str = "auto",
 ) -> dict[str, Any]:
     """One scouting run, with the arguments, stages and result of youtube_radar.radar.
 
@@ -381,6 +352,7 @@ def radar(
         safety_fn = cached_safety(client, gemini_safety)  # looked up now, so tests can replace it
     search_fn = instagram_leads.gemini_search if search_fn == "auto" else search_fn
     kinds_fn = instagram_leads.kinds if kinds_fn == "auto" else kinds_fn
+    prefilter_fn = radar_prefilter.gemini_ask if prefilter_fn == "auto" else prefilter_fn
     step = progress or (lambda *_: None)
     now = client.clock()
     calls = client.calls
@@ -402,7 +374,7 @@ def radar(
     queries = list(dict.fromkeys(q for q in queries if q))[:max_queries] or ["vlog românia", "rețete"]
     leads = Leads()
     if channel_ids is not None:  # a given list (backtest): no discovery
-        source, kinds_fn = "given", None
+        source, kinds_fn, prefilter_fn = "given", None, None
         for h in channel_ids:
             leads.add(h, "Listă dată")
     if source in ("graph", "both"):
@@ -476,7 +448,12 @@ def radar(
     if stopped and not out:
         raise RateLimited(f"{stopped} Niciun cont citit nu se potrivește căutării; încearcă din nou peste o oră.")
 
-    # 3. Engagement is compared within a tier and within a basis: views for reels, followers for feed posts.
+    # 3. Take out what is not a person to sign, before anything is compared or ranked.
+    n_read = len(out)
+    theme = query or (", ".join(fit_fams) if fit_fams else None)
+    out, pre = radar_prefilter.prefilter(client, out, theme, "conturi Instagram", prefilter_fn, lambda done, total: step("filter", done, total))
+
+    # 4. Engagement is compared within a tier and within a basis: views for reels, followers for feed posts.
     def eng_of(c: dict) -> tuple:
         return c["tier"], c["performance"]["basis"]
 
@@ -502,7 +479,7 @@ def radar(
         "like": {"talent_id": model["talent_id"], "name": model["name"]} if model else None,
         "brand": {"id": bid, "name": kg.name(bid)} if bid else None, "queries": queries if source in ("search", "both") else [],
         "source": source, "read_at": now.isoformat(), "candidates": top, "partial": bool(stopped), "partial_reason": stopped,
-        "n_found": len(leads.found), "n_read": len(out), "excluded": dict(excluded), "benchmarks": benchmarks,
+        "n_found": len(leads.found), "n_read": n_read, "prefilter": pre, "excluded": dict(excluded), "benchmarks": benchmarks,
         **_usage(client, calls), "disclaimer": DISCLAIMER,
     }
 
@@ -557,7 +534,7 @@ def analyze_account(kg, ref: str, client: InstagramClient | None = None, mode: s
 
 # ------------------------------------------------------------------------------------------------ roster audit
 
-def roster_audit(kg, client: InstagramClient | None = None, max_new: int = DEEP_PROFILES) -> dict[str, Any]:
+def roster_audit(kg, client: InstagramClient | None = None, max_new: int = AUDIT_PROFILES) -> dict[str, Any]:
     """ANPC check on WBT's own talents. Meta's limit does not allow the whole roster at once: every run reads `max_new` more."""
     client = client or InstagramClient()
     now, calls = client.clock(), client.calls
@@ -643,7 +620,7 @@ def weekly(kg, client: InstagramClient | None = None) -> dict[str, Any]:
             if abs(d) >= 0.10:
                 changes.append({**row, "kind": "creștere" if d > 0 else "scădere",
                                 "label": f"Urmăritori {d:+.0%} de la {prev.get('at', '')[:10]} ({prev['subs']:,} → {subs:,})".replace(",", ".")})
-        if agency["status"] != prev.get("agency") and agency["status"] in ("competitor", "wbt"):
+        if agency["status"] != prev.get("agency") and agency["status"] in ("competitor", "wbt", "possible"):
             changes.append({**row, "kind": "agenție", "label": agency["label"]})
         if disc["unmarked"] > (prev.get("unmarked") or 0):
             changes.append({**row, "kind": "ANPC", "label": f"Colaborări noi posibil nemarcate: {disc['unmarked']}"})

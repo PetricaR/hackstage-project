@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from urllib.parse import parse_qs, urlparse
 
@@ -360,6 +361,52 @@ def test_read_at_is_when_youtube_was_read(world):
     assert _by_id(res)[NEW_CH]["read_at"] == NOW.isoformat()  # uploads come from the two-day-old cache
 
 
+def _sorter(verdicts, calls=None):
+    """A model that sorts the pages by name: {name: (kind, on_theme)}; whoever is not named is a creator."""
+    def ask(prompt):
+        if calls is not None:
+            calls.append(prompt)
+        out = []
+        for m in re.finditer(r"^\[(\d+)\] (.+?) \(", prompt, re.M):
+            kind, on = verdicts.get(m.group(2), ("creator", True))
+            out.append({"page": int(m.group(1)), "kind": kind, "on_theme": on, "reason": "după titluri"})
+        return out
+    return ask
+
+
+def test_prefilter_takes_out_shows_and_off_theme(world):
+    calls = []
+    ask = _sorter({"Rețete Rapide": ("emisiune", True), "Balkandreea": ("creator", False)}, calls)
+    res = _run(world, category="Food & drink", prefilter_fn=ask)
+    assert set(_by_id(res)) == {NEW_CH}
+    assert {x["channel_id"]: x["why"] for x in res["prefilter"]["removed"]} == {FAKE_CH: "emisiune TV", COMP_CH: "în afara temei"}
+    assert res["prefilter"]["status"] == "ok" and res["n_read"] == 3
+    assert "Chefi la cuțite" in calls[0] and "Gusturi Noi" in calls[0]
+    _run(world, category="Food & drink", prefilter_fn=ask)
+    assert len(calls) == 1  # the same pages and theme: answered from disk
+    # A search without a theme has nothing to be off.
+    assert COMP_CH in _by_id(_run(world, prefilter_fn=ask))
+
+
+def test_prefilter_leaves_the_list_whole_without_an_answer(world):
+    def broken(_prompt):
+        raise RuntimeError("503")
+
+    for ask, status in ((None, "off"), (lambda p: None, "unavailable"), (broken, "unavailable"), (lambda p: [{"page": 99, "kind": "emisiune"}], "unavailable"),
+                        (lambda p: [{"page": 0, "kind": "neclar", "on_theme": True, "reason": ""}], "partial")):
+        res = _run(world, category="Food & drink", prefilter_fn=ask)
+        assert res["prefilter"]["status"] == status and len(res["candidates"]) == 3, status
+
+
+def test_quota_reached_while_reading_keeps_what_was_read(world):
+    full = _client(world)
+    yr.radar(get_kg(), full, source="search", safety_fn=None, category="Food & drink")
+    spent_before_reading = full.spent - 2 * 3 - 3 * 3  # 2 units per channel read, 3 comment pages each
+    client = _client(world, cache_dir=full.cache_dir.parent / "other", daily_units=spent_before_reading + 2)
+    res = yr.radar(get_kg(), client, source="search", safety_fn=None, category="Food & drink")
+    assert res["partial"] and "Bugetul zilnic" in res["partial_reason"] and len(res["candidates"]) == 1
+
+
 def test_safety_answers_are_cached(world):
     calls = []
     fn = yr.cached_safety(_client(world), lambda t: calls.append(t) or [])
@@ -416,11 +463,20 @@ def _events(text):
 def test_stream_reports_progress_then_result(api):
     r = api.get("/api/radar/youtube/stream", params={"category": "food", "source": "search"})
     evs = _events(r.text)
-    assert {e["stage"] for e in evs[:-1]} == {"find", "read", "check"} and all(e["done"] <= e["total"] for e in evs[:-1])
+    assert {e["stage"] for e in evs[:-1]} == {"find", "read", "filter", "check"} and all(e["done"] <= e["total"] for e in evs[:-1])
     assert evs[-1]["type"] == "result" and NEW_CH in {c["channel_id"] for c in evs[-1]["result"]["candidates"]}
     evs = _events(api.get("/api/radar/youtube/stream", params={"like": "Nimeni Cunoscut Xyz"}).text)
     assert evs[-1]["type"] == "error" and "Nu găsesc talentul" in evs[-1]["message"]
     assert api.get("/api/radar/youtube", params={"k": 99}).status_code == 422
+
+
+def test_prefilter_is_on_by_default_and_can_be_turned_off(api, monkeypatch):
+    monkeypatch.setattr("services.radar_prefilter.gemini_ask", _sorter({"Gusturi Noi": ("emisiune", True)}))
+    ask = {"category": "food", "source": "search"}
+    on = api.get("/api/radar/youtube", params=ask).json()
+    assert NEW_CH not in _by_id(on) and on["prefilter"]["removed"][0]["name"] == "Gusturi Noi"
+    off = api.get("/api/radar/youtube", params={**ask, "prefilter": "false"}).json()
+    assert NEW_CH in _by_id(off) and off["prefilter"]["status"] == "off"
 
 
 def test_search_stops_when_nobody_waits(world):
@@ -458,6 +514,34 @@ def test_prospect_brand_ties_reach_the_graph_layer_and_expire(api):
     prospects.purge_stale(datetime.now(timezone.utc) + timedelta(days=31))
     assert "brand_ties" not in prospects.get(NEW_CH)
     assert api.get("/api/graph/prospects").json()["unplaced"] == 1
+
+
+def test_agency_read_from_the_channel_page(world, tmp_path):
+    """A creator the graph does not know can still say who represents them."""
+    gi = yr.GraphIndex(get_kg())
+
+    def check(text):
+        return yr.agency_check(gi, None, text, "descriere")
+
+    assert check("Colaborări: ana@hitalent.ro")["status"] == "competitor" and "HITalent" in check("Colaborări: ana@hitalent.ro")["label"]
+    res = check("Management: vlad@wtalent.ro")  # by the agency's site
+    assert res["status"] == "competitor" and res["agencies"] == ["agency:w-talent-management-hub"]
+    assert check("instagram.com/wtalenthub")["agencies"] == ["agency:w-talent-management-hub"]
+    assert check("Contact: ana@altwtalent.ro")["status"] != "competitor"  # another domain with the same ending
+    assert check("Management: Iconic Talents United")["status"] == "competitor"
+    assert check("Contact: ingrid@wbt.ro")["status"] == "wbt"
+    for text in ("Management: ion@firma.ro", "Impresar: 0722 309 220", "Business: ana@power-talentagency.it", "Reprezentată de Firma X"):
+        assert check(text)["status"] == "possible" and text in check(text)["evidence"][0], text
+    for text in ("Contact: colaborari@gusturinoi.ro", "Social media management: eu@gmail.com", "Account managed by parents", "Fost manager la bancă", ""):
+        assert check(text)["status"] == "unknown", text
+    # A line repeated under the videos counts; one that appears once (a guest's manager) does not.
+    vids = [{"description": "Azi gătim\nManagement: ion@firma.ro"}] * 3
+    assert check(yr.channel_text("", vids))["status"] == "possible" and check(yr.channel_text("", vids[:1]))["status"] == "unknown"
+    # In a run it shows on the candidate and in the reason, but does not decide.
+    before = _by_id(_run(world, category="Food & drink", tier="emergent"))[NEW_CH]["recommendation"]["decision"]
+    world.channels[NEW_CH]["snippet"]["description"] += "\nManagement: ion@firma.ro"
+    got = _by_id(yr.radar(get_kg(), _client(world, cache_dir=tmp_path), source="search", safety_fn=None, category="Food & drink", tier="emergent"))[NEW_CH]
+    assert got["checks"]["agency"]["status"] == "possible" and got["recommendation"]["decision"] == before
 
 
 def test_conflict_route(api):

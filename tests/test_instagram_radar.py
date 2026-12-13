@@ -173,6 +173,16 @@ def test_weights_renormalize_when_data_missing(world):
     assert abs(sum(p["weight"] for p in c["score_parts"]) - 1) < 0.02
 
 
+def test_prefilter_takes_out_what_is_not_a_creator(world):
+    def ask(prompt):
+        assert "conturi Instagram" in prompt
+        return [{"page": int(m.group(1)), "kind": "emisiune" if f"@{NEW})" in m.group(0) else "creator", "on_theme": True, "reason": "show TV"}
+                for m in re.finditer(r"^\[(\d+)\] .*$", prompt, re.M)]
+
+    before, res = _run(world, category="food"), _run(world, category="food", prefilter_fn=ask)
+    assert set(_by_id(before)) - set(_by_id(res)) == {NEW} and [x["channel_id"] for x in res["prefilter"]["removed"]] == [NEW]
+
+
 def test_safety_drops_invented_quotes(world):
     fake = lambda _t: [{"quote": "pariuri online", "source": 0, "severity": "high", "risk": "jocuri de noroc"}]  # noqa: E731
     s = _by_id(_run(world, category="food", safety_fn=fake))[NEW]["checks"]["safety"]
@@ -356,7 +366,7 @@ def test_agent_tool_shortlist_and_export(offline, ctx):
     assert export_deliverable(tool_context=ctx)["status"] == "success"
     md = next(config.EXPORTS_DIR.glob("*.md")).read_text()
     assert "Gusturi Noi (Instagram, din afara rosterului, de contactat)" in md
-    assert "Radarul Instagram" in md and "Radarul YouTube" not in md
+    assert "Talent Scouting Instagram" in md and "Talent Scouting YouTube" not in md
 
 
 def test_agent_tool_reports_missing_token(monkeypatch, ctx):
@@ -389,7 +399,7 @@ def _events(text):
 
 def test_stream_reports_progress_then_result(api):
     evs = _events(api.get("/api/radar/instagram/stream", params={"category": "food", "source": "search"}).text)
-    assert {e["stage"] for e in evs[:-1]} == {"find", "read", "check"} and all(e["done"] <= e["total"] for e in evs[:-1])
+    assert {e["stage"] for e in evs[:-1]} == {"find", "read", "filter", "check"} and all(e["done"] <= e["total"] for e in evs[:-1])
     assert evs[-1]["type"] == "result" and NEW in {c["channel_id"] for c in evs[-1]["result"]["candidates"]}
     evs = _events(api.get("/api/radar/instagram/stream", params={"like": "Nimeni Cunoscut Xyz"}).text)
     assert evs[-1]["type"] == "error" and "Nu găsesc talentul" in evs[-1]["message"]

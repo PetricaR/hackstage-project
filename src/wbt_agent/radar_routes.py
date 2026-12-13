@@ -106,6 +106,7 @@ class RadarParams(BaseModel):
     brand: Optional[str] = Field(default=None, max_length=80)
     source: Literal["search", "graph", "both"] = "both"
     k: int = Field(default=10, ge=1, le=20)
+    prefilter: bool = True
 
 
 def _search(p: RadarParams, progress=None, platform: str = "youtube") -> dict[str, Any]:
@@ -115,7 +116,8 @@ def _search(p: RadarParams, progress=None, platform: str = "youtube") -> dict[st
         from services.youtube_radar import radar
 
     res = radar(get_kg(), _ig_client() if platform == "instagram" else _client(), mode=p.mode, category=p.category or None, query=p.query or None, like=p.like or None, tier=p.tier,
-                brand=p.brand or None, source=p.source, k=p.k, progress=progress)
+                brand=p.brand or None, source=p.source, k=p.k, progress=progress,
+                prefilter_fn="auto" if p.prefilter else None)
     res["candidates"] = _with_pipeline(res["candidates"], platform)
     return res
 
