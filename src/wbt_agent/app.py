@@ -238,6 +238,8 @@ async def agent_info(user_id: str | None = Query(default=None)) -> dict[str, Any
         "model": {"name": config.MODEL, "thinking_level": "default"},
         "onboarding": {"needed": False},
         "oauth": {"configured": False, "connected": False},
+        # Browser-side Google sign-in (Slides export); read live so decks made before it was set still work.
+        "google_client_id": config.GOOGLE_CLIENT_ID or None,
         "capabilities": {"memory_bank": False, "custom_mcp": False, "workspace": False, "imobiliare": False, "web_search": True},
         "graph": {"nodes": len(kg.nodes), "edges": len(kg.edges), "wbt_roster": len(kg.wbt_roster), "generated_at": kg.meta.get("generated_at")},
         "tools": tool_catalog(),

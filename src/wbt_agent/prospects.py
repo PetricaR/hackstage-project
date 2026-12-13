@@ -2,7 +2,7 @@
 
 Every function takes the platform; a YouTube channel is the default. An Instagram account is kept as ig_<username>.json.
 The agency's own data (status, notes, who moved it) is kept. What came from the platform's API (name, handle,
-avatar, last read) is refreshed by the weekly run and blanked once it is older than 30 days
+avatar, last read, the graph brands seen in the posts and the graph talent the account matched) is refreshed by the weekly run and blanked once it is older than 30 days
 (YouTube API Services Developer Policies III.E.4; the same rule is kept for Instagram).
 """
 from __future__ import annotations
@@ -18,7 +18,8 @@ from typing import Any
 from wbt_agent import config
 
 STATUSES = ["nou", "de urmărit", "contactat", "în discuții", "semnat", "nu încă", "refuzat"]
-API_FIELDS = ("name", "handle", "avatar", "last_read")
+API_FIELDS = ("name", "handle", "avatar", "last_read", "brand_ties", "graph_talent")
+MAX_TIES = 30
 CHANNEL_RE = re.compile(r"^UC[\w-]{22}$")
 IG_HANDLE_RE = re.compile(r"^[a-z0-9._]{1,30}\Z")  # as Instagram writes usernames; it is part of a file name
 PATTERNS = {"youtube": "UC*.json", "instagram": "ig_*.json"}
@@ -75,6 +76,10 @@ def upsert(cid: str, status: str | None = None, note: str | None = None, by: str
         p["api_read_at"] = snapshot.get("read_at") or now
         if snapshot.get("last_read"):  # the figures on the card: the first weekly run compares with them
             p["last_read"] = {"at": p["api_read_at"], **snapshot["last_read"]}
+        if "brand_ties" in snapshot:
+            p["brand_ties"] = snapshot["brand_ties"]
+        if "graph_talent" in snapshot:
+            p["graph_talent"] = snapshot["graph_talent"]
         if snapshot.get("recommendation"):
             p["radar"] = {"recommendation": snapshot["recommendation"], "score": snapshot.get("score"), "at": snapshot.get("read_at") or now}
     if status and status != p["status"] or not p["history"]:
@@ -84,6 +89,15 @@ def upsert(cid: str, status: str | None = None, note: str | None = None, by: str
         p["notes"].append({"text": note.strip()[:2000], "at": now, "by": by})
     p["updated_at"] = now
     return _write(p)
+
+
+def brand_ties(brand_years: list[dict] | None) -> list[dict[str, Any]]:
+    """The disclosure check's brand_years, as kept on a prospect: graph brand, year, number of posts."""
+    out = []
+    for t in brand_years or []:
+        if isinstance(t.get("brand_id"), str) and isinstance(t.get("year"), int):
+            out.append({"brand_id": t["brand_id"], "year": t["year"], "videos": int(t.get("videos") or 1)})
+    return out[:MAX_TIES]
 
 
 def refresh(cid: str, api: dict[str, Any], platform: str = "youtube") -> dict[str, Any] | None:

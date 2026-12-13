@@ -10,13 +10,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 3 |
-| `entities.csv` | 108 |
+| `entities.csv` | 107 |
 | `events.csv` | 1 |
 | `financials.csv` | 2 |
 | `gaps.csv` | 3 |
 | `kpis.csv` | 5 |
 | `people.csv` | 5 |
-| `relationships.csv` | 130 |
+| `relationships.csv` | 127 |
 | `songs.csv` | 1 |
 | `sources.csv` | 9 |
 | `talent_brand_history.csv` | 51 |
@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:GR22-BUZZHOUSE-S1` → `campaign:buzz-house-summer-2022-first-edition` (campaign_key)
+- `agency:global-talent-united` → `agency:wbt` (alias)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (6)
 - entities.csv: talent:vlad-neamtu (https://mocapp.net/in/vladneamtu0)
@@ -54,7 +55,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (117)
+## Added from the graph (114)
 - account instagram:iamvelea for talent:alex-velea
 - account youtube:AlexVelea for talent:alex-velea
 - account facebook:alexveleaonline for talent:alex-velea
@@ -81,7 +82,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - account youtube:antoniaofficial for talent:antonia
 - account facebook:AntoniaOfficial for talent:antonia
 - account tiktok:antonia for talent:antonia
-- talent:antonia REPRESENTED_BY agency:wbt
 - talent:antonia SIGNED_TO company:global-records
 - talent:antonia WORKED_WITH brand:mac-cosmetics
 - talent:antonia WORKED_WITH brand:maybelline
@@ -92,7 +92,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - account youtube:BRomaniaNOW for talent:bromania
 - account facebook:BRomaniaNOW for talent:bromania
 - account tiktok:bromania for talent:bromania
-- talent:bromania REPRESENTED_BY agency:wbt
 - talent:bromania WORKED_WITH brand:bcr
 - talent:bromania WORKED_WITH brand:decathlon
 - talent:bromania WORKED_WITH brand:frutti-fresh
@@ -133,7 +132,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - account youtube:INNA for talent:inna
 - account facebook:Inna for talent:inna
 - account tiktok:inna for talent:inna
-- talent:inna REPRESENTED_BY agency:wbt
 - talent:inna SIGNED_TO company:global-records
 - talent:inna WORKED_WITH brand:wizz-air
 - talent:inna WORKED_WITH brand:banca-transilvania
@@ -177,7 +175,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - agency:iconic-talents-united (from graph)
 - agency:influence-room (from graph)
 - agency:squad-influencers (from graph)
-- agency:wbt (from graph)
 - brand:always (from graph)
 - brand:bcr (from graph)
 - brand:brd (from graph)

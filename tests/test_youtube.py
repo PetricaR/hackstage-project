@@ -439,3 +439,38 @@ def test_channel_route_and_first_figures_in_the_pipeline(api):
     assert res["candidate"]["pipeline"]["status"] == "de urmărit" and res["prospect"]["notes"] == []
     assert api.get("/api/radar/channel", params={"ref": "ceva fără sens"}).status_code == 400
     assert "Ada Petcu" in api.get("/api/radar/meta").json()["like_talents"]
+
+
+def test_prospect_brand_ties_reach_the_graph_layer_and_expire(api):
+    kg = get_kg()
+    tid = kg.resolve("Alina Ceusan", "talent")
+    body = {"status": "de urmărit", "snapshot": {"name": "Gusturi Noi", "read_at": NOW.isoformat()},
+            "brand_ties": [{"brand_id": "brand:pepsi", "year": 2026, "videos": 2}, {"brand_id": "brand:nu-exista", "year": 2026}],
+            "graph_talent": tid}
+    p = api.put(f"/api/prospects/{NEW_CH}", json=body).json()
+    assert p["brand_ties"] == [{"brand_id": "brand:pepsi", "year": 2026, "videos": 2}] and p["graph_talent"] == tid
+    # Something the graph does not have is not kept as a talent.
+    assert api.put(f"/api/prospects/{NEW_CH}", json={**body, "graph_talent": "talent:nimeni"}).json()["graph_talent"] is None
+    layer = api.get("/api/graph/prospects").json()
+    assert [n["id"] for n in layer["nodes"]] == [f"prospect:yt:{NEW_CH}"]
+    assert layer["edges"][0]["o"] == "brand:pepsi"
+    # Brands seen in the posts are platform data: blanked with the rest after 30 days.
+    prospects.purge_stale(datetime.now(timezone.utc) + timedelta(days=31))
+    assert "brand_ties" not in prospects.get(NEW_CH)
+    assert api.get("/api/graph/prospects").json()["unplaced"] == 1
+
+
+def test_conflict_route(api):
+    r = api.post("/api/radar/conflict", json={"brand": "brand:coca-cola", "brand_ties": [{"brand_id": "brand:pepsi", "year": get_kg().ref_year}]})
+    assert r.status_code == 200 and r.json()["verdict"] == "conflict"
+    assert api.post("/api/radar/conflict", json={"brand": "Nimic Xyz"}).status_code == 404
+    assert api.post("/api/radar/conflict", json={"brand": "Coca-Cola", "brand_ties": [{"brand_id": "brand:pepsi", "year": 1}]}).status_code == 422
+    brands = api.get("/api/radar/meta").json()["brands"]
+    assert any(b["id"] == "brand:coca-cola" for b in brands) and all(b["subcategory"] for b in brands)
+
+
+def test_weekly_keeps_brand_ties_fresh(world):
+    prospects.upsert(NEW_CH, status="de urmărit")
+    yr.weekly(get_kg(), _client(world))
+    p = prospects.get(NEW_CH)
+    assert isinstance(p["brand_ties"], list) and "graph_talent" in p

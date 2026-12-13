@@ -341,7 +341,7 @@ export default function App() {
   }, [refreshAgentInfo]);
 
   useEffect(() => {
-    document.title = sessionTitle ? `${sessionTitle} · Imobiliare AI` : 'Imobiliare AI';
+    document.title = sessionTitle ? `${sessionTitle} · WBT Influence Room` : 'WBT Influence Room';
   }, [sessionTitle]);
 
   useEffect(() => {
@@ -812,7 +812,7 @@ export default function App() {
   const handleSaveAndSearch = useStableCallback(() => {
     setProfileOpen(false);
     sendPrompt(
-      'Caută acum pe Imobiliare.ro cele mai bune apartamente care respectă profilul meu de căutare salvat și prezintă top opțiuni.'
+      'Pornind de la profilul meu salvat, propune talentele WBT potrivite, cu scorul explicat și verificarea exclusivităților.'
     );
   });
 
@@ -1148,7 +1148,7 @@ export default function App() {
           onClose={() => setCreditsOpen(false)}
           icon={Coins}
           title="Cumpără credite"
-          description="1 credit deblochează evaluarea completă și raportul PDF ale unui anunț, timp de 30 de zile. Creditele nu expiră și sunt aceleași ca în extensia Imobiliare Inspector."
+          description="1 credit deblochează raportul complet al unei campanii, în PowerPoint și PDF. Creditele nu expiră."
           actions={
             <Button variant="text" onClick={() => setCreditsOpen(false)}>
               Închide

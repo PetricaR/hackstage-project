@@ -1,5 +1,7 @@
 # WBT Influence Room
 
+> **HACKSTAGE 2026 hand-in:** the pitch deck, demo, submission texts and AI conversation history are in [`presentation/`](presentation/README.md).
+
 An AI strategist for influencer marketing. It takes a brand brief through audit, influence mapping, talent selection, strategy and campaign planning, and grounds each step in a knowledge graph of the Romanian talent market.
 
 ![WBT Influence Room: the campaign assistant on the left, the talent knowledge graph on the right](docs/images/influence-room.png)

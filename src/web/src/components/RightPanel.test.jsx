@@ -32,6 +32,8 @@ vi.mock('../lib/api.js', () => ({
     validation: { precision: 1, decided: 1 },
   })),
   saveProspect: vi.fn(async (cid, body) => ({ channel_id: cid, status: body.status, notes: [] })),
+  checkCreatorConflict: vi.fn(),
+  fetchProspectLayer: vi.fn(async () => ({ nodes: [], edges: [], unplaced: 0 })),
 }));
 
 const api = await import('../lib/api.js');
@@ -142,6 +144,35 @@ describe('YoutubeRadar', () => {
     await user.click(screen.getByRole('button', { name: 'Înapoi la rezultate' }));
     expect(screen.queryByRole('region', { name: 'Colaborări (1)' })).toBeNull();
     expect(screen.getAllByRole('article')).toHaveLength(2);
+  });
+
+  it('checks a brand conflict from the brands in the posts, and shows a saved channel on the graph', async () => {
+    const user = userEvent.setup();
+    api.fetchRadarMeta.mockResolvedValueOnce({
+      statuses: ['nou', 'de urmărit'], categories: [], tiers: [], key_configured: true,
+      brands: [{ id: 'brand:coca-cola', name: 'Coca-Cola', subcategory: 'soft drinks' }, { id: 'brand:pepsi', name: 'Pepsi', subcategory: 'soft drinks' }],
+    });
+    const withTies = { ...candidate, pipeline: { status: 'de urmărit', notes: 0 },
+      checks: { ...candidate.checks, disclosure: { ...candidate.checks.disclosure, brand_years: [{ brand_id: 'brand:pepsi', year: 2026, videos: 1 }] } } };
+    api.fetchRadarChannel.mockResolvedValue({ ...detail, candidate: withTies });
+    api.checkCreatorConflict.mockResolvedValue({
+      status: 'success', verdict: 'conflict', brand_id: 'brand:coca-cola', brand: 'Coca-Cola', subcategory: 'soft drinks', n_competitors: 3,
+      rule: 'colaborare cu un competitor din aceeași subcategorie în ultimii 1 ani față de 2026',
+      from_posts: { conflicts: [{ brand_id: 'brand:pepsi', brand: 'Pepsi', years: [2026, 2026], videos: 1 }], older: [], same_group: [], brands_read: 1 },
+      from_graph: null,
+    });
+    const onShowOnGraph = vi.fn();
+    render(<YoutubeRadar agentResult={{ ...result, candidates: [withTies] }} onAsk={() => {}} onShowOnGraph={onShowOnGraph} />);
+    await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
+    const section = await screen.findByRole('region', { name: 'Conflict cu un brand' });
+    expect(section).toHaveTextContent('un brand e în graf');
+    await user.selectOptions(within(section).getByRole('combobox'), 'brand:coca-cola');
+    expect(api.checkCreatorConflict).toHaveBeenCalledWith(expect.objectContaining({ brand: 'brand:coca-cola', brandTies: [{ brand_id: 'brand:pepsi', year: 2026, videos: 1 }] }));
+    expect(await within(section).findByText('Conflict cu Coca-Cola')).toBeInTheDocument();
+    expect(within(section).getByRole('link', { name: 'Plăcintă' })).toBeInTheDocument(); // the post that shows it
+    await user.click(screen.getByRole('button', { name: 'Arată pe graf' }));
+    expect(api.saveProspect).toHaveBeenCalledWith('UCa', expect.objectContaining({ brand_ties: [{ brand_id: 'brand:pepsi', year: 2026, videos: 1 }] }), 'youtube');
+    await waitFor(() => expect(onShowOnGraph).toHaveBeenCalledWith('UCa'));
   });
 
   it('analyses the content, then makes a presentation only when asked', async () => {

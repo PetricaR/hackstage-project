@@ -1,0 +1,66 @@
+{
+  "graph": {
+    "entities": 8073,
+    "relations": 13206,
+    "entity_types": 18,
+    "relation_files": 93,
+    "nodes": {
+      "account": 1060,
+      "agency": 51,
+      "audience": 1003,
+      "award": 43,
+      "brand": 166,
+      "brand_group": 53,
+      "campaign": 74,
+      "category": 99,
+      "company": 40,
+      "content": 4440,
+      "deal": 100,
+      "event": 29,
+      "market": 18,
+      "person": 207,
+      "song": 29,
+      "talent": 623,
+      "topic": 30,
+      "unclear": 8
+    },
+    "sources": 237,
+    "evidence_rows": 11592,
+    "data_gaps_logged": 1908
+  },
+  "campaigns": {
+    "listed": 46,
+    "researched_datasets": 46
+  },
+  "talent_score_weights": {
+    "categorie": 0.5,
+    "pagerank": 0.25,
+    "recenta": 0.15,
+    "audienta": 0.1
+  },
+  "forecast": {
+    "n": 319,
+    "creators": 11,
+    "local_median_abs_pct_error": 0.599,
+    "model_median_abs_pct_error": 0.615,
+    "winner": "local",
+    "ci95": [
+      -0.0763,
+      0.0543
+    ]
+  },
+  "forecast_base": {
+    "n": 899,
+    "creators": 11,
+    "local_median_abs_pct_error": 0.585,
+    "model_median_abs_pct_error": 0.641,
+    "winner": "local"
+  },
+  "agent_functions_in_tools": 55,
+  "git": {
+    "commits": 39,
+    "first": "2026-12-12T13:38:00+02:00",
+    "last": "2026-12-13T06:28:34+02:00",
+    "authors": 2
+  }
+}

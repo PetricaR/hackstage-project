@@ -1,5 +1,5 @@
 import React from 'react';
-import { Calculator, Layers, ShieldCheck } from 'lucide-react';
+import { Network, ShieldCheck, Target } from 'lucide-react';
 import { SIGN_IN_URL } from '../lib/api.js';
 import { AiMark } from './ui.jsx';
 
@@ -13,9 +13,9 @@ const OUTCOMES = {
 };
 
 const FEATURES = [
-  { icon: Layers, title: 'Toate portalurile deodată', desc: 'Imobiliare.ro, Storia, OLX și Publi24, cu duplicatele unite.' },
-  { icon: Calculator, title: 'Prețul corect, din comparabile', desc: 'Evaluare după metoda pieței, cu ținta de negociere.' },
-  { icon: ShieldCheck, title: 'Riscul seismic și zona, verificate', desc: 'Registrul seismic, metroul, școlile și parcurile din jur.' },
+  { icon: Network, title: 'Piața de talente, într-un graf', desc: 'Talente, branduri, campanii, agenții și festivaluri, fiecare cu sursa lui.' },
+  { icon: Target, title: 'Talente alese cu scor explicat', desc: 'Potrivirea, influența, recența și audiența, calculate în cod, nu ghicite.' },
+  { icon: ShieldCheck, title: 'Exclusivitățile, verificate', desc: 'Cine a lucrat recent cu un competitor iese din listă, cu motivul spus.' },
 ];
 
 function GoogleMark() {
@@ -40,18 +40,18 @@ export function SignIn({ outcome }) {
     <div className="ob-backdrop flex min-h-dvh w-full flex-col overflow-y-auto pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] pt-[env(safe-area-inset-top)] text-on-surface">
       <header className="mx-auto flex w-full max-w-5xl items-center gap-2 px-4 pt-5 sm:px-8 sm:pt-8">
         <AiMark className="h-6 w-6" />
-        <span className="text-title-lg font-medium tracking-tight">Imobiliare AI</span>
+        <span className="text-title-lg font-medium tracking-tight">WBT Influence Room</span>
       </header>
 
       <main className="mx-auto grid w-full max-w-5xl flex-1 items-center gap-10 px-4 py-10 sm:px-8 lg:grid-cols-[1.25fr_1fr] lg:gap-14">
         <section className="ob-step">
           <h1 className="text-[clamp(2.25rem,1.2rem+2.6vw,3.25rem)] font-medium leading-[1.06] tracking-tight">
-            Găsește apartamentul potrivit.
-            <span className="ai-gradient-text block">Nu doar unul ieftin.</span>
+            De la brief la campanie.
+            <span className="ai-gradient-text block">Cu fiecare cifră verificabilă.</span>
           </h1>
           <p className="mt-5 max-w-xl text-body-lg text-on-surface-variant">
-            Un asistent care caută pe toate portalurile, îți spune cât valorează de fapt un apartament și ce riscuri
-            are, înainte să dai banii.
+            Strategul AI al WBT pentru influencer marketing: audit, hartă de influență, talente, strategie și plan de
+            campanie, pe datele pieței de talente din România.
           </p>
 
           {message && (
@@ -71,8 +71,7 @@ export function SignIn({ outcome }) {
               Continuă cu Google
             </a>
             <p className="max-w-md text-body-sm text-on-surface-variant">
-              Gratuit: 10 mesaje pe zi și o evaluare completă cadou. Folosim doar numele, emailul și poza contului
-              Google; nu cerem acces la Gmail sau Drive.
+              Folosim doar numele, emailul și poza contului Google; nu cerem acces la Gmail sau Drive.
             </p>
           </div>
         </section>

@@ -148,7 +148,13 @@ export const prospectBody = (c) => ({
     interactions_median: c.performance?.interactions_median,
     engagement: c.performance?.engagement, cadence: c.growth?.cadence_per_month, last_upload_days: c.growth?.last_upload_days,
   },
+  // What puts the prospect on the graph's layer: the graph brands in their posts, and their own node when the graph has them.
+  brand_ties: brandTies(c),
+  graph_talent: c.graph_match?.talent_id || null,
 });
+
+/** The graph brands seen in the posts read, by year, as the conflict check and the graph layer take them. */
+export const brandTies = (c) => (c.checks?.disclosure?.brand_years || []).map(({ brand_id, year, videos }) => ({ brand_id, year, videos })).slice(0, 30);
 
 const csvColumns = (p) => [
   [p.one, (c) => c.name], ['link', (c) => c.url], ['recomandare (WBT)', (c) => c.recommendation?.decision], ['motiv', (c) => c.recommendation?.reason],

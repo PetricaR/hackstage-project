@@ -70,6 +70,12 @@ def _backtest(platform: str) -> dict[str, Any] | None:
     return {"at": r.get("at"), "auc_within_tier": r.get("auc_within_tier"), "wbt_scored": r.get("wbt_scored")}
 
 
+def _brands(kg) -> list[dict[str, Any]]:
+    """The graph's brands a conflict can be checked against: those with a subcategory (competitors are in the same one)."""
+    return sorted(({"id": n["id"], "name": n.get("name") or n["id"], "subcategory": (n.get("p") or {}).get("subcategory")}
+                   for n in kg.nodes.values() if n["type"] == "brand" and (n.get("p") or {}).get("subcategory")), key=lambda b: b["name"].lower())
+
+
 @router.get("/api/radar/meta")
 def radar_meta(platform: Platform = "youtube") -> dict[str, Any]:
     from services.youtube_radar import DISCLAIMER, TIERS
@@ -82,13 +88,13 @@ def radar_meta(platform: Platform = "youtube") -> dict[str, Any]:
         ig, kg = _ig_client(), get_kg()
         return {"like_talents": sorted({kg.name(t) for t in roster_accounts(kg, GraphIndex(kg)).values()}), "categories": sorted(kg.taxonomy()),
                 "tiers": list(TIERS), "statuses": prospects.STATUSES, "key_configured": bool(ig.token), "units_today": ig.usage() or 0, "units_budget": 100,
-                "backtest": _backtest(platform), "validation": prospects.validation(platform), "disclaimer": IG_DISCLAIMER}
+                "backtest": _backtest(platform), "validation": prospects.validation(platform), "brands": _brands(kg), "disclaimer": IG_DISCLAIMER}
     c = _client()
     kg = get_kg()
     models = sorted({kg.name(t) for t in kg.wbt_roster for a in kg.accounts.get(t, []) if (a.get("platform") or "").lower() == "youtube" and a.get("platform_id")})
     return {"like_talents": models, "categories": sorted(kg.taxonomy()), "tiers": list(TIERS), "statuses": prospects.STATUSES,
             "key_configured": bool(c.key), "units_today": c.units_today(), "units_budget": c.daily_units,
-            "backtest": _backtest(platform), "validation": prospects.validation(), "disclaimer": DISCLAIMER}
+            "backtest": _backtest(platform), "validation": prospects.validation(), "brands": _brands(kg), "disclaimer": DISCLAIMER}
 
 
 class RadarParams(BaseModel):
@@ -291,12 +297,27 @@ class LastRead(BaseModel):
     last_upload_days: Optional[int] = None
 
 
+class BrandTie(BaseModel):
+    """A graph brand seen in the posts the radar read (its disclosure check's brand_years)."""
+
+    brand_id: str = Field(max_length=120)
+    year: int = Field(ge=2000, le=2100)
+    videos: int = Field(default=1, ge=1, le=1000)
+
+
+def _graph_ties(ties: list[BrandTie]) -> list[dict[str, Any]]:
+    kg = get_kg()
+    return prospects.brand_ties([t.model_dump() for t in ties if kg.nodes.get(t.brand_id, {}).get("type") == "brand"])
+
+
 class ProspectBody(BaseModel):
     status: Optional[str] = None
     note: Optional[str] = Field(default=None, max_length=2000)
     mode: Optional[Literal["recruit", "casting"]] = None
     snapshot: Optional[dict[str, Any]] = None  # what the radar card showed: name, handle, avatar, recommendation, score, read_at
     last_read: Optional[LastRead] = None
+    brand_ties: Optional[list[BrandTie]] = Field(default=None, max_length=prospects.MAX_TIES)
+    graph_talent: Optional[str] = Field(default=None, max_length=120)
 
 
 @router.get("/api/prospects")
@@ -315,7 +336,36 @@ def put_prospect(channel_id: str, body: ProspectBody, platform: Platform = "yout
     snap = {k: v for k, v in (body.snapshot or {}).items() if k in ("name", "handle", "avatar", "recommendation", "score", "read_at")}
     if snap and body.last_read:
         snap["last_read"] = body.last_read.model_dump()
+    if snap and body.brand_ties is not None:
+        snap["brand_ties"] = _graph_ties(body.brand_ties)
+    if snap and "graph_talent" in body.model_fields_set:
+        tid = body.graph_talent
+        snap["graph_talent"] = tid if tid and get_kg().nodes.get(tid, {}).get("type") == "talent" else None
     try:
         return prospects.upsert(channel_id, status=body.status, note=body.note, mode=body.mode, snapshot=snap or None, platform=platform)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+class ConflictBody(BaseModel):
+    brand: str = Field(min_length=1, max_length=120)
+    brand_ties: list[BrandTie] = Field(default_factory=list, max_length=prospects.MAX_TIES)
+    talent_id: Optional[str] = Field(default=None, max_length=120)
+    window_years: int = Field(default=1, ge=0, le=5)
+
+
+@router.post("/api/radar/conflict")
+def radar_conflict(body: ConflictBody) -> dict[str, Any]:
+    """Would this creator clash with a brand: competitors in the posts the radar read, and in the graph when it knows them.
+    Reads nothing from YouTube or Instagram: the brands come from the channel page already open."""
+    res = get_kg().check_creator(body.brand, [t.model_dump() for t in body.brand_ties], body.talent_id, body.window_years)
+    if res["status"] == "not_found":
+        raise HTTPException(status_code=404, detail=f"Brandul „{body.brand}” nu e în graf.")
+    return res
+
+
+@router.get("/api/graph/prospects")
+def graph_prospects() -> dict[str, Any]:
+    """The pipeline of both radars as a layer over the graph. Drawn by the UI, never written into the graph."""
+    rows = [p for platform in prospects.PATTERNS for p in prospects.list_all(platform)]
+    return get_kg().prospect_layer(rows)

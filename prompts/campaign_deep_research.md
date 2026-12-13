@@ -249,6 +249,10 @@ Rules:
 - **Who is in a video is what the video says.** The creator or performer of a video is the name in its title, description or credits. If the title names someone else (another stage name, another artist), use that name, not the one from an article.
 - **Programme campaigns** (mentorship programmes, school programmes, writing camps run over several years): record each edition or chapter separately with its own dates, participants and figures; never merge one edition's figures into another.
 - Copy credit lines with their official spelling; a misspelling in an awards list is never an alias.
+- **Booking sites are not management.** Pages that sell bookings for many artists ("book X for weddings", "contact X booking") are marketplaces: never REPRESENTED_BY.
+- **The spot and the song video are different assets.** A licensed song's own music video has its own crew; credit that crew on the video, not on the campaign, unless the source says the video was made for the campaign.
+- An auto-generated "Topic" upload is audio, not the official video: do not report its views as the video's views.
+- A source you could not open (403, unreadable PDF or Scribd copy, page that did not load) is no evidence: put the claim in `gaps.csv`.
 
 ## 7. ENTITY IDS AND DEDUPLICATION
 

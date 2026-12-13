@@ -46,6 +46,13 @@ sync_secret GEMINI_API_KEY 1
 sync_secret YOUTUBE_API_KEY 0
 sync_secret INSTAGRAM_TOKEN 0
 
+# Google Slides export signs in in the browser: the OAuth web client id is public, so a plain env var.
+# Its "Authorized JavaScript origins" must include the service URL.
+ENV_VARS=()
+GOOGLE_CLIENT_ID="$(grep -E "^GOOGLE_CLIENT_ID=" .env 2>/dev/null | tail -1 | cut -d= -f2- | tr -d "\"' " || true)"
+[[ -n "$GOOGLE_CLIENT_ID" ]] && ENV_VARS+=(--update-env-vars "GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}") \
+  || echo "  GOOGLE_CLIENT_ID not set in .env: Google Slides export off"
+
 # Minimal build context: never ships .env, var/ (private prospects/feedback), venvs or raw scrapes.
 echo "==> Assembling build context"
 CTX="$(mktemp -d)"; trap 'rm -rf "$CTX"' EXIT
@@ -81,7 +88,8 @@ gcloud run deploy "$SERVICE" \
   --concurrency 40 \
   --timeout 3600 \
   --cpu-boost \
-  --set-secrets "$(IFS=,; echo "${SECRETS[*]}")"
+  --set-secrets "$(IFS=,; echo "${SECRETS[*]}")" \
+  ${ENV_VARS[@]+"${ENV_VARS[@]}"}
 
 URL="$(gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT_ID" --format 'value(status.url)')"
 echo "Deployed: $URL"

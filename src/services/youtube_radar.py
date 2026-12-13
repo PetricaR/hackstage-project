@@ -1154,6 +1154,7 @@ def weekly(kg, client: YouTubeClient | None = None, safety_fn=None) -> dict[str,
         if quiet is not None and quiet > 45 and was is not None and was <= 45:
             changes.append({"channel_id": p["channel_id"], "name": name, "kind": "pauză", "label": f"Nicio încărcare de {quiet} zile"})
         prospects.refresh(p["channel_id"], {"name": name, "handle": sn.get("customUrl"), "avatar": ((sn.get("thumbnails") or {}).get("default") or {}).get("url"),
+                                           "brand_ties": prospects.brand_ties(disc["brand_years"]), "graph_talent": (match or {}).get("talent_id"),
                                            "last_read": {"at": now.isoformat(), "subs": subs, "agency": agency["status"], "unmarked": disc["unmarked"],
                                                          "growth": growth["ratio"], "views_median": perf["views_median"], "engagement": perf["engagement"],
                                                          "cadence": growth["cadence_per_month"], "last_upload_days": growth["last_upload_days"]}})

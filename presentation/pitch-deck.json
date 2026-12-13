@@ -1,0 +1,352 @@
+{
+  "title": "WBT Influence Room",
+  "subtitle": "The AI strategist for brand × creator partnerships that shows its work",
+  "theme": "wbt",
+  "author": "Formare AI  ·  HACKSTAGE 2026  ·  Challenge 3: Brand Partnerships",
+  "date": "13.12.2026",
+  "slides": [
+    {
+      "id": "s1",
+      "layout": "title",
+      "kicker": "HACKSTAGE 2026 · BRAND PARTNERSHIPS",
+      "title": "WBT Influence Room",
+      "subtitle": "The AI strategist for brand × creator partnerships that shows its work",
+      "notes": "Hook: every brand asks an agency the same three questions — who fits, who is safe, did it work. We built the strategist that answers them with evidence, in one conversation."
+    },
+    {
+      "id": "s2",
+      "layout": "statement",
+      "kicker": "THE PROBLEM",
+      "title": "Brand–creator deals are still planned from spreadsheets, memory and gut feel",
+      "subtitle": "Who fits the brand? Who just worked for its competitor? Did the last campaign really work? Each answer takes days, and none of them can be checked.",
+      "notes": "Impact (30%). Make it concrete for WBT: an exclusivity conflict discovered after the pitch costs the deal; a talent picked by habit misses the audience."
+    },
+    {
+      "id": "s3",
+      "layout": "kpis",
+      "kicker": "BUILT AT HACKSTAGE",
+      "title": "A working agent on a real map of the Romanian talent market",
+      "metrics": [
+        {
+          "label": "Entities in the knowledge graph",
+          "value": "8,073",
+          "note": "18 types: talents, brands, campaigns, posts, deals…"
+        },
+        {
+          "label": "Relations between them",
+          "value": "13,206"
+        },
+        {
+          "label": "Past campaigns reconstructed",
+          "value": "46",
+          "note": "each with sources and a list of gaps"
+        },
+        {
+          "label": "Talents mapped",
+          "value": "623"
+        }
+      ],
+      "takeaways": [
+        "Every fact keeps its source: 237 sources, 11,592 evidence rows, and 1,908 data gaps logged instead of hidden.",
+        "288 automated tests (backend and UI) run in CI on every pull request."
+      ],
+      "source": "presentation/build/facts.json — counted from data/graph/kg and data/campaigns",
+      "notes": "Functionality (25%). These are counts from the repository, not estimates."
+    },
+    {
+      "id": "s4",
+      "layout": "flow",
+      "kicker": "HOW IT WORKS",
+      "title": "From a brand brief to a campaign report in one conversation",
+      "points": [
+        {
+          "title": "Brief",
+          "text": "Structured. What the text doesn't settle becomes an open question, not a guess."
+        },
+        {
+          "title": "Audit",
+          "text": "The brand's past campaigns, talents, agencies, festivals — and its competitors'."
+        },
+        {
+          "title": "Influence map",
+          "text": "Creators, brands with a shared audience, events and agencies around the brand."
+        },
+        {
+          "title": "Talent shortlist",
+          "text": "Ranked, every score explained, exclusivity conflicts removed with the reason."
+        },
+        {
+          "title": "Strategy & plan",
+          "text": "Pillars, channel mix, KPIs, deliverables per talent, calendar, forecast."
+        },
+        {
+          "title": "Report & export",
+          "text": "Results against KPIs; PowerPoint, Google Slides or an A4 report."
+        }
+      ],
+      "notes": "Seven-step agency workflow (strategy and campaign are two steps). The agent advances on its own and stops only when it needs a human decision: open questions in the brief, and approval of the shortlist."
+    },
+    {
+      "id": "s5",
+      "layout": "screenshot",
+      "kicker": "THE PRODUCT",
+      "title": "Live: a Garnier brief, shortlist and exclusivity check in 48 seconds",
+      "image": "screenshots/02-shortlist-exclusivity.png",
+      "takeaways": [
+        "Each talent comes with a score, audience and reason; the app is in Romanian, like WBT's clients.",
+        "The strongest match is excluded: she worked for Bioderma, a skincare competitor, in 2025.",
+        "The graph draws the conflict (red dashed line) and every step the agent took."
+      ],
+      "notes": "Live demo starts here if we are finalists."
+    },
+    {
+      "id": "s6",
+      "layout": "chart",
+      "kicker": "WHY YOU CAN TRUST THE SHORTLIST",
+      "title": "Talent scores are computed in code: the model cannot change a number",
+      "chart": {
+        "type": "donut",
+        "categories": [
+          "Category fit",
+          "Influence in the graph (PageRank)",
+          "Recency",
+          "Instagram audience"
+        ],
+        "series": [
+          {
+            "name": "Weight",
+            "values": [
+              0.5,
+              0.25,
+              0.15,
+              0.1
+            ]
+          }
+        ],
+        "format": "percent"
+      },
+      "takeaways": [
+        "Talents who worked for a competitor in the same subcategory this year or last are removed, and the reason is shown.",
+        "No audience data? The score uses the other factors and says so.",
+        "The model writes the explanation; the code decides the ranking."
+      ],
+      "source": "src/wbt_agent/kg.py — match_talents weights",
+      "notes": "Originality (20%): most AI tools let the LLM rank; ours cannot, so two runs give the same shortlist."
+    },
+    {
+      "id": "s7",
+      "layout": "statement",
+      "kicker": "WHEN THE EVIDENCE IS THIN",
+      "title": "“Insufficient evidence” is an answer our agent is allowed to give",
+      "subtitle": "A campaign verdict locks when there is no comparable target or baseline. Forecasts come as a P25–P75 range with their method, never as a promise to the brand.",
+      "notes": "This is what makes the output sellable to a brand: nothing in the deck is a number the model made up."
+    },
+    {
+      "id": "s7b",
+      "layout": "screenshot",
+      "kicker": "STRATEGY, PLAN AND FORECAST",
+      "title": "The forecast gives a range and its method, and lists what it could not estimate",
+      "image": "screenshots/03-forecast-p25-p75.png",
+      "takeaways": [
+        "Strategy, campaign plan and forecast in 42 seconds after the shortlist was approved.",
+        "2.29M estimated views, P25–P75 range 1.59M–4.59M, from each creator's own posts.",
+        "Formats without history (Stories, new creators) are listed, not guessed."
+      ],
+      "notes": "Same live session as slide 5 (Garnier SPF, summer 2027)."
+    },
+    {
+      "id": "s7c",
+      "layout": "screenshot",
+      "kicker": "FROM PLAN TO DECK",
+      "title": "One request exports the plan as Markdown, PDF, PowerPoint and Google Slides",
+      "image": "screenshots/05-export-insufficient-evidence.png",
+      "takeaways": [
+        "The deck you are reading was made with this same exporter.",
+        "With no campaign results yet, the report says “insufficient evidence”, not a made-up verdict."
+      ],
+      "notes": "This is the proof for slide 7, live."
+    },
+    {
+      "id": "s8",
+      "layout": "points",
+      "kicker": "BEYOND THE ROSTER",
+      "title": "Scouting, forecasting and compliance in the same room",
+      "points": [
+        {
+          "title": "Creator radar",
+          "text": "YouTube and Instagram radars find rising creators outside the roster and track them as prospects."
+        },
+        {
+          "title": "Honest forecasts",
+          "text": "Back-tested on 899 unseen posts from 11 creators. A model didn't beat each creator's own history, so the app uses the history and shows ranges."
+        },
+        {
+          "title": "Content analysis",
+          "text": "Reads a creator's videos against the ABCD framework: what works, what to fix, where a brand fits naturally."
+        },
+        {
+          "title": "Disclosure check",
+          "text": "Flags collaborations that look unmarked as advertising (ANPC rules), for a human to review before a brand is exposed."
+        }
+      ],
+      "source": "data/forecast/model_comparison.json · src/services/",
+      "notes": "Impact for talents and brands. If asked about the radar: we tested it against WBT's own roster and it did not match (the roster is YouTube-secondary); we chose not to over-fit and validate it forward on real pipeline decisions instead."
+    },
+    {
+      "id": "s9",
+      "layout": "flow",
+      "kicker": "ARCHITECTURE",
+      "title": "Evidence first: data is checked before the agent may use it",
+      "points": [
+        {
+          "title": "Collect",
+          "text": "Instagram, TikTok and YouTube scrapers; Gemini Deep Research on past campaigns."
+        },
+        {
+          "title": "Check",
+          "text": "Post-processing aligns IDs and drops rows that fail the evidence checks."
+        },
+        {
+          "title": "Graph",
+          "text": "A BigQuery property graph, exported so the app runs without a database."
+        },
+        {
+          "title": "Agent",
+          "text": "Google ADK and Gemini; deterministic Python tools; web search only as a last resort."
+        },
+        {
+          "title": "Room",
+          "text": "React UI, answers and graph focus streamed over SSE; exports to PPTX and Slides."
+        }
+      ],
+      "notes": "Applicability (15%): runs on a laptop; research and scraping are Cloud Run jobs."
+    },
+    {
+      "id": "s10",
+      "layout": "table",
+      "kicker": "HOW IT COMPARES",
+      "title": "The only option that is grounded, explainable and end-to-end",
+      "columns": [
+        "",
+        "Agency spreadsheets",
+        "Generic chat AI",
+        "Influencer SaaS",
+        "Influence Room"
+      ],
+      "rows": [
+        [
+          "Romanian market data",
+          "Partial, per person",
+          "No",
+          "Global, thin locally",
+          "Graph with sources"
+        ],
+        [
+          "Exclusivity conflicts",
+          "From memory",
+          "No",
+          "Rarely",
+          "Automatic, with reason"
+        ],
+        [
+          "Explains every score",
+          "—",
+          "No",
+          "Opaque",
+          "Computed in code"
+        ],
+        [
+          "Brief → plan → deck",
+          "Days",
+          "Text only",
+          "Discovery only",
+          "One conversation"
+        ],
+        [
+          "Admits missing data",
+          "Rarely",
+          "Rarely",
+          "Rarely",
+          "Gaps and locked verdicts"
+        ]
+      ],
+      "notes": "Categories, not named products. Our edge is the combination."
+    },
+    {
+      "id": "s11",
+      "layout": "points",
+      "kicker": "HOW WE BUILT IT",
+      "title": "Built with AI, held to engineering standards",
+      "points": [
+        {
+          "title": "AI pair-engineering",
+          "text": "Claude Code as pair engineer: plans written and reviewed before code, then tested. The full conversation history is attached."
+        },
+        {
+          "title": "AI research at scale",
+          "text": "Gemini Deep Research reconstructed 46 campaigns, then code checked every row against its evidence."
+        },
+        {
+          "title": "Tests as guardrails",
+          "text": "288 automated tests and CI on every pull request; no API key needed to run them."
+        },
+        {
+          "title": "Decisions on record",
+          "text": "When a validation failed, we kept the result and changed the plan, instead of tuning the numbers until they looked good."
+        }
+      ],
+      "notes": "Extra-points criterion: AI conversation history is in presentation/ai-conversation-history.md."
+    },
+    {
+      "id": "s12",
+      "layout": "points",
+      "kicker": "IMPACT AND NEXT STEPS",
+      "title": "Ready for a pilot on WBT's next live briefs",
+      "points": [
+        {
+          "title": "For WBT",
+          "text": "A pitch-ready plan in one session instead of days; no exclusivity surprises; scouting beyond the roster."
+        },
+        {
+          "title": "For brands",
+          "text": "A shortlist they can audit, results measured against KPIs, and disclosure risks flagged early."
+        },
+        {
+          "title": "For talents",
+          "text": "Content feedback they can act on, and partnerships that fit their audience."
+        },
+        {
+          "title": "Next 90 days",
+          "text": "Pilot on 3 live briefs; login and roles; month-level exclusivity from contracts; Meta and YouTube API approvals."
+        }
+      ],
+      "notes": "Applicability: what it takes to put this in production at WBT."
+    },
+    {
+      "id": "s13",
+      "layout": "closing",
+      "kicker": "WBT INFLUENCE ROOM",
+      "title": "Brief to plan. Every number traceable.",
+      "takeaways": [
+        "One conversation from a brand brief to a campaign plan and deck.",
+        "Scores and forecasts computed in code, grounded in a graph of the Romanian market.",
+        "Honest by design: open questions, data gaps and locked verdicts."
+      ],
+      "points": [
+        {
+          "title": "Try it",
+          "text": "make setup && make dev"
+        },
+        {
+          "title": "Read it",
+          "text": "github.com/PetricaR/hackstage-project"
+        },
+        {
+          "title": "Pilot it",
+          "text": "3 live WBT briefs"
+        }
+      ],
+      "subtitle": "Formare AI · HACKSTAGE 2026 · github.com/PetricaR/hackstage-project"
+    }
+  ]
+}

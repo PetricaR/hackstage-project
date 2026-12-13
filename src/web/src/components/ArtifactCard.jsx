@@ -1,5 +1,6 @@
 import React from 'react';
 import { Download, ExternalLink, FileSpreadsheet, FileText, FolderOpen } from 'lucide-react';
+import { fetchAgentInfo } from '../lib/api.js';
 import { hostLabel } from '../lib/format.js';
 import { cx } from './ui.jsx';
 
@@ -75,7 +76,10 @@ function DeckArtifactCard({ artifact }) {
     try {
       const { deck, slides: mod } = ready.current;
       if (!deck || !mod) throw new Error('Prezentarea se încarcă încă. Încearcă din nou peste o clipă.');
-      const made = await mod.openDeckInGoogleSlides(deck, artifact.google_client_id || undefined);
+      // Decks saved before GOOGLE_CLIENT_ID was set carry null: ask the server for the current one.
+      const clientId = artifact.google_client_id
+        || (await fetchAgentInfo().then((i) => i.google_client_id, () => null));
+      const made = await mod.openDeckInGoogleSlides(deck, clientId || undefined);
       if (made.webViewLink) window.open(made.webViewLink, '_blank', 'noopener');
       setMsg(made.note || 'Prezentarea a fost creată în Google Slides.');
     } catch (e) {

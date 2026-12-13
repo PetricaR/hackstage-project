@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (3)
-- `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` → `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` (campaign_key)
 - `campaign:GR20-LIDL-3INIMI` → `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` (campaign_key)
+- `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` → `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` (campaign_key)
 - `company:ngm-production` → `agency:ngm-creative` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (14)

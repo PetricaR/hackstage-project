@@ -651,6 +651,7 @@ def weekly(kg, client: InstagramClient | None = None) -> dict[str, Any]:
         if quiet is not None and quiet > 45 and was is not None and was <= 45:
             changes.append({**row, "kind": "pauză", "label": f"Nicio postare de {quiet} zile"})
         prospects.refresh(h, {"name": c["name"], "handle": c["handle"], "avatar": c["avatar"],
+                              "brand_ties": prospects.brand_ties(disc["brand_years"]), "graph_talent": (c["graph_match"] or {}).get("talent_id"),
                               "last_read": {"at": c["read_at"], "subs": subs, "agency": agency["status"], "unmarked": disc["unmarked"], "growth": growth["ratio"],
                                             "views_median": c["performance"]["views_median"],
                                             "interactions_median": c["performance"]["interactions_median"], "engagement": c["performance"]["engagement"],

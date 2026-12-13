@@ -45,7 +45,11 @@ MMB_URL = "https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/"
 MMB_DATE = "2026-11-10"
 LABEL_ID, MGMT_ID = "company:global-records", "agency:wbt"
 # Same company under two prefixes in different campaigns: keep one ID.
-ID_ALIASES = {"agency:loops-production": "company:loops-production", "agency:loops": "company:loops-production"}
+ID_ALIASES = {"agency:loops-production": "company:loops-production", "agency:loops": "company:loops-production",
+              # Global Talent United is WBT's former name: one agency, one ID.
+              "agency:global-talent-united": "agency:wbt", "agency:gtu": "agency:wbt",
+              # The MMB / press "UM" is UM Romania (Universal McCann), not McCann.
+              "agency:um": "agency:um-romania", "agency:universal-mccann": "agency:um-romania"}
 PLATFORM_ID_RE = {"youtube": re.compile(r"UC[\w-]{22}"), "spotify": re.compile(r"[A-Za-z0-9]{22}")}
 # Crew roles in video credits: the person worked on the shoot, not necessarily for the production company.
 CREW_RE = re.compile(r"\b(dop|director of photography|1st ad|assistant director|gaffer|key grip|focus puller|photographer|"

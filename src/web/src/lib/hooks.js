@@ -47,7 +47,7 @@ export function useStableCallback(fn) {
   return useCallback((...args) => ref.current(...args), []);
 }
 
-const THEME_KEY = 'imobiliare_studio_theme';
+const THEME_KEY = 'wbt_studio_theme';
 const THEME_ORDER = ['system', 'light', 'dark'];
 
 export function useTheme() {

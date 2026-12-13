@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowLeft, ChevronDown, Copy, ExternalLink, Mail, MessageSquarePlus } from 'lucide-react';
-import { fetchRadarChannel } from '../../lib/api.js';
+import { ArrowLeft, ChevronDown, Copy, ExternalLink, Mail, MessageSquarePlus, Share2 } from 'lucide-react';
+import { checkCreatorConflict, fetchRadarChannel } from '../../lib/api.js';
 import { Button, Spinner, cx } from '../ui.jsx';
-import { CHECKS, cadence, capital, compact, dateTime, day, daysAgo, duration, interactionsOf, nicheLabel, num, onInteractions, pct, postUrl, score100, usePlatform, versusTier } from './format.js';
+import { CHECKS, FIELD, brandTies, cadence, capital, compact, dateTime, day, daysAgo, duration, interactionsOf, nicheLabel, num, onInteractions, pct, postUrl, score100, usePlatform, versusTier } from './format.js';
 import { Avatar, CheckIcon, Decision, ErrorLine, PipelineSelect, Segmented, Stat, Trend, rangeNote } from './parts.jsx';
 import { ContentAnalysis } from './ContentAnalysis.jsx';
 import { UploadsChart } from './UploadsChart.jsx';
@@ -27,8 +27,9 @@ function Section({ title, aside, children }) {
 /**
  * One channel in depth. `target` is { ref, card?, benchmark?, mode, category, brand }: the card of a search keeps its score and
  * verdict (they were computed against that search); a pasted link or a pipeline row gets its own.
+ * `brands` are the graph's brands, for the conflict check; `onShowOnGraph(c)` points at a saved channel on the graph.
  */
-export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, onSave, onNote, onAsk, onLoaded, onNotify }) {
+export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, onSave, onNote, onAsk, onLoaded, onNotify, brands, onShowOnGraph }) {
   const p = usePlatform();
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
@@ -60,12 +61,13 @@ export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, o
           <Spinner className="h-4 w-4 text-primary" /> Citesc {p.the} și îl verific…
         </p>
       )}
-      {c && <Body c={c} d={d} loading={!data && !error} benchmark={target.benchmark} prospect={data?.prospect} statuses={statuses} onSave={onSave} onNote={onNote} onAsk={onAsk} onNotify={onNotify} disclaimer={data?.disclaimer} />}
+      {c && <Body c={c} d={d} loading={!data && !error} benchmark={target.benchmark} prospect={data?.prospect} statuses={statuses} onSave={onSave} onNote={onNote} onAsk={onAsk} onNotify={onNotify} disclaimer={data?.disclaimer}
+        brands={brands} brand={target.brand} onShowOnGraph={onShowOnGraph} />}
     </div>
   );
 }
 
-function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, onAsk, onNotify, disclaimer }) {
+function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, onAsk, onNotify, disclaimer, brands, brand, onShowOnGraph }) {
   const p = usePlatform();
   const { growth: g = {}, performance: perf = {}, stats: st = {}, checks = {}, contacts = {} } = c;
   const [allCollabs, setAllCollabs] = useState(false);
@@ -92,6 +94,12 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
           <PipelineSelect c={c} statuses={statuses} onSave={onSave} />
           <Button size="sm" variant="tonal" icon={Mail} onClick={() => onAsk(c, 'contact')}>Scrie primul mesaj</Button>
           <Button size="sm" variant="text" icon={MessageSquarePlus} onClick={() => onAsk(c)}>Întreabă agentul</Button>
+          {onShowOnGraph && (
+            <Button size="sm" variant="text" icon={Share2} aria-disabled={c.pipeline ? undefined : 'true'} className="aria-disabled:cursor-default aria-disabled:text-on-surface/38 aria-disabled:hover:bg-transparent" onClick={() => c.pipeline && onShowOnGraph(c)}
+              data-tooltip={c.pipeline ? 'Lângă brandurile din graf văzute în postările lui; nu intră în graf' : `Apare pe graf după ce adaugi ${p.the} în pipeline`}>
+              Arată pe graf
+            </Button>
+          )}
           <a href={c.url} target="_blank" rel="noopener noreferrer" className="inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-label-md text-primary hover:bg-primary/8">
             <ExternalLink aria-hidden="true" className="h-4 w-4" /> {p.name}
           </a>
@@ -172,6 +180,8 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
         </Section>
       )}
 
+      {brands?.length > 0 && c.checks?.disclosure && <BrandConflict c={c} collabs={d?.collabs} brands={brands} initial={brand} />}
+
       <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,19rem),1fr))] gap-4">
         <Section title="Verificări">
           <ul role="list" className="space-y-2 text-body-sm text-on-surface">
@@ -231,6 +241,117 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
       )}
       <p className="text-label-sm text-on-surface-variant">Citit de pe {p.name} la {dateTime(c.read_at)}. {disclaimer}</p>
     </>
+  );
+}
+
+const years = ([a, b]) => (a === b ? `${a}` : `${a}–${b}`);
+const VERDICT = {
+  conflict: ['red', (r) => `Conflict cu ${r.brand}`],
+  warning: ['yellow', () => 'Doar colaborări mai vechi cu competitori: de discutat cu brandul'],
+  ok: ['green', (r) => `Niciun competitor al ${r.brand} printre brandurile văzute`],
+};
+
+/**
+ * Would this creator clash with a brand: the competitors (same subcategory, another group) among the graph brands seen in the
+ * posts read, and the graph's own ties when it knows the creator. Calls neither YouTube nor Instagram: the brands are on the page already.
+ */
+function BrandConflict({ c, collabs, brands, initial }) {
+  const p = usePlatform();
+  const start = brands.find((b) => b.id === initial || b.name === initial)?.id || '';
+  const [brand, setBrand] = useState(start);
+  const [state, setState] = useState({ busy: false, error: '', result: null });
+  const ties = brandTies(c);
+  const talentId = c.graph_match?.talent_id;
+  useEffect(() => {
+    if (!brand) return setState({ busy: false, error: '', result: null });
+    const ctrl = new AbortController();
+    setState((s) => ({ ...s, busy: true, error: '' }));
+    checkCreatorConflict({ brand, brandTies: ties, talentId, signal: ctrl.signal })
+      .then((result) => !ctrl.signal.aborted && setState({ busy: false, error: '', result }))
+      .catch((e) => !ctrl.signal.aborted && setState({ busy: false, error: e.message, result: null }));
+    return () => ctrl.abort();
+  }, [brand, c.channel_id, c.read_at]);
+
+  const groups = Object.entries(brands.reduce((acc, b) => ((acc[b.subcategory] ||= []).push(b), acc), {})).sort(([a], [b]) => a.localeCompare(b));
+  const r = state.result;
+  const posts = r?.from_posts;
+  const graph = r?.from_graph;
+  const noCompetitors = r && r.n_competitors === 0;
+  const [tone, say] = noCompetitors ? ['unknown', () => `Graful nu știe competitori ai ${r.brand} (${r.subcategory}): verificarea nu are cu ce compara`] : VERDICT[r?.verdict] || [];
+  const videosOf = (name) => (collabs || []).filter((x) => x.brands.includes(name)).slice(0, 3);
+  const Row = ({ x, older }) => (
+    <li>
+      <p>
+        <span className="font-medium">{x.brand}</span> · {years(x.years)} · {x.videos === 1 ? `1 ${p.upload}` : `${x.videos} ${p.uploads}`}
+        {older && <span className="text-on-surface-variant"> · mai vechi de fereastra regulii</span>}
+      </p>
+      {videosOf(x.brand).length > 0 && (
+        <ul className="list-disc pl-4 text-on-surface-variant">
+          {videosOf(x.brand).map((v) => <li key={v.id}><a href={postUrl(v)} target="_blank" rel="noopener noreferrer" className="hover:text-primary hover:underline">{v.title}</a> · {day(v.published)}</li>)}
+        </ul>
+      )}
+    </li>
+  );
+  return (
+    <Section title="Conflict cu un brand"
+      aside={
+        <label className="flex min-w-0 items-center gap-2 text-body-sm text-on-surface-variant">
+          <span className="shrink-0">Pentru</span>
+          <select value={brand} onChange={(e) => setBrand(e.target.value)} className={cx(FIELD, 'min-w-0 max-w-[16rem]')}>
+            <option value="">alege un brand din graf…</option>
+            {groups.map(([sub, bs]) => (
+              <optgroup key={sub} label={sub}>{bs.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}</optgroup>
+            ))}
+          </select>
+        </label>
+      }>
+      {!brand && (
+        <p className="text-body-sm text-on-surface-variant">
+          Alege brandul campaniei: verific dacă {p.the} a lucrat recent cu un competitor al lui (aceeași subcategorie, alt grup).
+          {' '}{ties.length ? `Din postările citite, ${ties.length === 1 ? 'un brand e' : `${new Set(ties.map((t) => t.brand_id)).size} branduri sunt`} în graf.` : 'În postările citite nu e niciun brand din graf.'}
+          {talentId && ` Graful îl are deja ca talent (${c.graph_match.name}): adaug și legăturile de acolo.`}
+        </p>
+      )}
+      {state.busy && <p role="status" className="flex items-center gap-2 text-body-sm text-on-surface-variant"><Spinner className="h-4 w-4 text-primary" /> Verific…</p>}
+      <ErrorLine error={state.error} />
+      {r && !state.busy && (
+        <div className="space-y-3 text-body-sm text-on-surface">
+          <p className="flex items-start gap-2 text-body-md"><CheckIcon status={tone} />{say(r)}</p>
+          {(posts.conflicts.length > 0 || posts.older.length > 0) && (
+            <div>
+              <h4 className="text-label-lg text-on-surface-variant">Din postările citite</h4>
+              <ul role="list" className="mt-1 space-y-2">
+                {posts.conflicts.map((x) => <Row key={x.brand_id} x={x} />)}
+                {posts.older.map((x) => <Row key={x.brand_id} x={x} older />)}
+              </ul>
+            </div>
+          )}
+          {graph && (graph.conflicts.length > 0 || graph.older_or_same_group.some((x) => !x.same_group)) && (
+            <div>
+              <h4 className="text-label-lg text-on-surface-variant">Din graf ({graph.talent})</h4>
+              <ul role="list" className="mt-1 space-y-2">
+                {[...graph.conflicts, ...graph.older_or_same_group.filter((x) => !x.same_group)].map((x) => (
+                  <li key={`${x.brand_id}${x.years}`}>
+                    <p><span className="font-medium">{x.brand}</span> · {years(x.years.map((y) => y ?? '?'))}{!graph.conflicts.includes(x) && <span className="text-on-surface-variant"> · mai vechi de fereastra regulii</span>}</p>
+                    {x.evidence?.filter((e) => e.source_url).slice(0, 2).map((e) => (
+                      <a key={e.source_url} href={e.source_url} target="_blank" rel="noopener noreferrer" className="block truncate text-on-surface-variant hover:text-primary hover:underline">{e.source_url.replace(/^https?:\/\//, '')}</a>
+                    ))}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {(posts.same_group.length > 0 || graph?.older_or_same_group.some((x) => x.same_group)) && (
+            <p className="text-on-surface-variant">
+              Același grup cu {r.brand} (nu e conflict): {[...new Set([...posts.same_group, ...(graph?.older_or_same_group || []).filter((x) => x.same_group)].map((x) => x.brand))].join(', ')}.
+            </p>
+          )}
+          <p className="text-label-sm text-on-surface-variant">
+            Regula: {r.rule}. Se văd doar brandurile din graf numite în ultimele {c.videos_read} {p.uploads}; o colaborare cu un brand pe care graful nu-l are, sau una nedeclarată, nu apare aici.
+          </p>
+        </div>
+      )}
+    </Section>
   );
 }
 

@@ -369,6 +369,77 @@ class KnowledgeGraph:
             "results": out,
         }
 
+    def check_creator(self, brand: str, brand_ties: Iterable[dict], talent_id: str | None = None, window_years: int = 1) -> dict[str, Any]:
+        """The exclusivity rule of `check_exclusivity`, for a creator the radar read: their brands come from the posts
+        it read ({brand_id, year, videos}), plus the graph's own ties when the creator is already a talent of it."""
+        bid = self.resolve(brand, "brand")
+        if not bid:
+            return {"status": "not_found", "brand": brand}
+        ref = self.ref_year
+        comps, sibs = set(self.competitors(bid)), set(self.siblings(bid))
+        years: dict[str, list[int]] = defaultdict(list)
+        videos: dict[str, int] = defaultdict(int)
+        for t in brand_ties:
+            b, y = t.get("brand_id"), t.get("year")
+            if self.nodes.get(b, {}).get("type") == "brand" and isinstance(y, int):
+                years[b].append(y)
+                videos[b] += int(t.get("videos") or 1)
+        conflicts, older, same_group = [], [], []
+        for b, ys in years.items():
+            rec = {"brand_id": b, "brand": self.name(b), "years": [min(ys), max(ys)], "videos": videos[b]}
+            if b == bid:
+                continue  # the brand itself: a returning creator, not a conflict
+            if b in comps:
+                (conflicts if ref - max(ys) <= window_years else older).append(rec)
+            elif b in sibs:
+                same_group.append(rec)
+        tid = talent_id if talent_id in self.nodes and self.nodes[talent_id]["type"] == "talent" else None
+        graph = self.check_exclusivity([tid], bid, window_years)["results"][0] if tid else None
+        status = "conflict" if conflicts or (graph or {}).get("status") == "conflict" else (
+            "warning" if older or (graph or {}).get("status") == "warning" else "ok")
+        return {
+            "status": "success",
+            "verdict": status,
+            "brand_id": bid,
+            "brand": self.name(bid),
+            "subcategory": self.props(bid).get("subcategory"),
+            "n_competitors": len(comps),
+            "rule": f"colaborare cu un competitor din aceeași subcategorie în ultimii {window_years} ani față de {ref}",
+            "from_posts": {"conflicts": conflicts, "older": older, "same_group": same_group, "brands_read": len(years)},
+            "from_graph": graph,
+        }
+
+    def prospect_layer(self, rows: Iterable[dict]) -> dict[str, Any]:
+        """The radar's prospects as a layer over the graph, never part of it: a node each, tied to the graph's brands
+        they were seen with, and to their own talent node when the graph already has them."""
+        nodes, edges, unplaced = [], [], 0
+        for p in rows:
+            platform = p.get("platform", "youtube")
+            pid = f"prospect:{'ig' if platform == 'instagram' else 'yt'}:{p['channel_id']}"
+            ties: dict[str, dict] = {}
+            for t in p.get("brand_ties") or []:
+                b, y = t.get("brand_id"), t.get("year")
+                if self.nodes.get(b, {}).get("type") != "brand":
+                    continue
+                cur = ties.setdefault(b, {"s": pid, "o": b, "pred": "SEEN_WITH", "year": y, "videos": 0})
+                cur["videos"] += int(t.get("videos") or 1)
+                if isinstance(y, int) and (cur["year"] is None or y > cur["year"]):
+                    cur["year"] = y
+            talent = p.get("graph_talent") if self.nodes.get(p.get("graph_talent") or "", {}).get("type") == "talent" else None
+            if talent:
+                edges.append({"s": pid, "o": talent, "pred": "SAME_AS"})
+            edges += ties.values()
+            if not ties and not talent:
+                unplaced += 1
+            nodes.append({
+                "id": pid, "platform": platform, "channel_id": p["channel_id"],
+                "name": p.get("name") or p.get("handle") or p["channel_id"],  # the name is blanked after 30 days
+                "status": p["status"], "decision": ((p.get("radar") or {}).get("recommendation") or {}).get("decision"),
+                "talent": talent, "wbt": talent in self.wbt_roster if talent else False,
+                "anchors": [talent] if talent else sorted(ties),
+            })
+        return {"nodes": nodes, "edges": edges, "unplaced": unplaced}
+
     def match_talents(
         self,
         brand: str | None = None,

@@ -333,6 +333,18 @@ export function saveProspect(channelId, body, platform) {
   return request(`/api/prospects/${encodeURIComponent(channelId)}?${queryString({ platform })}`, { method: 'PUT', body, errorLabel: 'Nu am putut salva prospectul' });
 }
 
+/** The pipeline of both radars, as a layer over the graph: { nodes, edges, unplaced }. Never part of the graph itself. */
+export function fetchProspectLayer({ signal } = {}) {
+  return request('/api/graph/prospects', { errorLabel: 'Nu am putut încărca prospecții pe graf', signal });
+}
+
+/** Would a creator clash with a graph brand: `brandTies` are the graph brands seen in their posts ({ brand_id, year, videos }). */
+export function checkCreatorConflict({ brand, brandTies, talentId, signal }) {
+  return request('/api/radar/conflict', {
+    method: 'POST', body: { brand, brand_ties: brandTies || [], talent_id: talentId || null }, errorLabel: 'Verificarea conflictului a eșuat', signal,
+  });
+}
+
 export const PROSPECTS_CSV_URL = `${API_BASE}/api/prospects/export.csv`;
 
 // A campaign's or a brand's dossier (kind: 'campaign' | 'brand').

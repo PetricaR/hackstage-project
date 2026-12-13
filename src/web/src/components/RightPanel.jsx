@@ -26,6 +26,9 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, instagram, t
   const [unseen, setUnseen] = useState({}); // by tab: the agent found something there
   const [focusChannel, setFocusChannel] = useState({});
   const [focusNode, setFocusNode] = useState(null);
+  const [focusProspect, setFocusProspect] = useState(null); // { id, n }: a radar channel shown on the graph's prospect layer
+  const [openRequest, setOpenRequest] = useState({}); // by radar tab, { ref, n }: a prospect clicked on the graph
+  const [pipelineVersion, setPipelineVersion] = useState(0);
   const lastDossier = useRef(dossier?.key);
   const lastKeys = useRef({ radar: radar?.key, instagram: instagram?.key });
   const tabRefs = useRef({});
@@ -57,6 +60,16 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, instagram, t
     setFocusNode((f) => ({ id, n: (f?.n || 0) + 1 }));
     open('graph');
   };
+  const showProspectOnGraph = (platform) => (cid) => {
+    setFocusProspect((f) => ({ id: `prospect:${platform === 'instagram' ? 'ig' : 'yt'}:${cid}`, n: (f?.n || 0) + 1 }));
+    open('graph');
+  };
+  const openProspect = (p) => {
+    const id = p.platform === 'instagram' ? 'instagram' : 'radar';
+    setOpenRequest((r) => ({ ...r, [id]: { ref: p.channel_id, n: (r[id]?.n || 0) + 1 } }));
+    open(id);
+  };
+  const pipelineChanged = () => setPipelineVersion((v) => v + 1);
   const onKeyDown = (e) => {
     const i = TABS.findIndex((t) => t.id === tab);
     const next = e.key === 'ArrowRight' ? TABS[(i + 1) % TABS.length] : e.key === 'ArrowLeft' ? TABS[(i - 1 + TABS.length) % TABS.length] : null;
@@ -98,13 +111,16 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, instagram, t
         ))}
       </div>
       <div role="tabpanel" id="rp-panel-graph" aria-labelledby="rp-tab-graph" hidden={tab !== 'graph'} className="relative min-h-0 flex-1">
-        <GraphPanel mode={mode} onSelect={onSelect} onClose={onClose} trace={trace} talents={talents} radar={radar?.data} instagram={instagram?.data} onOpenChannel={openChannel} focusNode={focusNode} />
+        <GraphPanel mode={mode} onSelect={onSelect} onClose={onClose} trace={trace} talents={talents} radar={radar?.data} instagram={instagram?.data} onOpenChannel={openChannel} focusNode={focusNode}
+          focusProspect={focusProspect} onOpenProspect={openProspect} pipelineVersion={pipelineVersion} />
       </div>
       <div role="tabpanel" id="rp-panel-radar" aria-labelledby="rp-tab-radar" hidden={tab !== 'radar'} className="min-h-0 flex-1">
-        <YoutubeRadar agentResult={radar?.data} focusChannel={focusChannel.radar} onAsk={onAsk} onNotify={onNotify} />
+        <YoutubeRadar agentResult={radar?.data} focusChannel={focusChannel.radar} openRequest={openRequest.radar} onAsk={onAsk} onNotify={onNotify}
+          onShowOnGraph={showProspectOnGraph('youtube')} onPipelineChange={pipelineChanged} />
       </div>
       <div role="tabpanel" id="rp-panel-instagram" aria-labelledby="rp-tab-instagram" hidden={tab !== 'instagram'} className="min-h-0 flex-1">
-        <InstagramRadar agentResult={instagram?.data} focusChannel={focusChannel.instagram} onAsk={onAsk} onNotify={onNotify} />
+        <InstagramRadar agentResult={instagram?.data} focusChannel={focusChannel.instagram} openRequest={openRequest.instagram} onAsk={onAsk} onNotify={onNotify}
+          onShowOnGraph={showProspectOnGraph('instagram')} onPipelineChange={pipelineChanged} />
       </div>
       <div role="tabpanel" id="rp-panel-dossier" aria-labelledby="rp-tab-dossier" hidden={tab !== 'dossier'} className="min-h-0 flex-1">
         <DossierPanel dossier={dossier} onFocusNode={showOnGraph} />

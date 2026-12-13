@@ -89,3 +89,47 @@ def test_category_names_are_matched_loosely_and_never_crash():
     assert match_talents(category="xyz")["status"] == "error"
     empty = match_talents(category="NGO", roster="wbt")
     assert empty["status"] == "success" and "excluded_conflicts" in empty
+
+
+def test_creator_conflict_from_posts_and_graph():
+    kg = get_kg()
+    ties = [{"brand_id": "brand:pepsi", "year": kg.ref_year, "videos": 2},
+            {"brand_id": "brand:fanta", "year": kg.ref_year},  # same group as Coca-Cola: a note, not a conflict
+            {"brand_id": "brand:coca-cola", "year": kg.ref_year},  # the brand itself
+            {"brand_id": "brand:nu-exista", "year": kg.ref_year}]  # not in the graph: ignored
+    res = kg.check_creator("Coca-Cola", ties)
+    assert res["verdict"] == "conflict"
+    assert [c["brand"] for c in res["from_posts"]["conflicts"]] == ["Pepsi"]
+    assert res["from_posts"]["conflicts"][0]["videos"] == 2
+    assert [c["brand"] for c in res["from_posts"]["same_group"]] == ["Fanta"]
+    assert res["from_posts"]["brands_read"] == 3 and res["from_graph"] is None
+
+
+def test_creator_old_competitor_is_warning_and_graph_ties_count():
+    kg = get_kg()
+    res = kg.check_creator("Coca-Cola", [{"brand_id": "brand:pepsi", "year": kg.ref_year - 4}])
+    assert res["verdict"] == "warning" and not res["from_posts"]["conflicts"]
+    # A creator the graph already has: its own ties decide too (Alina Ceusan worked with H&M, a Motivi competitor).
+    tid = kg.resolve("Alina Ceusan", "talent")
+    res = kg.check_creator("Motivi", [], tid)
+    assert res["verdict"] == "conflict" and res["from_graph"]["status"] == "conflict"
+    assert kg.check_creator("brand inexistent", [])["status"] == "not_found"
+
+
+def test_prospect_layer_stays_outside_the_graph():
+    kg = get_kg()
+    n_nodes, n_edges = len(kg.nodes), len(kg.edges)
+    tid = kg.resolve("Alina Ceusan", "talent")
+    layer = kg.prospect_layer([
+        {"channel_id": "UCaaaaaaaaaaaaaaaaaaaaaa", "status": "nou", "name": "Nou",
+         "brand_ties": [{"brand_id": "brand:pepsi", "year": 2025}, {"brand_id": "brand:pepsi", "year": 2026, "videos": 3}, {"brand_id": "brand:nu-exista", "year": 2026}]},
+        {"channel_id": "alina", "platform": "instagram", "status": "contactat", "graph_talent": tid},
+        {"channel_id": "UCbbbbbbbbbbbbbbbbbbbbbb", "status": "nou"},  # name blanked after 30 days, no ties
+    ])
+    a, b, c = layer["nodes"]
+    assert a["id"] == "prospect:yt:UCaaaaaaaaaaaaaaaaaaaaaa" and a["anchors"] == ["brand:pepsi"]
+    assert [e for e in layer["edges"] if e["s"] == a["id"]] == [{"s": a["id"], "o": "brand:pepsi", "pred": "SEEN_WITH", "year": 2026, "videos": 4}]
+    assert b["id"] == "prospect:ig:alina" and b["anchors"] == [tid] and b["talent"] == tid
+    assert c["name"] == "UCbbbbbbbbbbbbbbbbbbbbbb" and c["anchors"] == []
+    assert layer["unplaced"] == 1
+    assert (len(kg.nodes), len(kg.edges)) == (n_nodes, n_edges)

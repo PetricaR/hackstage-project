@@ -124,7 +124,7 @@ function AccountSummary({ account, onBuyCredits }) {
         </button>
       ) : (
         <p className="mt-1.5 text-body-sm text-on-surface-variant">
-          1 credit = evaluarea completă și raportul PDF ale unui anunț. Pachetele de credite vin în curând.
+          1 credit = raportul complet al unei campanii. Pachetele de credite vin în curând.
         </p>
       )}
     </section>

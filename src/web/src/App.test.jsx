@@ -85,7 +85,7 @@ function mockBackend({ sessions = [], streams = [], info = AGENT_INFO } = {}) {
   return calls;
 }
 
-describe('Imobiliare AI — Agent UI', () => {
+describe('WBT Influence Room — Agent UI', () => {
   beforeEach(() => {
     window.localStorage.clear();
   });
@@ -506,7 +506,7 @@ describe('Public Studio account', () => {
     mockPublic({ info: () => json({ detail: 'Conectează-te cu Google' }, false, 401) });
     render(<App />);
 
-    expect(await screen.findByRole('heading', { name: /Găsește apartamentul potrivit/ })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { name: /De la brief la campanie/ })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Continuă cu Google' })).toHaveAttribute('href', '/auth/google');
     expect(screen.getByRole('alert')).toHaveTextContent('Ai anulat conectarea cu Google.');
     expect(window.location.search).toBe('');

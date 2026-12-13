@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ExternalLink, Info, ListTree, SlidersHorizontal, X } from 'lucide-react';
+import { ExternalLink, Info, ListTree, Radar, SlidersHorizontal, X } from 'lucide-react';
+import { fetchProspectLayer } from '../lib/api.js';
 import { STAGE_CSS, createGraphStage, namedEntities } from '../lib/graphStage.js';
+import { PROSPECT_CSS, createProspectLayer } from '../lib/prospectLayer.js';
 import { AgentTrace } from './AgentTrace.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
@@ -37,10 +39,17 @@ const MIN_STEP_MS = 900; // graph queries take milliseconds: hold each step long
 /**
  * The knowledge graph: the main area on desktop, a drawer on small screens. `trace` is the agent's
  * last turn, { id, live, steps }: each step is played on the graph as it happens, one after another.
+ *
+ * The radar's pipeline can be laid over it (`createProspectLayer`): `focusProspect` ({ id, n }) turns that layer on and
+ * points at one prospect, `onOpenProspect(node)` opens a clicked one in its radar, and a new `pipelineVersion` reloads the layer.
  */
-export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, instagram, onOpenChannel, focusNode }) {
+export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, instagram, onOpenChannel, focusNode, focusProspect, onOpenProspect, pipelineVersion }) {
   const frameRef = useRef(null);
   const stageRef = useRef(null);
+  const layerRef = useRef(null);
+  const onOpenProspectRef = useRef(onOpenProspect);
+  onOpenProspectRef.current = onOpenProspect;
+  const [layer, setLayer] = useState({ on: false, loading: false, n: 0, hidden: 0, error: '', missing: '' });
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const playRef = useRef({ id: null, seen: new Set(), queue: [], timer: 0 });
@@ -64,6 +73,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
   const leaveStage = () => {
     stopPlaying();
     stageRef.current?.clear();
+    layerRef.current?.unfocus();
     setCurrentId('');
     setNote(null);
   };
@@ -154,6 +164,47 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
 
   useEffect(() => () => clearTimeout(playRef.current.timer), []);
 
+  // The pipeline over the graph. Read again each time it is turned on: a channel saved in the radar since shows up.
+  const loadLayer = async (focusId) => {
+    setLayer((l) => ({ ...l, on: true, loading: true, error: '', missing: '' }));
+    layerRef.current.toggle(true);
+    try {
+      const data = await fetchProspectLayer();
+      layerRef.current.set(data);
+      let missing = '';
+      if (focusId) {
+        const around = layerRef.current.focus(focusId);
+        if (around.length) {
+          stopPlaying();
+          stageRef.current.finish();
+          steeringRef.current = true;
+          stageRef.current.show({ nodes: around, primary: around });
+          steeringRef.current = false;
+          setCurrentId('');
+          setNote(null);
+        } else {
+          const p = data.nodes.find((x) => x.id === focusId);
+          missing = p ? `„${p.name}” nu are încă branduri din graf în postările citite, așa că nu are lângă ce sta pe hartă.` : 'Canalul nu e în pipeline: salvează-l întâi.';
+        }
+      }
+      setLayer({ on: true, loading: false, n: data.nodes.length, hidden: layerRef.current.hidden(), error: '', missing });
+    } catch (e) {
+      setLayer((l) => ({ ...l, loading: false, error: e.message }));
+    }
+  };
+  const toggleLayer = () => {
+    if (layer.on) {
+      layerRef.current.toggle(false);
+      setLayer((l) => ({ ...l, on: false, missing: '' }));
+    } else loadLayer();
+  };
+  useEffect(() => {
+    if (status === 'ready' && focusProspect?.id) loadLayer(focusProspect.id);
+  }, [status, focusProspect?.n]);
+  useEffect(() => {
+    if (status === 'ready' && layer.on && pipelineVersion) loadLayer();
+  }, [pipelineVersion]);
+
   const applyPanels = (next) => {
     const root = frameRef.current?.contentDocument?.documentElement;
     root?.toggleAttribute('data-filters', next.filters);
@@ -189,7 +240,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
       return;
     }
     const style = doc.createElement('style');
-    style.textContent = EMBED_CSS + STAGE_CSS;
+    style.textContent = EMBED_CSS + STAGE_CSS + PROSPECT_CSS;
     doc.head.append(style);
     // Filters and "Compare agencies" start open when they fit beside the canvas, as on the page itself.
     const initial = { ...panels, filters: panels.filters || frameRef.current.clientWidth >= 900 };
@@ -207,6 +258,8 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
       onSelectRef.current?.(id ? { id, label } : null);
     };
     stageRef.current = createGraphStage(frameRef.current.contentWindow);
+    layerRef.current = createProspectLayer(frameRef.current.contentWindow, { onOpen: (p) => onOpenProspectRef.current?.(p) });
+    layerRef.current.toggle(false);
     setStatus('ready');
   };
 
@@ -243,6 +296,15 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
         />
         <IconButton
           size="sm"
+          icon={Radar}
+          label={layer.on ? 'Ascunde prospecții din radar' : 'Arată prospecții din radar pe graf (nu fac parte din graf)'}
+          aria-pressed={layer.on}
+          variant={layer.on ? 'selected' : 'standard'}
+          disabled={status !== 'ready'}
+          onClick={toggleLayer}
+        />
+        <IconButton
+          size="sm"
           icon={Info}
           label="Prezentarea grafului"
           aria-pressed={panels.overview}
@@ -261,6 +323,24 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, ins
         </a>
         {isModal && <IconButton size="sm" icon={X} label="Închide graful" onClick={onClose} />}
       </div>
+      {layer.on && (
+        <p
+          role="status"
+          className={cx(
+            'absolute bottom-4 left-16 max-w-[min(26rem,calc(100%-5rem))] rounded-xl border border-outline-variant/60 bg-surface px-3 py-2 text-body-sm text-on-surface shadow-elevation-1',
+            traceShown && '[@container(min-width:900px)]:left-[25.5rem]'
+          )}
+        >
+          {layer.loading ? 'Se încarcă prospecții…' : layer.error || (
+            <>
+              <span aria-hidden="true" className="mr-1.5 inline-block h-2.5 w-2.5 rounded-full border-2 border-dashed border-[#a15c00] align-middle" />
+              {layer.n === 0 ? 'Niciun prospect în pipeline încă.' : `${layer.n === 1 ? '1 prospect' : `${layer.n} prospecți`} din radar, lângă brandurile cu care au fost văzuți. Nu fac parte din graf.`}
+              {layer.hidden > 0 && ` ${layer.hidden} fără branduri din graf (sau ascunși de filtre) nu apar.`}
+              {layer.missing && <span className="mt-1 block text-on-surface-variant">{layer.missing}</span>}
+            </>
+          )}
+        </p>
+      )}
       {traceOpen && traceCollapsed && (
         <button
           type="button"

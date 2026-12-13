@@ -26,10 +26,11 @@ const asked = (form) => Object.fromEntries(Object.entries(form).filter(([k, v]) 
 /**
  * The "Radar YouTube" and "Radar Instagram" tabs, one component each, with their own state: discover channels, open one, compare, and follow them in the pipeline.
  *
- * `agentResult` is the radar result of the agent's last turn; `focusChannel` scrolls to one card. `onAsk(text)` puts a question
+ * `agentResult` is the radar result of the agent's last turn; `focusChannel` scrolls to one card; `openRequest` ({ ref, n }) opens one channel's page.
+ * `onShowOnGraph(channelId)` points at a saved channel on the graph's prospect layer; `onPipelineChange()` follows every save. `onAsk(text)` puts a question
  * in the composer. A channel page covers the list, which stays mounted: going back finds it as it was.
  */
-export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, onAsk, onNotify }) {
+export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, openRequest, onAsk, onNotify, onShowOnGraph, onPipelineChange }) {
   const site = PLATFORMS[platform];
   const [view, setView] = useState('search');
   const [target, setTarget] = useState(null); // the open channel: { ref, card?, benchmark?, mode, category, brand }
@@ -73,6 +74,9 @@ export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, 
   useEffect(() => {
     if (focusChannel) go('search');
   }, [focusChannel]);
+  useEffect(() => {
+    if (openRequest?.ref) setTarget({ ref: openRequest.ref });
+  }, [openRequest?.n]);
 
   const onSearch = async (next) => {
     setForm(next);
@@ -98,6 +102,7 @@ export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, 
     const mark = { status: p.status, notes: p.notes.length };
     setResult((r) => r && { ...r, candidates: r.candidates.map((x) => (x.channel_id === c.channel_id ? { ...x, pipeline: mark } : x)) });
     loadPipeline();
+    onPipelineChange?.();
     return p;
   };
   const onSave = async (c, status) => {
@@ -112,6 +117,15 @@ export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, 
     onNotify?.(e.message);
     return null;
   });
+  // Saves this read first (the brands it saw, the graph talent it matched): a channel saved before is placed by today's posts.
+  const showOnGraph = async (c) => {
+    try {
+      await save(c, {});
+    } catch (e) {
+      onNotify?.(e.message);
+    }
+    onShowOnGraph(c.channel_id);
+  };
   const ask = (c, kind = 'question') => onAsk?.(ASK[kind](c, site));
   const toggleCompare = (id) => setCompared((x) => (x.includes(id) ? x.filter((y) => y !== id) : x.length < MAX_COMPARE ? [...x, id] : x));
 
@@ -148,6 +162,7 @@ export function CreatorRadar({ platform = 'youtube', agentResult, focusChannel, 
         <div className="scroll-thin min-h-0 flex-1 overflow-y-auto px-4 py-3">
           <ChannelDetail key={target.ref} target={target} pipeline={openProspect && { status: openProspect.status, notes: openProspect.notes.length }} statuses={statuses}
             onBack={() => setTarget(null)} backLabel={view === 'search' && !result ? 'Înapoi la căutare' : VIEWS.find((v) => v.id === view).back} onSave={onSave} onNote={(c, note) => save(c, { note })} onAsk={ask} onNotify={onNotify}
+            brands={meta?.brands} onShowOnGraph={onShowOnGraph && showOnGraph}
             onLoaded={(r) => {
               setTarget((t) => t && { ...t, id: r.candidate.channel_id });
               setMeta((m) => (m ? { ...m, units_today: r.units_today } : m));
