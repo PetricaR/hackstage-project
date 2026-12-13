@@ -1,0 +1,113 @@
+{
+  "n": 319,
+  "creators": 11,
+  "local_median_abs_pct_error": 0.599,
+  "model_median_abs_pct_error": 0.615,
+  "mean_log_error_diff": -0.0205,
+  "ci95": [
+    -0.0763,
+    0.0543
+  ],
+  "winner": "local",
+  "chosen": "embedding",
+  "variants": {
+    "base": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.641,
+      "mean_log_error_diff": -0.0101,
+      "ci95": [
+        -0.0293,
+        0.01
+      ],
+      "winner": "local"
+    },
+    "timing": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.636,
+      "mean_log_error_diff": -0.0213,
+      "ci95": [
+        -0.0513,
+        0.0053
+      ],
+      "winner": "local"
+    },
+    "creator": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.634,
+      "mean_log_error_diff": -0.0139,
+      "ci95": [
+        -0.0326,
+        0.0077
+      ],
+      "winner": "local"
+    },
+    "text": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.655,
+      "mean_log_error_diff": -0.017,
+      "ci95": [
+        -0.0518,
+        0.0081
+      ],
+      "winner": "local"
+    },
+    "geo": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.627,
+      "mean_log_error_diff": -0.0082,
+      "ci95": [
+        -0.025,
+        0.0104
+      ],
+      "winner": "local"
+    },
+    "embedding": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.603,
+      "mean_log_error_diff": -0.0288,
+      "ci95": [
+        -0.0472,
+        -0.0135
+      ],
+      "winner": "model"
+    },
+    "similar": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.632,
+      "mean_log_error_diff": -0.0189,
+      "ci95": [
+        -0.0367,
+        -0.0026
+      ],
+      "winner": "model"
+    },
+    "all": {
+      "n": 899,
+      "creators": 11,
+      "local_median_abs_pct_error": 0.585,
+      "model_median_abs_pct_error": 0.621,
+      "mean_log_error_diff": -0.0355,
+      "ci95": [
+        -0.0761,
+        -0.0014
+      ],
+      "winner": "model"
+    }
+  },
+  "summary": "AI.PREDICT (TabFM, BigQuery) a fost comparat cu mediana creatorului în 8 variante (moment, creator, text, geografie, embeddings). Cea mai bună, confirmată pe 319 postări separate de la 11 creatori: eroare mediană 62% față de 60%. Diferența nu e dovedită, deci folosim mediana creatorului.",
+  "date": "2026-12-12"
+}

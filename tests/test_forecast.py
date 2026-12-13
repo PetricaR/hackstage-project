@@ -1,4 +1,9 @@
 """Local views estimate: per-creator history, honest about what it cannot estimate."""
+import importlib.util
+
+import pytest
+
+from services import paths
 from wbt_agent import exports, facts, forecast
 from wbt_agent.market import MIN_BASELINE, get_market
 from wbt_agent.tools.forecast_tools import forecast_campaign
@@ -50,3 +55,42 @@ def test_tool_stores_the_forecast_for_the_report(ctx):
 
 def test_tool_without_deliverables_says_so(ctx):
     assert forecast_campaign(tool_context=ctx)["status"] == "error"
+
+
+def test_backtest_never_sees_the_future():
+    folds = forecast.backtest_folds()
+    assert len(folds) == 3
+    m = get_market()
+    for f in folds:
+        x = f["test"][0]
+        before = [p for p in m.posts.values() if p.creator == x["_creator"] and p.platform == x["platform"] and p.views and not p.paid
+                  and p.published and p.published.isoformat() < f["cut"] and (p.age_days() or 0) >= forecast.SETTLED_DAYS]
+        assert MIN_BASELINE <= x["n_hist"] <= len(before)
+        assert len(f["train"]) > len(f["test"])
+
+
+def test_model_wins_only_when_clearly_better():
+    pytest.importorskip("google.cloud.bigquery")
+    spec = importlib.util.spec_from_file_location("cmp", paths.ROOT / "pipelines/forecast/compare_ai_predict.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    same = [(f"c{i % 5}", 10.0, 10.5, 10.5) for i in range(50)]
+    better = [(f"c{i % 5}", 10.0, 10.5, 10.1) for i in range(50)]
+    one_creator = [(f"c{i % 5}", 10.0, 10.5, 10.0 if i % 5 == 0 else 10.55) for i in range(50)]
+    assert [mod.compare(x, 400)["winner"] for x in (same, better, one_creator)] == ["local", "model", "local"]
+
+
+def test_extra_features_use_no_outcome_and_no_later_post(monkeypatch):
+    np = pytest.importorskip("numpy")
+    monkeypatch.syspath_prepend(str(paths.ROOT / "pipelines/forecast"))
+    features = importlib.import_module("features")
+    assert not set(features.TYPES) & {"views", "likes", "comments", "shares", "saves", "engagement_rate", "followers"}
+    assert features.place("Milan, Italy")[0] == "IT" and features.place("mascara L’Oréal Paris") is None
+    # The same fold, with the outcome of every test post changed: no feature may move.
+    fold = forecast.backtest_folds()[0]
+    fold = {**fold, "train": fold["train"][-300:], "test": fold["test"][:20]}
+    rng = np.random.default_rng(0)
+    vec = {x["_id"]: rng.normal(size=32) for s in ("train", "test") for x in fold[s]}
+    changed = {**fold, "test": [{**x, "label": x["label"] + 5} for x in fold["test"]]}
+    a, b = (features.enrich(f, vec)["test"] for f in (fold, changed))
+    assert all(x[c] == y[c] for x, y in zip(a, b, strict=True) for c in features.TYPES)

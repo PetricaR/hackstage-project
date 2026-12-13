@@ -259,9 +259,57 @@ export function fetchRadarMeta() {
   return request('/api/radar/meta', { errorLabel: 'Nu am putut încărca Radarul YouTube' });
 }
 
-export function searchRadar(params, { signal } = {}) {
-  const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== ''));
-  return request(`/api/radar/youtube?${qs}`, { errorLabel: 'Căutarea pe YouTube a eșuat', signal, timeoutMs: RADAR_TIMEOUT_MS });
+const queryString = (params) => new URLSearchParams(Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== ''));
+
+/** A long job with live progress: `onProgress({ stage, done, total })`, then resolves with the result. Aborting `signal` stops it on the server too. */
+async function streamJob(path, { signal, onProgress, errorLabel, cut }) {
+  const res = await fetch(`${API_BASE}${path}`, { signal, headers: { Accept: 'text/event-stream' } });
+  if (!res.ok || !res.body) throw await readError(res, errorLabel);
+  let result = null;
+  let error = '';
+  const parser = createSseParser((evt) => {
+    if (evt.type === 'progress') onProgress?.(evt);
+    else if (evt.type === 'result') result = evt.result;
+    else if (evt.type === 'error') error = evt.message;
+  });
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder('utf-8');
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    parser.push(decoder.decode(value, { stream: true }));
+  }
+  parser.flush();
+  if (error) throw new Error(error);
+  if (!result) throw new Error(cut);
+  return result;
+}
+
+export function searchRadar(params, opts = {}) {
+  return streamJob(`/api/radar/youtube/stream?${queryString(params)}`, {
+    ...opts, errorLabel: 'Căutarea pe YouTube a eșuat', cut: 'Căutarea s-a întrerupt înainte de rezultat. Încearcă din nou.',
+  });
+}
+
+/** The saved content analysis of a channel: { analysis: null | {...} }. */
+export function fetchContentAnalysis(channel) {
+  return request(`/api/radar/content?${queryString({ channel })}`, { errorLabel: 'Nu am putut citi analiza conținutului' });
+}
+
+/** Gemini watches the channel's videos: one or two minutes. */
+export function streamContentAnalysis(channel, opts = {}) {
+  return streamJob(`/api/radar/content/stream?${queryString({ channel })}`, {
+    ...opts, errorLabel: 'Analiza conținutului a eșuat', cut: 'Analiza s-a întrerupt înainte de rezultat. Încearcă din nou: videoclipurile deja urmărite sunt păstrate.',
+  });
+}
+
+export function createContentPresentation({ channel, audience, brand }) {
+  return request('/api/radar/content/presentation', { method: 'POST', body: { channel, audience, brand: brand || null }, errorLabel: 'Nu am putut crea prezentarea', timeoutMs: RADAR_TIMEOUT_MS });
+}
+
+/** One channel in depth. `ref` is a link, an @handle or a channel id. */
+export function fetchRadarChannel(ref, { mode, category, brand, signal } = {}) {
+  return request(`/api/radar/channel?${queryString({ ref, mode, category, brand })}`, { errorLabel: 'Nu am putut citi canalul', signal, timeoutMs: RADAR_TIMEOUT_MS });
 }
 
 export function fetchRosterAudit({ signal } = {}) {

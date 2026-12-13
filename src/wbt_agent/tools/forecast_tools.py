@@ -31,13 +31,15 @@ def forecast_campaign(deliverables: Optional[list[Deliverable]] = None, tool_con
         rep["forecast"] = f
         set_step(tool_context, "report", data=rep, merge=False)
     ev = f["evaluation"]
+    cmp = f["model_comparison"]
     return {
         "status": "success" if f["items"] else "no_estimate",
         "items": [{k: x[k] for k in ("talent", "platform", "format", "posts", "p25", "estimate", "p75", "n")} for x in f["items"]],
         "skipped": f["skipped"],
         "total": f["total"],
         "method": f["method"],
-        "evaluation": (f"Verificat pe {ev['n']} postări nevăzute: {ev['in_range'] * 100:.0f}% au căzut în interval, "
+        "evaluation": (f"Verificat pe {ev['n']} postări nevăzute de la {ev['creators']} creatori: {ev['in_range'] * 100:.0f}% au căzut în interval, "
                        f"eroarea mediană {ev['median_abs_pct_error'] * 100:.0f}%." if ev.get("n") else "Metoda nu a putut fi verificată pe date."),
+        "model_comparison": cmp["summary"] if cmp else None,
         "note": "Totalul P25–P75 e suma intervalelor pe livrabile, nu un interval statistic al totalului.",
     }

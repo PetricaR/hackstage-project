@@ -63,6 +63,8 @@ def upsert(cid: str, status: str | None = None, note: str | None = None, by: str
     if snapshot:
         p.update({k: snapshot.get(k) for k in ("name", "handle", "avatar") if snapshot.get(k)})
         p["api_read_at"] = snapshot.get("read_at") or now
+        if snapshot.get("last_read"):  # the figures on the card: the first weekly run compares with them
+            p["last_read"] = {"at": p["api_read_at"], **snapshot["last_read"]}
         if snapshot.get("recommendation"):
             p["radar"] = {"recommendation": snapshot["recommendation"], "score": snapshot.get("score"), "at": snapshot.get("read_at") or now}
     if status and status != p["status"] or not p["history"]:
@@ -118,11 +120,11 @@ def changes() -> list[dict[str, Any]]:
 def export_csv() -> str:
     buf = io.StringIO()
     w = csv.writer(buf)
-    w.writerow(["canal", "nume", "handle", "status", "mod", "recomandare radar", "scor radar (calculat de WBT)", "adăugat", "actualizat", "note"])
+    w.writerow(["canal", "nume", "handle", "status", "mod", "recomandare radar", "scor radar (calculat de WBT)", "abonați", "vizualizări tipice", "trend", "adăugat", "actualizat", "note"])
     for p in list_all():
-        r = p.get("radar") or {}
+        r, lr = p.get("radar") or {}, p.get("last_read") or {}
         w.writerow([p["url"], p.get("name", ""), p.get("handle", ""), p["status"], p.get("mode", ""),
-                    (r.get("recommendation") or {}).get("decision", ""), r.get("score", ""), p["added_at"][:10], p["updated_at"][:10],
+                    (r.get("recommendation") or {}).get("decision", ""), r.get("score", ""), lr.get("subs") or "", lr.get("views_median") or "", lr.get("growth") or "", p["added_at"][:10], p["updated_at"][:10],
                     " | ".join(n["text"] for n in p["notes"])])
     return buf.getvalue()
 

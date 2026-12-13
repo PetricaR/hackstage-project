@@ -39,6 +39,9 @@
     --md-inverse-on-surface: 242 242 242;
     --md-inverse-primary: 168 199 250;
     --md-scrim: 0 0 0;
+    /* Chart series: long-form / Shorts. Blue and orange stay apart for colour-blind readers in both themes. */
+    --viz-1: 37 125 224;
+    --viz-2: 244 114 48;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -71,6 +74,8 @@
       --md-inverse-surface: 227 227 227;
       --md-inverse-on-surface: 48 48 48;
       --md-inverse-primary: 11 87 208;
+    --viz-1: 51 140 237;
+    --viz-2: 231 102 36;
     }
   }
 
@@ -108,6 +113,8 @@
     --md-inverse-surface: 227 227 227;
     --md-inverse-on-surface: 48 48 48;
     --md-inverse-primary: 11 87 208;
+    --viz-1: 51 140 237;
+    --viz-2: 231 102 36;
   }
 
   html {

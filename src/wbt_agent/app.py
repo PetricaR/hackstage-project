@@ -45,6 +45,8 @@ TOOL_LABELS = {
     "audience_quality": ("Calitatea audienței", "talents"),
     "youtube_radar": ("Radar YouTube", "talents"),
     "prospect_update": ("Pipeline scouting", "talents"),
+    "analyze_content": ("Analiză de conținut", "talents"),
+    "content_presentation": ("Prezentare de conținut", "export"),
     "set_shortlist": ("Shortlist final", "talents"),
     "save_strategy": ("Strategie", "strategy"),
     "save_campaign_plan": ("Plan de campanie", "campaign"),
@@ -147,6 +149,10 @@ def _summarize(name: str, resp: dict[str, Any]) -> str:
     if name == "prospect_update":
         p = resp.get("prospect") or {}
         return f"{p.get('name') or p.get('channel_id')}: {p.get('status')}"
+    if name == "analyze_content":
+        return f"{len(resp.get('videos') or [])} videoclipuri urmărite · {len(resp.get('recommendations') or [])} recomandări · {len(resp.get('ideas') or [])} idei"
+    if name == "content_presentation":
+        return f"Prezentare de {len(resp.get('slides') or [])} slide-uri + PDF" + (" · posibil conflict" if resp.get("warning") else "")
     if name == "forecast_campaign":
         t = resp.get("total")
         return f"{len(resp.get('items') or [])} livrabile estimate" + (f" · ~{t['estimate']:,.0f} vizualizări".replace(",", ".") if t else "")

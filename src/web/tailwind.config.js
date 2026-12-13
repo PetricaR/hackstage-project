@@ -46,6 +46,8 @@ export default {
         'inverse-on-surface': role('inverse-on-surface'),
         'inverse-primary': role('inverse-primary'),
         scrim: role('scrim'),
+        'viz-1': 'rgb(var(--viz-1) / <alpha-value>)',
+        'viz-2': 'rgb(var(--viz-2) / <alpha-value>)',
       },
       fontFamily: {
         sans: ['"Google Sans Flex"', '"Google Sans"', 'Roboto', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],

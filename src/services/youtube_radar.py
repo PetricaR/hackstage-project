@@ -13,6 +13,7 @@ read, and lists what is missing. Nothing here infers protected attributes (age, 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import logging
@@ -20,18 +21,24 @@ import re
 import statistics
 import unicodedata
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable, Iterable
+from urllib.parse import unquote
+from zoneinfo import ZoneInfo
 
 from services.taxonomy import CATEGORY_FIT, FAMILIES
 from services.youtube_discovery import (
+    CACHE_DAYS,
+    CHANNEL_RE,
     KEEP_DAYS,
     YouTubeClient,
     YouTubeError,
     iso_duration_s,
     mentioned_channels,
     parse_time,
+    video_id,
 )
 
 logger = logging.getLogger(__name__)
@@ -46,6 +53,15 @@ SHORT_MAX_S = 180  # Shorts can be up to 3 minutes
 MIN_AGE = {True: timedelta(days=3), False: timedelta(days=7)}  # Shorts collect their views faster
 UPLOADS_READ = 50  # one playlistItems page: 1 unit, however many
 DEEP_PROFILES = 40  # channels read in depth per run (2 units each)
+GROWTH_FLOOR = 0.9  # recent median views against the ones before: under this, the channel is going down
+SPARK_N = 20  # uploads in a card's small chart
+BUCHAREST = ZoneInfo("Europe/Bucharest")
+WEEKDAYS = ["luni", "marți", "miercuri", "joi", "vineri", "sâmbătă", "duminică"]
+SAFETY_WORKERS = 6  # brand-safety calls at the same time: one by one they were most of a search's two minutes
+
+
+class Cancelled(RuntimeError):
+    """Raised from `progress` when nobody waits for the search any more."""
 
 # What to search for when a category's family fits; Romanian first, as Romanian audiences search.
 FAMILY_QUERIES = {
@@ -347,6 +363,70 @@ def performance_signal(videos: list[dict], subs: int | None, now: datetime, fmt_
             "engagement": round(eng, 4) if eng is not None else None, "score": round(score, 3) if score is not None else None}
 
 
+def channel_stats(channel: dict, videos: list[dict], now: datetime, fmt_short: bool) -> dict:
+    """The plain figures of a channel, for its card. Medians and ranges are WBT's, the rest is as YouTube returns it."""
+    st, sn = channel.get("statistics") or {}, channel.get("snippet") or {}
+    dated = sorted(((p, v) for v in videos if (p := parse_time(v["published"]))), key=lambda x: x[0], reverse=True)
+    main = [v for p, v in dated if v["short"] == fmt_short and v["views"] is not None and now - p >= MIN_AGE[fmt_short]]
+    views = sorted(v["views"] for v in main[:SPARK_N])
+    quart = statistics.quantiles(views, n=4) if len(views) >= 4 else None
+    gaps = [(a[0] - b[0]).total_seconds() / 86400 for a, b in zip(dated[:SPARK_N], dated[1:SPARK_N + 1])]
+    last30 = [v for p, v in dated if now - p <= timedelta(days=30)]
+    gap = median(gaps)
+    return {
+        "created_at": sn.get("publishedAt"), "total_views": int(st["viewCount"]) if st.get("viewCount") else None,
+        "video_count": int(st["videoCount"]) if st.get("videoCount") else None,
+        "views_low": int(quart[0]) if quart else None, "views_high": int(quart[2]) if quart else None,
+        "uploads_30d": len(last30), "views_on_uploads_30d": sum(v["views"] or 0 for v in last30),
+        # 50 uploads inside 30 days: the read stops there, so the two figures above are a minimum.
+        "uploads_30d_capped": len(last30) >= UPLOADS_READ - 1,
+        "gap_days": round(gap, 1) if gap is not None else None,
+        "shorts_share": round(sum(v["short"] for v in videos) / len(videos), 2) if videos else None,
+        "spark": [v["views"] for v in reversed(main[:SPARK_N])],  # oldest first
+    }
+
+
+def subs_change(snaps: list[dict], now: datetime) -> dict | None:
+    """Subscribers now against our oldest read of the last 30 days; None until a day has passed."""
+    dated = [(t, s) for s in snaps if s.get("subs") and (t := parse_time(s["at"]))]
+    if len(dated) < 2:
+        return None
+    (t0, first), (t1, last) = min(dated, key=lambda x: x[0]), max(dated, key=lambda x: x[0])
+    days = (t1 - t0).days
+    return {"days": days, "diff": last["subs"] - first["subs"], "ratio": round(last["subs"] / first["subs"] - 1, 4)} if days >= 1 else None
+
+
+def channel_detail(channel: dict, videos: list[dict], collabs: list[dict], kg) -> dict:
+    """What the channel page shows on top of the card: every upload read, by format, by weekday, and the collaborations."""
+    sn = channel.get("snippet") or {}
+    by_id = {c["id"]: c for c in collabs}
+    uploads = [{k: v[k] for k in ("id", "title", "published", "views", "likes", "comments", "duration_s", "short")} | {"collab": v["id"] in by_id} for v in videos]
+    formats = []
+    for short, label in ((False, "Long-form"), (True, "Shorts")):
+        vs = [v for v in videos if v["short"] == short]
+        if not vs:
+            continue
+        eng = median([((v["likes"] or 0) + (v["comments"] or 0)) / v["views"] for v in vs if v["views"] and v["likes"] is not None])
+        med = median([v["views"] for v in vs])
+        dur = median([v["duration_s"] for v in vs])
+        formats.append({"short": short, "label": label, "n": len(vs), "views_median": int(med) if med is not None else None,
+                        "engagement": round(eng, 4) if eng is not None else None, "duration_median_s": int(dur) if dur is not None else None})
+    days = Counter(p.astimezone(BUCHAREST).weekday() for v in videos if (p := parse_time(v["published"])))
+    published = {v["id"]: v["published"] for v in videos}
+    views = {v["id"]: v["views"] for v in videos}
+    return {
+        "description": sn.get("description", "")[:1500], "uploads": uploads, "formats": formats,
+        "weekdays": [{"day": d, "n": days.get(i, 0)} for i, d in enumerate(WEEKDAYS)],
+        "collabs": [{"id": c["id"], "title": c["title"], "published": published.get(c["id"]), "views": views.get(c["id"]),
+                     "brands": [kg.name(b) for b in c["brands"]], "promo_code": c["promo_code"], "affiliate": c["affiliate"], "marked": c["marked"]}
+                    for c in collabs],
+    }
+
+
+def _public(d: dict) -> dict:
+    return {k: v for k, v in d.items() if not k.startswith("_")}
+
+
 def disclosure_check(videos: list[dict], gi: GraphIndex, ref_year: int) -> dict:
     """Commercial content and whether it is marked (ANPC: #publicitate, #ad, „produs oferit de"…)."""
     commercial, unmarked, unknown_flag, brands, mentions = [], [], 0, Counter(), Counter()
@@ -387,7 +467,7 @@ def disclosure_check(videos: list[dict], gi: GraphIndex, ref_year: int) -> dict:
             "paid_flag_unknown": unknown_flag, "brand_years": [{"brand_id": b, "year": y, "videos": c} for (b, y), c in brands.most_common()],
             "marked_ratio": round((n - len(unmarked)) / n, 2) if n else None,
             "mentioned_only": [gi.kg.name(b) for b, _ in mentions.most_common(5)],
-            "_recent_brands": {b for (b, y) in brands if y >= ref_year - 1}}
+            "_recent_brands": {b for (b, y) in brands if y >= ref_year - 1}, "_collabs": commercial}
 
 
 def generic_comment_share(comments: list[str]) -> float | None:
@@ -434,7 +514,7 @@ def active_check(last_days: int | None, cadence: float | None = None) -> dict:
     if last_days <= 60 and cadence is not None and cadence < 1:
         return {"status": "yellow", "label": f"Postează rar: {cadence:.1f} încărcări pe lună", "evidence": []}
     if last_days <= 60:
-        return {"status": "green", "label": f"Activ: ultima încărcare acum {last_days} zile", "evidence": []}
+        return {"status": "green", "label": "Activ: ultima încărcare " + ("azi" if last_days == 0 else "ieri" if last_days == 1 else f"acum {last_days} zile"), "evidence": []}
     if last_days <= 120:
         return {"status": "yellow", "label": f"Încetinit: ultima încărcare acum {last_days} zile", "evidence": []}
     return {"status": "red", "label": f"Inactiv: ultima încărcare acum {last_days} zile", "evidence": []}
@@ -473,6 +553,24 @@ def gemini_safety(texts: list[str]) -> list[dict] | None:
     client = genai.Client()  # kept alive for the call: a temporary client is closed before the request goes out
     resp = client.models.generate_content(model=config.TOOL_MODEL, contents=SAFETY_PROMPT.format(texts=body), config=cfg)
     return json.loads(resp.text or "{}").get("flags", [])
+
+
+def cached_safety(client: YouTubeClient, safety_fn: Callable) -> Callable[[list[str]], list[dict] | None]:
+    """The same texts get the same answer for 7 days. The file sits with the API cache: it quotes YouTube text, so it is purged with it."""
+    def run(texts: list[str]) -> list[dict] | None:
+        h = hashlib.sha256(json.dumps([SAFETY_PROMPT, texts], ensure_ascii=False).encode()).hexdigest()[:24]
+        path = client.cache_dir / "api" / "safety" / f"{h}.json"
+        if path.exists():
+            hit = json.loads(path.read_text(encoding="utf-8"))
+            at = parse_time(hit.get("fetched_at"))
+            if at and client.clock() - at < timedelta(days=CACHE_DAYS):
+                return hit["data"]
+        flags = safety_fn(texts)
+        if flags is not None:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps({"fetched_at": client.clock().isoformat(), "data": flags}, ensure_ascii=False), encoding="utf-8")
+        return flags
+    return run
 
 
 def safety_check(texts: list[str], safety_fn: Callable[[list[str]], list[dict] | None] | None) -> dict:
@@ -586,6 +684,96 @@ def roster_signal(gi: GraphIndex, fam: Counter, cand_tokens: set[str], tier: str
 
 # ------------------------------------------------------------------------------------------------ the run
 
+def _uploads(client: YouTubeClient, ch: dict) -> list[dict]:
+    vids = [video_record(v) for v in client.videos(client.upload_ids(ch, UPLOADS_READ))]
+    vids.sort(key=lambda v: v["published"], reverse=True)
+    return vids
+
+
+def _profile(kg, gi: GraphIndex, ch: dict, vids: list[dict], now: datetime, *, model: dict | None = None, fit_fams: list[str] = (),
+             query: str | None = None, bid: str | None = None) -> dict[str, Any]:
+    """Everything about one channel that needs no comments and no model. `_` keys are for the next steps, not for the UI."""
+    sn, st = ch.get("snippet") or {}, ch.get("statistics") or {}
+    cid = ch["id"]
+    subs = None if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount") or 0)
+    fmt_short = sum(v["short"] for v in vids) > len(vids) / 2
+    desc = sn.get("description", "")
+    contacts = contacts_of(desc)
+    match = gi.match(ch, contacts)
+    tid = (match or {}).get("talent_id")
+    fam = families_of(ch, vids)
+    kw = ((ch.get("brandingSettings") or {}).get("channel") or {}).get("keywords") or ""
+    cand_tokens = tokens(" ".join([kw, desc, *[v["title"] for v in vids[:20]]]))
+    growth = growth_signal(vids, now, fmt_short)
+    perf = performance_signal(vids, subs, now, fmt_short)
+    disc = disclosure_check(vids, gi, kg.ref_year)
+    if model:
+        fit = lookalike_fit(cand_tokens, fam, model, fmt_short)
+    elif fit_fams:
+        fit = category_fit(fam, fit_fams)
+    elif query:
+        qt = tokens(query)
+        fit = round(clamp(sum(bool(tokens(v["title"]) & qt) for v in vids[:20]) / max(1, min(20, len(vids))) * 2), 3) if qt else None
+    else:
+        fit = None
+    roster = roster_signal(gi, fam, cand_tokens, tier_of(subs))
+    brands = [b for b in dict.fromkeys(x["brand_id"] for x in disc["brand_years"])]
+    commercial = None
+    if disc["commercial"]:
+        # Collaborations count whether or not the brand is in the graph (it knows 157 brands); known brands add on top.
+        commercial = round(0.45 * clamp(disc["commercial"] / 5) + 0.15 * clamp(len(brands) / 3) + 0.4 * (disc["marked_ratio"] or 0), 3)
+    conflict = []
+    if bid:
+        comp = set(kg.competitors(bid))
+        conflict = [{"brand_id": b, "brand": kg.name(b)} for b in sorted(disc["_recent_brands"] & comp)]
+    return {
+        "channel_id": cid, "name": sn.get("title", cid), "handle": sn.get("customUrl"), "url": f"https://www.youtube.com/channel/{cid}",
+        "avatar": ((sn.get("thumbnails") or {}).get("default") or {}).get("url"), "country": sn.get("country"),
+        "subs": subs, "tier": tier_of(subs), "format": "Shorts" if fmt_short else "long-form", "videos_read": len(vids),
+        "growth": growth, "performance": perf, "stats": channel_stats(ch, vids, now, fmt_short), "families": [f for f, _ in fam.most_common(3)],
+        "brands": [{"id": b, "name": kg.name(b)} for b in brands[:8]], "conflict": conflict,
+        "contacts": contacts, "graph_match": ({**match, "name": kg.name(tid)} if match else None),
+        "roster": roster, "is_wbt": tid in kg.wbt_roster,
+        "_checks": {"active": active_check(growth["last_upload_days"], growth["cadence_per_month"]), "disclosure": _public(disc),
+                    "agency": gi.agency_status(tid)},
+        "_components": {"growth": growth["score"], "fit": fit, "performance": perf["score"], "commercial": commercial, "roster": roster["score"]},
+        "_vids": vids, "_collabs": disc["_collabs"], "_total_views": int(st.get("viewCount") or 0) or None,
+    }
+
+
+def _comments(client: YouTubeClient, c: dict) -> list[str]:
+    out: list[str] = []
+    for v in [v for v in c["_vids"] if (v["comments"] or 0) > 0][:3]:
+        out += client.comments(v["id"], 50)
+    return out
+
+
+def _deep_checks(c: dict, comments: list[str], tier_eng: float | None, now: datetime) -> list[str]:
+    """Authenticity and the snapshot of this read. Returns the texts the brand-safety check reads."""
+    jump = record_snapshot(c["channel_id"], c["subs"], c["_total_views"], now)
+    c["_checks"]["authenticity"] = authenticity_check(c["performance"], tier_eng, c["subs"], generic_comment_share(comments), jump)
+    c["snapshots"] = snapshot_history(c["channel_id"], now)
+    c["stats"]["subs_change"] = subs_change(c["snapshots"], now)
+    return [f"{v['title']}\n{v['description'][:600]}" for v in c["_vids"][:12]] + comments[:40]
+
+
+def _finish(c: dict) -> dict:
+    c["checks"] = c.pop("_checks")
+    return _public(c)
+
+
+def _benchmarks(cands: list[dict]) -> dict[str, dict]:
+    """Medians of the channels read in this run, by tier: what a candidate's figures are compared with."""
+    out = {}
+    for t in TIERS:
+        cs = [c for c in cands if c["tier"] == t]
+        if len(cs) >= 4:
+            out[t] = {"n": len(cs), "views_per_sub": median([c["performance"]["views_per_sub"] for c in cs]),
+                      "engagement": median([c["performance"]["engagement"] for c in cs]), "growth": median([c["growth"]["ratio"] for c in cs]),
+                      "cadence": median([c["growth"]["cadence_per_month"] for c in cs])}
+    return out
+
+
 def _sources_add(cands: dict, cid: str, src: str) -> None:
     c = cands.setdefault(cid, {"sources": []})
     if src not in c["sources"] and len(c["sources"]) < 4:
@@ -631,12 +819,14 @@ def radar(
     channel_ids: Iterable[str] | None = None,
     max_deep: int = DEEP_PROFILES,
     weights: dict[str, float] | None = None,
+    progress: Callable[[str, int, int], None] | None = None,
 ) -> dict[str, Any]:
-    """One scouting run. `include_wbt` keeps WBT's own talents in the ranking and `deep_checks=False` skips the
+    """One scouting run. `progress(stage, done, total)` is called along the way (stages: find, read, check). `include_wbt` keeps WBT's own talents in the ranking and `deep_checks=False` skips the
     comment sample (backtest only: the ranking does not depend on them)."""
     client = client or YouTubeClient()
     if safety_fn == "auto":
-        safety_fn = gemini_safety  # looked up now, so tests can replace it
+        safety_fn = cached_safety(client, gemini_safety)  # looked up now, so tests can replace it
+    step = progress or (lambda *_: None)
     now = client.clock()
     gi = GraphIndex(kg)
     cat, fit_fams = resolve_families(kg, category)
@@ -662,7 +852,8 @@ def radar(
         for cid in channel_ids:
             _sources_add(cands, cid, "Listă dată")
     if source in ("search", "both"):
-        for q in queries:
+        for i, q in enumerate(queries):
+            step("find", i, len(queries))
             for hit in client.search_videos(q):
                 _sources_add(cands, hit["channel_id"], f"În trend pe „{q}”: {html.unescape(hit['title'])[:80]}")
     known = gi.youtube_channels()
@@ -672,6 +863,7 @@ def radar(
         else:
             seed_ids = [cid for cid, tid in known.items() if not fit_fams or set(kg.props(tid).get("topic_families") or []) & set(fit_fams)]
             seed_ids.sort(key=lambda c: (known[c] not in kg.wbt_roster, -(kg.props(known[c]).get("pagerank") or 0)))
+        step("find", len(queries), len(queries))
         seeds = client.channels(seed_ids[:max_seeds])
         handles: dict[str, str] = {}
         for sid, ch in seeds.items():
@@ -718,60 +910,18 @@ def radar(
     # 3. Read the best-supported channels in depth.
     out = []
     for _, _, cid in shortlist[:max_deep]:
+        step("read", len(out), min(len(shortlist), max_deep))
         ch = chans[cid]
-        sn, st = ch.get("snippet") or {}, ch.get("statistics") or {}
-        vids = [video_record(v) for v in client.videos(client.upload_ids(ch, UPLOADS_READ))]
-        vids.sort(key=lambda v: v["published"], reverse=True)
+        sn = ch.get("snippet") or {}
+        with client.reading() as read:
+            vids = _uploads(client, ch)
         if sn.get("country") != "RO" and romanian_share([v["title"] for v in vids[:20]]) < 0.3:
             excluded["language"] += 1
             continue
-        subs = None if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount") or 0)
-        fmt_short = sum(v["short"] for v in vids) > len(vids) / 2
-        desc = sn.get("description", "")
-        contacts = contacts_of(desc)
-        match = gi.match(ch, contacts)
-        tid = (match or {}).get("talent_id")
-        if tid in kg.wbt_roster and not include_wbt:
+        if (gi.match(ch, contacts_of(sn.get("description", ""))) or {}).get("talent_id") in kg.wbt_roster and not include_wbt:
             excluded["wbt"] += 1
             continue
-        fam = families_of(ch, vids)
-        kw = ((ch.get("brandingSettings") or {}).get("channel") or {}).get("keywords") or ""
-        cand_tokens = tokens(" ".join([kw, desc, *[v["title"] for v in vids[:20]]]))
-        growth = growth_signal(vids, now, fmt_short)
-        perf = performance_signal(vids, subs, now, fmt_short)
-        disc = disclosure_check(vids, gi, kg.ref_year)
-        if model:
-            fit = lookalike_fit(cand_tokens, fam, model, fmt_short)
-        elif fit_fams:
-            fit = category_fit(fam, fit_fams)
-        elif query:
-            qt = tokens(query)
-            fit = round(clamp(sum(bool(tokens(v["title"]) & qt) for v in vids[:20]) / max(1, min(20, len(vids))) * 2), 3) if qt else None
-        else:
-            fit = None
-        roster = roster_signal(gi, fam, cand_tokens, tier_of(subs))
-        brands = [b for b in dict.fromkeys(x["brand_id"] for x in disc["brand_years"])]
-        commercial = None
-        if disc["commercial"]:
-            # Collaborations count whether or not the brand is in the graph (it knows 157 brands); known brands add on top.
-            commercial = round(0.45 * clamp(disc["commercial"] / 5) + 0.15 * clamp(len(brands) / 3) + 0.4 * (disc["marked_ratio"] or 0), 3)
-        conflict = []
-        if bid:
-            comp = set(kg.competitors(bid))
-            conflict = [{"brand_id": b, "brand": kg.name(b)} for b in sorted(disc["_recent_brands"] & comp)]
-        out.append({
-            "channel_id": cid, "name": sn.get("title", cid), "handle": sn.get("customUrl"), "url": f"https://www.youtube.com/channel/{cid}",
-            "avatar": ((sn.get("thumbnails") or {}).get("default") or {}).get("url"), "country": sn.get("country"),
-            "subs": subs, "tier": tier_of(subs), "format": "Shorts" if fmt_short else "long-form", "videos_read": len(vids),
-            "growth": growth, "performance": perf, "families": [f for f, _ in fam.most_common(3)],
-            "brands": [{"id": b, "name": kg.name(b)} for b in brands[:8]], "conflict": conflict,
-            "contacts": contacts, "graph_match": ({**match, "name": kg.name(tid)} if match else None),
-            "sources": cands[cid]["sources"], "roster": roster, "is_wbt": tid in kg.wbt_roster,
-            "_checks": {"active": active_check(growth["last_upload_days"], growth["cadence_per_month"]), "disclosure": {k2: v for k2, v in disc.items() if k2 != "_recent_brands"},
-                        "agency": gi.agency_status(tid)},
-            "_components": {"growth": growth["score"], "fit": fit, "performance": perf["score"], "commercial": commercial, "roster": roster["score"]},
-            "_vids": vids, "_total_views": int(st.get("viewCount") or 0) or None,
-        })
+        out.append(_profile(kg, gi, ch, vids, now, model=model, fit_fams=fit_fams, query=query, bid=bid) | {"sources": cands[cid]["sources"], "read_at": read.at(now)})
 
     # 4. Authenticity needs the tier's engagement; the comment sample and brand safety are read for the top only.
     tier_eng: dict[str, float | None] = {}
@@ -781,31 +931,75 @@ def radar(
         _score(c, mode, None, None, weights)
     out.sort(key=lambda c: -(c["score"] or 0))
     top = out[:k]
-    for c in top:
-        comments: list[str] = []
-        for v in [v for v in c["_vids"] if (v["comments"] or 0) > 0][:3] if deep_checks else []:
-            comments += client.comments(v["id"], 50)
-        generic = generic_comment_share(comments)
-        jump = record_snapshot(c["channel_id"], c["subs"], c["_total_views"], now)
-        c["_checks"]["authenticity"] = authenticity_check(c["performance"], tier_eng.get(c["tier"]), c["subs"], generic, jump)
-        texts = [f"{v['title']}\n{v['description'][:600]}" for v in c["_vids"][:12]] + comments[:40]
-        c["_checks"]["safety"] = safety_check(texts, safety_fn)
-        c["snapshots"] = snapshot_history(c["channel_id"], now)
-        _score(c, mode, c["_checks"]["authenticity"], c["_checks"]["safety"], weights)
+    texts = []
+    for i, c in enumerate(top):
+        step("check", i, 2 * len(top))
+        texts.append(_deep_checks(c, _comments(client, c) if deep_checks else [], tier_eng.get(c["tier"]), now))
+    with ThreadPoolExecutor(SAFETY_WORKERS) as pool:  # only the model runs in parallel: the YouTube client counts units in a file
+        for i, (c, safety) in enumerate(zip(top, pool.map(lambda t: safety_check(t, safety_fn), texts))):
+            step("check", len(top) + i, 2 * len(top))
+            c["_checks"]["safety"] = safety
+            _score(c, mode, c["_checks"]["authenticity"], safety, weights)
     top.sort(key=lambda c: -(c["score"] or 0))
-    for c in top:
-        c["checks"] = c.pop("_checks")
-        c.pop("_vids"), c.pop("_total_views"), c.pop("_components")
-        c["read_at"] = now.isoformat()
+    benchmarks = _benchmarks(out)
+    top = [_finish(c) for c in top]
     return {
         "status": "success", "mode": mode, "category": cat, "families": fit_fams, "query": query, "tier": tier,
         "like": {"talent_id": model["talent_id"], "name": model["name"]} if model else None,
         "brand": {"id": bid, "name": kg.name(bid)} if bid else None, "queries": queries if source != "graph" else [],
         "source": source, "read_at": now.isoformat(), "candidates": top,
-        "n_found": len(chans), "n_read": len(out), "excluded": dict(excluded),
+        "n_found": len(chans), "n_read": len(out), "excluded": dict(excluded), "benchmarks": benchmarks,
         "units_spent": client.spent, "units_today": client.units_today(), "units_budget": client.daily_units,
         "disclaimer": DISCLAIMER,
     }
+
+
+def resolve_channel(client: YouTubeClient, ref: str) -> dict:
+    """A pasted channel link, video link, @handle or channel id, to the channel."""
+    ref = unquote((ref or "").strip())
+    m = CHANNEL_RE.search(ref) or re.fullmatch(r"(UC[\w-]{22})", ref)
+    cid = m.group(1) if m else None
+    if not cid and (vid := video_id(ref)):
+        v = client.videos([vid])
+        if not v:
+            raise YouTubeError("Videoclipul nu există sau e privat.")
+        cid = (v[0].get("snippet") or {}).get("channelId")
+    if cid:
+        ch = client.channels([cid]).get(cid)
+    else:
+        h = re.search(r"(?:^|/)@([\w.·-]{3,30})", ref) or re.search(r"youtube\.com/(?!watch|shorts|embed|live|playlist|results|feed)(?:c/|user/)?([\w.-]{3,30})/?(?:$|[?#])", ref, re.I)
+        if not h:
+            raise YouTubeError("Nu recunosc canalul. Lipește un link YouTube sau un @handle.")
+        ch = client.channel_by_handle(h.group(1))
+    if not ch:
+        raise YouTubeError(f"Nu găsesc canalul „{ref[:80]}” pe YouTube.")
+    return ch
+
+
+def analyze_channel(kg, ref: str, client: YouTubeClient | None = None, mode: str = "recruit", category: str | None = None, brand: str | None = None,
+                    safety_fn: Callable[[list[str]], list[dict] | None] | None | str = "auto") -> dict[str, Any]:
+    """One channel in depth, WBT's own included: the same profile and checks as a search, plus every upload read.
+
+    No engagement benchmark here (there is no group to compare with), so authenticity rests on the other signals.
+    """
+    client = client or YouTubeClient()
+    if safety_fn == "auto":
+        safety_fn = cached_safety(client, gemini_safety)
+    now = client.clock()
+    gi = GraphIndex(kg)
+    cat, fit_fams = resolve_families(kg, category)
+    with client.reading() as read:
+        ch = resolve_channel(client, ref)
+        vids = _uploads(client, ch)
+    c = _profile(kg, gi, ch, vids, now, fit_fams=fit_fams, bid=kg.resolve(brand, "brand") if brand else None)
+    c |= {"sources": ["Analizat direct"], "read_at": read.at(now)}
+    safety = safety_check(_deep_checks(c, _comments(client, c), None, now), safety_fn)
+    c["_checks"]["safety"] = safety
+    # Without a category there is nothing to fit: the part leaves the score instead of counting as missing data.
+    _score(c, mode, c["_checks"]["authenticity"], safety, WEIGHTS if fit_fams else {**WEIGHTS, "fit": 0})
+    detail = channel_detail(ch, vids, c["_collabs"], kg)
+    return {"status": "success", "mode": mode, "category": cat, "candidate": _finish(c), "detail": detail,
+            "units_spent": client.spent, "units_today": client.units_today(), "units_budget": client.daily_units, "disclaimer": DISCLAIMER}
 
 
 def _score(c: dict, mode: str, auth: dict | None, safety: dict | None, weights: dict[str, float] | None = None) -> None:
@@ -839,6 +1033,8 @@ def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None) -> dic
     reds = [names[k] for k in names if (checks.get(k) or {}).get("status") == "red"]
     yellows = [names_y[k] for k in names if (checks.get(k) or {}).get("status") == "yellow"]
     score = c.get("score") or 0
+    if mode == "recruit" and (checks.get("agency") or {}).get("status") == "wbt":
+        return {"decision": "În roster", "reason": "E deja talent WBT"}
     if c.get("conflict"):
         return {"decision": "Refuză", "reason": f"Conflict cu brandul: a lucrat recent cu {', '.join(x['brand'] for x in c['conflict'])}"}
     if (checks.get("active") or {}).get("status") == "red":
@@ -854,9 +1050,20 @@ def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None) -> dic
         return {"decision": "Nu încă", "reason": f"De verificat: {', '.join(yellows)}"}
     if score < 0.45:
         return {"decision": "Nu încă", "reason": "Potrivire sau creștere încă slabă"}
-    if mode == "casting":
-        return {"decision": "Propune", "reason": "Trece verificările și se potrivește cu brief-ul"}
-    return {"decision": "Semnează", "reason": "Trece verificările, crește constant și se potrivește"}
+    ratio = (c.get("growth") or {}).get("ratio")
+    if mode == "recruit" and ratio is not None and ratio < GROWTH_FLOOR:
+        # The score can stay high on fit and performance, but recruiting is for creators on the way up.
+        return {"decision": "Nu încă", "reason": f"Vizualizările scad (×{ratio:.2f} față de încărcările dinainte)".replace(".", ",")}
+    bits = ["Trece verificările"]  # say only what the figures say
+    fit = next((p["value"] for p in c.get("score_parts") or [] if p["key"] == "fit"), None)
+    if fit is not None and fit >= 0.6:
+        bits.append("se potrivește cu brief-ul" if mode == "casting" else "se potrivește cu nișa")
+    if ratio is None:
+        bits.append("creștere necunoscută")
+    else:
+        x = f"×{ratio:.2f}".replace(".", ",")
+        bits.append(f"vizualizări în creștere ({x})" if ratio >= 1.1 else f"vizualizări stabile ({x})" if ratio >= GROWTH_FLOOR else f"dar vizualizările scad ({x})")
+    return {"decision": "Propune" if mode == "casting" else "Semnează", "reason": ", ".join(bits)}
 
 
 # ------------------------------------------------------------------------------------------------ roster audit
@@ -876,7 +1083,7 @@ def roster_audit(kg, client: YouTubeClient | None = None) -> dict[str, Any]:
     for cid, ch in chans.items():
         sn = ch.get("snippet") or {}
         vids = [video_record(v) for v in client.videos(client.upload_ids(ch, UPLOADS_READ))]
-        d = {k: v for k, v in disclosure_check(vids, gi, kg.ref_year).items() if k != "_recent_brands"}
+        d = _public(disclosure_check(vids, gi, kg.ref_year))
         tid = by_ch[cid]
         rows.append({"talent_id": tid, "name": kg.name(tid), "channel_id": cid, "channel": sn.get("title", cid),
                      "url": f"https://www.youtube.com/channel/{cid}", "avatar": ((sn.get("thumbnails") or {}).get("default") or {}).get("url"),
@@ -913,7 +1120,9 @@ def weekly(kg, client: YouTubeClient | None = None, safety_fn=None) -> dict[str,
             continue
         st, sn = ch.get("statistics") or {}, ch.get("snippet") or {}
         subs = None if st.get("hiddenSubscriberCount") else int(st.get("subscriberCount") or 0)
-        vids = [video_record(v) for v in client.videos(client.upload_ids(ch, UPLOADS_READ))]
+        vids = _uploads(client, ch)
+        fmt_short = sum(v["short"] for v in vids) > len(vids) / 2
+        growth, perf = growth_signal(vids, now, fmt_short), performance_signal(vids, subs, now, fmt_short)
         disc = disclosure_check(vids, gi, kg.ref_year)
         match = gi.match(ch, contacts_of(sn.get("description", "")))
         agency = gi.agency_status((match or {}).get("talent_id"))
@@ -929,8 +1138,13 @@ def weekly(kg, client: YouTubeClient | None = None, safety_fn=None) -> dict[str,
             changes.append({"channel_id": p["channel_id"], "name": name, "kind": "agenție", "label": agency["label"]})
         if disc["unmarked"] > (prev.get("unmarked") or 0):
             changes.append({"channel_id": p["channel_id"], "name": name, "kind": "ANPC", "label": f"Colaborări noi posibil nemarcate: {disc['unmarked']}"})
+        quiet, was = growth["last_upload_days"], prev.get("last_upload_days")
+        if quiet is not None and quiet > 45 and was is not None and was <= 45:
+            changes.append({"channel_id": p["channel_id"], "name": name, "kind": "pauză", "label": f"Nicio încărcare de {quiet} zile"})
         prospects.refresh(p["channel_id"], {"name": name, "handle": sn.get("customUrl"), "avatar": ((sn.get("thumbnails") or {}).get("default") or {}).get("url"),
-                                           "last_read": {"at": now.isoformat(), "subs": subs, "agency": agency["status"], "unmarked": disc["unmarked"]}})
+                                           "last_read": {"at": now.isoformat(), "subs": subs, "agency": agency["status"], "unmarked": disc["unmarked"],
+                                                         "growth": growth["ratio"], "views_median": perf["views_median"], "engagement": perf["engagement"],
+                                                         "cadence": growth["cadence_per_month"], "last_upload_days": growth["last_upload_days"]}})
     prospects.save_changes(changes, now)
     return {"status": "success", "read_at": now.isoformat(), "watched": len(watched), "changes": changes, "units_spent": client.spent,
             "disclaimer": DISCLAIMER}
