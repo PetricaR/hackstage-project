@@ -53,10 +53,11 @@ export function Chip({ selected, onClick, children, ...rest }) {
 }
 
 export function Avatar({ src, className = 'h-11 w-11' }) {
+  const [broken, setBroken] = useState(null); // Instagram's picture links expire: fall back to the icon
   return (
     <span className={cx('relative block shrink-0 overflow-hidden rounded-full bg-surface-container-high', className)}>
-      {src ? (
-        <img src={src} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+      {src && src !== broken ? (
+        <img src={src} alt="" loading="lazy" referrerPolicy="no-referrer" onError={() => setBroken(src)} className="h-full w-full object-cover" />
       ) : (
         <UserRound aria-hidden="true" className="absolute left-1/2 top-1/2 h-1/2 w-1/2 -translate-x-1/2 -translate-y-1/2 text-on-surface-variant/60" />
       )}

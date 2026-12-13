@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 4 |
+| `accounts.csv` | 7 |
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 1 |
@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 0 |
 | `people.csv` | 1 |
-| `relationships.csv` | 21 |
+| `relationships.csv` | 24 |
 | `songs.csv` | 0 |
 | `sources.csv` | 10 |
 | `talent_brand_history.csv` | 5 |
@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
+- `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` → `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` (campaign_key)
 - `campaign:GTU-IRINA-LAURA-TOORTITZI` → `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (3)
@@ -46,7 +47,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (1)
+## Added from the graph (7)
+- account instagram:irinassw for talent:irina-deaconescu
+- account youtube:UCns4JA_Ap2qV39pSYm7Mdyg for talent:irina-deaconescu
+- account facebook:Irina-Deaconescu-1955084581424435 for talent:irina-deaconescu
+- account tiktok:irinadeaco for talent:irina-deaconescu
+- account youtube:LauraGiurcanu for talent:laura-giurcanu
+- account tiktok:lauragiurcanu for talent:laura-giurcanu
 - account instagram:lauragiurcanu for talent:laura-giurcanu (+followers)
 
 ## Entities added for referenced IDs

@@ -29,9 +29,22 @@ brand:bcr,IN_GROUP,group:erste-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNK
 brand:ing,IN_GROUP,group:ing-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
 brand:raiffeisen-bank,IN_GROUP,group:raiffeisen-bank-international,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
 brand:ing,CLIENT_OF,agency:cap,UNKNOWN,services=creative,UNKNOWN,2017-01-01,2023-12-31,https://www.iqads.ro/articol/24903/6-ani-de-campanii-ing-cu-cap,news,CONFIRMED,CAP managed ING retail account for 6 years
-talent:carmen-grebenisan,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:alina-ceusan,HAS_ACCOUNT,account:tiktok:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:alina-ceusan,HAS_ACCOUNT,account:youtube:aceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:carmen-grebenisan,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018-12-01,2026-11-30,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:jorge,REPRESENTED_BY,agency:influence-room,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://influenceroom.ro/jorge/,agency_portfolio,CONFIRMED,from existing graph
+talent:jorge,REPRESENTED_BY,agency:iconic-talents-united,UNKNOWN,UNKNOWN,UNKNOWN,2025-12-12,2026-12-11,https://www.instagram.com/iconictalentsunited/,agency_portfolio,CONFIRMED,from existing graph
+talent:sebastian-dobrincu,REPRESENTED_BY,agency:influence-room,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://influenceroom.ro/sebastiandobrincu/,agency_portfolio,CONFIRMED,from existing graph
+talent:alina-ceusan,HAS_ACCOUNT,account:youtube:aceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:facebook:alina.ceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:tiktok:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:carmen-grebenisan,HAS_ACCOUNT,account:instagram:grebenisancarmen,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:carmen-grebenisan,HAS_ACCOUNT,account:tiktok:carmengrebenisan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:carmen-grebenisan,HAS_ACCOUNT,account:youtube:carmengrebenisanlive,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:carmen-grebenisan,HAS_ACCOUNT,account:youtube:carmen-grebenisan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:carmen-grebenisan,HAS_ACCOUNT,account:facebook:grebenisancarmen,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:carmen-grebenisan,HAS_ACCOUNT,account:tiktok:carmengrebenisan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:jorge,HAS_ACCOUNT,account:facebook:jorgeofficial.ro,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:jorge,HAS_ACCOUNT,account:instagram:jorgeofficial.ro,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:jorge,HAS_ACCOUNT,account:tiktok:jorgeofficial.ro,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:jorge,HAS_ACCOUNT,account:youtube:uccmg1n05paxrxkc0ryzcmrq,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:sebastian-dobrincu,HAS_ACCOUNT,account:facebook:sebyddd,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:sebastian-dobrincu,HAS_ACCOUNT,account:instagram:sebyddd,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:sebastian-dobrincu,HAS_ACCOUNT,account:tiktok:sebastiandobrincu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:sebastian-dobrincu,HAS_ACCOUNT,account:youtube:ucntbwivrnmtxqkvizcxcnjq,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

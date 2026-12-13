@@ -55,6 +55,9 @@ UPLOADS_READ = 50  # one playlistItems page: 1 unit, however many
 DEEP_PROFILES = 40  # channels read in depth per run (2 units each)
 GROWTH_FLOOR = 0.9  # recent median views against the ones before: under this, the channel is going down
 SPARK_N = 20  # uploads in a card's small chart
+# How the platform's own things are called in reasons and labels. services/instagram_radar.py brings its own set.
+WORDS = {"upload": "încărcare", "uploads": "încărcări", "uploads_the": "încărcările", "views": "vizualizări", "views_the": "Vizualizările",
+         "viral": "un videoclip viral izolat, exclus din creștere", "paid_unknown": "marcaj YouTube „plasare plătită” necunoscut pe {n} videoclipuri"}
 BUCHAREST = ZoneInfo("Europe/Bucharest")
 WEEKDAYS = ["luni", "marți", "miercuri", "joi", "vineri", "sâmbătă", "duminică"]
 SAFETY_WORKERS = 6  # brand-safety calls at the same time: one by one they were most of a search's two minutes
@@ -197,7 +200,7 @@ class GraphIndex:
                     if h:
                         self.by_handle[f"yt:{h}"] = tid
                 elif plat in ("instagram", "tiktok") and h:
-                    self.by_handle[f"{plat[:2]}:{h}"] = tid
+                    self.by_handle[f"{'ig' if plat == 'instagram' else 'ti'}:{h}"] = tid
         self.agency_of: dict[str, list[str]] = {}
         for e in kg.edges:
             if e["pred"] in ("REPRESENTED_BY", "SIGNED_TO") and not str(e["o"]).startswith("unclear:"):
@@ -316,7 +319,7 @@ def families_of(channel: dict, videos: list[dict]) -> Counter:
     return Counter({k: v for k, v in fam.items() if v > 0})
 
 
-def growth_signal(videos: list[dict], now: datetime, fmt_short: bool) -> dict:
+def growth_signal(videos: list[dict], now: datetime, fmt_short: bool, read_limit: int = UPLOADS_READ) -> dict:
     """Median views of the last 10 uploads (older than 7 days) against the 10 before them.
 
     Older uploads have had longer to collect views, so the ratio is conservative. One viral video moves
@@ -327,7 +330,7 @@ def growth_signal(videos: list[dict], now: datetime, fmt_short: bool) -> dict:
     recent, prev = vs[:10], vs[10:20]
     dates = sorted(p for v in videos if (p := parse_time(v["published"])))
     last_90 = [d for d in dates if now - d <= timedelta(days=90)]
-    if dates and len(last_90) == len(dates) and len(dates) >= UPLOADS_READ - 1:
+    if dates and len(last_90) == len(dates) and len(dates) >= read_limit - 1:
         cadence = len(dates) / max(1.0, (now - dates[0]).days / 30)  # the read stops before 90 days: use the span it covers
     else:
         cadence = len(last_90) / 3  # uploads per month
@@ -351,19 +354,20 @@ def growth_signal(videos: list[dict], now: datetime, fmt_short: bool) -> dict:
     return out
 
 
-def performance_signal(videos: list[dict], subs: int | None, now: datetime, fmt_short: bool) -> dict:
+def performance_signal(videos: list[dict], subs: int | None, now: datetime, fmt_short: bool, refs: tuple[float, float] = (0.2, 0.05)) -> dict:
+    """`refs`: the views per subscriber and the engagement that earn the full mark."""
     vs = [v for v in videos if v["short"] == fmt_short and v["views"] and (p := parse_time(v["published"])) and now - p >= MIN_AGE[fmt_short]][:15]
     views_med = median([v["views"] for v in vs])
     eng = median([((v["likes"] or 0) + (v["comments"] or 0)) / v["views"] for v in vs if v["likes"] is not None])
     vps = views_med / subs if views_med is not None and subs else None
-    parts = [(0.6, clamp(vps / 0.2)) if vps is not None else None, (0.4, clamp(eng / 0.05)) if eng is not None else None]
+    parts = [(0.6, clamp(vps / refs[0])) if vps is not None else None, (0.4, clamp(eng / refs[1])) if eng is not None else None]
     parts = [p for p in parts if p]
     score = sum(w * s for w, s in parts) / sum(w for w, _ in parts) if parts else None
     return {"views_median": int(views_med) if views_med is not None else None, "views_per_sub": round(vps, 3) if vps is not None else None,
             "engagement": round(eng, 4) if eng is not None else None, "score": round(score, 3) if score is not None else None}
 
 
-def channel_stats(channel: dict, videos: list[dict], now: datetime, fmt_short: bool) -> dict:
+def channel_stats(channel: dict, videos: list[dict], now: datetime, fmt_short: bool, read_limit: int = UPLOADS_READ) -> dict:
     """The plain figures of a channel, for its card. Medians and ranges are WBT's, the rest is as YouTube returns it."""
     st, sn = channel.get("statistics") or {}, channel.get("snippet") or {}
     dated = sorted(((p, v) for v in videos if (p := parse_time(v["published"]))), key=lambda x: x[0], reverse=True)
@@ -379,7 +383,7 @@ def channel_stats(channel: dict, videos: list[dict], now: datetime, fmt_short: b
         "views_low": int(quart[0]) if quart else None, "views_high": int(quart[2]) if quart else None,
         "uploads_30d": len(last30), "views_on_uploads_30d": sum(v["views"] or 0 for v in last30),
         # 50 uploads inside 30 days: the read stops there, so the two figures above are a minimum.
-        "uploads_30d_capped": len(last30) >= UPLOADS_READ - 1,
+        "uploads_30d_capped": len(last30) >= read_limit - 1,
         "gap_days": round(gap, 1) if gap is not None else None,
         "shorts_share": round(sum(v["short"] for v in videos) / len(videos), 2) if videos else None,
         "spark": [v["views"] for v in reversed(main[:SPARK_N])],  # oldest first
@@ -396,13 +400,13 @@ def subs_change(snaps: list[dict], now: datetime) -> dict | None:
     return {"days": days, "diff": last["subs"] - first["subs"], "ratio": round(last["subs"] / first["subs"] - 1, 4)} if days >= 1 else None
 
 
-def channel_detail(channel: dict, videos: list[dict], collabs: list[dict], kg) -> dict:
+def channel_detail(channel: dict, videos: list[dict], collabs: list[dict], kg, labels: tuple[str, str] = ("Long-form", "Shorts")) -> dict:
     """What the channel page shows on top of the card: every upload read, by format, by weekday, and the collaborations."""
     sn = channel.get("snippet") or {}
     by_id = {c["id"]: c for c in collabs}
     uploads = [{k: v[k] for k in ("id", "title", "published", "views", "likes", "comments", "duration_s", "short")} | {"collab": v["id"] in by_id} for v in videos]
     formats = []
-    for short, label in ((False, "Long-form"), (True, "Shorts")):
+    for short, label in ((False, labels[0]), (True, labels[1])):
         vs = [v for v in videos if v["short"] == short]
         if not vs:
             continue
@@ -427,11 +431,18 @@ def _public(d: dict) -> dict:
     return {k: v for k, v in d.items() if not k.startswith("_")}
 
 
-def disclosure_check(videos: list[dict], gi: GraphIndex, ref_year: int) -> dict:
-    """Commercial content and whether it is marked (ANPC: #publicitate, #ad, „produs oferit de"…)."""
+def _video_text(v: dict) -> str:
+    return f"{v['title']}\n{v['description']}"
+
+
+def disclosure_check(videos: list[dict], gi: GraphIndex, ref_year: int, max_status: str = "red", text_of: Callable[[dict], str] = _video_text) -> dict:
+    """Commercial content and whether it is marked (ANPC: #publicitate, #ad, „produs oferit de"…).
+
+    `max_status="yellow"` is for a platform whose own paid-partnership label cannot be read: something to look at, not a failed check.
+    """
     commercial, unmarked, unknown_flag, brands, mentions = [], [], 0, Counter(), Counter()
     for v in videos:
-        text = f"{v['title']}\n{v['description']}"
+        text = text_of(v)
         bs, mentioned = gi.brands_with_cue(text)
         promo = PROMO_RE.search(text)
         aff = AFFILIATE_RE.search(text)
@@ -460,7 +471,7 @@ def disclosure_check(videos: list[dict], gi: GraphIndex, ref_year: int) -> dict:
     elif len(unmarked) == 1:
         status, label = "yellow", f"1 din {n} colaborări posibil nemarcată"
     else:
-        status, label = "red", f"{len(unmarked)} din {n} colaborări posibil nemarcate (risc ANPC)"
+        status, label = max_status, f"{len(unmarked)} din {n} colaborări posibil nemarcate (risc ANPC)"
     evidence = [f"„{u['title']}” · {', '.join(gi.kg.name(b) for b in u['brands']) or ('cod ' + u['promo_code'] if u['promo_code'] else 'link afiliat')}"
                 for u in unmarked[:3]]
     return {"status": status, "label": label, "evidence": evidence, "commercial": n, "unmarked": len(unmarked),
@@ -508,16 +519,16 @@ def authenticity_check(perf: dict, tier_eng_median: float | None, subs: int | No
     return {"status": status, "label": f"{label} (estimare)", "evidence": [t for _, t in flags]}
 
 
-def active_check(last_days: int | None, cadence: float | None = None) -> dict:
+def active_check(last_days: int | None, cadence: float | None = None, words: dict[str, str] = WORDS) -> dict:
     if last_days is None:
-        return {"status": "red", "label": "Nicio încărcare găsită", "evidence": []}
+        return {"status": "red", "label": f"Nicio {words['upload']} găsită", "evidence": []}
     if last_days <= 60 and cadence is not None and cadence < 1:
-        return {"status": "yellow", "label": f"Postează rar: {cadence:.1f} încărcări pe lună", "evidence": []}
+        return {"status": "yellow", "label": f"Postează rar: {cadence:.1f} {words['uploads']} pe lună", "evidence": []}
     if last_days <= 60:
-        return {"status": "green", "label": "Activ: ultima încărcare " + ("azi" if last_days == 0 else "ieri" if last_days == 1 else f"acum {last_days} zile"), "evidence": []}
+        return {"status": "green", "label": f"Activ: ultima {words['upload']} " + ("azi" if last_days == 0 else "ieri" if last_days == 1 else f"acum {last_days} zile"), "evidence": []}
     if last_days <= 120:
-        return {"status": "yellow", "label": f"Încetinit: ultima încărcare acum {last_days} zile", "evidence": []}
-    return {"status": "red", "label": f"Inactiv: ultima încărcare acum {last_days} zile", "evidence": []}
+        return {"status": "yellow", "label": f"Încetinit: ultima {words['upload']} acum {last_days} zile", "evidence": []}
+    return {"status": "red", "label": f"Inactiv: ultima {words['upload']} acum {last_days} zile", "evidence": []}
 
 
 SAFETY_PROMPT = """Ești analist de brand safety la o agenție de talente din România. Mai jos sunt titluri, descrieri și comentarii
@@ -601,15 +612,16 @@ def safety_check(texts: list[str], safety_fn: Callable[[list[str]], list[dict] |
 
 # ------------------------------------------------------------------------------------------------ snapshots (≤30 days)
 
-def _snap_path(cid: str) -> Path:
+def _snap_path(cid: str, root: Path | None = None) -> Path:
     from wbt_agent import config
 
-    return Path(config.YT_CACHE_DIR) / "snapshots" / f"{cid}.json"
+    return Path(root or config.YT_CACHE_DIR) / "snapshots" / f"{cid}.json"
 
 
-def record_snapshot(cid: str, subs: int | None, views: int | None, now: datetime) -> dict | None:
+def record_snapshot(cid: str, subs: int | None, views: int | None, now: datetime, root: Path | None = None,
+                    labels: tuple[str, str] = ("Abonați", "vizualizări totale")) -> dict | None:
     """Keep this read and the earlier ones from the last 30 days. Returns a suspicious jump, if any."""
-    p = _snap_path(cid)
+    p = _snap_path(cid, root)
     snaps = json.loads(p.read_text()) if p.exists() else []
     snaps = [s for s in snaps if (t := parse_time(s["at"])) and now - t <= timedelta(days=KEEP_DAYS)]
     jump = None
@@ -617,15 +629,15 @@ def record_snapshot(cid: str, subs: int | None, views: int | None, now: datetime
     if old and subs and old.get("subs") and views and old.get("views"):
         ds, dv = subs / old["subs"] - 1, views / old["views"] - 1
         if ds > 0.30 and dv < 0.05:
-            jump = {"label": f"Abonați +{ds:.0%} din {old['at'][:10]}, vizualizări totale doar +{dv:.0%}", "subs_change": ds}
+            jump = {"label": f"{labels[0]} +{ds:.0%} din {old['at'][:10]}, {labels[1]} doar {dv:+.0%}", "subs_change": ds}
     snaps.append({"at": now.isoformat(), "subs": subs, "views": views})
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(snaps))
     return jump
 
 
-def snapshot_history(cid: str, now: datetime) -> list[dict]:
-    p = _snap_path(cid)
+def snapshot_history(cid: str, now: datetime, root: Path | None = None) -> list[dict]:
+    p = _snap_path(cid, root)
     snaps = json.loads(p.read_text()) if p.exists() else []
     return [s for s in snaps if (t := parse_time(s["at"])) and now - t <= timedelta(days=KEEP_DAYS)]
 
@@ -1002,7 +1014,7 @@ def analyze_channel(kg, ref: str, client: YouTubeClient | None = None, mode: str
             "units_spent": client.spent, "units_today": client.units_today(), "units_budget": client.daily_units, "disclaimer": DISCLAIMER}
 
 
-def _score(c: dict, mode: str, auth: dict | None, safety: dict | None, weights: dict[str, float] | None = None) -> None:
+def _score(c: dict, mode: str, auth: dict | None, safety: dict | None, weights: dict[str, float] | None = None, words: dict[str, str] = WORDS) -> None:
     W = weights or WEIGHTS
     comps = c["_components"]
     used = {k: w for k, w in W.items() if w and comps.get(k) is not None}
@@ -1012,16 +1024,16 @@ def _score(c: dict, mode: str, auth: dict | None, safety: dict | None, weights: 
                         for k in W]
     missing = [COMPONENT_LABELS[k] for k in W if W[k] and comps.get(k) is None]
     if c["_checks"]["disclosure"]["paid_flag_unknown"]:
-        missing.append(f"marcaj YouTube „plasare plătită” necunoscut pe {c['_checks']['disclosure']['paid_flag_unknown']} videoclipuri")
+        missing.append(words["paid_unknown"].format(n=c["_checks"]["disclosure"]["paid_flag_unknown"]))
     if c["growth"]["viral"]:
-        missing.append("un videoclip viral izolat, exclus din creștere")
+        missing.append(words["viral"])
     c["missing"] = missing
     share = total / (sum(W.values()) or 1)
     c["confidence"] = "ridicată" if share >= 0.9 else "medie" if share >= 0.6 else "scăzută"
-    c["recommendation"] = recommend(c, mode, auth, safety)
+    c["recommendation"] = recommend(c, mode, auth, safety, words)
 
 
-def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None) -> dict:
+def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None, words: dict[str, str] = WORDS) -> dict:
     """A proposal, never a decision: the agent signs no one."""
     checks = dict(c["_checks"] if "_checks" in c else c["checks"])
     if auth:
@@ -1053,7 +1065,7 @@ def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None) -> dic
     ratio = (c.get("growth") or {}).get("ratio")
     if mode == "recruit" and ratio is not None and ratio < GROWTH_FLOOR:
         # The score can stay high on fit and performance, but recruiting is for creators on the way up.
-        return {"decision": "Nu încă", "reason": f"Vizualizările scad (×{ratio:.2f} față de încărcările dinainte)".replace(".", ",")}
+        return {"decision": "Nu încă", "reason": f"{words['views_the']} scad (×{ratio:.2f} față de {words['uploads_the']} dinainte)".replace(".", ",")}
     bits = ["Trece verificările"]  # say only what the figures say
     fit = next((p["value"] for p in c.get("score_parts") or [] if p["key"] == "fit"), None)
     if fit is not None and fit >= 0.6:
@@ -1062,7 +1074,7 @@ def recommend(c: dict, mode: str, auth: dict | None, safety: dict | None) -> dic
         bits.append("creștere necunoscută")
     else:
         x = f"×{ratio:.2f}".replace(".", ",")
-        bits.append(f"vizualizări în creștere ({x})" if ratio >= 1.1 else f"vizualizări stabile ({x})" if ratio >= GROWTH_FLOOR else f"dar vizualizările scad ({x})")
+        bits.append(f"{words['views']} în creștere ({x})" if ratio >= 1.1 else f"{words['views']} stabile ({x})" if ratio >= GROWTH_FLOOR else f"dar {words['views_the'].lower()} scad ({x})")
     return {"decision": "Propune" if mode == "casting" else "Semnează", "reason": ", ".join(bits)}
 
 

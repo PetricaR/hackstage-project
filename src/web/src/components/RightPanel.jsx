@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { BookOpen, Radar, Share2 } from 'lucide-react';
 import { DossierPanel } from './DossierPanel.jsx';
 import { GraphPanel } from './GraphPanel.jsx';
+import { InstagramRadar } from './InstagramRadar.jsx';
 import { YoutubeRadar } from './YoutubeRadar.jsx';
 import { cx } from './ui.jsx';
 
@@ -9,30 +10,33 @@ import { cx } from './ui.jsx';
 export const TABS = [
   { id: 'graph', label: 'Graf', icon: Share2 },
   { id: 'radar', label: 'Radar YouTube', icon: Radar },
+  { id: 'instagram', label: 'Radar Instagram', icon: Radar },
   { id: 'dossier', label: 'Dosar', icon: BookOpen },
 ];
 
 /**
- * The right side: the knowledge graph and the YouTube radar. Both stay mounted, so switching tabs keeps
+ * The right side: the knowledge graph and the two radars. All stay mounted, so switching tabs keeps
  * the graph page (an iframe) and a radar search as they were.
  *
- * `radar` is the radar result of the agent's last turn ({ key, data }); `talents` its talent cards.
+ * `radar` and `instagram` are the radar results of the agent's last turn ({ key, data }); `talents` its talent cards.
  * `onAsk(text)` puts a question in the composer.
  */
-export function RightPanel({ mode, trace, onSelect, onClose, radar, talents, dossier, onAsk, onNotify }) {
+export function RightPanel({ mode, trace, onSelect, onClose, radar, instagram, talents, dossier, onAsk, onNotify }) {
   const [tab, setTab] = useState('graph');
-  const [unseen, setUnseen] = useState(false);
-  const [focusChannel, setFocusChannel] = useState(null);
+  const [unseen, setUnseen] = useState({}); // by tab: the agent found something there
+  const [focusChannel, setFocusChannel] = useState({});
   const [focusNode, setFocusNode] = useState(null);
   const lastDossier = useRef(dossier?.key);
-  const lastKey = useRef(radar?.key);
+  const lastKeys = useRef({ radar: radar?.key, instagram: instagram?.key });
   const tabRefs = useRef({});
 
   useEffect(() => {
-    if (!radar?.key || radar.key === lastKey.current) return;
-    lastKey.current = radar.key;
-    if (tab !== 'radar') setUnseen(true); // the agent found channels: a dot, not a jump away from the graph
-  }, [radar?.key]);
+    for (const [id, found] of [['radar', radar], ['instagram', instagram]]) {
+      if (!found?.key || found.key === lastKeys.current[id]) continue;
+      lastKeys.current[id] = found.key;
+      if (tab !== id) setUnseen((u) => ({ ...u, [id]: true })); // the agent found channels: a dot, not a jump away from the graph
+    }
+  }, [radar?.key, instagram?.key]);
 
   useEffect(() => {
     if (!dossier?.key || dossier.key === lastDossier.current) return;
@@ -42,11 +46,12 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, talents, dos
 
   const open = (id) => {
     setTab(id);
-    if (id === 'radar') setUnseen(false);
+    setUnseen((u) => (u[id] ? { ...u, [id]: false } : u));
   };
-  const openChannel = (cid) => {
-    setFocusChannel(cid);
-    open('radar');
+  const openChannel = (cid, platform) => {
+    const id = platform === 'instagram' ? 'instagram' : 'radar';
+    setFocusChannel((f) => ({ ...f, [id]: cid }));
+    open(id);
   };
   const showOnGraph = (id) => {
     setFocusNode((f) => ({ id, n: (f?.n || 0) + 1 }));
@@ -83,7 +88,7 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, talents, dos
           >
             <t.icon aria-hidden="true" className="h-[18px] w-[18px]" />
             {t.label}
-            {t.id === 'radar' && unseen && (
+            {unseen[t.id] && (
               <span className="h-2 w-2 rounded-full bg-error">
                 <span className="sr-only"> (rezultate noi de la agent)</span>
               </span>
@@ -93,10 +98,13 @@ export function RightPanel({ mode, trace, onSelect, onClose, radar, talents, dos
         ))}
       </div>
       <div role="tabpanel" id="rp-panel-graph" aria-labelledby="rp-tab-graph" hidden={tab !== 'graph'} className="relative min-h-0 flex-1">
-        <GraphPanel mode={mode} onSelect={onSelect} onClose={onClose} trace={trace} talents={talents} radar={radar?.data} onOpenChannel={openChannel} focusNode={focusNode} />
+        <GraphPanel mode={mode} onSelect={onSelect} onClose={onClose} trace={trace} talents={talents} radar={radar?.data} instagram={instagram?.data} onOpenChannel={openChannel} focusNode={focusNode} />
       </div>
       <div role="tabpanel" id="rp-panel-radar" aria-labelledby="rp-tab-radar" hidden={tab !== 'radar'} className="min-h-0 flex-1">
-        <YoutubeRadar agentResult={radar?.data} focusChannel={focusChannel} onAsk={onAsk} onNotify={onNotify} />
+        <YoutubeRadar agentResult={radar?.data} focusChannel={focusChannel.radar} onAsk={onAsk} onNotify={onNotify} />
+      </div>
+      <div role="tabpanel" id="rp-panel-instagram" aria-labelledby="rp-tab-instagram" hidden={tab !== 'instagram'} className="min-h-0 flex-1">
+        <InstagramRadar agentResult={instagram?.data} focusChannel={focusChannel.instagram} onAsk={onAsk} onNotify={onNotify} />
       </div>
       <div role="tabpanel" id="rp-panel-dossier" aria-labelledby="rp-tab-dossier" hidden={tab !== 'dossier'} className="min-h-0 flex-1">
         <DossierPanel dossier={dossier} onFocusNode={showOnGraph} />

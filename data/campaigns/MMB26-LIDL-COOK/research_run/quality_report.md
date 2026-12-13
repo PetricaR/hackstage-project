@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-LIDL-COOK` → `campaign:let-us-cook` (campaign_key)
+- `campaign:let-us-cook` → `campaign:let-us-cook` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (3)
 - entities.csv: talent:amy-claire (https://mocapp.net/in/amy-claire)

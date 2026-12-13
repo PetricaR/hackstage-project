@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - awards.csv: award:mmb-2026-silver-live set to SHORTLIST UNKNOWN (official MMB list)
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (3)
 - `campaign:MMB26-WIZZ-AWAY` → `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass` (campaign_key)
+- `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass` → `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass` (campaign_key)
 - `talent:rares` → `talent:rares-maris` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (5)

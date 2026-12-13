@@ -1,7 +1,9 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
-account:instagram:antonia,talent:antonia,instagram,antonia,https://www.instagram.com/antonia/,UNKNOWN,yes,2767545,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:antonia,talent:antonia,tiktok,antonia,https://www.tiktok.com/@antonia,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:antoniaofficial,talent:antonia,youtube,antoniaofficial,https://www.youtube.com/channel/UCmDmSSTt_4vMuPM1jk4zUtg,UCmDmSSTt_4vMuPM1jk4zUtg,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:instagram:bromania,talent:bromania,instagram,bromania,https://www.instagram.com/bromania/,UNKNOWN,yes,1086892,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:bromania,talent:bromania,tiktok,bromania,https://www.tiktok.com/@bromania,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:bromanianow,talent:bromania,youtube,BRomaniaNOW,https://www.youtube.com/channel/UCrHZJ6fddxeK2wwPIh5-O4Q,UCrHZJ6fddxeK2wwPIh5-O4Q,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
+account:instagram:antonia,talent:antonia,instagram,antonia,https://www.instagram.com/antonia/,42105444,yes,2767545,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:antoniaofficial,talent:antonia,youtube,antoniaofficial,https://www.youtube.com/channel/UCmDmSSTt_4vMuPM1jk4zUtg,UCmDmSSTt_4vMuPM1jk4zUtg,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:antoniaofficial,talent:antonia,facebook,AntoniaOfficial,https://www.facebook.com/AntoniaOfficial,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:antonia,talent:antonia,tiktok,antonia,https://www.tiktok.com/@antonia,6631921799583170566,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:instagram:bromania,talent:bromania,instagram,bromania,https://www.instagram.com/bromania/,662311943,yes,1086892,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:bromanianow,talent:bromania,youtube,BRomaniaNOW,https://www.youtube.com/channel/UCrHZJ6fddxeK2wwPIh5-O4Q,UCrHZJ6fddxeK2wwPIh5-O4Q,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:bromanianow,talent:bromania,facebook,BRomaniaNOW,https://www.facebook.com/BRomaniaNOW/,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:bromania,talent:bromania,tiktok,bromania,https://www.tiktok.com/@bromania,6684284168232322053,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

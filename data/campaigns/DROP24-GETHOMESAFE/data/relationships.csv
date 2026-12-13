@@ -42,5 +42,5 @@ brand:coca-cola,IN_GROUP,group:the-coca-cola-company,UNKNOWN,UNKNOWN,UNKNOWN,UNK
 brand:ssg-security,COMPETES_WITH,brand:bgs,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://bgs.ro/,company_register,CONFIRMED,UNKNOWN
 talent:erika-isac,HAS_ACCOUNT,account:spotify:erika-isac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.viberate.com/artist/erika-isac/,other,UNVERIFIED,UNKNOWN
 talent:erika-isac,HAS_ACCOUNT,account:instagram:erikaaaisac,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:erika-isac,HAS_ACCOUNT,account:tiktok:erikaisac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:erika-isac,HAS_ACCOUNT,account:youtube:erikaisacmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:erika-isac,HAS_ACCOUNT,account:youtube:erikaisacmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:erika-isac,HAS_ACCOUNT,account:tiktok:erikaisac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

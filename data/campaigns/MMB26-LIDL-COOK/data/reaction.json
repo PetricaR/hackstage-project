@@ -1,0 +1,78 @@
+{
+  "status": "ok",
+  "n_comments": 40,
+  "min": 30,
+  "unclear": 4,
+  "unclassified": 0,
+  "counts": {
+    "pozitiv": 25,
+    "negativ": 9,
+    "neutru": 6
+  },
+  "shares": {
+    "pozitiv": 0.625,
+    "neutru": 0.15,
+    "negativ": 0.225
+  },
+  "by_subject": {
+    "artist sau piesă": {
+      "pozitiv": 4,
+      "neutru": 3
+    },
+    "brand sau campanie": {
+      "negativ": 4,
+      "pozitiv": 7,
+      "neutru": 1
+    },
+    "altceva": {
+      "pozitiv": 14,
+      "neutru": 2,
+      "negativ": 5
+    }
+  },
+  "dropped": {
+    "template": 113,
+    "same_person": 4,
+    "same_text": 0
+  },
+  "videos": [
+    {
+      "video": "Ld6tyGOyW5Y",
+      "reported": 21,
+      "disabled": false,
+      "truncated": false,
+      "read": 21
+    },
+    {
+      "video": "-W_dutDaprk",
+      "reported": 3,
+      "disabled": false,
+      "truncated": false,
+      "read": 3
+    },
+    {
+      "video": "0LfvbMiWo30",
+      "reported": 13,
+      "disabled": false,
+      "truncated": false,
+      "read": 8
+    },
+    {
+      "video": "dEGbE08kUrI",
+      "reported": 49,
+      "disabled": false,
+      "truncated": false,
+      "read": 46
+    },
+    {
+      "video": "c64mPG7VsQg",
+      "reported": 84,
+      "disabled": false,
+      "truncated": false,
+      "read": 83
+    }
+  ],
+  "unavailable": [],
+  "method": "AI.CLASSIFY (gemini-3.8-flash) pe comentariile YouTube, un comentariu de persoană, fără răspunsuri, fără cele ale canalului și fără cele scrise după șablon",
+  "as_of": "2026-12-13"
+}

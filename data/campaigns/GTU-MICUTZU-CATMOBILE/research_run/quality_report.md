@@ -6,28 +6,29 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 5 |
+| `accounts.csv` | 6 |
 | `awards.csv` | 2 |
 | `competitor_campaigns.csv` | 0 |
 | `content.csv` | 3 |
-| `entities.csv` | 33 |
+| `entities.csv` | 35 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 3 |
 | `kpis.csv` | 4 |
 | `people.csv` | 5 |
-| `relationships.csv` | 33 |
+| `relationships.csv` | 34 |
 | `songs.csv` | 1 |
 | `sources.csv` | 8 |
-| `talent_brand_history.csv` | 7 |
+| `talent_brand_history.csv` | 8 |
 | `talents.csv` | 5 |
 | `timeline.csv` | 7 |
 
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:GTU-MICUTZU-CATMOBILE` → `campaign:micutzu-x-catmobile` (campaign_key)
+- `campaign:micutzu-x-catmobile` → `campaign:micutzu-x-catmobile` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (2)
 - kpis.csv: Spotify Chart Peak ('Tacerea E De Aur' - Vlad Flueraru) (https://kworb.net/spotify/artist/5cbUrKTtbvXas4lUvnqi4n.html)
@@ -59,14 +60,18 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (4)
+## Added from the graph (6)
 - account instagram:micutzustandup for talent:micutzu (+followers)
-- account tiktok:micutzumcn for talent:micutzu
 - account youtube:MicutzuStandupOfficial for talent:micutzu
+- account facebook:micutzu.standup.comedy for talent:micutzu
+- account tiktok:micutzumcn for talent:micutzu
 - talent:micutzu WORKED_WITH brand:dp-watches
+- talent:micutzu WORKED_WITH brand:vola-ro
 
 ## Entities added for referenced IDs
 - brand:dp-watches (from graph)
+- brand:vola-ro (from graph)
+- group:interactive-travel-holdings (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)
 - none

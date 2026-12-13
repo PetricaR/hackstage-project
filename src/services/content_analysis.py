@@ -36,6 +36,7 @@ logger = logging.getLogger(__name__)
 VERSION = 2  # of the saved analysis: raise it when a field is added or renamed, and older files are ignored
 MAX_VIDEOS = 8
 MIN_VIDEOS = 3  # under this there is nothing to compare
+MAX_CHOSEN = 12  # videos picked by the user; one is enough, there is just nothing to compare it with
 AGENTIC_FROM_S = 300  # Google's advice: static up to 5 minutes, agentic for longer videos
 STATIC_MAX_S = 300  # a long video read statically (a model without agentic processing) is watched up to here
 LENGTH_MAX_S = 3 * 3600  # longer is a recorded live stream
@@ -193,6 +194,45 @@ def _mode(duration_s: int | None) -> dict[str, Any]:
     return {"mode": "agentic" if (duration_s or 0) > AGENTIC_FROM_S else "static", "watched_s": duration_s or STATIC_MAX_S}
 
 
+def _usable(u: dict) -> bool:
+    """No duration: a live stream or a premiere."""
+    return u["views"] is not None and bool(u["duration_s"]) and u["duration_s"] <= LENGTH_MAX_S
+
+
+def _row(u: dict, med: dict[bool, int | None], now: datetime, role: str | None = None) -> dict:
+    """A video to watch. Without a `role`, its views against the usual decide it."""
+    m, t = med[u["short"]], parse_time(u["published"])
+    # A video published yesterday is still collecting its views: no verdict on it yet.
+    lift = round(u["views"] / m, 2) if m and u["views"] is not None and t is not None and now - t >= MIN_AGE[u["short"]] else None
+    role = role or ("recent" if lift is None else "top" if lift > 1.15 else "weak" if lift < 0.85 else "typical")
+    return {k: u.get(k) for k in ("id", "title", "published", "views", "likes", "comments", "duration_s", "short")} | {
+        "role": role, "role_label": "Fără verdict încă" if role == "recent" and lift is None else ROLES[role], "collab": bool(u.get("collab")), "lift": lift, **_mode(u["duration_s"])}
+
+
+def _coded(rows: list[dict]) -> list[dict]:
+    for i, v in enumerate(rows, 1):
+        v["code"] = f"V{i}"
+    return rows
+
+
+def chosen_videos(client: YouTubeClient, cid: str, uploads: list[dict], ids: list[str], now: datetime) -> tuple[list[dict], list[dict]]:
+    """The videos the user picked, and those that cannot be watched. Older ones than the uploads already read are fetched."""
+    ids = list(dict.fromkeys(ids))
+    if not 1 <= len(ids) <= MAX_CHOSEN:
+        raise YouTubeError(f"Alege între 1 și {MAX_CHOSEN} videoclipuri.")
+    known = {u["id"]: u for u in uploads}
+    if older := [i for i in ids if i not in known]:
+        found = client.videos(older)
+        if any((x.get("snippet") or {}).get("channelId") != cid for x in found):
+            raise YouTubeError("Videoclipurile alese trebuie să fie toate de pe același canal.")
+        known |= {x["id"]: video_record(x) for x in found}
+    good = [i for i in ids if i in known and _usable(known[i])]
+    if not good:
+        raise YouTubeError("Videoclipurile alese nu pot fi urmărite: sunt private, transmisiuni în direct sau mai lungi de 3 ore.")
+    med = usual_views(uploads, now)
+    return _coded([_row(known[i], med, now) for i in good]), [{"id": i, "title": known[i]["title"] if i in known else i} for i in ids if i not in good]
+
+
 def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dict | None = None, limit: int = MAX_VIDEOS) -> list[dict]:
     """A sample that can be compared. `lift` is the views against what is usual for that format on this channel.
 
@@ -205,16 +245,7 @@ def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dic
         t = parse_time(u["published"])
         return t is not None and now - t >= MIN_AGE[u["short"]]
 
-    def row(u: dict, role: str) -> dict:
-        m = med[u["short"]]
-        return {k: u.get(k) for k in ("id", "title", "published", "views", "likes", "comments", "duration_s", "short")} | {
-            "role": role, "role_label": ROLES[role], "collab": bool(u.get("collab")),
-            # A video published yesterday is still collecting its views: no verdict on it yet.
-            "lift": round(u["views"] / m, 2) if m and u["views"] is not None and mature(u) else None,
-            **_mode(u["duration_s"])}
-
-    # No duration: a live stream or a premiere.
-    usable = [u for u in uploads if u["views"] is not None and u["duration_s"] and u["duration_s"] <= LENGTH_MAX_S]
+    usable = [u for u in uploads if _usable(u)]
     rated = [(u, u["views"] / med[u["short"]]) for u in usable if med[u["short"]] and mature(u)]
     by_lift = sorted(rated, key=lambda x: -x[1])
     out: dict[str, dict] = {}
@@ -224,7 +255,7 @@ def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dic
             if n <= 0 or len(out) >= limit:
                 return
             if u["id"] not in out:
-                out[u["id"]] = row(u, role)
+                out[u["id"]] = _row(u, med, now, role) | {"role_label": ROLES[role]}
                 n -= 1
 
     if asked:
@@ -237,9 +268,7 @@ def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dic
     add(usable, "recent", 1)  # uploads come newest first
     add([u for u, x in sorted(rated, key=lambda r: abs(r[1] - 1)) if 0.85 <= x <= 1.15], "typical", 2)
     add(usable, "typical" if not rated else "recent", MIN_VIDEOS - len(out))  # a channel too young to compare
-    for i, v in enumerate(out.values(), 1):
-        v["code"] = f"V{i}"
-    return list(out.values())
+    return _coded(list(out.values()))
 
 
 # ------------------------------------------------------------------------------------------------ checks
@@ -360,8 +389,11 @@ def trend_words(ratio: float | None) -> str:
 
 
 def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask = gemini, progress: Callable[[str, int, int], None] | None = None,
-                    **channel_args) -> dict[str, Any]:
-    """Watch a channel's content and say what works. `ref` is a channel or a video (then that video is always in the sample)."""
+                    chosen: list[str] | None = None, **channel_args) -> dict[str, Any]:
+    """Watch a channel's content and say what works. `ref` is a channel or a video (then that video is always in the sample).
+
+    `chosen`: the ids of the videos to watch, picked by the user instead of the automatic sample.
+    """
     from services.youtube_check import video_id
     from wbt_agent import config
 
@@ -370,17 +402,21 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
     step("channel", 0, 1)
     ch = analyze_channel(kg, ref, client, **channel_args)
     c, d = ch["candidate"], ch["detail"]
-    asked = None
-    if (vid := video_id(ref)) and "/channel/" not in ref:
+    asked, failed = None, []
+    if chosen:
+        picks, failed = chosen_videos(client, c["channel_id"], d["uploads"], chosen, client.clock())
+    elif (vid := video_id(ref)) and "/channel/" not in ref:
         asked = next((u for u in d["uploads"] if u["id"] == vid), None) or next((video_record(x) for x in client.videos([vid])), None)
-    picks = pick_videos(d["uploads"], client.clock(), c["format"] == "Shorts", asked)
-    if len(picks) < MIN_VIDEOS:
+    if not chosen:
+        picks = pick_videos(d["uploads"], client.clock(), c["format"] == "Shorts", asked)
+    least = 1 if chosen else MIN_VIDEOS
+    if len(picks) < least:
         raise YouTubeError(f"Canalul are prea puține videoclipuri publice ca să le pot compara (minimum {MIN_VIDEOS}).")
 
     promoted = {x["id"]: x["brands"] for x in d["collabs"] if x["brands"]}
     for v in picks:
         v["brands"] = promoted.get(v["id"], [])
-    failed, dropped, done = [], 0, 0
+    dropped, done = 0, 0
     step("watch", 0, len(picks))
     pool = ThreadPoolExecutor(WORKERS)
     try:
@@ -400,7 +436,9 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
     finally:
         pool.shutdown(wait=False, cancel_futures=True)
     videos = [v for v in picks if "reading" in v]
-    if len(videos) < MIN_VIDEOS:
+    if len(videos) < least:
+        if chosen:
+            raise YouTubeError("Gemini nu a putut urmări niciun videoclip ales. Încearcă din nou peste câteva minute.")
         raise YouTubeError(f"Gemini a putut urmări doar {len(videos)} din {len(picks)} videoclipuri: prea puține pentru o analiză. Încearcă din nou mai târziu.")
 
     step("synthesis", 0, 1)
@@ -411,8 +449,12 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
         "trend": trend_words(c["growth"]["ratio"]), "incarcari_pe_luna": c["growth"]["cadence_per_month"], "zile_de_la_ultima_incarcare": c["growth"]["last_upload_days"], "formate": formats,
         "colaborari": [{"titlu": x["title"], "branduri": x["brands"]} for x in d["collabs"][:8]],
     }
+    if chosen:
+        facts["selectie"] = "Videoclipurile au fost alese de utilizator și pot să nu reprezinte canalul: concluziile sunt despre ele. Dacă niciunul nu e peste obișnuit, `works` rămâne listă goală."
+        if len(videos) == 1:
+            facts["selectie"] += " E un singur videoclip: nu ai cu ce îl compara și nu generalizezi la canal. `works` și `missing_in` rămân goale, iar `pillars` descrie doar tema lui."
     rated = [v for v in videos if v["lift"] is not None]
-    abcd = compare([v["reading"]["abcd"] for v in rated if v["lift"] > 1.15], [v["reading"]["abcd"] for v in rated if v["lift"] < 0.85])
+    abcd = [] if len(videos) == 1 else compare([v["reading"]["abcd"] for v in rated if v["lift"] > 1.15], [v["reading"]["abcd"] for v in rated if v["lift"] < 0.85])
     sheets = [{"cod": v["code"], "titlu": v["title"], "format": "Short" if v["short"] else "Long-form", "rol": v["role_label"], "fata_de_obisnuit": v["lift"],
                "durata_s": v["duration_s"], "urmarit_s": v["watched_s"], "fisa": v["reading"]} for v in videos]
     try:
@@ -423,7 +465,7 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
         logger.exception("content synthesis")
         raise YouTubeError("Gemini nu a putut încheia analiza. Încearcă din nou: videoclipurile deja urmărite nu se mai plătesc.") from exc
     findings, lost = check_synthesis(raw, videos)
-    if not findings["headline"] or not findings["works"] or not findings["recommendations"]:
+    if not findings["headline"] or not (findings["works"] or chosen) or not findings["recommendations"]:
         raise YouTubeError("Analiza nu a trecut verificările: ideile nu aveau videoclipuri în spate. Încearcă din nou.")
 
     now = client.clock()
@@ -435,7 +477,7 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
                     "main_format": c["format"], "last_upload_days": c["growth"]["last_upload_days"], "last_upload": max((u["published"] for u in d["uploads"]), default=None),
                     "videos_read": c["videos_read"], "formats": formats},
         "families": c["families"], "brands": c["brands"], "recommendation": c["recommendation"], "is_wbt": c["is_wbt"],
-        "collabs": d["collabs"][:8], "videos": videos, "abcd": abcd, "failed": failed, "dropped": dropped + lost, **findings,
+        "collabs": d["collabs"][:8], "videos": videos, "chosen": bool(chosen), "abcd": abcd, "failed": failed, "dropped": dropped + lost, **findings,
     }
     _write(_saved_path(client, c["channel_id"]), now, res)
     return res

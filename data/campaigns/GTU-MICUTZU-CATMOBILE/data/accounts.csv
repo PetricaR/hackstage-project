@@ -1,6 +1,7 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
 account:youtube:catmobile,brand:catmobile,YouTube,CatMobileroo,https://www.youtube.com/c/CatMobileroo/videos,UNKNOWN,UNKNOWN,UNKNOWN,2026-12-12,platform,https://www.youtube.com/c/CatMobileroo/videos
 account:facebook:marian-godina,talent:marian-godina,Facebook,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,650000,2025-08-01,news,https://dailynewshungary.com/attack-on-guest-worker-neighbour-video/
-account:instagram:micutzustandup,talent:micutzu,instagram,micutzustandup,https://www.instagram.com/micutzustandup/,UNKNOWN,yes,555797,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:micutzumcn,talent:micutzu,tiktok,micutzumcn,https://www.tiktok.com/@micutzumcn,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:micutzustandupofficial,talent:micutzu,youtube,MicutzuStandupOfficial,https://www.youtube.com/channel/UCAaqUlKbywt__K4jvlrRdbA,UCAaqUlKbywt__K4jvlrRdbA,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
+account:instagram:micutzustandup,talent:micutzu,instagram,micutzustandup,https://www.instagram.com/micutzustandup/,200803311,yes,555797,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:micutzustandupofficial,talent:micutzu,youtube,MicutzuStandupOfficial,https://www.youtube.com/channel/UCAaqUlKbywt__K4jvlrRdbA,UCAaqUlKbywt__K4jvlrRdbA,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:micutzu.standup.comedy,talent:micutzu,facebook,micutzu.standup.comedy,https://www.facebook.com/micutzu.standup.comedy/,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:micutzumcn,talent:micutzu,tiktok,micutzumcn,https://www.tiktok.com/@micutzumcn,6680529681353409542,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

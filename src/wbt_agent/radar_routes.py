@@ -1,5 +1,6 @@
-"""HTTP API of the YouTube radar tab: search, roster audit, weekly changes and the prospects pipeline.
+"""HTTP API of the radar tabs (YouTube, Instagram): search, roster audit, weekly changes and the prospects pipeline.
 
+`platform` picks the radar; without it a route answers for YouTube.
 The handlers are plain `def`: FastAPI runs them in its thread pool, so YouTube calls do not block the event loop.
 """
 from __future__ import annotations
@@ -23,41 +24,71 @@ logger = logging.getLogger(__name__)
 router = APIRouter()
 
 
+Platform = Literal["youtube", "instagram"]
+
+
 def _client():
     from services.youtube_discovery import YouTubeClient
 
     return YouTubeClient()
 
 
+def _ig_client():
+    from services.instagram_discovery import InstagramClient
+
+    return InstagramClient()
+
+
+def _errors() -> tuple[type[Exception], ...]:
+    """What a radar says in plain words: the user can act on it."""
+    from services.instagram_discovery import InstagramError
+    from services.youtube_discovery import YouTubeError
+
+    return YouTubeError, InstagramError
+
+
 def _fail(exc: Exception):
+    from services.instagram_discovery import MissingToken, RateLimited, TokenExpired
     from services.youtube_discovery import MissingKey, QuotaExceeded
 
-    code = 503 if isinstance(exc, MissingKey) else 429 if isinstance(exc, QuotaExceeded) else 400
+    code = 503 if isinstance(exc, (MissingKey, MissingToken, TokenExpired)) else 429 if isinstance(exc, (QuotaExceeded, RateLimited)) else 400
     raise HTTPException(status_code=code, detail=str(exc))
 
 
-def _with_pipeline(cands: list[dict]) -> list[dict]:
+def _with_pipeline(cands: list[dict], platform: str = "youtube") -> list[dict]:
     for c in cands:
-        p = prospects.get(c["channel_id"])
+        p = prospects.get(c["channel_id"], platform)
         c["pipeline"] = {"status": p["status"], "notes": len(p["notes"])} if p else None
     return cands
 
 
+def _backtest(platform: str) -> dict[str, Any] | None:
+    bt = Path(config.SESSIONS_DIR) / f"{platform}_backtest.json"
+    if not bt.is_file():
+        return None
+    r = json.loads(bt.read_text(encoding="utf-8"))
+    return {"at": r.get("at"), "auc_within_tier": r.get("auc_within_tier"), "wbt_scored": r.get("wbt_scored")}
+
+
 @router.get("/api/radar/meta")
-def radar_meta() -> dict[str, Any]:
+def radar_meta(platform: Platform = "youtube") -> dict[str, Any]:
     from services.youtube_radar import DISCLAIMER, TIERS
 
+    if platform == "instagram":
+        from services.instagram_radar import DISCLAIMER as IG_DISCLAIMER
+        from services.instagram_radar import roster_accounts
+        from services.youtube_radar import GraphIndex
+
+        ig, kg = _ig_client(), get_kg()
+        return {"like_talents": sorted({kg.name(t) for t in roster_accounts(kg, GraphIndex(kg)).values()}), "categories": sorted(kg.taxonomy()),
+                "tiers": list(TIERS), "statuses": prospects.STATUSES, "key_configured": bool(ig.token), "units_today": ig.usage() or 0, "units_budget": 100,
+                "backtest": _backtest(platform), "validation": prospects.validation(platform), "disclaimer": IG_DISCLAIMER}
     c = _client()
-    bt = Path(config.SESSIONS_DIR) / "youtube_backtest.json"
-    backtest = None
-    if bt.is_file():
-        r = json.loads(bt.read_text(encoding="utf-8"))
-        backtest = {"at": r.get("at"), "auc_within_tier": r.get("auc_within_tier"), "wbt_scored": r.get("wbt_scored")}
     kg = get_kg()
     models = sorted({kg.name(t) for t in kg.wbt_roster for a in kg.accounts.get(t, []) if (a.get("platform") or "").lower() == "youtube" and a.get("platform_id")})
     return {"like_talents": models, "categories": sorted(kg.taxonomy()), "tiers": list(TIERS), "statuses": prospects.STATUSES,
             "key_configured": bool(c.key), "units_today": c.units_today(), "units_budget": c.daily_units,
-            "backtest": backtest, "validation": prospects.validation(), "disclaimer": DISCLAIMER}
+            "backtest": _backtest(platform), "validation": prospects.validation(), "disclaimer": DISCLAIMER}
 
 
 class RadarParams(BaseModel):
@@ -71,22 +102,31 @@ class RadarParams(BaseModel):
     k: int = Field(default=10, ge=1, le=20)
 
 
-def _search(p: RadarParams, progress=None) -> dict[str, Any]:
-    from services.youtube_radar import radar
+def _search(p: RadarParams, progress=None, platform: str = "youtube") -> dict[str, Any]:
+    if platform == "instagram":
+        from services.instagram_radar import radar
+    else:
+        from services.youtube_radar import radar
 
-    res = radar(get_kg(), _client(), mode=p.mode, category=p.category or None, query=p.query or None, like=p.like or None, tier=p.tier,
+    res = radar(get_kg(), _ig_client() if platform == "instagram" else _client(), mode=p.mode, category=p.category or None, query=p.query or None, like=p.like or None, tier=p.tier,
                 brand=p.brand or None, source=p.source, k=p.k, progress=progress)
-    res["candidates"] = _with_pipeline(res["candidates"])
+    res["candidates"] = _with_pipeline(res["candidates"], platform)
     return res
 
 
 @router.get("/api/radar/youtube")
 def radar_search(p: Annotated[RadarParams, Depends()]) -> dict[str, Any]:
-    from services.youtube_discovery import YouTubeError
-
     try:
         return _search(p)
-    except YouTubeError as exc:
+    except _errors() as exc:
+        _fail(exc)
+
+
+@router.get("/api/radar/instagram")
+def radar_search_instagram(p: Annotated[RadarParams, Depends()]) -> dict[str, Any]:
+    try:
+        return _search(p, platform="instagram")
+    except _errors() as exc:
         _fail(exc)
 
 
@@ -95,7 +135,6 @@ def _stream(work: Callable[[Callable[[str, int, int], None]], dict[str, Any]], f
 
     The job runs in its own thread. When the browser goes away, it stops at the next step and spends nothing more.
     """
-    from services.youtube_discovery import YouTubeError
     from services.youtube_radar import Cancelled
 
     events: queue.Queue[dict[str, Any]] = queue.Queue()
@@ -111,7 +150,7 @@ def _stream(work: Callable[[Callable[[str, int, int], None]], dict[str, Any]], f
             events.put({"type": "result", "result": work(progress)})
         except Cancelled:
             pass
-        except YouTubeError as exc:
+        except _errors() as exc:
             events.put({"type": "error", "message": str(exc)})
         except Exception:  # noqa: BLE001  the stream has started: the error must travel in it
             logger.exception("radar stream")
@@ -147,6 +186,11 @@ async def radar_search_stream(p: Annotated[RadarParams, Depends()]) -> Streaming
     return _stream(lambda progress: _search(p, progress), "Căutarea a eșuat din cauza unei erori interne.")
 
 
+@router.get("/api/radar/instagram/stream")
+async def radar_search_instagram_stream(p: Annotated[RadarParams, Depends()]) -> StreamingResponse:
+    return _stream(lambda progress: _search(p, progress, "instagram"), "Căutarea a eșuat din cauza unei erori interne.")
+
+
 ChannelId = Annotated[str, Query(pattern=r"^UC[\w-]{22}$")]
 
 
@@ -159,11 +203,11 @@ def radar_content(channel: ChannelId) -> dict[str, Any]:
 
 
 @router.get("/api/radar/content/stream")
-async def radar_content_stream(channel: ChannelId) -> StreamingResponse:
-    """Gemini watches a sample of the channel's videos (services/content_analysis.py), with progress."""
+async def radar_content_stream(channel: ChannelId, videos: Annotated[Optional[str], Query(pattern=r"^[\w-]{11}(,[\w-]{11})*$", max_length=200)] = None) -> StreamingResponse:
+    """Gemini watches a sample of the channel's videos, or the ones in `videos` (services/content_analysis.py), with progress."""
     from services.content_analysis import analyze_content
 
-    return _stream(lambda progress: analyze_content(get_kg(), channel, _client(), progress=progress), "Analiza a eșuat din cauza unei erori interne.")
+    return _stream(lambda progress: analyze_content(get_kg(), channel, _client(), progress=progress, chosen=videos.split(",") if videos else None), "Analiza a eșuat din cauza unei erori interne.")
 
 
 class PresentationBody(BaseModel):
@@ -186,45 +230,50 @@ def radar_content_presentation(body: PresentationBody) -> dict[str, Any]:
 
 @router.get("/api/radar/channel")
 def radar_channel(ref: str = Query(min_length=3, max_length=200), mode: Literal["recruit", "casting"] = "recruit",
-                  category: Optional[str] = Query(default=None, max_length=80), brand: Optional[str] = Query(default=None, max_length=80)) -> dict[str, Any]:
-    """One channel in depth, from a link, an @handle or a channel id."""
-    from services.youtube_discovery import YouTubeError
+                  category: Optional[str] = Query(default=None, max_length=80), brand: Optional[str] = Query(default=None, max_length=80), platform: Platform = "youtube") -> dict[str, Any]:
+    """One channel or account in depth, from a link, an @handle or an id."""
+    from services.instagram_radar import analyze_account
     from services.youtube_radar import analyze_channel
 
     try:
-        res = analyze_channel(get_kg(), ref, _client(), mode=mode, category=category or None, brand=brand or None)
-    except YouTubeError as exc:
+        if platform == "instagram":
+            res = analyze_account(get_kg(), ref, _ig_client(), mode=mode, category=category or None, brand=brand or None)
+        else:
+            res = analyze_channel(get_kg(), ref, _client(), mode=mode, category=category or None, brand=brand or None)
+    except _errors() as exc:
         _fail(exc)
-    _with_pipeline([res["candidate"]])
-    p = prospects.get(res["candidate"]["channel_id"])
+    _with_pipeline([res["candidate"]], platform)
+    p = prospects.get(res["candidate"]["channel_id"], platform)
     res["prospect"] = {"status": p["status"], "notes": p["notes"], "history": p["history"]} if p else None
     return res
 
 
 @router.get("/api/radar/roster-audit")
-def radar_roster_audit() -> dict[str, Any]:
-    from services.youtube_discovery import YouTubeError
-    from services.youtube_radar import roster_audit
+def radar_roster_audit(platform: Platform = "youtube") -> dict[str, Any]:
+    from services import instagram_radar, youtube_radar
 
     try:
-        return roster_audit(get_kg(), _client())
-    except YouTubeError as exc:
+        if platform == "instagram":
+            return instagram_radar.roster_audit(get_kg(), _ig_client())
+        return youtube_radar.roster_audit(get_kg(), _client())
+    except _errors() as exc:
         _fail(exc)
 
 
 @router.get("/api/radar/changes")
-def radar_changes() -> dict[str, Any]:
-    return {"changes": prospects.changes()}
+def radar_changes(platform: Platform = "youtube") -> dict[str, Any]:
+    return {"changes": prospects.changes(platform)}
 
 
 @router.post("/api/radar/weekly")
-def radar_weekly() -> dict[str, Any]:
-    from services.youtube_discovery import YouTubeError
-    from services.youtube_radar import weekly
+def radar_weekly(platform: Platform = "youtube") -> dict[str, Any]:
+    from services import instagram_radar, youtube_radar
 
     try:
-        return weekly(get_kg(), _client())
-    except YouTubeError as exc:
+        if platform == "instagram":
+            return instagram_radar.weekly(get_kg(), _ig_client())
+        return youtube_radar.weekly(get_kg(), _client())
+    except _errors() as exc:
         _fail(exc)
 
 
@@ -236,6 +285,7 @@ class LastRead(BaseModel):
     unmarked: Optional[int] = None
     growth: Optional[float] = None
     views_median: Optional[int] = None
+    interactions_median: Optional[int] = None  # Instagram accounts judged on feed posts
     engagement: Optional[float] = None
     cadence: Optional[float] = None
     last_upload_days: Optional[int] = None
@@ -250,22 +300,22 @@ class ProspectBody(BaseModel):
 
 
 @router.get("/api/prospects")
-def list_prospects() -> dict[str, Any]:
-    return {"prospects": prospects.list_all(), "statuses": prospects.STATUSES, "validation": prospects.validation()}
+def list_prospects(platform: Platform = "youtube") -> dict[str, Any]:
+    return {"prospects": prospects.list_all(platform), "statuses": prospects.STATUSES, "validation": prospects.validation(platform)}
 
 
 @router.get("/api/prospects/export.csv")
-def export_prospects() -> Response:
-    return Response("﻿" + prospects.export_csv(), media_type="text/csv; charset=utf-8",
-                    headers={"Content-Disposition": 'attachment; filename="prospecti-youtube.csv"'})
+def export_prospects(platform: Platform = "youtube") -> Response:
+    return Response("﻿" + prospects.export_csv(platform), media_type="text/csv; charset=utf-8",
+                    headers={"Content-Disposition": f'attachment; filename="prospecti-{platform}.csv"'})
 
 
 @router.put("/api/prospects/{channel_id}")
-def put_prospect(channel_id: str, body: ProspectBody) -> dict[str, Any]:
+def put_prospect(channel_id: str, body: ProspectBody, platform: Platform = "youtube") -> dict[str, Any]:
     snap = {k: v for k, v in (body.snapshot or {}).items() if k in ("name", "handle", "avatar", "recommendation", "score", "read_at")}
     if snap and body.last_read:
         snap["last_read"] = body.last_read.model_dump()
     try:
-        return prospects.upsert(channel_id, status=body.status, note=body.note, mode=body.mode, snapshot=snap or None)
+        return prospects.upsert(channel_id, status=body.status, note=body.note, mode=body.mode, snapshot=snap or None, platform=platform)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc

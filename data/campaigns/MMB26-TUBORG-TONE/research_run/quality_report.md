@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-TUBORG-TONE` → `campaign:setting-the-tone-season-after-season` (campaign_key)
+- `campaign:setting-the-tone-season-after-season` → `campaign:setting-the-tone-season-after-season` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (4)
 - entities.csv: account:youtube:irina-rimes (https://www.nexlev.io/youtube-stats/@irinarimesofficial)

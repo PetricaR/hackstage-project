@@ -37,9 +37,9 @@ from services import paths
 from services.youtube_check import load_cache, video_id
 
 PROJECT_ROOT = paths.ROOT
-GRAPH_JSON = paths.GRAPH_V1 / "wbt" / "kg_bq" / "kg_graph.json"
+GRAPH_JSON = paths.GRAPH / "wbt" / "kg_bq" / "kg_graph.json"
 SOCIAL_CSV = paths.GRAPH_V1 / "wbt" / "wbt_talent_social.csv"
-GRAPH_REF = "internal:graph/data/wbt/kg_bq/kg_graph.json"
+GRAPH_REF = "internal:data/graph/wbt/kg_bq/kg_graph.json"
 MMB_CSV = paths.CAMPAIGNS / "mmb_2026_awards.csv"  # official winners + shortlist
 MMB_URL = "https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/"
 MMB_DATE = "2026-11-10"
@@ -86,13 +86,13 @@ TURNOVER_RE = re.compile(r"turnover|cifr[aă] de afaceri|net profit|profit net|r
 TYPE_MAP = {
     "talent": {"talent"}, "brand": {"brand"}, "brandgroup": {"brand_group"},
     "agency": {"agency", "company"}, "company": {"company", "agency"}, "campaign": {"campaign"},
-    "event": {"festival"},
+    "event": {"festival", "event"},
 }
 PREFIX_TYPE = {"talent": "Talent", "brand": "Brand", "group": "BrandGroup", "agency": "Agency",
                "company": "Company", "campaign": "Campaign", "festival": "Event", "event": "Event",
                "song": "Song", "person": "Person", "award": "Award", "market": "Market"}
 GRAPH_TYPE_TO_ENTITY = {"talent": "Talent", "brand": "Brand", "brand_group": "BrandGroup", "agency": "Agency",
-                        "company": "Company", "campaign": "Campaign", "festival": "Event"}
+                        "company": "Company", "campaign": "Campaign", "festival": "Event", "event": "Event"}
 
 # Canonical headers (must match the prompt appendix). Used to add missing columns.
 SCHEMA = {
@@ -262,6 +262,24 @@ class GraphIndex:
         preds = set(preds)
         return [e for e in self.edges if e["s"] == nid and e["pred"] in preds]
 
+    def independent(self, e: dict, campaign_key: str) -> Optional[dict]:
+        """The edge backed only by evidence this campaign may reuse, or None.
+
+        The graph is also built from data/campaigns, so an edge may come from this very campaign (it would confirm
+        itself) or from one whose sources nobody checked yet (no research_run/curate_data.py)."""
+        lst = self.evidence.get(f"{e['s']}|{e['pred']}|{e['o']}") or []
+        def ok(x):
+            m = re.match(r"data(?:_|/)campaigns/([^/]+)", x.get("origin") or "")
+            return not m or (m.group(1) != campaign_key and (paths.CAMPAIGNS / m.group(1) / "research_run" / "curate_data.py").exists())
+        good = [x for x in lst if ok(x)]
+        if lst and not good:
+            return None
+        p = dict(e.get("p") or {})
+        if len(good) < len(lst):  # the edge's period also covers the evidence left out
+            p.update(valid_from=min((x["valid_from"] for x in good if x.get("valid_from")), default=None),
+                     valid_to=max((x["valid_to"] for x in good if x.get("valid_to")), default=None), year_min=None, year_max=None)
+        return {**e, "p": p, "ev": good[0] if good else {}}
+
     def first_evidence(self, e: dict) -> dict:
         lst = self.evidence.get(f"{e['s']}|{e['pred']}|{e['o']}") or []
         return lst[0] if lst else {}
@@ -298,7 +316,8 @@ def _known_entities(campaign_key: str, graph: Optional[GraphIndex] = None) -> Tu
         for t in [i for i in list(ids) if i.startswith("talent:")]:
             for e in graph.out_edges(t, ("REPRESENTED_BY", "SIGNED_TO", "WORKED_WITH")):
                 ids.add(e["o"])
-    ids.update(nid for nid, n in graph.nodes.items() if n.get("type") in ("agency", "company", "brand_group", "festival"))
+    ids.update(nid for nid, n in graph.nodes.items() if n.get("type") in ("agency", "company", "brand_group", "festival")
+               or nid.startswith("festival:"))
     lines = []
     for nid in sorted(ids, key=lambda x: (x.split(":")[0], x)):
         n = graph.nodes.get(nid)
@@ -347,9 +366,21 @@ def _is_tracker(url: str) -> bool:
     return any(d in (url or "").lower() for d in TRACKER_DOMAINS)
 
 
+def _edge_period(p: dict) -> Tuple[str, str]:
+    """Start/end of a graph edge, without the false precision of year or month ranges written as full dates."""
+    a = p.get("first_seen") or p.get("valid_from") or str(p.get("year_min") or U)
+    b = p.get("last_seen") or p.get("valid_to") or str(p.get("year_max") or U)
+    n = {"year": 4, "month": 7}.get(p.get("period_precision"), 10)
+    if a.endswith("-01-01") and b.endswith("-12-31"):
+        n = 4
+    return (a if a == U else a[:n]), (b if b == U else b[:n])
+
+
 def _level_conf(level: str) -> str:
     level = level or ""
-    return "CONFIRMED" if level.startswith(("L1", "L3", "fact", "credited", "source")) else "UNVERIFIED"
+    if level in ("CORROBORATED", "UNVERIFIED", "ESTIMATED"):
+        return level
+    return "CONFIRMED" if level.startswith(("CONFIRMED", "L1", "L3", "fact", "credited", "source")) else "UNVERIFIED"
 
 
 def _dates_overlap(a0: str, a1: str, b0: str, b1: str) -> str:
@@ -390,6 +421,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
     campaign_gid = graph.campaign_by_key(campaign_key) if graph.ok else None
     agent_campaign_ids = {r["entity_id"] for r in ents.rows if r.get("entity_type", "").lower() == "campaign"
                           and campaign_key.lower() in r["entity_id"].lower()}
+    agent_campaign_ids |= {r["entity_id"] for r in ents.rows if r.get("entity_type", "").lower() == "campaign"
+                           and re.search(rf"campaign_key:{re.escape(campaign_key)}(?![\w-])", r.get("external_ids") or "")}
     agent_campaign_ids.add(f"campaign:{campaign_key}")
     if campaign_gid:
         for a in agent_campaign_ids:
@@ -397,8 +430,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             rep.mapping.append((a, campaign_gid, "campaign_key"))
     for r in ents.rows:
         eid = r.get("entity_id", "")
-        if eid in mapping or eid in graph.nodes or ":" not in eid:
-            continue
+        if eid in mapping or eid in graph.nodes or ":" not in eid or eid in agent_campaign_ids:
+            continue  # this campaign is matched by key only: a similar name may be another edition
         names = [r.get("name", ""), eid.split(":", 1)[1].replace("-", " ")]
         names += [a for a in (r.get("aliases") or "").split(";") if not _blank(a)]
         gid = graph.match(names, r.get("entity_type", "")) if graph.ok else None
@@ -580,7 +613,7 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             m = re.search(r"/channel/(UC[\w-]{22})", a.get("url") or "")
             acc.rows.append({
                 "account_id": f"account:{plat}:{handle.lower()}", "owner_id": t, "platform": plat, "handle": handle,
-                "url": a.get("url") or U, "platform_id": m.group(1) if m else U,
+                "url": a.get("url") or U, "platform_id": a.get("platform_id") or (m.group(1) if m else U),
                 "verified": "yes" if (soc or {}).get("ig_verified") == "True" else U,
                 "followers": (soc or {}).get("ig_followers") or U,
                 "followers_observed_at": (soc or {}).get("collection_date") or U,
@@ -593,12 +626,16 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             key = (t, e["pred"], e["o"])
             if key in rel_keys:
                 continue
-            ev, p = graph.first_evidence(e), e.get("p", {})
+            e = graph.independent(e, campaign_key)
+            if not e:
+                continue
+            ev, p = e["ev"], e["p"]
+            lvl, period = ev.get("evidence_level") or "", _edge_period(p)
             rels.rows.append({
                 "source_id": t, "relationship_type": e["pred"], "target_id": e["o"], "role": U, "properties": U,
-                "campaign_id": U, "valid_from": str(p.get("year_min") or U), "valid_to": str(p.get("year_max") or U),
+                "campaign_id": U, "valid_from": period[0], "valid_to": period[1],
                 "evidence_url": ev.get("source_url") or GRAPH_REF, "evidence_type": "agency_portfolio",
-                "confidence": "CONFIRMED", "notes": "from existing graph",
+                "confidence": lvl if lvl in ("CORROBORATED", "UNVERIFIED") else "CONFIRMED", "notes": "from existing graph",
             })
             rel_keys.add(key)
             rep.enriched.append(f"{t} {e['pred']} {e['o']}")
@@ -608,9 +645,11 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             if (t, b) in tbh_pairs:
                 continue
             bn = graph.nodes.get(b, {})
-            bp, p, ev = bn.get("p") or {}, e.get("p", {}), graph.first_evidence(e)
-            start = p.get("first_seen") or str(p.get("year_min") or U)
-            end = p.get("last_seen") or str(p.get("year_max") or U)
+            e = graph.independent(e, campaign_key)
+            if not e:
+                continue
+            bp, p, ev = bn.get("p") or {}, e["p"], e["ev"]
+            start, end = _edge_period(p)
             competitor = "yes" if (camp_sub and bp.get("subcategory") == camp_sub and bp.get("group_id") != camp_group) else "no"
             if b == camp_brand:
                 competitor = "no"

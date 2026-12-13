@@ -31,13 +31,15 @@ brand:carrefour,COMPETES_WITH,brand:lidl,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 talent:the-motans,COLLABORATED_WITH,talent:inna,song,UNKNOWN,UNKNOWN,2026-07-01,2026-07-31,https://voq.ro/muzica-romaneasca/irina-rimes-inna-the-motans-povesti-in-timp-lidl-anniversary/,news,CONFIRMED,Povesti in timp Anniversary Mashup
 talent:the-motans,COLLABORATED_WITH,talent:irina-rimes,song,UNKNOWN,UNKNOWN,2026-07-01,2026-07-31,https://voq.ro/muzica-romaneasca/irina-rimes-inna-the-motans-povesti-in-timp-lidl-anniversary/,news,CONFIRMED,Povesti in timp Anniversary Mashup
 talent:irina-rimes,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:the-motans,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:the-motans,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018-12,2026-11,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
 talent:the-motans,HAS_ACCOUNT,account:spotify:themotans,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,https://www.wikidata.org/wiki/Q34180018,other,CONFIRMED,UNKNOWN
 talent:irina-rimes,HAS_ACCOUNT,account:spotify:irinarimes,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,https://www.wikidata.org/wiki/Q28589212,other,CONFIRMED,UNKNOWN
 brand:lidl,HAS_ACCOUNT,account:youtube:lidlromania,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=NvglaTRTado,other,CONFIRMED,UNKNOWN
 talent:irina-rimes,HAS_ACCOUNT,account:instagram:irinarimes,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:irina-rimes,HAS_ACCOUNT,account:tiktok:irinarimes,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:irina-rimes,HAS_ACCOUNT,account:youtube:irinarimesofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:youtube:irinarimesofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:facebook:irinarimesoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:tiktok:irinarimes,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:the-motans,HAS_ACCOUNT,account:instagram:themotans,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:the-motans,HAS_ACCOUNT,account:tiktok:themotans,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:the-motans,HAS_ACCOUNT,account:youtube:themotansofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:the-motans,HAS_ACCOUNT,account:youtube:ucvh4cfutez6a0q2fjkoucjw,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:the-motans,HAS_ACCOUNT,account:facebook:themotans,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:the-motans,HAS_ACCOUNT,account:tiktok:themotans,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

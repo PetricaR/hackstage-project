@@ -78,6 +78,9 @@ export function applyAgentEvent(msg, evt) {
     case 'youtube_candidates':
       return { ...msg, youtube_candidates: evt.radar || null };
 
+    case 'instagram_candidates':
+      return { ...msg, instagram_candidates: evt.radar || null };
+
     case 'dossier':
       return { ...msg, dossier: evt.dossier || null };
 

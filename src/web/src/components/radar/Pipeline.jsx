@@ -2,11 +2,12 @@ import React, { useState } from 'react';
 import { Download, Workflow } from 'lucide-react';
 import { PROSPECTS_CSV_URL } from '../../lib/api.js';
 import { Button, EmptyState } from '../ui.jsx';
-import { compact, dateTime, daysAgo, pct } from './format.js';
+import { compact, dateTime, daysAgo, pct, usePlatform } from './format.js';
 import { Avatar, Chip, Decision, ErrorLine, Trend } from './parts.jsx';
 
 /** Followed channels by stage. `data` is the answer of /api/prospects, kept by the shell. */
 export function Pipeline({ data, error, statuses, onMove, onNote, onOpen, onDiscover }) {
+  const platform = usePlatform();
   const [only, setOnly] = useState('');
   const [text, setText] = useState('');
   const all = data?.prospects || [];
@@ -18,8 +19,8 @@ export function Pipeline({ data, error, statuses, onMove, onNote, onOpen, onDisc
       <ErrorLine error={error} />
       {data && all.length === 0 && (
         <EmptyState icon={Workflow} title="Pipeline gol">
-          Alege un status pe cardul unui canal și apare aici, cu notele echipei.
-          <span className="mt-4 block"><Button variant="tonal" onClick={onDiscover}>Descoperă canale</Button></span>
+          Alege un status pe cardul unui {platform.one} și apare aici, cu notele echipei.
+          <span className="mt-4 block"><Button variant="tonal" onClick={onDiscover}>Descoperă {platform.many}</Button></span>
         </EmptyState>
       )}
       {all.length > 0 && (
@@ -35,12 +36,12 @@ export function Pipeline({ data, error, statuses, onMove, onNote, onOpen, onDisc
                 <span className="sr-only">Caută în pipeline</span>
                 <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Caută nume sau notă" className="h-9 w-48 rounded-full border border-outline-variant bg-transparent px-4 text-body-md text-on-surface focus:border-primary" />
               </label>
-              <a href={PROSPECTS_CSV_URL} className="inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-label-lg text-primary hover:bg-primary/8">
+              <a href={platform.id === 'youtube' ? PROSPECTS_CSV_URL : `${PROSPECTS_CSV_URL}?platform=${platform.id}`} className="inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-label-lg text-primary hover:bg-primary/8">
                 <Download aria-hidden="true" className="h-4 w-4" /> CSV
               </a>
             </div>
           </div>
-          {list.length === 0 && <p className="text-body-md text-on-surface-variant">Niciun canal nu se potrivește.</p>}
+          {list.length === 0 && <p className="text-body-md text-on-surface-variant">Niciun {platform.one} nu se potrivește.</p>}
           {statuses.map((s) => {
             const ps = list.filter((p) => p.status === s);
             return ps.length ? (
@@ -64,6 +65,7 @@ export function Pipeline({ data, error, statuses, onMove, onNote, onOpen, onDisc
 }
 
 function ProspectRow({ p, statuses, onMove, onNote, onOpen }) {
+  const platform = usePlatform();
   const [text, setText] = useState('');
   const r = p.last_read || {};
   const name = p.name || p.channel_id;
@@ -83,7 +85,7 @@ function ProspectRow({ p, statuses, onMove, onNote, onOpen }) {
         </div>
         {r.subs != null && (
           <dl className="flex gap-4 text-body-sm">
-            {[['Abonați', compact(r.subs)], ['Viz. tipice', compact(r.views_median)], ['Trend', <Trend key="t" ratio={r.growth} />], ['Ultima încărcare', daysAgo(r.last_upload_days)]].map(([k, v]) => (
+            {[[platform.subs, compact(r.subs)], r.interactions_median != null ? ['Int. tipice', compact(r.interactions_median)] : ['Viz. tipice', compact(r.views_median)], ['Trend', <Trend key="t" ratio={r.growth} />], [`Ultima ${platform.upload}`, daysAgo(r.last_upload_days)]].map(([k, v]) => (
               <div key={k}><dt className="text-label-sm text-on-surface-variant">{k}</dt><dd className="text-on-surface">{v}</dd></div>
             ))}
           </dl>

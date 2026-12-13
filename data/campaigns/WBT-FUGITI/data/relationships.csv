@@ -34,14 +34,17 @@ person:ingrid-mihai,WORKS_AT,agency:wbt,title=Talent Agent,UNKNOWN,UNKNOWN,UNKNO
 event:fugiti-de-acasa-party-iasmina,PART_OF_CAMPAIGN,campaign:fugiti-de-acasa-youtube-series,UNKNOWN,UNKNOWN,campaign:fugiti-de-acasa-youtube-series,2026-12-18,2026-12-19,https://www.livetickets.ro/evenimente/wwwliveticketsro,third_party_tracker,UNVERIFIED,Series event/party
 event:filming-brad,PART_OF_CAMPAIGN,campaign:fugiti-de-acasa-youtube-series,UNKNOWN,UNKNOWN,campaign:fugiti-de-acasa-youtube-series,2026-09-15,UNKNOWN,https://www.libertatea.ro/entertainment/fugiti-de-acasa-voyo-selly-a-semnat-cu-pro-tv-un-fel-de-asia-express-de-romania-concurenti-wwphvlw,news,CONFIRMED,Season 3 filming
 event:filming-sarmizegetusa,PART_OF_CAMPAIGN,campaign:fugiti-de-acasa-youtube-series,UNKNOWN,UNKNOWN,campaign:fugiti-de-acasa-youtube-series,2026-09-16,UNKNOWN,https://mcdr.ro/index.php/ro/expozitii-si-evenimente/606-alaturi-de-selly-si-echipa-fugiti-de-acasa-la-ulpia-traiana-sarmizegetusa/2026-09-16-12-00?iccaldate=2025-07-1,news,CONFIRMED,Season 3 filming
-talent:bisoi,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:bisoi,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2026-11,2026-11,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
 talent:selly,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:tina-duceac,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:tina-duceac,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-02-01,2026-11-30,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
 campaign:fugiti-de-acasa-youtube-series,HAS_ACCOUNT,account:tiktok:fugitideacasa,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.tiktok.com/@fugitideacasa/video/7434581969507224854,other,UNVERIFIED,UNKNOWN
-talent:bisoi,HAS_ACCOUNT,account:tiktok:bisoipetrut,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:bisoi,HAS_ACCOUNT,account:youtube:maimultbisoi,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:bisoi,HAS_ACCOUNT,account:tiktok:bisoipetrut,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:bisoi,HAS_ACCOUNT,account:youtube:maimultbisoi,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:s1ke,HAS_ACCOUNT,account:youtube:uckgpww5bpqulen7kvoyjx_q,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:s1ke,HAS_ACCOUNT,account:tiktok:s1ke,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:selly,HAS_ACCOUNT,account:instagram:selly,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:tina-duceac,HAS_ACCOUNT,account:instagram:tinaduceac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:tina-duceac,HAS_ACCOUNT,account:tiktok:tinaduceac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:facebook:sellyoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:tina-duceac,HAS_ACCOUNT,account:instagram:tinaduceac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:tina-duceac,HAS_ACCOUNT,account:tiktok:tinaduceac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

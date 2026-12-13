@@ -1,10 +1,11 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
 account:spotify:irinarimes,talent:irina-rimes,spotify,Irina Rimes,UNKNOWN,UNKNOWN,UNKNOWN,954400,2026-12-11,third_party,https://chartmetric.com/artist/93483
-account:facebook:irinarimes,talent:irina-rimes,facebook,Irina Rimes,UNKNOWN,UNKNOWN,UNKNOWN,662500,2026-12-11,third_party,https://chartmetric.com/artist/93483
 account:spotify:carlasdreams,talent:carlas-dreams,spotify,Carla's Dreams,UNKNOWN,UNKNOWN,UNKNOWN,2270000,2026-12-11,third_party,https://music.youtube.com/@CarlasDreamsOfficial
-account:instagram:carlasdreams,talent:carlas-dreams,instagram,carlasdreams,https://www.instagram.com/carlasdreams/,UNKNOWN,yes,463176,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:carlas.dreams,talent:carlas-dreams,tiktok,carlas.dreams,https://www.tiktok.com/@carlas.dreams,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:carlasdreamofficial,talent:carlas-dreams,youtube,CarlasDreamOfficial,https://www.youtube.com/user/CarlasDreamOfficial,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:instagram:irinarimes,talent:irina-rimes,instagram,irinarimes,https://www.instagram.com/irinarimes/,UNKNOWN,yes,986599,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:irinarimes,talent:irina-rimes,tiktok,irinarimes,https://www.tiktok.com/@irinarimes,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:irinarimesofficial,talent:irina-rimes,youtube,irinarimesofficial,https://www.youtube.com/channel/UC__X_iXX_aLcfNnFEZs1AZg,UC__X_iXX_aLcfNnFEZs1AZg,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
+account:instagram:carlasdreams,talent:carlas-dreams,instagram,carlasdreams,https://www.instagram.com/carlasdreams/,1542998415,yes,463176,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:carlasdreamofficial,talent:carlas-dreams,youtube,CarlasDreamOfficial,https://www.youtube.com/user/CarlasDreamOfficial,UCiaRvjs_KZL_5jS0tl5PEoQ,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:carlasdreamss,talent:carlas-dreams,facebook,carlasdreamss,https://www.facebook.com/carlasdreamss,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:carlas.dreams,talent:carlas-dreams,tiktok,carlas.dreams,https://www.tiktok.com/@carlas.dreams,6742774743861445637,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:instagram:irinarimes,talent:irina-rimes,instagram,irinarimes,https://www.instagram.com/irinarimes/,1481291406,yes,986599,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:irinarimesofficial,talent:irina-rimes,youtube,irinarimesofficial,https://www.youtube.com/channel/UC__X_iXX_aLcfNnFEZs1AZg,UC__X_iXX_aLcfNnFEZs1AZg,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:irinarimesoficial,talent:irina-rimes,facebook,IrinaRimesOficial,https://www.facebook.com/IrinaRimesOficial,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:irinarimes,talent:irina-rimes,tiktok,irinarimes,https://www.tiktok.com/@irinarimes,4687487,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

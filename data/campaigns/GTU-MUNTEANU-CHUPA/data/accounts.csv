@@ -1,3 +1,5 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
-account:youtube:cristimunteanuofficial,talent:cristi-munteanu,YouTube,CristiMunteanuofficial,https://www.youtube.com/c/CristiMunteanuofficial,UNKNOWN,UNKNOWN,1300000,2026-12-12,third_party_tracker,https://www.nexlev.io/youtube-stats/@cristimunteanuofficial
-account:instagram:mntchristian,talent:cristi-munteanu,Instagram,mntchristian,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=ULnjeBxubLw
+account:facebook:cristianmunteanuofficial,talent:cristi-munteanu,facebook,CristianMunteanuOfficial,https://www.facebook.com/CristianMunteanuOfficial,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:instagram:mntchris,talent:cristi-munteanu,instagram,mntchris,https://www.instagram.com/mntchris,1443664119,UNKNOWN,688381,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:tiktok:mntchris,talent:cristi-munteanu,tiktok,mntchris,https://www.tiktok.com/@mntchris,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:youtube:cristimunteanuofficial,talent:cristi-munteanu,youtube,CristiMunteanuofficial,https://www.youtube.com/c/CristiMunteanuofficial,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

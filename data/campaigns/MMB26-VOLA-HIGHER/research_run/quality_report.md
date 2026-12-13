@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-VOLA-HIGHER` → `campaign:higher-standards` (campaign_key)
+- `campaign:higher-standards` → `campaign:higher-standards` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
 - none

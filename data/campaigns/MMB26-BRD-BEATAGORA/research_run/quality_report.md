@@ -6,17 +6,17 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 1 |
+| `accounts.csv` | 3 |
 | `awards.csv` | 2 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 1 |
-| `entities.csv` | 43 |
+| `entities.csv` | 44 |
 | `events.csv` | 2 |
 | `financials.csv` | 4 |
 | `gaps.csv` | 4 |
 | `kpis.csv` | 8 |
 | `people.csv` | 4 |
-| `relationships.csv` | 36 |
+| `relationships.csv` | 39 |
 | `songs.csv` | 2 |
 | `sources.csv` | 8 |
 | `talent_brand_history.csv` | 1 |
@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
+- `campaign:beatagora` → `campaign:beatagora` (campaign_key)
 - `campaign:MMB26-BRD-BEATAGORA` → `campaign:beatagora` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
@@ -62,10 +63,14 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (4)
+- account instagram:bubucernea for talent:bubu-cernea
+- account tiktok:bubucernea for talent:bubu-cernea
+- talent:bubu-cernea REPRESENTED_BY agency:influence-room
+- account apple_music:UNKNOWN for talent:zennyth
 
 ## Entities added for referenced IDs
+- agency:influence-room (from graph)
 - market:ro (standard market)
 
 ## Referenced IDs not found anywhere (need a manual check)

@@ -256,8 +256,8 @@ def set_shortlist(talents: list[str], tool_context=None) -> dict[str, Any]:
     """Fixează lista finală de talente pentru strategie și campanie (după ce utilizatorul a ales).
 
     Args:
-        talents: Nume sau id-uri, în ordinea preferată. Merg și canale din youtube_radar („youtube:UC…”):
-            intră ca talente externe, din afara rosterului, de contactat.
+        talents: Nume sau id-uri, în ordinea preferată. Merg și canale din youtube_radar („youtube:UC…”) sau
+            conturi din instagram_radar („instagram:username”): intră ca talente externe, din afara rosterului, de contactat.
 
     Returns:
         {"status", "shortlist": [{"id", "name", "external"}], "not_found": [...]}.
@@ -265,11 +265,11 @@ def set_shortlist(talents: list[str], tool_context=None) -> dict[str, Any]:
     kg = get_kg()
     wf = get_workflow(tool_context)
     data = dict(wf["steps"]["talents"].get("data") or {})
-    radar_found = data.get("youtube_candidates") or {}
+    radar_found = {**(data.get("youtube_candidates") or {}), **(data.get("instagram_candidates") or {})}
     ids, missing, external = [], [], {}
     for t in talents:
-        if t.startswith("youtube:") or t.startswith("UC"):
-            key = t if t.startswith("youtube:") else f"youtube:{t}"
+        if t.startswith(("youtube:", "instagram:", "UC")):
+            key = f"youtube:{t}" if t.startswith("UC") else t
             if key in radar_found:
                 ids.append(key)
                 external[key] = radar_found[key]["name"]

@@ -18,8 +18,9 @@ talent:sima,PARTICIPATED_IN,campaign:untold-creators-by-visa-from-first-step-to-
 talent:lorenzio,PARTICIPATED_IN,campaign:untold-creators-by-visa-from-first-step-to-mainstage,participant,deliverables=audio_set,campaign:untold-creators-by-visa-from-first-step-to-mainstage,2026-01-01,2026-12-31,https://www.youtube.com/watch?v=1IQ8mEx-Q0o,content,CONFIRMED,Submitted audio set for 2026
 campaign:untold-creators-by-visa-from-first-step-to-mainstage,WON_AWARD,award:mmb-2026-silver,UNKNOWN,result=win;level=Silver,campaign:untold-creators-by-visa-from-first-step-to-mainstage,2026-11-10,2026-11-10,https://www.revistabiz.ro/premiile-primei-gale-mmb-music-x-brands-awards/,award_credit,CONFIRMED,linked from awards.csv
 campaign:untold-creators-by-visa-from-first-step-to-mainstage,WON_AWARD,award:mmb-2026-shortlist,UNKNOWN,result=shortlist;level=UNKNOWN,campaign:untold-creators-by-visa-from-first-step-to-mainstage,2026-11-10,2026-11-10,https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/,award_credit,CONFIRMED,linked from awards.csv
-talent:gome,HAS_ACCOUNT,account:instagram:i_am_gome,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://imginn.com/i_am_gome/,other,UNVERIFIED,UNKNOWN
-talent:goldcher,HAS_ACCOUNT,account:spotify:goldcher,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://linktr.ee/GOLDCHER,other,UNVERIFIED,UNKNOWN
 brand:visa,HAS_ACCOUNT,account:youtube:untoldcreators,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/@UNTOLDCreatorsByVisa/videos,other,UNVERIFIED,UNKNOWN
-talent:belle,HAS_ACCOUNT,account:youtube:djbelle,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/@belle_music/videos,other,UNVERIFIED,UNKNOWN
+talent:belle,HAS_ACCOUNT,account:youtube:belle_music,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:goldcher,HAS_ACCOUNT,account:spotify:goldcher,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:gome,HAS_ACCOUNT,account:instagram:i_am_gome,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:marius-moga,HAS_ACCOUNT,account:tiktok:mariusmoga,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:marius-moga,HAS_ACCOUNT,account:instagram:iammariusmoga,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN

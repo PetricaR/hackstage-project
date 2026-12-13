@@ -38,7 +38,7 @@ const MIN_STEP_MS = 900; // graph queries take milliseconds: hold each step long
  * The knowledge graph: the main area on desktop, a drawer on small screens. `trace` is the agent's
  * last turn, { id, live, steps }: each step is played on the graph as it happens, one after another.
  */
-export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, onOpenChannel, focusNode }) {
+export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, instagram, onOpenChannel, focusNode }) {
   const frameRef = useRef(null);
   const stageRef = useRef(null);
   const onSelectRef = useRef(onSelect);
@@ -290,7 +290,7 @@ export function GraphPanel({ mode, onClose, trace, onSelect, talents, radar, onO
           }}
           onCollapse={() => setTraceCollapsed(true)}
           talents={talents}
-          channels={radar?.candidates}
+          channels={[...(radar?.candidates || []).slice(0, instagram ? 3 : 6), ...(instagram?.candidates || []).slice(0, radar ? 3 : 6)]}
           onTalent={showNode}
           onChannel={onOpenChannel}
           // A band beside the map when there is room (the map makes way), under it when there is not.

@@ -35,15 +35,21 @@ talent:dj-nasa,PARTICIPATED_IN,campaign:laura-giurcanu-x-lidl-like-in-bucatarie,
 talent:deliric,COLLABORATED_WITH,talent:doc,context=campaign,UNKNOWN,UNKNOWN,2020-02-20,2020-02-20,https://www.youtube.com/watch?v=nfN8xql4gTs,brand_post,CONFIRMED,UNKNOWN
 talent:deliric,COLLABORATED_WITH,talent:vlad-dobrescu,context=campaign,UNKNOWN,UNKNOWN,2020-02-20,2020-02-20,https://www.youtube.com/watch?v=nfN8xql4gTs,brand_post,CONFIRMED,UNKNOWN
 talent:deliric,COLLABORATED_WITH,talent:dj-nasa,context=campaign,UNKNOWN,UNKNOWN,2020-02-20,2020-02-20,https://www.youtube.com/watch?v=nfN8xql4gTs,brand_post,CONFIRMED,UNKNOWN
-talent:antonia,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
-talent:deliric,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:antonia,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
+talent:deliric,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-08-26,2026-11-30,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:roxen,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.revistabiz.ro/cantec-de-leagan-pentru-maternitatea-polizu/,agency_portfolio,CONFIRMED,from existing graph
 brand:lidl,HAS_ACCOUNT,account:youtube:lidlromania,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=jNtb_LM27-k,other,UNVERIFIED,UNKNOWN
 talent:antonia,HAS_ACCOUNT,account:instagram:antonia,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:antonia,HAS_ACCOUNT,account:tiktok:antonia,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:antonia,HAS_ACCOUNT,account:youtube:antoniaofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:deliric,HAS_ACCOUNT,account:instagram:deliric,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:deliric,HAS_ACCOUNT,account:youtube:deliricofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:antonia,HAS_ACCOUNT,account:youtube:antoniaofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:antonia,HAS_ACCOUNT,account:facebook:antoniaofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:antonia,HAS_ACCOUNT,account:tiktok:antonia,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:deliric,HAS_ACCOUNT,account:instagram:deliric,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:deliric,HAS_ACCOUNT,account:youtube:deliricofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:deliric,HAS_ACCOUNT,account:tiktok:deliric,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:laura-giurcanu,HAS_ACCOUNT,account:youtube:lauragiurcanu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:laura-giurcanu,HAS_ACCOUNT,account:tiktok:lauragiurcanu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:laura-giurcanu,HAS_ACCOUNT,account:instagram:lauragiurcanu,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
 talent:selly,HAS_ACCOUNT,account:instagram:selly,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:facebook:sellyoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

@@ -25,19 +25,22 @@ person:george-carabelea,WORKS_AT,company:urban-nights,UNKNOWN,title=Director/Adm
 person:george-carabelea,CREDITED_PERSON_ON,campaign:beach-please-festival,event_production,UNKNOWN,campaign:beach-please-festival,2022-04-29,UNKNOWN,https://termene.ro/firma/46961040-URBAN-NIGHTS-SRL,company_register,CONFIRMED,UNKNOWN
 talent:erika-isac,PERFORMED_AT,event:beach-please-2026,UNKNOWN,UNKNOWN,campaign:beach-please-festival,2026-07-08,2026-07-12,https://stirileprotv.ro/divers/peste-600-000-de-participanti-la-beach-please-cea-mai-mare-editie-de-pana-acum-si-inceputul-unei-noi-ere-la-nibiru.html,news,CONFIRMED,UNKNOWN
 talent:future,PERFORMED_AT,event:beach-please-2026,UNKNOWN,UNKNOWN,campaign:beach-please-festival,2026-07-08,2026-07-12,https://www.youtube.com/@BEACHPLEASEfestival/videos,brand_post,CONFIRMED,UNKNOWN
-talent:deliric,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:deliric,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-08-26,2026-11-30,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
 talent:erika-isac,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
 talent:inna,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:inna,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
+talent:inna,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2008-08-01,2026-12-31,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
 talent:selly,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:deliric,HAS_ACCOUNT,account:instagram:deliric,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:deliric,HAS_ACCOUNT,account:youtube:deliricofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:deliric,HAS_ACCOUNT,account:instagram:deliric,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:deliric,HAS_ACCOUNT,account:youtube:deliricofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:deliric,HAS_ACCOUNT,account:tiktok:deliric,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:erika-isac,HAS_ACCOUNT,account:instagram:erikaaaisac,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:erika-isac,HAS_ACCOUNT,account:tiktok:erikaisac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:erika-isac,HAS_ACCOUNT,account:youtube:erikaisacmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:erika-isac,HAS_ACCOUNT,account:youtube:erikaisacmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:erika-isac,HAS_ACCOUNT,account:tiktok:erikaisac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:inna,HAS_ACCOUNT,account:instagram:inna,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:inna,HAS_ACCOUNT,account:tiktok:inna,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:inna,HAS_ACCOUNT,account:youtube:inna,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:inna,HAS_ACCOUNT,account:youtube:inna,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:inna,HAS_ACCOUNT,account:facebook:inna,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:inna,HAS_ACCOUNT,account:tiktok:inna,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:selly,HAS_ACCOUNT,account:instagram:selly,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:facebook:sellyoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (3)
+- `campaign:vunk-si-ing-o-prietenie-si-mai-si` → `campaign:vunk-si-ing-o-prietenie-si-mai-si` (campaign_key)
 - `campaign:MMB26-ING-VUNK` → `campaign:vunk-si-ing-o-prietenie-si-mai-si` (campaign_key)
 - `brand:avon-men` → `brand:avon` (name/alias match)
 
@@ -61,8 +62,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (1)
+- account youtube:trupavunk for talent:vunk
 
 ## Entities added for referenced IDs
 - none

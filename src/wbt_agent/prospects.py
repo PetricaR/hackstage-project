@@ -1,8 +1,9 @@
-"""Scouting pipeline: one JSON per YouTube channel in var/prospects/ (private, in .gitignore).
+"""Scouting pipeline: one JSON per YouTube channel or Instagram account in var/prospects/ (private, in .gitignore).
 
-The agency's own data (status, notes, who moved it) is kept. What came from the YouTube API (name, handle,
+Every function takes the platform; a YouTube channel is the default. An Instagram account is kept as ig_<username>.json.
+The agency's own data (status, notes, who moved it) is kept. What came from the platform's API (name, handle,
 avatar, last read) is refreshed by the weekly run and blanked once it is older than 30 days
-(YouTube API Services Developer Policies III.E.4).
+(YouTube API Services Developer Policies III.E.4; the same rule is kept for Instagram).
 """
 from __future__ import annotations
 
@@ -19,6 +20,8 @@ from wbt_agent import config
 STATUSES = ["nou", "de urmărit", "contactat", "în discuții", "semnat", "nu încă", "refuzat"]
 API_FIELDS = ("name", "handle", "avatar", "last_read")
 CHANNEL_RE = re.compile(r"^UC[\w-]{22}$")
+IG_HANDLE_RE = re.compile(r"^[a-z0-9._]{1,30}\Z")  # as Instagram writes usernames; it is part of a file name
+PATTERNS = {"youtube": "UC*.json", "instagram": "ig_*.json"}
 
 
 def _dir() -> Path:
@@ -31,34 +34,41 @@ def _now() -> datetime:
     return datetime.now(timezone.utc)
 
 
-def _path(cid: str) -> Path:
+def _path(cid: str, platform: str = "youtube") -> Path:
+    if platform == "instagram":
+        if not IG_HANDLE_RE.match(cid or ""):
+            raise ValueError(f"Username Instagram invalid: {cid!r}")
+        return _dir() / f"ig_{cid}.json"
+    if platform != "youtube":
+        raise ValueError(f"Platformă necunoscută: {platform!r}")
     if not CHANNEL_RE.match(cid or ""):
         raise ValueError(f"Id de canal YouTube invalid: {cid!r}")
     return _dir() / f"{cid}.json"
 
 
-def get(cid: str) -> dict[str, Any] | None:
-    p = _path(cid)
+def get(cid: str, platform: str = "youtube") -> dict[str, Any] | None:
+    p = _path(cid, platform)
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
-def list_all() -> list[dict[str, Any]]:
-    out = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(_dir().glob("UC*.json"))]
+def list_all(platform: str = "youtube") -> list[dict[str, Any]]:
+    out = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(_dir().glob(PATTERNS[platform]))]
     return sorted(out, key=lambda p: p.get("updated_at", ""), reverse=True)
 
 
 def _write(p: dict[str, Any]) -> dict[str, Any]:
-    _path(p["channel_id"]).write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
+    _path(p["channel_id"], p.get("platform", "youtube")).write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding="utf-8")
     return p
 
 
 def upsert(cid: str, status: str | None = None, note: str | None = None, by: str = "local", mode: str | None = None,
-           snapshot: dict[str, Any] | None = None) -> dict[str, Any]:
+           snapshot: dict[str, Any] | None = None, platform: str = "youtube") -> dict[str, Any]:
     """Add the channel to the pipeline, or move it. `snapshot` = what the radar showed (name, handle, avatar)."""
     if status is not None and status not in STATUSES:
         raise ValueError(f"Status necunoscut: {status}. Variante: {', '.join(STATUSES)}")
     now = _now().isoformat()
-    p = get(cid) or {"channel_id": cid, "url": f"https://www.youtube.com/channel/{cid}", "status": "nou", "notes": [], "history": [],
+    url = f"https://www.instagram.com/{cid}/" if platform == "instagram" else f"https://www.youtube.com/channel/{cid}"
+    p = get(cid, platform) or {"channel_id": cid, "platform": platform, "url": url, "status": "nou", "notes": [], "history": [],
                      "added_at": now, "added_by": by, "mode": mode or "recruit"}
     if snapshot:
         p.update({k: snapshot.get(k) for k in ("name", "handle", "avatar") if snapshot.get(k)})
@@ -76,8 +86,8 @@ def upsert(cid: str, status: str | None = None, note: str | None = None, by: str
     return _write(p)
 
 
-def refresh(cid: str, api: dict[str, Any]) -> dict[str, Any] | None:
-    p = get(cid)
+def refresh(cid: str, api: dict[str, Any], platform: str = "youtube") -> dict[str, Any] | None:
+    p = get(cid, platform)
     if not p:
         return None
     p.update({k: v for k, v in api.items() if k in API_FIELDS})
@@ -86,10 +96,10 @@ def refresh(cid: str, api: dict[str, Any]) -> dict[str, Any] | None:
 
 
 def purge_stale(now: datetime | None = None) -> int:
-    """Blank YouTube data not refreshed in 30 days; the agency's notes and status stay."""
+    """Blank platform data not refreshed in 30 days; the agency's notes and status stay."""
     now = now or _now()
     n = 0
-    for p in list_all():
+    for p in [p for platform in PATTERNS for p in list_all(platform)]:
         at = p.get("api_read_at")
         try:
             stale = not at or now - datetime.fromisoformat(at) > timedelta(days=30)
@@ -103,25 +113,29 @@ def purge_stale(now: datetime | None = None) -> int:
     return n
 
 
-def save_changes(changes: list[dict[str, Any]], now: datetime | None = None) -> None:
+def _changes_path(platform: str) -> Path:
+    return _dir() / ("changes.json" if platform == "youtube" else f"changes_{platform}.json")
+
+
+def save_changes(changes: list[dict[str, Any]], now: datetime | None = None, platform: str = "youtube") -> None:
     now = now or _now()
-    path = _dir() / "changes.json"
+    path = _changes_path(platform)
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     keep = [c for c in old if now - datetime.fromisoformat(c["at"]) <= timedelta(days=30)]
     keep = [{**c, "at": now.isoformat()} for c in changes] + keep
     path.write_text(json.dumps(keep, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-def changes() -> list[dict[str, Any]]:
-    path = _dir() / "changes.json"
+def changes(platform: str = "youtube") -> list[dict[str, Any]]:
+    path = _changes_path(platform)
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
-def export_csv() -> str:
+def export_csv(platform: str = "youtube") -> str:
     buf = io.StringIO()
     w = csv.writer(buf)
-    w.writerow(["canal", "nume", "handle", "status", "mod", "recomandare radar", "scor radar (calculat de WBT)", "abonați", "vizualizări tipice", "trend", "adăugat", "actualizat", "note"])
-    for p in list_all():
+    w.writerow(["cont" if platform == "instagram" else "canal", "nume", "handle", "status", "mod", "recomandare radar", "scor radar (calculat de WBT)", "urmăritori" if platform == "instagram" else "abonați", "vizualizări tipice", "trend", "adăugat", "actualizat", "note"])
+    for p in list_all(platform):
         r, lr = p.get("radar") or {}, p.get("last_read") or {}
         w.writerow([p["url"], p.get("name", ""), p.get("handle", ""), p["status"], p.get("mode", ""),
                     (r.get("recommendation") or {}).get("decision", ""), r.get("score", ""), lr.get("subs") or "", lr.get("views_median") or "", lr.get("growth") or "", p["added_at"][:10], p["updated_at"][:10],
@@ -132,10 +146,10 @@ def export_csv() -> str:
 ADVANCED = {"contactat", "în discuții", "semnat"}
 
 
-def validation() -> dict[str, Any]:
+def validation(platform: str = "youtube") -> dict[str, Any]:
     """Prospective proof of the radar: what agents did with its recommendations."""
     rows: dict[str, dict[str, int]] = {}
-    for p in list_all():
+    for p in list_all(platform):
         rec = ((p.get("radar") or {}).get("recommendation") or {}).get("decision")
         if not rec or p["status"] in ("nou", "de urmărit"):
             continue  # no human decision yet

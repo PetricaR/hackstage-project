@@ -29,8 +29,10 @@ from services.paths import ROOT, VAR
 
 API = "https://graph.facebook.com/v27.0"
 CACHE_DAYS = 7
+KEEP_DAYS = 30  # same rule as the YouTube radar: what is not read again within 30 days is deleted
+POSTS_READ = 25  # latest posts per account
 NEEDED = ("instagram_basic", "instagram_manage_insights", "pages_show_list", "pages_read_engagement")
-PROFILE_FIELDS = "username,name,biography,website,followers_count,follows_count,media_count"
+PROFILE_FIELDS = "username,name,biography,website,followers_count,follows_count,media_count,profile_picture_url"
 MEDIA_FIELDS = "id,caption,permalink,timestamp,media_type,media_product_type,like_count,comments_count,view_count"
 HANDLE_RE = re.compile(r"[a-z0-9._]{1,30}")
 RATE_CODES = {4, 17, 32, 613}
@@ -71,6 +73,26 @@ def clean_handle(handle: str) -> str:
     return h
 
 
+class _Reading:
+    """When the data of one block was really fetched: a cached answer can be up to 7 days old."""
+
+    def __init__(self, client: "InstagramClient"):
+        self._client, self._oldest = client, None
+
+    def __enter__(self) -> "_Reading":
+        self._client._readings.append(self)
+        return self
+
+    def __exit__(self, *_exc) -> None:
+        self._client._readings.remove(self)
+
+    def note(self, t: datetime) -> None:
+        self._oldest = min(self._oldest or t, t)
+
+    def at(self, default: datetime) -> str:
+        return (self._oldest or default).isoformat()
+
+
 class InstagramClient:
     def __init__(
         self,
@@ -87,6 +109,63 @@ class InstagramClient:
         self.session = session or requests.Session()
         self.clock = clock
         self.calls = 0
+        self._readings: list[_Reading] = []
+
+    def reading(self) -> _Reading:
+        return _Reading(self)
+
+    # ------------------------------------------------------------------------------ Meta's hourly limit
+
+    def _note_usage(self, headers: Any) -> None:
+        """Meta says in every answer how much of the hourly limit is used; the highest of its three figures counts."""
+        try:
+            use = json.loads((headers or {}).get("x-app-usage") or "{}")
+            percent = max((int(use[k]) for k in ("call_count", "total_cputime", "total_time") if k in use), default=None)
+        except (ValueError, TypeError, AttributeError):
+            return
+        if percent is None:
+            return
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        (self.cache_dir / "_usage").write_text(json.dumps({"at": self.clock().isoformat(), "percent": percent}), encoding="utf-8")
+
+    def usage(self) -> int | None:
+        """Percent of the hourly limit used at the last call; None when that was over an hour ago."""
+        p = self.cache_dir / "_usage"
+        if not p.exists():
+            return None
+        u = json.loads(p.read_text(encoding="utf-8"))
+        return u["percent"] if self.clock() - datetime.fromisoformat(u["at"]) < timedelta(hours=1) else None
+
+    # ------------------------------------------------------------------------------ cache
+
+    def _path(self, handle: str, posts: int = POSTS_READ) -> Path:
+        return self.cache_dir / f"{clean_handle(handle)}.{posts}.json"
+
+    def _hit(self, handle: str, posts: int = POSTS_READ) -> dict[str, Any] | None:
+        path = self._path(handle, posts)
+        if not path.exists():
+            return None
+        hit = json.loads(path.read_text(encoding="utf-8"))
+        return hit if self.clock() - datetime.fromisoformat(hit["fetched_at"]) < timedelta(days=CACHE_DAYS) else None
+
+    def is_cached(self, handle: str, posts: int = POSTS_READ) -> bool:
+        """A fresh answer is on disk, so reading the account costs nothing."""
+        return self._hit(handle, posts) is not None
+
+    def purge(self) -> int:
+        """Delete what was read over 30 days ago, quotes sent to the brand-safety check included. Returns how many files went."""
+        cutoff, n = self.clock() - timedelta(days=KEEP_DAYS), 0
+        for p in [*self.cache_dir.glob("*.json"), *(self.cache_dir / "api").rglob("*.json")]:
+            try:
+                old = datetime.fromisoformat(json.loads(p.read_text(encoding="utf-8"))["fetched_at"]) < cutoff
+            except (OSError, ValueError, KeyError, TypeError):
+                old = True
+            if old:
+                p.unlink(missing_ok=True)
+                n += 1
+        return n
+
+    # ------------------------------------------------------------------------------ calls
 
     def _get(self, path: str, params: dict[str, Any], auth: bool = True) -> dict[str, Any]:
         if auth and not self.token:
@@ -99,6 +178,7 @@ class InstagramClient:
                 r = self.session.get(f"{API}/{path}", params=params, headers=headers, timeout=30)
             except requests.RequestException as e:
                 raise InstagramError(f"Instagram API: eroare de rețea ({type(e).__name__}).") from None
+            self._note_usage(getattr(r, "headers", None))
             if r.status_code in (500, 502, 503) and attempt < 2:
                 time.sleep(1.5 * (attempt + 1))
                 continue
@@ -135,18 +215,18 @@ class InstagramClient:
             self._ig_user_id = ids[0]
         return self._ig_user_id
 
-    def profile(self, handle: str, posts: int = 25) -> dict[str, Any] | None:
+    def profile(self, handle: str, posts: int = POSTS_READ) -> dict[str, Any] | None:
         """Profile numbers plus the latest posts. None when the API cannot read the account.
 
         A missing number stays None (hidden likes, no view count on photos): it is never turned into 0.
         `view_count` includes paid views.
         """
         h = clean_handle(handle)
-        path = self.cache_dir / f"{h}.{posts}.json"
-        if path.exists():
-            hit = json.loads(path.read_text(encoding="utf-8"))
-            if self.clock() - datetime.fromisoformat(hit["fetched_at"]) < timedelta(days=CACHE_DAYS):
-                return hit["profile"]
+        path = self._path(h, posts)
+        if hit := self._hit(h, posts):
+            for reading in self._readings:
+                reading.note(datetime.fromisoformat(hit["fetched_at"]))
+            return hit["profile"]
         fields = f"business_discovery.username({h}){{{PROFILE_FIELDS},media.limit({posts}){{{MEDIA_FIELDS}}}}}"
         fetched_at = self.clock().isoformat()
         try:
@@ -155,7 +235,7 @@ class InstagramClient:
                 "handle": raw.get("username", h), "ig_id": raw.get("id"), "name": raw.get("name"),
                 "biography": raw.get("biography"), "website": raw.get("website"),
                 "followers": raw.get("followers_count"), "following": raw.get("follows_count"),
-                "posts_total": raw.get("media_count"), "fetched_at": fetched_at,
+                "posts_total": raw.get("media_count"), "avatar": raw.get("profile_picture_url"), "fetched_at": fetched_at,
                 "posts": [{
                     "id": m["id"], "url": m.get("permalink"), "published": m.get("timestamp"), "caption": m.get("caption", ""),
                     "type": m.get("media_product_type") or m.get("media_type"), "likes": m.get("like_count"),
@@ -206,7 +286,7 @@ def main() -> None:  # pragma: no cover
     ap.add_argument("handles", nargs="*")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--extend-token", action="store_true")
-    ap.add_argument("--posts", type=int, default=25)
+    ap.add_argument("--posts", type=int, default=POSTS_READ)
     a = ap.parse_args()
     if not (a.handles or a.check or a.extend_token):
         ap.error("dă cel puțin un handle, --check sau --extend-token")

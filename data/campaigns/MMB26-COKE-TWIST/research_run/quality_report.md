@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (4)
+## IDs mapped to the existing graph (5)
+- `campaign:when-one-twist-isnt-enough` → `campaign:when-one-twist-isnt-enough` (campaign_key)
 - `campaign:MMB26-COKE-TWIST` → `campaign:when-one-twist-isnt-enough` (campaign_key)
 - `campaign:wizz-away` → `campaign:wizz-away-a-summer-anthem-with-a-boarding-pass` (name/alias match)
 - `campaign:setting-the-tone` → `campaign:setting-the-tone-season-after-season` (name/alias match)

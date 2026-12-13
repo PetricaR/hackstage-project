@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 3 |
 | `content.csv` | 1 |
-| `entities.csv` | 47 |
+| `entities.csv` | 52 |
 | `events.csv` | 2 |
 | `financials.csv` | 2 |
 | `gaps.csv` | 3 |
@@ -19,15 +19,17 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 28 |
 | `songs.csv` | 0 |
 | `sources.csv` | 6 |
-| `talent_brand_history.csv` | 21 |
+| `talent_brand_history.csv` | 23 |
 | `talents.csv` | 2 |
 | `timeline.csv` | 7 |
 
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (4)
 - `campaign:GTU-CEUSAN-AVON` → `campaign:alina-ceusan-x-avon` (campaign_key)
+- `campaign:alina-ceusan-x-avon` → `campaign:alina-ceusan-x-avon` (campaign_key)
+- `company:avon-cosmetics-romania-srl` → `company:avon-romania` (name/alias match)
 - `event:untold-2019` → `festival:untold` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
@@ -46,24 +48,28 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (15)
+## Added from the graph (18)
 - account instagram:alinaceusan for talent:alina-ceusan (+followers)
-- account tiktok:alinaceusan for talent:alina-ceusan
 - account youtube:aceusan for talent:alina-ceusan
-- talent:alina-ceusan WORKED_WITH brand:emag
-- talent:alina-ceusan WORKED_WITH brand:paw-patrol-spin-master
-- talent:alina-ceusan WORKED_WITH brand:diva-tv-channel
-- talent:alina-ceusan WORKED_WITH brand:rowenta
-- talent:alina-ceusan WORKED_WITH brand:motivi
-- talent:alina-ceusan WORKED_WITH brand:handm
-- talent:alina-ceusan WORKED_WITH brand:sephora
-- talent:alina-ceusan WORKED_WITH brand:schwarzkopf
-- talent:alina-ceusan WORKED_WITH brand:mac-cosmetics
+- account facebook:alina.ceusan for talent:alina-ceusan
+- account tiktok:alinaceusan for talent:alina-ceusan
 - talent:alina-ceusan WORKED_WITH brand:daar-lab-created-diamonds
+- talent:alina-ceusan WORKED_WITH brand:diva-tv-channel
+- talent:alina-ceusan WORKED_WITH brand:handm
+- talent:alina-ceusan WORKED_WITH brand:mac-cosmetics
 - talent:alina-ceusan WORKED_WITH brand:mastercard
+- talent:alina-ceusan WORKED_WITH brand:motivi
+- talent:alina-ceusan WORKED_WITH brand:paw-patrol-spin-master
+- talent:alina-ceusan WORKED_WITH brand:rowenta
+- talent:alina-ceusan WORKED_WITH brand:schwarzkopf
+- talent:alina-ceusan WORKED_WITH brand:sephora
+- talent:alina-ceusan WORKED_WITH brand:emag
 - talent:alina-ceusan WORKED_WITH brand:pantene
+- talent:alina-ceusan WORKED_WITH brand:salvati-copiii-romania
+- talent:alina-ceusan WORKED_WITH brand:bioderma
 
 ## Entities added for referenced IDs
+- brand:bioderma (from graph)
 - brand:daar-lab-created-diamonds (from graph)
 - brand:diva-tv-channel (from graph)
 - brand:emag (from graph)
@@ -72,12 +78,16 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:pantene (from graph)
 - brand:paw-patrol-spin-master (from graph)
 - brand:rowenta (from graph)
+- brand:salvati-copiii-romania (from graph)
 - brand:schwarzkopf (from graph)
+- group:daar (from graph)
 - group:groupe-seb (from graph)
 - group:h-m-group (from graph)
 - group:henkel (from graph)
 - group:l-oreal (from graph)
 - group:lvmh (from graph)
+- group:mastercard-inc (from graph)
+- group:naos (from graph)
 - group:procter-gamble (from graph)
 - group:spin-master (from graph)
 - group:the-estee-lauder-companies (from graph)

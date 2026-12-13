@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (3)
+- `campaign:cantec-de-leagan-pentru-polizu` → `campaign:cantec-de-leagan-pentru-polizu` (campaign_key)
 - `campaign:MMB26-POLIZU` → `campaign:cantec-de-leagan-pentru-polizu` (campaign_key)
 - `brand:l-oreal-paris` → `brand:loreal-paris` (name/alias match)
 

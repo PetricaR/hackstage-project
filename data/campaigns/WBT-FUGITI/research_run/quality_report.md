@@ -6,27 +6,28 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 9 |
+| `accounts.csv` | 12 |
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 8 |
-| `entities.csv` | 55 |
+| `entities.csv` | 56 |
 | `events.csv` | 3 |
 | `financials.csv` | 1 |
 | `gaps.csv` | 4 |
 | `kpis.csv` | 11 |
 | `people.csv` | 1 |
-| `relationships.csv` | 46 |
+| `relationships.csv` | 49 |
 | `songs.csv` | 2 |
 | `sources.csv` | 7 |
-| `talent_brand_history.csv` | 17 |
+| `talent_brand_history.csv` | 18 |
 | `talents.csv` | 24 |
 | `timeline.csv` | 8 |
 
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
+- `campaign:fugiti-de-acasa-youtube-series` → `campaign:fugiti-de-acasa-youtube-series` (campaign_key)
 - `campaign:WBT-FUGITI` → `campaign:fugiti-de-acasa-youtube-series` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (35)
@@ -98,28 +99,32 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (25)
+## Added from the graph (29)
 - account tiktok:bisoipetrut for talent:bisoi
 - account youtube:maimultBisoi for talent:bisoi
 - talent:bisoi REPRESENTED_BY agency:wbt
-- talent:bisoi WORKED_WITH brand:shaormeria-baneasa
 - talent:bisoi WORKED_WITH brand:mobilfox
-- talent:bisoi WORKED_WITH brand:racebox-romania
 - talent:bisoi WORKED_WITH brand:pilot-garage
+- talent:bisoi WORKED_WITH brand:shaormeria-baneasa
+- talent:bisoi WORKED_WITH brand:racebox-romania
+- account youtube:UCKGpWW5bPqULEn7KVoYJx_Q for talent:s1ke
+- account tiktok:s1ke for talent:s1ke
 - account instagram:selly for talent:selly (+followers)
-- account tiktok:selly for talent:selly
 - account youtube:Selly for talent:selly
+- account facebook:SellyOficial for talent:selly
+- account tiktok:selly for talent:selly
 - talent:selly REPRESENTED_BY agency:wbt
-- talent:selly WORKED_WITH brand:bubble-pop
-- talent:selly WORKED_WITH brand:elis-pavaje
+- talent:selly WORKED_WITH brand:hartia-elfi
+- talent:selly WORKED_WITH brand:tohani
 - talent:selly WORKED_WITH brand:aqua-carpatica
 - talent:selly WORKED_WITH brand:yabbadabbadoo
+- talent:selly WORKED_WITH brand:mobilfox
+- talent:selly WORKED_WITH brand:elis-pavaje
+- talent:selly WORKED_WITH brand:emag
 - talent:selly WORKED_WITH brand:coca-cola
 - talent:selly WORKED_WITH brand:lidl
-- talent:selly WORKED_WITH brand:tohani
-- talent:selly WORKED_WITH brand:hartia-elfi
-- talent:selly WORKED_WITH brand:emag
-- talent:selly WORKED_WITH brand:mobilfox
+- talent:selly WORKED_WITH brand:bubble-pop
+- talent:selly WORKED_WITH brand:puma
 - account instagram:tinaduceac for talent:tina-duceac
 - account tiktok:tinaduceac for talent:tina-duceac
 - talent:tina-duceac REPRESENTED_BY agency:wbt
@@ -136,6 +141,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:lidl (from graph)
 - brand:mobilfox (from graph)
 - brand:pilot-garage (from graph)
+- brand:puma (from graph)
 - brand:racebox-romania (from graph)
 - brand:shaormeria-baneasa (from graph)
 - brand:tohani (from graph)

@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (3)
+## IDs mapped to the existing graph (4)
 - `campaign:MMB26-BCR-CHOSEN` → `campaign:chosen-to-be-believed` (campaign_key)
+- `campaign:chosen-to-be-believed` → `campaign:chosen-to-be-believed` (campaign_key)
 - `brand:ing-bank-romania` → `brand:ing` (name/alias match)
 - `company:ironic-distors` → `unclear:ironic-distors` (existing unclear: node)
 

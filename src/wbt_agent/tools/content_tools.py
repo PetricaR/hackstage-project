@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import re
 from typing import Any, Optional
 
 from services.content_analysis import STALE_DAYS
@@ -23,12 +24,12 @@ def _model_view(a: dict[str, Any]) -> dict[str, Any]:
         **{k: claims(k) for k in ("pillars", "works", "limits", "recommendations", "ideas", "brand_fit")},
         "videos": [{"title": v["title"], "role": v["role_label"], "views": v["views"], "lift": v["lift"], "hook": v["reading"]["hook"], "hook_strength": v["reading"]["hook_strength"],
                     "abcd": v["reading"]["abcd"]["letters"], "watched_s": v["watched_s"], "duration_s": v["duration_s"]} for v in a["videos"]],
-        "abcd": a["abcd"],
-        "not_watched": [x["title"] for x in a["failed"]], "note": f"{len(a['videos'])} videoclipuri urmărite: observații, nu dovezi de cauzalitate.",
+        "abcd": a["abcd"], "chosen_by_user": a.get("chosen", False),
+        "not_watched": [x["title"] for x in a["failed"]], "note": "Un singur videoclip urmărit: observații despre el, nu despre canal." if len(a["videos"]) == 1 else f"{len(a['videos'])} videoclipuri urmărite: observații, nu dovezi de cauzalitate.",
     }
 
 
-async def analyze_content(channel: str, refresh: bool = False) -> dict[str, Any]:
+async def analyze_content(channel: str, refresh: bool = False, videos: Optional[list[str]] = None) -> dict[str, Any]:
     """Analizează CONȚINUTUL unui canal YouTube: Gemini urmărește până la 8 videoclipuri (peste, la și sub obișnuitul
     canalului) și spune temele, ce deosebește videoclipurile bune, ce se poate îmbunătăți, recomandări, idei noi și
     potrivirea cu branduri, fiecare cu videoclipurile pe care se bazează. Durează 1–2 minute. NU face prezentarea.
@@ -37,6 +38,8 @@ async def analyze_content(channel: str, refresh: bool = False) -> dict[str, Any]
         channel: Link de canal sau de videoclip, @handle sau id-ul dintr-un rezultat youtube_radar ("youtube:UC…").
             Pentru un link de videoclip, acel videoclip intră sigur în analiză.
         refresh: True doar dacă utilizatorul cere o analiză nouă; altfel se refolosește cea din ultimele 7 zile.
+        videos: 1–12 linkuri de videoclipuri de pe același canal, doar când utilizatorul le alege el. Atunci sunt
+            urmărite exact acelea, nu eșantionul automat.
 
     Returns:
         {"status", "headline", "works", "limits", "recommendations", "ideas", "brand_fit", "videos", "figures", ...}.
@@ -47,8 +50,13 @@ async def analyze_content(channel: str, refresh: bool = False) -> dict[str, Any]
     from services.youtube_discovery import YouTubeError
 
     ref = channel.removeprefix(EXTERNAL_PREFIX).strip()
+    ids = [video_id(v) or v.strip() for v in videos or []]
+    if bad := [v for v in ids if not re.fullmatch(r"[\w-]{11}", v)]:
+        return {"status": "error", "error_message": f"Nu recunosc videoclipurile: {', '.join(bad)}. E nevoie de linkuri YouTube de videoclip."}
     fresh = refresh or bool(video_id(ref))  # a video link asks about that video, which the saved analysis may not have
     try:
+        if ids:
+            return _model_view(await asyncio.to_thread(run, get_kg(), ref, chosen=ids))
         return _model_view(await asyncio.to_thread(run if fresh else latest_or_new, get_kg(), ref))
     except YouTubeError as exc:
         return {"status": "error", "error_message": str(exc)}

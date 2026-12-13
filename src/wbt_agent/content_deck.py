@@ -38,7 +38,10 @@ DEFAULT_TITLES = {
     "recommendations": "Ce merită schimbat la următoarele videoclipuri", "ideas": "Idei de videoclipuri, pornind de la ce a mers", "brand_fit": "Unde intră firesc un brand",
 }
 KICKERS = {"pillars": "TEMELE CANALULUI", "works": "CE FUNCȚIONEAZĂ", "limits": "DE ÎMBUNĂTĂȚIT", "recommendations": "RECOMANDĂRI", "ideas": "IDEI NOI", "brand_fit": "POTRIVIRE CU BRANDURI"}
-SMALL_SAMPLE = "Eșantion mic: diferențele sunt observații, nu dovezi de cauzalitate."
+
+
+def small_sample(a: dict[str, Any]) -> str:
+    return "Observații despre un singur videoclip, nu despre tot canalul." if len(a["videos"]) == 1 else "Eșantion mic: diferențele sunt observații, nu dovezi de cauzalitate."
 
 
 class Step(BaseModel):
@@ -154,7 +157,18 @@ def abcd_rows(a: dict[str, Any], limit: int = 20) -> list[list[str]]:
     return [[LETTERS[r["letter"]], r["label"], share(r["good"]), share(r["weak"])] for r in a["abcd"][:limit]]
 
 
-ABCD_COLUMNS = ["Literă", "Criteriu", "Peste obișnuit", "Sub obișnuit"]
+def abcd_table(a: dict[str, Any], limit: int = 20) -> tuple[str, list[str], list[list[str]]] | None:
+    """Title, columns and rows: the good videos against the weak ones or, for a single video, what it has and when."""
+    if len(a["videos"]) == 1:
+        e = a["videos"][0]["reading"]["abcd"]
+        rows = sorted(e["criteria"], key=lambda c: c["met"] is True)  # what is missing comes first
+        return "ABCD: ce are videoclipul și ce îi lipsește", ["Literă", "Criteriu", "Îndeplinit", "Moment"], [
+            [LETTERS[c["letter"]], c["label"], {True: "da", False: "nu"}.get(c["met"], "neverificabil"), c["at"] or "—"] for c in rows[:limit]]
+    return (abcd_title(a["abcd"]), ["Literă", "Criteriu", "Peste obișnuit", "Sub obișnuit"], abcd_rows(a, limit)) if a["abcd"] else None
+
+
+def watched(n: int) -> str:
+    return "Un videoclip urmărit" if n == 1 else f"{n} videoclipuri urmărite"
 
 
 def _proof(c: dict, videos: dict[str, dict], n: int = 2) -> str:
@@ -167,7 +181,7 @@ def build_deck(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
     slides: list[dict[str, Any]] = []
     sections = AUDIENCES[audience]["sections"]
     src_yt = f"YouTube Data API, citit la {day(a['read_at'])}. Trend și raportări la mediană: calcule WBT."
-    src_ai = f"{len(vids)} videoclipuri urmărite de {a['model']} la {day(a['analyzed_at'])}. {SMALL_SAMPLE}"
+    src_ai = f"{watched(len(vids))} de {a['model']} la {day(a['analyzed_at'])}. {small_sample(a)}"
 
     def add(layout: str, title: str, **kw) -> None:
         slides.append(_slide(len(slides) + 1, layout, title, **kw))
@@ -185,8 +199,7 @@ def build_deck(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
 
     add("title", a["name"], kicker="Propunere de conținut" if audience == "brand" else "Analiză de conținut · YouTube",
         subtitle=_subtitle(copy, brand))
-    add("statement", copy["message"], kicker="Pe scurt", subtitle=f"Din {len(vids)} videoclipuri urmărite și {f['videos_read']} de încărcări citite." if f["videos_read"] % 100 >= 20
-        else f"Din {len(vids)} videoclipuri urmărite și {f['videos_read']} încărcări citite.", source=src_ai, notes=a["summary"] if audience != "brand" else None)
+    add("statement", copy["message"], kicker="Pe scurt", subtitle=f"{watched(len(vids))} și {f['videos_read']} {'de ' if f['videos_read'] % 100 >= 20 else ''}încărcări citite.", source=src_ai, notes=a["summary"] if audience != "brand" else None)
     mix = (f"Publică doar {f['formats'][0]['label']}" if len(f["formats"]) == 1 else
            " · ".join(f"{x['label']}: {x['n']} din {f['videos_read']}, de obicei {fmt_int(x['views_usual'])} vizualizări" for x in f["formats"]))
     if stale(f):
@@ -201,8 +214,8 @@ def build_deck(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
         {"label": "Engagement", "value": pct(f["engagement"]), "note": "like-uri și comentarii / vizualizări"}])
     for key in sections:
         if key == "abcd":
-            if a["abcd"]:
-                add("table", abcd_title(a["abcd"]), kicker="Cadrul ABCD al Google", columns=ABCD_COLUMNS, rows=abcd_rows(a, 8), source=src_ai, notes=ABCD_NOTE)
+            if t := abcd_table(a, 8):
+                add("table", t[0], kicker="Cadrul ABCD al Google", columns=t[1], rows=t[2], source=src_ai, notes=ABCD_NOTE)
             continue
         if key != "videos":
             cards(key)
@@ -215,10 +228,11 @@ def build_deck(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
         tk = [f"„{tidy(best['title'], 50)}” a strâns de {times(best['lift'])[1:]} ori cât e obișnuit pe canal pentru formatul lui."] if best and best["lift"] > 1 else []
         if best and best["reading"]["hook"]:
             tk.append("Începe așa: " + clean_text(best["reading"]["hook"], 150))
-        add("chart", f"„{tidy(ranked[0]['title'], 60)}” conduce videoclipurile analizate", kicker=which, source=src_yt, takeaways=tk,
-            chart={"type": "bar", "categories": [tidy(v["title"], 34) for v in shown], "series": [{"name": "Vizualizări", "values": [v["views"] for v in shown]}], "highlight": 0})
+        if len(ranked) > 1:  # one bar compares nothing
+            add("chart", f"„{tidy(ranked[0]['title'], 60)}” conduce videoclipurile analizate", kicker=which, source=src_yt, takeaways=tk,
+                chart={"type": "bar", "categories": [tidy(v["title"], 34) for v in shown], "series": [{"name": "Vizualizări", "values": [v["views"] for v in shown]}], "highlight": 0})
         graded = audience != "brand"
-        add("table", "Cum începe fiecare videoclip", kicker="Primele cinci secunde", source=src_ai,
+        add("table", "Cum începe fiecare videoclip" if len(vids) > 1 else "Cum începe videoclipul", kicker="Primele cinci secunde", source=src_ai,
             columns=["Videoclip", *(["Față de obișnuit"] if graded else ["Vizualizări"]), "Deschidere", *(["Forța ei"] if graded else []), "Ton"],
             rows=[[tidy(v["title"], 48), (times(v["lift"]) if v["lift"] is not None else "prea nou") if graded else fmt_int(v["views"]), v["reading"]["hook_type"],
                    *([v["reading"]["hook_strength"]] if graded else []), clean_text(v["reading"]["tone"], 40)] for v in shown],
@@ -261,7 +275,7 @@ def build_page(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
         if key == "videos":
             graded = audience != "brand"
             shown = vids if graded else sorted((v for v in vids if v["views"] is not None), key=lambda v: -v["views"])[:5]
-            parts.append(f"<h2>{'Videoclipurile urmărite' if graded else f'Cele mai văzute {len(shown)} din {len(vids)} videoclipuri analizate'}</h2>")
+            parts.append(f"<h2>{'Videoclipul urmărit' if len(vids) == 1 else 'Videoclipurile urmărite' if graded else f'Cele mai văzute {len(shown)} din {len(vids)} videoclipuri analizate'}</h2>")
             for v in shown:
                 r = v["reading"]
                 cut = f" · urmărit până la {v['watched_s'] // 60}:{v['watched_s'] % 60:02d}" if v["watched_s"] < (v["duration_s"] or 0) else ""
@@ -274,8 +288,8 @@ def build_page(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
                              + (f'<p class="small">ABCD: {_e(abcd_line(r["abcd"]))}</p>' if graded else "") + "</div></div>")
             continue
         if key == "abcd":
-            if a["abcd"]:
-                parts += [f"<h2>{_e(abcd_title(a['abcd']))}</h2>", _table(ABCD_COLUMNS, abcd_rows(a)), f'<p class="small">{_e(ABCD_NOTE)}</p>']
+            if t := abcd_table(a):
+                parts += [f"<h2>{_e(t[0])}</h2>", _table(t[1], t[2]), f'<p class="small">{_e(ABCD_NOTE)}</p>']
             continue
         if not a[key]:
             continue
@@ -290,7 +304,7 @@ def build_page(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
             [_link(f"https://www.youtube.com/watch?v={c['id']}", tidy(c["title"], 60)), ", ".join(c["brands"]), day(c["published"]), _Raw(fmt_int(c["views"]))] for c in a["collabs"] if c["brands"]])]
     parts += ["<h2>Pașii următori</h2>", "<ul>" + "".join(f"<li><b>{_e(s['title'])}</b>{': ' + _e(s['text']) if s['text'] else ''}</li>" for s in copy["next_steps"]) + "</ul>",
               "<h2>Cum a fost făcută analiza</h2>", f'<p class="small">Cifrele: YouTube Data API, citite la {day(a["read_at"])}; trendul și comparațiile cu mediana sunt calculate de WBT, nu de YouTube. '
-              f'{len(vids)} videoclipuri au fost urmărite de {_e(a["model"])} la {day(a["analyzed_at"])}. {SMALL_SAMPLE} Observațiile sunt generate automat{": verifică-le înainte de a le trimite mai departe" if audience == "echipa" else ""}.</p>']
+              f'{watched(len(vids))} de {_e(a["model"])} la {day(a["analyzed_at"])}. {small_sample(a)} Observațiile sunt generate automat{": verifică-le înainte de a le trimite mai departe" if audience == "echipa" else ""}.</p>']
     return ('<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>' + _e(a["name"]) + " · analiză de conținut</title><style>" + PAGE_CSS + "</style></head><body>"
             '<div class="noprint"><button onclick="window.print()">Salvează ca PDF</button></div><div class="wrap">' + "".join(parts) + "</div></body></html>")
 

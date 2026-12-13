@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (2)
+## IDs mapped to the existing graph (3)
+- `campaign:18-ani-the-parents-anthem-sung-for-their-kids` → `campaign:18-ani-the-parents-anthem-sung-for-their-kids` (campaign_key)
 - `campaign:MMB26-BCR-18ANI` → `campaign:18-ani-the-parents-anthem-sung-for-their-kids` (campaign_key)
 - `event:beach-please-2026` → `festival:beach-please` (name/alias match)
 

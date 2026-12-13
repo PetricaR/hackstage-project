@@ -1,5 +1,10 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
-account:instagram:graure,talent:graure,instagram,@graure,https://www.instagram.com/graure,UNKNOWN,UNKNOWN,107000,2026-12-12,third_party,https://pozitivesti.ro/arta-si-viziune-octavian-graure-a-construit-un-brand-international-si-o-afacere-de-peste-100-000-de-euro-anual-pictand-pantofi-sport/
-account:instagram:selly,talent:selly,instagram,selly,https://www.instagram.com/selly/,UNKNOWN,yes,2236890,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:selly,talent:selly,tiktok,selly,https://www.tiktok.com/@selly,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:selly,talent:selly,youtube,Selly,https://www.youtube.com/channel/UCtke4StIE5z2EiF85Zeqb-A,UCtke4StIE5z2EiF85Zeqb-A,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
+account:youtube:5gang,talent:5gang,youtube,5gang,https://www.youtube.com/5gang,UCNXegp2wgcEhC3vNFTQyaOg,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:instagram:graure,talent:graure,instagram,graure,https://www.instagram.com/graure/,1333933119,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:youtube:graure,talent:graure,youtube,graure,https://www.youtube.com/@graure,UCIHxpir5ofpKNt7W-mh6bPA,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:graureoctavian,talent:graure,facebook,graureoctavian,https://www.facebook.com/graureoctavian/,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:graure,talent:graure,tiktok,graure,https://www.tiktok.com/@graure,6733992479760548869,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:instagram:selly,talent:selly,instagram,selly,https://www.instagram.com/selly/,1201020866,yes,2236890,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:selly,talent:selly,youtube,Selly,https://www.youtube.com/channel/UCtke4StIE5z2EiF85Zeqb-A,UCtke4StIE5z2EiF85Zeqb-A,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:sellyoficial,talent:selly,facebook,SellyOficial,https://www.facebook.com/SellyOficial/,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:selly,talent:selly,tiktok,selly,https://www.tiktok.com/@selly,18102438,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

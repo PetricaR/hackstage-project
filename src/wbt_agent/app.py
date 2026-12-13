@@ -44,6 +44,7 @@ TOOL_LABELS = {
     "discover_talents": ("Talente noi", "talents"),
     "audience_quality": ("Calitatea audienței", "talents"),
     "youtube_radar": ("Radar YouTube", "talents"),
+    "instagram_radar": ("Radar Instagram", "talents"),
     "prospect_update": ("Pipeline scouting", "talents"),
     "analyze_content": ("Analiză de conținut", "talents"),
     "check_video_abcd": ("Verificare ABCD", "talents"),
@@ -139,19 +140,20 @@ def _summarize(name: str, resp: dict[str, Any]) -> str:
     if name == "check_exclusivity":
         rs = resp.get("results", [])
         return f"{sum(r.get('status') == 'conflict' for r in rs)} conflicte · {sum(r.get('status') == 'warning' for r in rs)} atenționări"
-    if name == "youtube_radar":
+    if name in ("youtube_radar", "instagram_radar"):
         cs = resp.get("candidates") or []
         rising = sum((c.get("growth_ratio") or 0) >= 1.1 for c in cs)
         comp = sum(c["checks"]["agency"]["status"] == "competitor" for c in cs)
         anpc = sum(c["checks"]["disclosure"]["status"] in ("yellow", "red") for c in cs)
         conflict = sum(bool(c.get("conflict")) for c in cs)
-        bits = [f"{len(cs)} canale", f"{rising} în creștere", f"{comp} la concurență", f"{anpc} risc ANPC"] + ([f"{conflict} conflict"] if conflict else [])
+        bits = [f"{len(cs)} {'conturi' if name == 'instagram_radar' else 'canale'}", f"{rising} în creștere", f"{comp} la concurență", f"{anpc} risc ANPC"] + ([f"{conflict} conflict"] if conflict else []) + (["listă parțială"] if resp.get("partial") else [])
         return " · ".join(bits)
     if name == "prospect_update":
         p = resp.get("prospect") or {}
         return f"{p.get('name') or p.get('channel_id')}: {p.get('status')}"
     if name == "analyze_content":
-        return f"{len(resp.get('videos') or [])} videoclipuri urmărite · {len(resp.get('recommendations') or [])} recomandări · {len(resp.get('ideas') or [])} idei"
+        n = len(resp.get("videos") or [])
+        return f"{n} {'videoclip urmărit' if n == 1 else 'videoclipuri urmărite'} · {len(resp.get('recommendations') or [])} recomandări · {len(resp.get('ideas') or [])} idei"
     if name == "check_video_abcd":
         return " · ".join(f"{x['label']} {x['met']}/{x['of']}" if x["of"] else f"{x['label']}: nu se aplică" for x in resp.get("letters") or [])
     if name == "content_presentation":
@@ -344,6 +346,7 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
     started: dict[str, float] = {}
     talents: list[dict[str, Any]] = []
     youtube: dict[str, Any] | None = None
+    instagram: dict[str, Any] | None = None
     dossier: dict[str, Any] | None = None
     artifacts: list[dict[str, Any]] = []
     citations: list[dict[str, str]] = []
@@ -423,6 +426,9 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
                         if ui.get("youtube_candidates"):
                             youtube = ui["youtube_candidates"]
                             yield _sse({"type": "youtube_candidates", "radar": youtube})
+                        if ui.get("instagram_candidates"):
+                            instagram = ui["instagram_candidates"]
+                            yield _sse({"type": "instagram_candidates", "radar": instagram})
                         if ui.get("dossier"):
                             dossier = ui["dossier"]
                             yield _sse({"type": "dossier", "dossier": dossier})
@@ -453,7 +459,7 @@ async def _turn(uid: str, sid: str, prompt: str, attachments: list[Attachment], 
                     "graph_selection": selection, "timestamp": now_iso}
         agent_rec = {
             "id": f"{turn_id}-a", "role": "assistant", "text": final_text or "Am terminat pașii solicitați.", "thoughts": thoughts,
-            "tool_calls": tool_log, "listings": [], "talents": talents, "youtube_candidates": youtube, "dossier": dossier, "artifacts": artifacts, "citations": citations,
+            "tool_calls": tool_log, "listings": [], "talents": talents, "youtube_candidates": youtube, "instagram_candidates": instagram, "dossier": dossier, "artifacts": artifacts, "citations": citations,
             "graph_focus": graph_focus, "workflow": workflow, "duration_ms": int((time.perf_counter() - start) * 1000),
             "timestamp": dt.datetime.now(dt.UTC).isoformat(),
         }

@@ -1,6 +1,6 @@
 source_id,relationship_type,target_id,role,properties,campaign_id,valid_from,valid_to,evidence_url,evidence_type,confidence,notes
 campaign:alina-ceusan-x-avon,FOR_BRAND,brand:avon,main_sponsor,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Campaign ran in Summer 2019
-campaign:alina-ceusan-x-avon,RUN_BY,company:avon-cosmetics-romania-srl,advertiser,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Avon legal entity in Romania
+campaign:alina-ceusan-x-avon,RUN_BY,company:avon-romania,advertiser,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Avon legal entity in Romania
 campaign:alina-ceusan-x-avon,RUN_BY,company:buzz-store-srl,organizer,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Buzzstore facilitated the 350 micro influencers
 agency:buzzstore,CREDITED_ON,campaign:alina-ceusan-x-avon,experiential,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Executed the WOM campaign
 agency:wbt,CREDITED_ON,campaign:alina-ceusan-x-avon,talent,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://globaltalentunited.com/campaigns/,agency_portfolio,CONFIRMED,Represented Alina Ceusan
@@ -17,13 +17,13 @@ brand:avon,HAS_ACCOUNT,account:youtube:avon-space,UNKNOWN,verified=UNKNOWN,UNKNO
 brand:avon,CREATED,content:yt-4d3kkmngazw,UNKNOWN,UNKNOWN,campaign:alina-ceusan-x-avon,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Official campaign video
 content:yt-4d3kkmngazw,PROMOTES,brand:avon,UNKNOWN,promotion_type=brand_owned,UNKNOWN,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Posted on brand channel
 content:yt-4d3kkmngazw,PART_OF_CAMPAIGN,campaign:alina-ceusan-x-avon,UNKNOWN,UNKNOWN,UNKNOWN,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Core campaign asset
-person:stela-toderascu,WORKS_AT,company:avon-cosmetics-romania-srl,UNKNOWN,title=Senior Manager Commercial Marketing,UNKNOWN,2019-01-01,2019-12-31,https://www.thewoman.ro/interviu-avon/,news,CONFIRMED,Employed during campaign year
+person:stela-toderascu,WORKS_AT,company:avon-romania,UNKNOWN,title=Senior Manager Commercial Marketing,UNKNOWN,2019-01-01,2019-12-31,https://www.thewoman.ro/interviu-avon/,news,CONFIRMED,Employed during campaign year
 campaign:alina-ceusan-x-avon,IN_MARKET,market:ro,UNKNOWN,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Executed in Romania
 talent:alina-ceusan,COLLABORATED_WITH,talent:roxana-minea,UNKNOWN,context=content,campaign:alina-ceusan-x-avon,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Joint video tutorial
 talent:alina-ceusan,WON_AWARD,award:digital-divas-2023,UNKNOWN,result=win,UNKNOWN,2023-09-07,2023-09-07,https://digitaldivasawards.ro/the-digital-diva-of-the-year/,news,CONFIRMED,Gold Award winner
 brand:sephora,COMPETES_WITH,brand:avon,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,ESTIMATED,Both operate in cosmetics retail
 brand:mac-cosmetics,COMPETES_WITH,brand:avon,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,ESTIMATED,Both operate in cosmetics
 brand:maybelline,COMPETES_WITH,brand:avon,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,ESTIMATED,Both operate in mass cosmetics
-talent:alina-ceusan,HAS_ACCOUNT,account:facebook:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://globaltalentunited.com/talents/alina-ceusan/,other,UNVERIFIED,UNKNOWN
-talent:alina-ceusan,HAS_ACCOUNT,account:tiktok:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:alina-ceusan,HAS_ACCOUNT,account:youtube:aceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:youtube:aceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:facebook:alina.ceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:tiktok:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

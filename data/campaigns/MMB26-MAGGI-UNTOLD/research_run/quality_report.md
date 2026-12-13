@@ -26,8 +26,12 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (5)
+- `campaign:maggi-recovery-booth-the-day-after-soup` → `campaign:maggi-recovery-booth-the-day-after-soup` (campaign_key)
 - `campaign:MMB26-MAGGI-UNTOLD` → `campaign:maggi-recovery-booth-the-day-after-soup` (campaign_key)
+- `group:visa` → `group:visa-inc` (name/alias match)
+- `festival:untold-2025` → `event:untold-2025` (name/alias match)
+- `festival:untold-2024` → `event:untold-2024` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:christian-thomson-de-deochi spotify_url removed, not a valid link (https://open.spotify.com/artist/4gTk4)

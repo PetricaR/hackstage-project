@@ -167,6 +167,28 @@ def test_readings_are_cached_and_one_blocked_video_does_not_stop_the_rest(varied
         _run(varied, FakeModel(broken={v["id"] for v in varied.videos["UCcccccccccccccccccccccc"]}), ref="UCcccccccccccccccccccccc")
 
 
+def test_only_the_videos_the_user_picked_are_watched(varied):
+    vids, other = varied.videos[NEW_CH], varied.videos[WBT_CH][12]
+    for v, i in ((vids[3], "pickedGood1"), (vids[4], "pickedWeak1"), (vids[0], "pickedToday"), (other, "otherChanel")):
+        v["id"] = i
+    other["snippet"]["channelId"] = WBT_CH
+    ask = FakeModel()
+    a = _run(varied, ask, chosen=["pickedWeak1", "pickedGood1", "pickedToday", "pickedGood1"])
+    assert [(v["code"], v["id"], v["role"]) for v in a["videos"]] == [("V1", "pickedWeak1", "weak"), ("V2", "pickedGood1", "top"), ("V3", "pickedToday", "recent")]
+    assert a["chosen"] is True and len(ask.watched) == 3
+    b = _run(varied, FakeModel(works=[]), chosen=["pickedWeak1", "pickedToday"])  # nothing above the usual: no "what works", still an analysis
+    assert b["works"] == [] and content_deck.build_deck(b, "echipa", content_deck.write_copy(b, "echipa", ask=FakeModel()))["slides"]
+    one = _run(varied, FakeModel(works=[]), chosen=["pickedWeak1"])  # a single video: nothing to compare, its own ABCD instead
+    assert len(one["videos"]) == 1 and one["abcd"] == []
+    deck = content_deck.build_deck(one, "echipa", content_deck.write_copy(one, "echipa", ask=FakeModel()))
+    assert "chart" not in {s["layout"] for s in deck["slides"]} and any(s.get("columns", [])[-1:] == ["Moment"] for s in deck["slides"])
+    assert "1 videoclipuri" not in json.dumps(deck, ensure_ascii=False) + content_deck.build_page(one, "echipa", content_deck.write_copy(one, "echipa", ask=FakeModel()))
+    with pytest.raises(YouTubeError, match="între 1 și 12"):
+        _run(varied, chosen=[f"video{i:06d}" for i in range(13)])
+    with pytest.raises(YouTubeError, match="același canal"):
+        _run(varied, chosen=["pickedWeak1", "otherChanel"])
+
+
 def test_too_few_videos(varied):
     varied.videos[NEW_CH] = varied.videos[NEW_CH][:2]
     with pytest.raises(YouTubeError, match="prea puține videoclipuri"):
@@ -251,6 +273,9 @@ def test_routes(offline_content):
     assert [x["kind"] for x in made["artifacts"]] == ["deck", "pdf"]
     assert all(api.get(x["url"]).status_code == 200 for x in made["artifacts"])
     assert api.get("/api/radar/content", params={"channel": "../x"}).status_code == 422
+    assert api.get("/api/radar/content/stream", params={"channel": NEW_CH, "videos": "../x"}).status_code == 422
+    evs = _events(api.get("/api/radar/content/stream", params={"channel": NEW_CH, "videos": "unknownVid1"}).text)
+    assert evs[-1]["type"] == "error" and "nu pot fi urmărite" in evs[-1]["message"]
 
 
 def test_agent_tools(offline_content):

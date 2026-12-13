@@ -18,7 +18,7 @@ DATA = ROOT / "data"
 CAMPAIGNS = DATA / "campaigns"
 TALENTS = DATA / "talents"
 GRAPH = DATA / "graph"          # current knowledge graph (v3), built by pipelines/graph
-GRAPH_V1 = DATA / "graph_old"   # earlier graph; still the source of IDs for the research post-processing
+GRAPH_V1 = DATA / "graph_old"   # earlier graph; still the source of wbt_talent_social.csv and the brand seed
 
 VAR = ROOT / "var"
 SESSIONS = VAR / "sessions"

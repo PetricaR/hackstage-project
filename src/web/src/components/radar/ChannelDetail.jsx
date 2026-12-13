@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ArrowLeft, ChevronDown, Copy, ExternalLink, Mail, MessageSquarePlus } from 'lucide-react';
 import { fetchRadarChannel } from '../../lib/api.js';
 import { Button, Spinner, cx } from '../ui.jsx';
-import { CHECKS, cadence, compact, dateTime, day, daysAgo, duration, nicheLabel, num, pct, score100, versusTier } from './format.js';
+import { CHECKS, cadence, capital, compact, dateTime, day, daysAgo, duration, interactionsOf, nicheLabel, num, onInteractions, pct, postUrl, score100, usePlatform, versusTier } from './format.js';
 import { Avatar, CheckIcon, Decision, ErrorLine, PipelineSelect, Segmented, Stat, Trend, rangeNote } from './parts.jsx';
 import { ContentAnalysis } from './ContentAnalysis.jsx';
 import { UploadsChart } from './UploadsChart.jsx';
@@ -29,6 +29,7 @@ function Section({ title, aside, children }) {
  * verdict (they were computed against that search); a pasted link or a pipeline row gets its own.
  */
 export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, onSave, onNote, onAsk, onLoaded, onNotify }) {
+  const p = usePlatform();
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
   const [attempt, setAttempt] = useState(0);
@@ -36,7 +37,7 @@ export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, o
     const ctrl = new AbortController();
     setData(null);
     setError('');
-    fetchRadarChannel(target.ref, { mode: target.mode, category: target.category, brand: target.brand, signal: ctrl.signal })
+    fetchRadarChannel(target.ref, { mode: target.mode, category: target.category, brand: target.brand, platform: p.id, signal: ctrl.signal })
       .then((r) => {
         if (ctrl.signal.aborted) return;
         setData(r);
@@ -56,7 +57,7 @@ export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, o
       {error && <Button variant="tonal" size="sm" onClick={() => setAttempt((n) => n + 1)}>Încearcă din nou</Button>}
       {!c && !error && (
         <p role="status" className="flex items-center gap-2 text-body-md text-on-surface-variant">
-          <Spinner className="h-4 w-4 text-primary" /> Citesc canalul și îl verific…
+          <Spinner className="h-4 w-4 text-primary" /> Citesc {p.the} și îl verific…
         </p>
       )}
       {c && <Body c={c} d={d} loading={!data && !error} benchmark={target.benchmark} prospect={data?.prospect} statuses={statuses} onSave={onSave} onNote={onNote} onAsk={onAsk} onNotify={onNotify} disclaimer={data?.disclaimer} />}
@@ -65,11 +66,14 @@ export function ChannelDetail({ target, pipeline, statuses, onBack, backLabel, o
 }
 
 function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, onAsk, onNotify, disclaimer }) {
+  const p = usePlatform();
   const { growth: g = {}, performance: perf = {}, stats: st = {}, checks = {}, contacts = {} } = c;
   const [allCollabs, setAllCollabs] = useState(false);
+  const feed = onInteractions(c);
+  const tier = feed ? null : benchmark; // the benchmarks are over views
   const contactRows = [
     contacts.email && ['Email', contacts.email, `mailto:${contacts.email}`],
-    contacts.instagram && ['Instagram', `@${contacts.instagram}`, `https://www.instagram.com/${contacts.instagram}`],
+    contacts.instagram && p.id !== 'instagram' && ['Instagram', `@${contacts.instagram}`, `https://www.instagram.com/${contacts.instagram}`],
     contacts.tiktok && ['TikTok', `@${contacts.tiktok}`, `https://www.tiktok.com/@${contacts.tiktok}`],
     contacts.website && ['Site', contacts.website.replace(/^https?:\/\//, ''), contacts.website],
   ].filter(Boolean);
@@ -81,7 +85,7 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
         <div className="min-w-0 flex-1 basis-60">
           <h2 className="text-title-lg text-on-surface">{c.name}</h2>
           <p className="text-body-sm text-on-surface-variant">
-            {[c.handle, (c.families || []).slice(0, 2).map(nicheLabel).join(', '), st.created_at && `pe YouTube din ${new Date(st.created_at).getFullYear()}`].filter(Boolean).join(' · ')}
+            {[c.handle, (c.families || []).slice(0, 2).map(nicheLabel).join(', '), st.created_at && `pe ${p.name} din ${new Date(st.created_at).getFullYear()}`].filter(Boolean).join(' · ')}
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
@@ -89,7 +93,7 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
           <Button size="sm" variant="tonal" icon={Mail} onClick={() => onAsk(c, 'contact')}>Scrie primul mesaj</Button>
           <Button size="sm" variant="text" icon={MessageSquarePlus} onClick={() => onAsk(c)}>Întreabă agentul</Button>
           <a href={c.url} target="_blank" rel="noopener noreferrer" className="inline-flex h-8 items-center gap-1.5 rounded-full px-3 text-label-md text-primary hover:bg-primary/8">
-            <ExternalLink aria-hidden="true" className="h-4 w-4" /> YouTube
+            <ExternalLink aria-hidden="true" className="h-4 w-4" /> {p.name}
           </a>
         </div>
       </header>
@@ -101,30 +105,30 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
       </div>
 
       <dl className="grid grid-cols-[repeat(auto-fit,minmax(8.5rem,1fr))] gap-x-4 gap-y-4 px-1">
-        <Stat label="Abonați" value={c.subs == null ? 'ascunși' : num(c.subs)}
+        <Stat label={p.subs} value={c.subs == null ? 'ascunși' : num(c.subs)}
           note={st.subs_change ? `${st.subs_change.diff >= 0 ? '+' : ''}${num(st.subs_change.diff)} în ${st.subs_change.days} zile` : 'evoluție: de la a doua citire'} />
-        <Stat label="Vizualizări tipice" value={num(perf.views_median)} note={rangeNote(st)} tooltip="Mediana; dedesubt, intervalul în care intră jumătate dintre ultimele 20 de încărcări" />
-        <Stat label="Trend" value={<Trend ratio={g.ratio} />} note={g.consistent != null ? `${Math.round(g.consistent * (g.n_recent || 10))} din ${g.n_recent || 10} mai sus ca înainte` : 'prea puține încărcări'} />
-        <Stat label="Engagement" value={pct(perf.engagement, 2)} note={benchmark ? `${versusTier(perf.engagement, benchmark.engagement) || ''} (${pct(benchmark.engagement)})` : 'like-uri + comentarii'} />
-        <Stat label="Vizualizări / abonați" value={pct(perf.views_per_sub, 0)} note={benchmark ? `${versusTier(perf.views_per_sub, benchmark.views_per_sub) || ''} (${pct(benchmark.views_per_sub, 0)})` : null} />
-        <Stat label="Încărcări / lună" value={cadence(c)} note={`ultima ${daysAgo(g.last_upload_days)}`} />
-        <Stat label="Total vizualizări" value={compact(st.total_views)} note={st.video_count != null ? `${num(st.video_count)} videoclipuri` : null} />
-        <Stat label="Pe clipurile din 30 de zile" value={`${compact(st.views_on_uploads_30d)}${st.uploads_30d_capped ? '+' : ''}`} note={`${num(st.uploads_30d)}${st.uploads_30d_capped ? '+' : ''} încărcări`}
-          tooltip="Suma vizualizărilor adunate până acum de videoclipurile publicate în ultimele 30 de zile" />
+        <Stat label={feed ? 'Interacțiuni tipice' : 'Vizualizări tipice'} value={num(feed ? perf.interactions_median : perf.views_median)} note={rangeNote(st)} tooltip={`Mediana; dedesubt, intervalul în care intră jumătate dintre ultimele 20 de ${p.uploads}`} />
+        <Stat label="Trend" value={<Trend ratio={g.ratio} />} note={g.consistent != null ? `${Math.round(g.consistent * (g.n_recent || 10))} din ${g.n_recent || 10} mai sus ca înainte` : `prea puține ${p.uploads}`} />
+        <Stat label="Engagement" value={pct(perf.engagement, 2)} note={tier ? `${versusTier(perf.engagement, tier.engagement) || ''} (${pct(tier.engagement)})` : feed ? `din ${p.subsLow}` : 'like-uri + comentarii'} />
+        {!feed && <Stat label={`Vizualizări / ${p.subsLow}`} value={pct(perf.views_per_sub, 0)} note={tier ? `${versusTier(perf.views_per_sub, tier.views_per_sub) || ''} (${pct(tier.views_per_sub, 0)})` : null} />}
+        <Stat label={`${capital(p.uploads)} / lună`} value={cadence(c)} note={`ultima ${daysAgo(g.last_upload_days)}`} />
+        {p.id === 'youtube' && <Stat label="Total vizualizări" value={compact(st.total_views)} note={st.video_count != null ? `${num(st.video_count)} videoclipuri` : null} />}
+        <Stat label={feed ? 'Interacțiuni în 30 de zile' : p.id === 'youtube' ? 'Pe clipurile din 30 de zile' : 'Pe Reels din 30 de zile'} value={`${compact(st.views_on_uploads_30d)}${st.uploads_30d_capped ? '+' : ''}`} note={`${num(st.uploads_30d)}${st.uploads_30d_capped ? '+' : ''} ${p.uploads}`}
+          tooltip={`Suma ${feed ? 'interacțiunilor adunate' : 'vizualizărilor adunate'} până acum de ${p.items} publicate în ultimele 30 de zile`} />
       </dl>
 
       {loading && (
-        <p role="status" className="flex items-center gap-2 text-body-sm text-on-surface-variant"><Spinner className="h-4 w-4 text-primary" /> Încarc videoclipurile…</p>
+        <p role="status" className="flex items-center gap-2 text-body-sm text-on-surface-variant"><Spinner className="h-4 w-4 text-primary" /> Încarc {p.items}…</p>
       )}
-      {d && <ContentAnalysis channelId={c.channel_id} onNotify={onNotify} />}
-      {d && <Uploads uploads={d.uploads} />}
+      {d && p.content && <ContentAnalysis channelId={c.channel_id} uploads={d.uploads} onNotify={onNotify} />}
+      {d && <Uploads uploads={d.uploads} feed={feed} />}
 
       {d && (
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,19rem),1fr))] gap-4">
           <Section title="Formate">
             <table className="w-full text-body-sm text-on-surface">
               <thead className="text-label-sm text-on-surface-variant">
-                <tr><th className="py-1 text-left font-medium">Format</th><th className="text-right font-medium">Nr.</th><th className="text-right font-medium">Viz. mediane</th><th className="text-right font-medium">Engagement</th><th className="text-right font-medium">Durată</th></tr>
+                <tr><th className="py-1 text-left font-medium">Format</th><th className="text-right font-medium">Nr.</th><th className="text-right font-medium">Viz. mediane</th><th className="text-right font-medium">Engagement</th>{p.durations && <th className="text-right font-medium">Durată</th>}</tr>
               </thead>
               <tbody className="tabular-nums">
                 {d.formats.map((f) => (
@@ -132,7 +136,7 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
                     <th scope="row" className="py-1.5 text-left font-normal">
                       <span aria-hidden="true" className={cx('mr-1.5 inline-block h-2.5 w-2.5 rounded-sm', f.short ? 'bg-viz-2' : 'bg-viz-1')} />{f.label}
                     </th>
-                    <td className="text-right">{f.n}</td><td className="text-right">{compact(f.views_median)}</td><td className="text-right">{pct(f.engagement)}</td><td className="text-right">{duration(f.duration_median_s)}</td>
+                    <td className="text-right">{f.n}</td><td className="text-right">{compact(f.views_median)}</td><td className="text-right">{pct(f.engagement)}</td>{p.durations && <td className="text-right">{duration(f.duration_median_s)}</td>}
                   </tr>
                 ))}
               </tbody>
@@ -148,15 +152,15 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
       {d && (
         <Section title={`Colaborări (${d.collabs.length})`}>
           {d.collabs.length === 0 ? (
-            <p className="text-body-sm text-on-surface-variant">Nicio colaborare vizibilă în ultimele {c.videos_read} încărcări.</p>
+            <p className="text-body-sm text-on-surface-variant">Nicio colaborare vizibilă în ultimele {c.videos_read} {p.uploads}.</p>
           ) : (
             <ul role="list" className="divide-y divide-outline-variant/60">
               {[...d.collabs].sort((a, b) => a.marked - b.marked).slice(0, allCollabs ? undefined : 5).map((x) => (
                 <li key={x.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2 text-body-sm">
                   <div className="min-w-0 flex-1 basis-56">
-                    <a href={`https://www.youtube.com/watch?v=${x.id}`} target="_blank" rel="noopener noreferrer" className="line-clamp-1 text-body-md text-on-surface hover:text-primary hover:underline">{x.title}</a>
+                    <a href={postUrl(x)} target="_blank" rel="noopener noreferrer" className="line-clamp-1 text-body-md text-on-surface hover:text-primary hover:underline">{x.title}</a>
                     <p className="text-on-surface-variant">
-                      {[x.brands.join(', ') || 'brand neidentificat', x.promo_code && `cod ${x.promo_code}`, x.affiliate && 'link afiliat', day(x.published), `${compact(x.views)} vizualizări`].filter(Boolean).join(' · ')}
+                      {[x.brands.join(', ') || 'brand neidentificat', x.promo_code && `cod ${x.promo_code}`, x.affiliate && 'link afiliat', day(x.published), (x.views != null || p.id === 'youtube') && `${compact(x.views)} vizualizări`].filter(Boolean).join(' · ')}
                     </p>
                   </div>
                   <span className="inline-flex items-center gap-1 text-on-surface"><CheckIcon status={x.marked ? 'green' : 'yellow'} />{x.marked ? 'Marcată' : 'Posibil nemarcată'}</span>
@@ -199,7 +203,7 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
           {c.missing?.length > 0 && <p className="mt-2 text-body-sm text-on-surface-variant">Lipsește: {c.missing.join('; ')}.</p>}
         </Section>
         <Section title="Contact">
-          {contactRows.length === 0 && <p className="text-body-sm text-on-surface-variant">Niciun contact în descrierea canalului. Pe YouTube, emailul poate fi la „Mai multe despre canal”.</p>}
+          {contactRows.length === 0 && <p className="text-body-sm text-on-surface-variant">{p.noContact}</p>}
           <ul role="list" className="space-y-1 text-body-md">
             {contactRows.map(([label, text, href]) => (
               <li key={label} className="flex items-center gap-2">
@@ -220,29 +224,33 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
       {d?.description && (
         <details className="group/d text-body-sm text-on-surface-variant">
           <summary className="inline-flex cursor-pointer list-none items-center gap-1 text-label-lg text-primary [&::-webkit-details-marker]:hidden">
-            <ChevronDown aria-hidden="true" className="h-4 w-4 transition-transform group-open/d:rotate-180" /> Descrierea canalului
+            <ChevronDown aria-hidden="true" className="h-4 w-4 transition-transform group-open/d:rotate-180" /> {p.about}
           </summary>
           <p className="mt-2 whitespace-pre-line break-words">{d.description}</p>
         </details>
       )}
-      <p className="text-label-sm text-on-surface-variant">Citit de pe YouTube la {dateTime(c.read_at)}. {disclaimer}</p>
+      <p className="text-label-sm text-on-surface-variant">Citit de pe {p.name} la {dateTime(c.read_at)}. {disclaimer}</p>
     </>
   );
 }
 
-function Uploads({ uploads }) {
+function Uploads({ uploads, feed }) {
+  const p = usePlatform();
   const both = new Set(uploads.map((u) => u.short)).size > 1;
   const [fmt, setFmt] = useState('all');
   const [order, setOrder] = useState('recent');
   const [all, setAll] = useState(false);
   const shown = uploads.filter((u) => fmt === 'all' || u.short === (fmt === 'shorts'));
-  const list = [...shown].sort((a, b) => (order === 'top' ? (b.views || 0) - (a.views || 0) : (b.published || '').localeCompare(a.published || '')));
+  // Instagram gives no views on feed posts: there, likes + comments.
+  const metric = p.id === 'instagram' && (fmt === 'long' || (fmt === 'all' && feed)) ? 'interactions' : 'views';
+  const value = metric === 'views' ? (u) => u.views : interactionsOf;
+  const list = [...shown].sort((a, b) => (order === 'top' ? (value(b) || 0) - (value(a) || 0) : (b.published || '').localeCompare(a.published || '')));
   return (
-    <Section title={`Ultimele ${uploads.length} încărcări`}
-      aside={both && <Segmented label="Format" value={fmt} onChange={setFmt} options={[{ id: 'all', label: 'Toate' }, { id: 'long', label: 'Long-form' }, { id: 'shorts', label: 'Shorts' }]} />}>
-      <UploadsChart uploads={shown} median={medianOf(shown.map((u) => u.views))} />
+    <Section title={`Ultimele ${uploads.length} ${p.uploads}`}
+      aside={both && <Segmented label="Format" value={fmt} onChange={setFmt} options={[{ id: 'all', label: 'Toate' }, { id: 'long', label: p.formats[0] }, { id: 'shorts', label: p.formats[1] }]} />}>
+      <UploadsChart uploads={shown} metric={metric} median={medianOf(shown.map(value))} />
       <div className="mt-4 flex gap-4 border-b border-outline-variant/60">
-        {[['recent', 'Cele mai noi'], ['top', 'Cele mai văzute']].map(([id, label]) => (
+        {[['recent', 'Cele mai noi'], ['top', metric === 'views' ? 'Cele mai văzute' : 'Cele mai apreciate']].map(([id, label]) => (
           <button key={id} type="button" aria-pressed={order === id} onClick={() => setOrder(id)}
             className={cx('-mb-px border-b-2 pb-2 text-label-lg', order === id ? 'border-primary text-primary' : 'border-transparent text-on-surface-variant hover:text-on-surface')}>{label}</button>
         ))}
@@ -250,16 +258,16 @@ function Uploads({ uploads }) {
       <ul role="list" className="divide-y divide-outline-variant/60">
         {list.slice(0, all ? undefined : 5).map((u) => (
           <li key={u.id} className="flex items-center gap-3 py-2">
-            <a href={`https://www.youtube.com/watch?v=${u.id}`} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="relative h-12 w-[5.25rem] shrink-0 overflow-hidden rounded-lg bg-surface-container-high">
+            {p.id === 'youtube' && <a href={postUrl(u)} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" className="relative h-12 w-[5.25rem] shrink-0 overflow-hidden rounded-lg bg-surface-container-high">
               <img src={`https://i.ytimg.com/vi/${u.id}/default.jpg`} alt="" loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
               <span className="absolute bottom-0.5 right-0.5 rounded bg-black/75 px-1 text-[10px] leading-4 text-white">{duration(u.duration_s)}</span>
-            </a>
+            </a>}
             <div className="min-w-0 flex-1">
-              <a href={`https://www.youtube.com/watch?v=${u.id}`} target="_blank" rel="noopener noreferrer" className="block truncate text-body-md text-on-surface hover:text-primary hover:underline">{u.title}</a>
-              <p className="text-body-sm text-on-surface-variant">{[day(u.published), u.short ? 'Shorts' : 'Long-form', u.collab && 'colaborare'].filter(Boolean).join(' · ')}</p>
+              <a href={postUrl(u)} target="_blank" rel="noopener noreferrer" className="block truncate text-body-md text-on-surface hover:text-primary hover:underline">{u.title}</a>
+              <p className="text-body-sm text-on-surface-variant">{[day(u.published), p.formats[u.short ? 1 : 0], u.collab && 'colaborare'].filter(Boolean).join(' · ')}</p>
             </div>
             <div className="shrink-0 text-right tabular-nums">
-              <p className="text-label-lg text-on-surface">{compact(u.views)}</p>
+              <p className="text-label-lg text-on-surface">{p.id === 'instagram' && u.views == null ? `${compact(interactionsOf(u))} int.` : compact(u.views)}</p>
               <p className="text-label-sm text-on-surface-variant">{u.likes == null ? 'like-uri ascunse' : `${compact(u.likes)} like · ${compact(u.comments)} com.`}</p>
             </div>
           </li>
@@ -271,9 +279,10 @@ function Uploads({ uploads }) {
 }
 
 function Weekdays({ days }) {
+  const p = usePlatform();
   const max = Math.max(1, ...days.map((x) => x.n));
   return (
-    <ul role="list" aria-label="Încărcări pe zile" className="flex items-end gap-2">
+    <ul role="list" aria-label={`${capital(p.uploads)} pe zile`} className="flex items-end gap-2">
       {days.map((x) => (
         <li key={x.day} className="flex flex-1 flex-col items-center gap-1 text-label-sm text-on-surface-variant">
           <span className="tabular-nums text-on-surface">{x.n}</span>
@@ -286,6 +295,7 @@ function Weekdays({ days }) {
 }
 
 function Notes({ c, prospect, onNote }) {
+  const platform = usePlatform();
   const [notes, setNotes] = useState([]);
   const [text, setText] = useState('');
   const [state, setState] = useState({ busy: false, error: '' });
@@ -315,7 +325,7 @@ function Notes({ c, prospect, onNote }) {
         </label>
         <Button size="sm" variant="tonal" type="submit" disabled={!text.trim() || state.busy}>Salvează</Button>
       </form>
-      {!c.pipeline && <p className="mt-1 text-label-sm text-on-surface-variant">Prima notă adaugă canalul în pipeline.</p>}
+      {!c.pipeline && <p className="mt-1 text-label-sm text-on-surface-variant">Prima notă adaugă {platform.the} în pipeline.</p>}
       <ErrorLine error={state.error} />
     </Section>
   );

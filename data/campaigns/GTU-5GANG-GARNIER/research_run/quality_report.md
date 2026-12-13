@@ -6,28 +6,29 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 4 |
+| `accounts.csv` | 9 |
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 2 |
-| `entities.csv` | 37 |
+| `entities.csv` | 38 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
 | `kpis.csv` | 2 |
 | `people.csv` | 0 |
-| `relationships.csv` | 15 |
+| `relationships.csv` | 20 |
 | `songs.csv` | 0 |
 | `sources.csv` | 7 |
-| `talent_brand_history.csv` | 20 |
+| `talent_brand_history.csv` | 21 |
 | `talents.csv` | 3 |
 | `timeline.csv` | 3 |
 
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:GTU-5GANG-GARNIER` → `campaign:5gang-x-garnier-x-graure` (campaign_key)
+- `campaign:5gang-x-garnier-x-graure` → `campaign:5gang-x-garnier-x-graure` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (17)
 - entities.csv: talent:5gang (https://www.famousbirthdays.com/bands/5gang.html)
@@ -72,21 +73,28 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (14)
+## Added from the graph (21)
+- account youtube:5gang for talent:5gang
+- account instagram:graure for talent:graure
+- account youtube:graure for talent:graure
+- account facebook:graureoctavian for talent:graure
+- account tiktok:graure for talent:graure
 - talent:graure REPRESENTED_BY agency:wbt
 - account instagram:selly for talent:selly (+followers)
-- account tiktok:selly for talent:selly
 - account youtube:Selly for talent:selly
-- talent:selly WORKED_WITH brand:bubble-pop
-- talent:selly WORKED_WITH brand:elis-pavaje
+- account facebook:SellyOficial for talent:selly
+- account tiktok:selly for talent:selly
+- talent:selly WORKED_WITH brand:hartia-elfi
+- talent:selly WORKED_WITH brand:tohani
 - talent:selly WORKED_WITH brand:aqua-carpatica
 - talent:selly WORKED_WITH brand:yabbadabbadoo
+- talent:selly WORKED_WITH brand:mobilfox
+- talent:selly WORKED_WITH brand:elis-pavaje
+- talent:selly WORKED_WITH brand:emag
 - talent:selly WORKED_WITH brand:coca-cola
 - talent:selly WORKED_WITH brand:lidl
-- talent:selly WORKED_WITH brand:tohani
-- talent:selly WORKED_WITH brand:hartia-elfi
-- talent:selly WORKED_WITH brand:emag
-- talent:selly WORKED_WITH brand:mobilfox
+- talent:selly WORKED_WITH brand:bubble-pop
+- talent:selly WORKED_WITH brand:puma
 
 ## Entities added for referenced IDs
 - brand:aqua-carpatica (from graph)
@@ -97,6 +105,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:hartia-elfi (from graph)
 - brand:lidl (from graph)
 - brand:mobilfox (from graph)
+- brand:puma (from graph)
 - brand:tohani (from graph)
 - brand:yabbadabbadoo (from graph)
 - group:british-american-tobacco (from graph)

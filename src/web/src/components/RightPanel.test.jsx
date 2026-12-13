@@ -101,7 +101,7 @@ describe('YoutubeRadar', () => {
     await user.selectOptions(within(card).getByRole('combobox'), 'de urmărit');
     expect(api.saveProspect).toHaveBeenCalledWith('UCa', expect.objectContaining({
       status: 'de urmărit', snapshot: expect.objectContaining({ name: 'Gusturi Noi' }), last_read: expect.objectContaining({ subs: 12000, growth: 2 }),
-    }));
+    }), 'youtube');
     await waitFor(() => expect(within(card).getByRole('combobox')).toHaveValue('de urmărit'));
     expect(onNotify).toHaveBeenCalled();
   });
@@ -179,6 +179,24 @@ describe('YoutubeRadar', () => {
     expect(api.createContentPresentation).toHaveBeenCalledWith({ channel: 'UCa', audience: 'brand', brand: 'Coca-Cola' });
     expect(await box.findByRole('link', { name: /Gusturi Noi \(PDF\)/ })).toBeInTheDocument();
     expect(box.getByText(/a lucrat cu Pepsi/)).toBeInTheDocument();
+  });
+
+  it('analyses exactly the videos picked from the list', async () => {
+    const user = userEvent.setup();
+    api.fetchRadarChannel.mockResolvedValue(detail);
+    api.streamContentAnalysis.mockReturnValue(new Promise(() => {}));
+    render(<YoutubeRadar agentResult={two} onAsk={() => {}} />);
+    await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
+    const box = within(await screen.findByRole('region', { name: 'Analiza conținutului' }));
+    await user.click(box.getByRole('radio', { name: 'Le aleg eu' }));
+    expect(box.getByRole('button', { name: 'Alege un videoclip' })).toBeDisabled();
+    await user.click(box.getByRole('checkbox', { name: /Plăcintă/ }));
+    expect(box.getByRole('button', { name: 'Analizează 1 videoclip' })).toBeEnabled(); // one is enough
+    await user.type(box.getByRole('searchbox'), 'ciorba'); // without diacritics; the one picked is hidden but stays picked
+    expect(box.queryByRole('checkbox', { name: /Plăcintă/ })).toBeNull();
+    await user.click(box.getByRole('checkbox', { name: /Ciorbă/ }));
+    await user.click(box.getByRole('button', { name: 'Analizează 2 videoclipuri' }));
+    expect(api.streamContentAnalysis).toHaveBeenCalledWith('UCa', expect.objectContaining({ videos: ['v2', 'v1'] }));
   });
 
   it('analyses a pasted link instead of searching for it', async () => {

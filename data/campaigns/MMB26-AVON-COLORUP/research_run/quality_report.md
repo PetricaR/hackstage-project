@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - awards.csv: award:mmb-2026-best-use-of-sound set to SHORTLIST UNKNOWN (official MMB list)
 
-## IDs mapped to the existing graph (4)
+## IDs mapped to the existing graph (5)
 - `campaign:MMB26-AVON-COLORUP` → `campaign:color-up-your-summer-look` (campaign_key)
+- `campaign:color-up-your-summer-look` → `campaign:color-up-your-summer-look` (campaign_key)
 - `event:beach-please-2024` → `festival:beach-please` (name/alias match)
 - `agency:loops-production` → `company:loops-production` (alias)
 - `agency:loops` → `company:loops-production` (alias)

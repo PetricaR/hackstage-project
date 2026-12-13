@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
+- `campaign:wanta-fanta` → `campaign:wanta-fanta` (campaign_key)
 - `campaign:MMB26-FANTA-WANTA` → `campaign:wanta-fanta` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)

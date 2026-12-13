@@ -37,27 +37,60 @@ brand:samsung,IN_GROUP,group:samsung-electronics,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 event:buzz-house-winter-edition-brasov,PART_OF_CAMPAIGN,campaign:buzz-house-winter-edition-second-edition,UNKNOWN,UNKNOWN,campaign:buzz-house-winter-edition-second-edition,2022-11-20,2022-11-30,https://www.iqads.ro/articol/62417/buzz-house-winter-edition-confruntarea-epica-intre-influenceri,press_release,CONFIRMED,UNKNOWN
 campaign:buzz-house-winter-edition-second-edition,WON_AWARD,award:romanian-pr-award-xxiii,win,UNKNOWN,campaign:buzz-house-winter-edition-second-edition,2023-01-01,2023-12-31,https://bravonet.ro/stiri/stiri/page/153/,news,CONFIRMED,Golden Award for Excellence in Events
 talent:adi-istrate,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:anamaria-trotea,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:adi-istrate,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.revistabiz.ro/cantec-de-leagan-pentru-maternitatea-polizu/,agency_portfolio,CONFIRMED,from existing graph
+talent:anamaria-trotea,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-02,2025-02,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
 talent:cezara-cristescu,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:costi-max,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:denis-matros,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:cezara-cristescu,REPRESENTED_BY,agency:influence-room,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://influenceroom.ro/cezaracristescu/,agency_portfolio,CONFIRMED,from existing graph
+talent:cezara-cristescu,SIGNED_TO,company:cat-music,UNKNOWN,UNKNOWN,UNKNOWN,2021-01-01,2021-01-01,https://globaltalentunited.com/talents/cezara-cristescu/,agency_portfolio,CONFIRMED,from existing graph
+talent:costi-max,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-02,2026-11,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:denis-matros,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-02,2025-02,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
 talent:erika-isac,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
-talent:erika-isac,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
+talent:erika-isac,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
 talent:holy-molly,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
 talent:holy-molly,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://globalrecords.com/our-artists/,agency_portfolio,CONFIRMED,from existing graph
-talent:marius-craciun,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:ioana-sfinxul,REPRESENTED_BY,agency:influence-room,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://influenceroom.ro/ioanasfinxul/,agency_portfolio,CONFIRMED,from existing graph
+talent:marius-craciun,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-02,2025-02,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
 talent:olivia-addams,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
-talent:vlad-neamtu,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:olivia-addams,SIGNED_TO,company:roton-music,UNKNOWN,UNKNOWN,UNKNOWN,2026,2026,https://globaltalentunited.com/talents/olivia-addams/,agency_portfolio,CONFIRMED,from existing graph
+talent:vlad-neamtu,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025-02,2025-02,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:vlad-neamtu,REPRESENTED_BY,agency:iconic-talents-united,UNKNOWN,UNKNOWN,UNKNOWN,2025-12-12,2026-12-11,https://www.instagram.com/iconictalentsunited/,agency_portfolio,CONFIRMED,from existing graph
 talent:gami,HAS_ACCOUNT,account:youtube:gami,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/@gami/playlists,other,UNVERIFIED,UNKNOWN
+talent:anamaria-trotea,HAS_ACCOUNT,account:instagram:anamariatrotea,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
+talent:anamaria-trotea,HAS_ACCOUNT,account:youtube:nanamariatrotea,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:anamaria-trotea,HAS_ACCOUNT,account:tiktok:anamariatrotea,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:cezara-cristescu,HAS_ACCOUNT,account:instagram:cezaracristescu,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:cezara-cristescu,HAS_ACCOUNT,account:tiktok:cezaracristescu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:cezara-cristescu,HAS_ACCOUNT,account:youtube:cezaracristescu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:costi-max,HAS_ACCOUNT,account:instagram:costimax23,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:costi-max,HAS_ACCOUNT,account:tiktok:costimax23,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:costi-max,HAS_ACCOUNT,account:youtube:costimax,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:cezara-cristescu,HAS_ACCOUNT,account:youtube:cezaracristescu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:cezara-cristescu,HAS_ACCOUNT,account:tiktok:cezaracristescu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:claudisky,HAS_ACCOUNT,account:youtube:claudisky,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:costi-max,HAS_ACCOUNT,account:instagram:costimax23,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:costi-max,HAS_ACCOUNT,account:youtube:ucx_b4oc_4b2vkcu_rzgo7oq,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:costi-max,HAS_ACCOUNT,account:tiktok:costimax23,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:david-ioan,HAS_ACCOUNT,account:instagram:davidnioan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:david-ioan,HAS_ACCOUNT,account:youtube:ucpimhv5n2yuru8vtaq3nqtq,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:david-ioan,HAS_ACCOUNT,account:tiktok:davidnioan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:denis-matros,HAS_ACCOUNT,account:instagram:matrosdenis,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:denis-matros,HAS_ACCOUNT,account:tiktok:denismtr,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:erika-isac,HAS_ACCOUNT,account:instagram:erikaaaisac,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:erika-isac,HAS_ACCOUNT,account:tiktok:erikaisac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:erika-isac,HAS_ACCOUNT,account:youtube:erikaisacmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:holy-molly,HAS_ACCOUNT,account:instagram:holymolly.guacamolly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:holy-molly,HAS_ACCOUNT,account:tiktok:zmljskq2w,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:holy-molly,HAS_ACCOUNT,account:youtube:holymollymusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:erika-isac,HAS_ACCOUNT,account:youtube:erikaisacmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:erika-isac,HAS_ACCOUNT,account:tiktok:erikaisac,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:holy-molly,HAS_ACCOUNT,account:instagram:holymolly.guacamolly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:holy-molly,HAS_ACCOUNT,account:youtube:uczdjryakfopxih3kylnmaqq,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:holy-molly,HAS_ACCOUNT,account:tiktok:zmljskq2w,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:ioana-sfinxul,HAS_ACCOUNT,account:instagram:ioanasfinxul,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:ioana-sfinxul,HAS_ACCOUNT,account:tiktok:ioanasfinxul,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:ioana-sfinxul,HAS_ACCOUNT,account:youtube:ioanasfinxul,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:mara-ognean,HAS_ACCOUNT,account:instagram:maraognean,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:mara-ognean,HAS_ACCOUNT,account:tiktok:maraognean,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:marius-craciun,HAS_ACCOUNT,account:instagram:mariusscraciun,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:marius-craciun,HAS_ACCOUNT,account:tiktok:mariusscraciunn,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:olivia-addams,HAS_ACCOUNT,account:instagram:oliviaaddams,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:olivia-addams,HAS_ACCOUNT,account:youtube:ucitkufviqqwoebkkfn2_xka,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:olivia-addams,HAS_ACCOUNT,account:facebook:oliviaaddamsmusic,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:olivia-addams,HAS_ACCOUNT,account:tiktok:oliviaaddams,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:robynet,HAS_ACCOUNT,account:instagram:1robynet1,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:robynet,HAS_ACCOUNT,account:youtube:robynet1,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:robynet,HAS_ACCOUNT,account:tiktok:robynetzeu,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:s1ke,HAS_ACCOUNT,account:youtube:uckgpww5bpqulen7kvoyjx_q,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:s1ke,HAS_ACCOUNT,account:tiktok:s1ke,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:vlad-neamtu,HAS_ACCOUNT,account:instagram:vladneamtu0,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:vlad-neamtu,HAS_ACCOUNT,account:tiktok:vladneamtu0,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

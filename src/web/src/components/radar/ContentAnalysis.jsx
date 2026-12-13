@@ -3,6 +3,7 @@ import { ChevronDown, Presentation, RefreshCw, Sparkles } from 'lucide-react';
 import { createContentPresentation, fetchContentAnalysis, streamContentAnalysis } from '../../lib/api.js';
 import { ArtifactCard } from '../ArtifactCard.jsx';
 import { Button, Spinner, cx } from '../ui.jsx';
+import { VideoPicker } from './VideoPicker.jsx';
 import { compact, dateTime, day, duration, times } from './format.js';
 import { ErrorLine, Notice, Segmented, useAsync } from './parts.jsx';
 
@@ -16,10 +17,12 @@ const watchUrl = (id, s) => `https://www.youtube.com/watch?v=${id}${s ? `&t=${s}
 const tidy = (title) => title.replace(/\s*#\S+/g, '').trim() || title;
 
 /** Gemini watches a sample of the channel's videos; a presentation is made only when asked for. */
-export function ContentAnalysis({ channelId, onNotify }) {
+export function ContentAnalysis({ channelId, uploads = [], onNotify }) {
   const [analysis, setAnalysis] = useState(null);
   const [progress, setProgress] = useState(null);
   const [run, start] = useAsync();
+  const [manual, setManual] = useState(false);
+  const [picked, setPicked] = useState([]);
   const abortRef = useRef(null);
   useEffect(() => {
     let alive = true;
@@ -31,11 +34,16 @@ export function ContentAnalysis({ channelId, onNotify }) {
     };
   }, [channelId]);
 
+  const setMode = (mode) => {
+    setManual(mode === 'manual');
+    // Start from what was watched last time: usually one or two videos are swapped.
+    if (mode === 'manual' && !picked.length && analysis) setPicked(analysis.videos.map((v) => v.id).filter((id) => uploads.some((u) => u.id === id)));
+  };
   const analyze = async () => {
     const ctrl = new AbortController();
     abortRef.current = ctrl;
     setProgress(null);
-    const res = await start(() => streamContentAnalysis(channelId, { signal: ctrl.signal, onProgress: setProgress }));
+    const res = await start(() => streamContentAnalysis(channelId, { signal: ctrl.signal, onProgress: setProgress, videos: manual ? picked : undefined }));
     if (!res) return;
     setAnalysis(res);
     onNotify?.(`Analiza conținutului pentru „${res.name}” e gata.`);
@@ -47,13 +55,22 @@ export function ContentAnalysis({ channelId, onNotify }) {
         <div className="min-w-0 flex-1 basis-60">
           <h3 className="text-title-sm text-on-surface">Analiza conținutului</h3>
           <p className="text-body-sm text-on-surface-variant">
-            {analysis ? `${analysis.videos.length} videoclipuri urmărite de ${analysis.model} · ${dateTime(analysis.analyzed_at)}`
+            {analysis ? `${analysis.videos.length === 1 ? `Un videoclip ${analysis.chosen ? 'ales de tine, ' : ''}urmărit` : `${analysis.videos.length} videoclipuri ${analysis.chosen ? 'alese de tine, ' : ''}urmărite`} de ${analysis.model} · ${dateTime(analysis.analyzed_at)}`
               : 'Gemini urmărește până la 8 videoclipuri, bune și slabe, și spune ce le deosebește. Durează 1–3 minute.'}
           </p>
         </div>
         {run.busy ? <Button variant="text" size="sm" onClick={() => abortRef.current?.abort()}>Oprește</Button>
-          : <Button variant={analysis ? 'text' : 'filled'} size="sm" icon={analysis ? RefreshCw : Sparkles} onClick={analyze}>{analysis ? 'Analizează din nou' : 'Analizează conținutul'}</Button>}
+          : <Button variant={analysis && !manual ? 'text' : 'filled'} size="sm" icon={analysis && !manual ? RefreshCw : Sparkles} disabled={manual && !picked.length} onClick={analyze}>
+              {manual ? (picked.length ? `Analizează ${picked.length} ${picked.length === 1 ? 'videoclip' : 'videoclipuri'}` : 'Alege un videoclip') : analysis ? 'Analizează din nou' : 'Analizează conținutul'}
+            </Button>}
       </div>
+      {!run.busy && uploads.length > 0 && (
+        <div className="mt-3 space-y-3">
+          <Segmented label="Ce videoclipuri urmărește Gemini" value={manual ? 'manual' : 'auto'} onChange={setMode}
+            options={[{ id: 'auto', label: 'Alese automat' }, { id: 'manual', label: 'Le aleg eu' }]} />
+          {manual && <VideoPicker uploads={uploads} value={picked} onChange={setPicked} />}
+        </div>
+      )}
       {run.busy && (
         <p role="status" className="mt-3 flex items-center gap-2 text-body-md text-on-surface-variant">
           <Spinner className="h-4 w-4 text-primary" />
@@ -69,6 +86,7 @@ export function ContentAnalysis({ channelId, onNotify }) {
 
 function Findings({ a }) {
   const byId = Object.fromEntries(a.videos.map((v) => [v.id, v]));
+  const single = a.videos.length === 1; // nothing to compare: its own reading is the result
   const hasWeak = a.videos.some((v) => v.role === 'weak');
   const { last_upload_days: quiet, last_upload: last } = a.figures || {};
   return (
@@ -91,11 +109,11 @@ function Findings({ a }) {
           <Claims title="Branduri care ar intra firesc" items={a.brand_fit} byId={byId} />
         </div>
       </More>
-      <More label={`Videoclipurile urmărite (${a.videos.length})`}>
+      <More label={single ? 'Videoclipul urmărit' : `Videoclipurile urmărite (${a.videos.length})`} open={single}>
         <ul role="list" className="divide-y divide-outline-variant/60">{a.videos.map((v) => <Watched key={v.id} v={v} />)}</ul>
         {a.failed.length > 0 && <p className="text-body-sm text-on-surface-variant">Nu au putut fi urmărite: {a.failed.map((x) => tidy(x.title)).join('; ')}.</p>}
       </More>
-      <p className="text-label-sm text-on-surface-variant">Eșantion mic, observații generate automat: arată ce diferă, nu dovedesc cauza. Cifrele sunt calculate de WBT din date YouTube.</p>
+      <p className="text-label-sm text-on-surface-variant">{single ? 'Observații generate automat despre un singur videoclip, nu despre tot canalul.' : 'Eșantion mic, observații generate automat: arată ce diferă, nu dovedesc cauza.'} Cifrele sunt calculate de WBT din date YouTube.</p>
     </div>
   );
 }
@@ -180,9 +198,9 @@ function VideoAbcd({ id, abcd }) {
   );
 }
 
-function More({ label, children }) {
+function More({ label, open, children }) {
   return (
-    <details className="group/m">
+    <details open={open} className="group/m">
       <summary className="inline-flex cursor-pointer list-none items-center gap-1 text-label-lg text-primary [&::-webkit-details-marker]:hidden">
         <ChevronDown aria-hidden="true" className="h-4 w-4 transition-transform group-open/m:rotate-180" /> {label}
       </summary>

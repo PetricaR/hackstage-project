@@ -1,21 +1,22 @@
 import React from 'react';
 import { ArrowLeft, X } from 'lucide-react';
 import { Button, IconButton, cx } from '../ui.jsx';
-import { CHECKS, cadence, compact, daysAgo, nicheLabel, pct, score100 } from './format.js';
+import { CHECKS, cadence, capital, compact, daysAgo, formatLabel, isShortFormat, nicheLabel, onInteractions, pct, score100, usePlatform } from './format.js';
 import { Avatar, CheckIcon, Decision, Spark, Trend, rangeNote } from './parts.jsx';
 
 // [label, shown, value to compare (higher is better)]
-const ROWS = [
+const rowsFor = (p) => [
   ['Scor WBT', (c) => `${score100(c.score)}/100`, (c) => c.score],
-  ['Abonați', (c) => (c.subs == null ? 'ascunși' : compact(c.subs)), (c) => c.subs],
+  [p.subs, (c) => (c.subs == null ? 'ascunși' : compact(c.subs)), (c) => c.subs],
   ['Vizualizări tipice', (c) => compact(c.performance?.views_median), (c) => c.performance?.views_median],
-  ['Interval tipic', (c) => rangeNote(c.stats) || '–'],
-  ['Vizualizări / abonați', (c) => pct(c.performance?.views_per_sub, 0), (c) => c.performance?.views_per_sub],
+  ...(p.id === 'instagram' ? [['Interacțiuni tipice', (c) => compact(c.performance?.interactions_median), (c) => c.performance?.interactions_median]] : []),
+  ['Interval tipic', (c) => (rangeNote(c.stats) ? `${rangeNote(c.stats)}${onInteractions(c) ? ' interacțiuni' : ''}` : '–')],
+  [`Vizualizări / ${p.subsLow}`, (c) => pct(c.performance?.views_per_sub, 0), (c) => c.performance?.views_per_sub],
   ['Trend', (c) => <Trend ratio={c.growth?.ratio} />, (c) => c.growth?.ratio],
   ['Engagement', (c) => pct(c.performance?.engagement), (c) => c.performance?.engagement],
-  ['Încărcări / lună', (c) => cadence(c), (c) => c.growth?.cadence_per_month],
-  ['Ultima încărcare', (c) => daysAgo(c.growth?.last_upload_days)],
-  ['Format', (c) => (c.format === 'Shorts' ? 'Shorts' : 'Long-form')],
+  [`${capital(p.uploads)} / lună`, (c) => cadence(c), (c) => c.growth?.cadence_per_month],
+  [`Ultima ${p.upload}`, (c) => daysAgo(c.growth?.last_upload_days)],
+  ['Format', (c) => formatLabel(c, p)],
   ['Nișă', (c) => (c.families || []).slice(0, 2).map(nicheLabel).join(', ') || '–'],
   ['Colaborări văzute', (c) => c.checks?.disclosure?.commercial ?? '–', (c) => c.checks?.disclosure?.commercial],
   ['Branduri', (c) => (c.brands || []).map((b) => b.name).join(', ') || '–'],
@@ -28,12 +29,14 @@ const ROWS = [
 ];
 
 export function CompareView({ channels, onBack, onRemove, onOpen }) {
+  const p = usePlatform();
+  const sameBasis = new Set(channels.map(onInteractions)).size < 2; // engagement over views and over followers do not compare
   return (
     <div className="space-y-3">
       <Button variant="text" size="sm" icon={ArrowLeft} onClick={onBack}>Înapoi la rezultate</Button>
       <div role="region" aria-label="Comparație" tabIndex={0} className="scroll-thin overflow-x-auto rounded-2xl border border-outline-variant/70">
         <table className="w-full border-separate border-spacing-0 text-body-md text-on-surface" style={{ minWidth: `${9 + channels.length * 11}rem` }}>
-          <caption className="sr-only">Canalele alese, unul lângă altul</caption>
+          <caption className="sr-only">{capital(p.theMany)} alese, unul lângă altul</caption>
           <thead>
             <tr>
               <td className="w-36" />
@@ -45,14 +48,14 @@ export function CompareView({ channels, onBack, onRemove, onOpen }) {
                     <IconButton size="sm" icon={X} label={`Scoate „${c.name}” din comparație`} onClick={() => onRemove(c.channel_id)} />
                   </span>
                   <span className="block"><Decision rec={c.recommendation} /></span>
-                  <Spark values={c.stats?.spark} short={c.format === 'Shorts'} />
+                  <Spark values={c.stats?.spark} short={isShortFormat(c)} />
                 </th>
               ))}
             </tr>
           </thead>
           <tbody>
-            {ROWS.map(([label, show, value]) => {
-              const vals = value ? channels.map(value) : [];
+            {rowsFor(p).map(([label, show, value]) => {
+              const vals = value && (label !== 'Engagement' || sameBasis) ? channels.map(value) : [];
               const known = vals.filter((v) => v != null);
               const best = known.length > 1 && new Set(known).size > 1 ? Math.max(...known) : null;
               return (

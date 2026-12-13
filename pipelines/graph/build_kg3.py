@@ -8,7 +8,7 @@ Reads (never writes) the collected data:
   data/talents/collected/*.csv             profile checks, TikTok post details, WBT Instagram claims
   data/talents/sources/evidence/*.csv      brand collaboration evidence, TikTok post links
   data/campaigns/campaigns.csv + <id>/data deep-dive per campaign: people, songs, events, content, awards, deals
-  data/graph_v1/wbt/kg_seed/brand_category.csv, data/graph_v1/wbt/*.csv, data/graph_v1/wbt/kg_bq/kg_graph.json (follows, pics)
+  data/graph_old/wbt/kg_seed/brand_category.csv, data/graph_old/wbt/*.csv, data/graph_old/wbt/kg_bq/kg_graph.json (follows, pics)
 
 Writes:
   data/graph/kg/nodes/<type>.csv, data/graph/kg/edges/<PRED>__<from>__<to>.csv  one table per node type / edge pattern
@@ -42,7 +42,7 @@ if str(PROJECT / "src") not in sys.path:  # services/ lives in src/
     sys.path.insert(0, str(PROJECT / "src"))
 TALENTS = PROJECT / "data/talents"
 CAMPAIGNS = PROJECT / "data/campaigns"
-GRAPH1 = PROJECT / "data/graph_v1"
+GRAPH1 = PROJECT / "data/graph_old"
 ROOT = PROJECT / "data/graph"  # this build's output tree
 KG_DIR = ROOT / "kg"
 OUT_DIR = ROOT / "wbt" / "kg_bq"
@@ -1233,7 +1233,7 @@ def add_follows(kg: KG) -> dict:
         if e["pred"] == "FOLLOWS_ON_INSTAGRAM" and kg.has(e["s"]) and kg.has(e["o"]):
             kg.fact(e["s"], "FOLLOWS_ON_INSTAGRAM", e["o"], {"evidence_level": "platform", "evidence_type": "instaloader",
                                                              "valid_from": "2026-12-08", "valid_to": "2026-12-08",
-                                                             "origin": "data/graph_v1/wbt (follow network)"},
+                                                             "origin": "data/graph_old/wbt (follow network)"},
                     is_mutual=e["p"].get("is_mutual"))
     return d.get("pics", {})
 
@@ -2189,7 +2189,7 @@ def page_payload(kg: KG, acc: Accounts, contents: dict[str, dict], R: dict, ddl:
         "meta": {"graph": GRAPH, "engine": "offline build (Python) · BigQuery DDL generated", "generated_at": datetime.now(UTC).isoformat(),
                  "as_of": TODAY.isoformat(),
                  "inputs": ["data/talents/graph", "data/talents/work/talents", "data/talents/collected", "data/talents/sources",
-                            "data/campaigns", "data/graph_v1/wbt"],
+                            "data/campaigns", "data/graph_old/wbt"],
                  "totals": {"nodes_all": len(kg.nodes) + len(acc.rows) + len(acc.snaps) + len(contents) - len(linked),
                             "facts_all": len(kg.facts), "accounts": len(acc.rows), "snapshots": len(acc.snaps),
                             "content_all": len(contents)}},

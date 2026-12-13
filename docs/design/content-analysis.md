@@ -6,6 +6,7 @@
 
 1. **Cifrele canalului**, calculate în cod (`youtube_radar.analyze_channel`).
 2. **Eșantionul** (`pick_videos`): până la 8 videoclipuri peste, la și sub obișnuitul canalului, o colaborare și cel mai nou. Bune și slabe se aleg în perechi de același format; altfel concluzia ar fi doar că un Short nu e un videoclip lung.
+   Utilizatorul poate alege el 1–12 videoclipuri (cu unul singur nu se compară nimic), în interfață sau în chat (`chosen_videos`). Atunci concluziile sunt despre ele, iar analiza salvată a canalului este înlocuită.
 3. **Urmărirea**: câte un apel Gemini pe videoclip, 4 în paralel, cu răspuns într-o schemă. Clipurile de până la 5 minute se citesc integral, la 1–3 cadre pe secundă. Cele mai lungi folosesc citirea agentică a lui Gemini (`"processing": "agentic"`, doar în Interactions API): modelul se mută singur pe cronologie și vede și finalul. Apelurile se fac cu `store=False`. Dacă modelul din `WBT_TOOL_MODEL` nu o acceptă, se citesc primele 5 minute și asta apare în interfață.
 4. **Sinteza**: un apel care compară fișele. Fiecare idee citează videoclipuri.
 5. **Verificări în cod**: cad momentele de după final, ideile fără videoclip real și frazele cu cifre de performanță scrise de model. O trăsătură care apare și la clipurile slabe e marcată „stilul canalului”.

@@ -251,12 +251,12 @@ export async function streamAgentTurn({ sessionId, userId, message, attachments,
   parser.flush();
 }
 
-// ── YouTube radar (scouting) ───────────────────────────────────────────────
+// ── Radars (scouting): `platform` is 'youtube' or 'instagram' ───────────────────────────────────────────────
 // A fresh search reads dozens of channels: allow minutes, not the default 20 s.
 const RADAR_TIMEOUT_MS = 240000;
 
-export function fetchRadarMeta() {
-  return request('/api/radar/meta', { errorLabel: 'Nu am putut încărca Radarul YouTube' });
+export function fetchRadarMeta(platform) {
+  return request(`/api/radar/meta?${queryString({ platform })}`, { errorLabel: 'Nu am putut încărca Radarul' });
 }
 
 const queryString = (params) => new URLSearchParams(Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== ''));
@@ -285,9 +285,9 @@ async function streamJob(path, { signal, onProgress, errorLabel, cut }) {
   return result;
 }
 
-export function searchRadar(params, opts = {}) {
-  return streamJob(`/api/radar/youtube/stream?${queryString(params)}`, {
-    ...opts, errorLabel: 'Căutarea pe YouTube a eșuat', cut: 'Căutarea s-a întrerupt înainte de rezultat. Încearcă din nou.',
+export function searchRadar(params, { platform = 'youtube', ...opts } = {}) {
+  return streamJob(`/api/radar/${platform}/stream?${queryString(params)}`, {
+    ...opts, errorLabel: `Căutarea pe ${platform === 'instagram' ? 'Instagram' : 'YouTube'} a eșuat`, cut: 'Căutarea s-a întrerupt înainte de rezultat. Încearcă din nou.',
   });
 }
 
@@ -297,8 +297,9 @@ export function fetchContentAnalysis(channel) {
 }
 
 /** Gemini watches the channel's videos: one or two minutes. */
-export function streamContentAnalysis(channel, opts = {}) {
-  return streamJob(`/api/radar/content/stream?${queryString({ channel })}`, {
+/** `videos`: the ids picked by the user; without them the server picks a sample. */
+export function streamContentAnalysis(channel, { videos, ...opts } = {}) {
+  return streamJob(`/api/radar/content/stream?${queryString({ channel, videos: videos?.join(',') })}`, {
     ...opts, errorLabel: 'Analiza conținutului a eșuat', cut: 'Analiza s-a întrerupt înainte de rezultat. Încearcă din nou: videoclipurile deja urmărite sunt păstrate.',
   });
 }
@@ -308,28 +309,28 @@ export function createContentPresentation({ channel, audience, brand }) {
 }
 
 /** One channel in depth. `ref` is a link, an @handle or a channel id. */
-export function fetchRadarChannel(ref, { mode, category, brand, signal } = {}) {
-  return request(`/api/radar/channel?${queryString({ ref, mode, category, brand })}`, { errorLabel: 'Nu am putut citi canalul', signal, timeoutMs: RADAR_TIMEOUT_MS });
+export function fetchRadarChannel(ref, { mode, category, brand, platform, signal } = {}) {
+  return request(`/api/radar/channel?${queryString({ ref, mode, category, brand, platform })}`, { errorLabel: platform === 'instagram' ? 'Nu am putut citi contul' : 'Nu am putut citi canalul', signal, timeoutMs: RADAR_TIMEOUT_MS });
 }
 
-export function fetchRosterAudit({ signal } = {}) {
-  return request('/api/radar/roster-audit', { errorLabel: 'Auditul rosterului a eșuat', signal, timeoutMs: RADAR_TIMEOUT_MS });
+export function fetchRosterAudit({ platform, signal } = {}) {
+  return request(`/api/radar/roster-audit?${queryString({ platform })}`, { errorLabel: 'Auditul rosterului a eșuat', signal, timeoutMs: RADAR_TIMEOUT_MS });
 }
 
-export function fetchRadarChanges() {
-  return request('/api/radar/changes', { errorLabel: 'Nu am putut încărca schimbările' });
+export function fetchRadarChanges(platform) {
+  return request(`/api/radar/changes?${queryString({ platform })}`, { errorLabel: 'Nu am putut încărca schimbările' });
 }
 
-export function runRadarWeekly() {
-  return request('/api/radar/weekly', { method: 'POST', errorLabel: 'Rescanarea a eșuat', timeoutMs: RADAR_TIMEOUT_MS });
+export function runRadarWeekly(platform) {
+  return request(`/api/radar/weekly?${queryString({ platform })}`, { method: 'POST', errorLabel: 'Rescanarea a eșuat', timeoutMs: RADAR_TIMEOUT_MS });
 }
 
-export function fetchProspects() {
-  return request('/api/prospects', { errorLabel: 'Nu am putut încărca pipeline-ul' });
+export function fetchProspects(platform) {
+  return request(`/api/prospects?${queryString({ platform })}`, { errorLabel: 'Nu am putut încărca pipeline-ul' });
 }
 
-export function saveProspect(channelId, body) {
-  return request(`/api/prospects/${encodeURIComponent(channelId)}`, { method: 'PUT', body, errorLabel: 'Nu am putut salva prospectul' });
+export function saveProspect(channelId, body, platform) {
+  return request(`/api/prospects/${encodeURIComponent(channelId)}?${queryString({ platform })}`, { method: 'PUT', body, errorLabel: 'Nu am putut salva prospectul' });
 }
 
 export const PROSPECTS_CSV_URL = `${API_BASE}/api/prospects/export.csv`;

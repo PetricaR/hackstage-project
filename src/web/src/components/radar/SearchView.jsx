@@ -3,28 +3,29 @@ import { Download, History, LayoutGrid, Link2, Scale, Search, SlidersHorizontal,
 import { Button, EmptyState, cx } from '../ui.jsx';
 import { ChannelCard } from './ChannelCard.jsx';
 import { ChannelTable } from './ChannelTable.jsx';
-import { FIELD, FILTERS, NICHES, SORTS, TIER_LABELS, dateTime, describeSearch, downloadCsv, isChannelRef, isRecommended, sortChannels } from './format.js';
-import { Chip, ErrorLine, Segmented } from './parts.jsx';
+import { FIELD, FILTERS, NICHES, SORTS, TIER_LABELS, dateTime, describeSearch, downloadCsv, isChannelRef, isRecommended, sortChannels, sortLabel, usePlatform } from './format.js';
+import { Chip, ErrorLine, Notice, Segmented } from './parts.jsx';
 
 export const EMPTY_FORM = { mode: 'recruit', category: '', query: '', like: '', tier: '', brand: '', source: 'both', k: 10 };
 export const MAX_COMPARE = 4;
-const STARTS = [
-  { title: 'Food, la început de drum', text: 'Canale de gătit cu 1k–20k abonați', params: { category: 'food', tier: 'emergent' } },
-  { title: 'Gaming & divertisment', text: 'Nivel mediu, 20k–200k abonați', params: { category: 'entertainment', tier: 'mid' } },
-  { title: 'Beauty & modă', text: 'Nivel mediu, 20k–200k abonați', params: { category: 'beauty & fashion', tier: 'mid' } },
+const startsFor = (p) => [
+  { title: 'Food, la început de drum', text: `${p.id === 'youtube' ? 'Canale' : 'Conturi'} de gătit cu 1k–20k ${p.subsLow}`, params: { category: 'food', tier: 'emergent' } },
+  { title: 'Gaming & divertisment', text: `Nivel mediu, 20k–200k ${p.subsLow}`, params: { category: 'entertainment', tier: 'mid' } },
+  { title: 'Beauty & modă', text: `Nivel mediu, 20k–200k ${p.subsLow}`, params: { category: 'beauty & fashion', tier: 'mid' } },
   { title: 'Viață de familie', text: 'Orice mărime', params: { category: 'family' } },
 ];
-const EXCLUDED = { wbt: 'deja la WBT', tier: 'de altă mărime', country: 'din altă țară', language: 'în altă limbă' };
+const EXCLUDED = { wbt: 'deja la WBT', tier: 'de altă mărime', country: 'din altă țară', language: 'în altă limbă', business: 'firme sau organizații', unreadable: 'necitibile (personale sau restricționate)' };
 const STAGES = {
-  find: { from: 0, to: 0.15, text: () => 'Caut videoclipuri în trend și colaborări' },
-  read: { from: 0.15, to: 0.7, text: (p) => `Citesc canalele: ${p.done + 1} din ${p.total}` },
-  check: { from: 0.7, to: 1, text: () => 'Verific comentariile, audiența și siguranța brandului' },
+  find: { from: 0, to: 0.15, text: (_, site) => site.finding },
+  read: { from: 0.15, to: 0.7, text: (p, site) => `Citesc ${site.theMany}: ${p.done + 1} din ${p.total}` },
+  check: { from: 0.7, to: 1, text: (_, site) => site.checking },
 };
 
 function Progress({ p, onCancel }) {
+  const site = usePlatform();
   const s = STAGES[p?.stage] || STAGES.find;
   const value = s.from + (s.to - s.from) * (p?.total ? p.done / p.total : 0);
-  const text = p ? s.text(p) : 'Pornesc căutarea';
+  const text = p ? s.text(p, site) : 'Pornesc căutarea';
   return (
     <div className="space-y-2 rounded-2xl bg-surface-container-low p-4">
       <div className="flex items-center gap-2">
@@ -34,18 +35,19 @@ function Progress({ p, onCancel }) {
       <div role="progressbar" aria-label="Căutare" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(value * 100)} className="h-1.5 overflow-hidden rounded-full bg-surface-container-highest">
         <div className="h-full rounded-full bg-primary transition-[width] duration-500 ease-standard" style={{ width: `${Math.max(3, value * 100)}%` }} />
       </div>
-      <p className="text-body-sm text-on-surface-variant">O căutare nouă durează cam un minut. Poți folosi între timp graful sau chatul.</p>
+      <p className="text-body-sm text-on-surface-variant">{site.searchTime} Poți folosi între timp graful sau chatul.</p>
     </div>
   );
 }
 
 export function SearchView({ meta, form, setForm, search, progress, result, fromAgent, recent, onSearch, onCancel, onOpenRef, onOpen, onSave, onAsk, compared, onCompare, onClearCompare, onShowCompare, focusChannel }) {
+  const p = usePlatform();
   const statuses = meta?.statuses || [];
   const set = (patch) => setForm((f) => ({ ...f, ...patch }));
   const extra = [form.like, form.brand, form.source !== 'both', form.k !== 10, form.category && !NICHES.some(([id]) => id === form.category)].filter(Boolean).length;
   const [more, setMore] = useState(false);
   const text = form.query.trim();
-  const asLink = isChannelRef(text);
+  const asLink = isChannelRef(text, p.id);
   const submit = (e) => {
     e.preventDefault();
     if (asLink) onOpenRef(text);
@@ -58,7 +60,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
         <div className="flex items-center gap-1 rounded-full bg-surface-container-high py-1 pl-4 pr-1 focus-within:ring-2 focus-within:ring-primary">
           {asLink ? <Link2 aria-hidden="true" className="h-5 w-5 shrink-0 text-primary" /> : <Search aria-hidden="true" className="h-5 w-5 shrink-0 text-on-surface-variant" />}
           <label className="min-w-0 flex-1">
-            <span className="sr-only">Ce cauți: cuvinte, un link de canal sau un @handle</span>
+            <span className="sr-only">Ce cauți: cuvinte, un link de {p.one} sau un @handle</span>
             <input value={form.query} maxLength={200} onChange={(e) => set({ query: e.target.value })} placeholder="Caută o temă sau lipește un link ori @handle"
               className="h-10 w-full bg-transparent px-2 text-body-lg text-on-surface outline-none placeholder:text-on-surface-variant" />
           </label>
@@ -67,7 +69,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
               <X aria-hidden="true" className="h-4 w-4" />
             </button>
           )}
-          <Button type="submit" disabled={search.busy && !asLink}>{asLink ? 'Analizează canalul' : search.busy ? 'Caută…' : 'Caută'}</Button>
+          <Button type="submit" disabled={search.busy && !asLink}>{asLink ? `Analizează ${p.the}` : search.busy ? 'Caută…' : 'Caută'}</Button>
         </div>
 
         {!asLink && (
@@ -75,8 +77,8 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <Segmented label="Scop" value={form.mode} onChange={(mode) => set({ mode })}
                 options={[{ id: 'recruit', label: 'Recrutare', hint: 'Creatori noi pentru roster' }, { id: 'casting', label: 'Casting', hint: 'Creatori pentru campania unui brand' }]} />
-              <Segmented label="Abonați" value={form.tier} onChange={(tier) => set({ tier })} options={[{ id: '', label: 'Orice mărime' }, ...(meta?.tiers || []).map((x) => ({ id: x, label: TIER_LABELS[x] || x }))]} />
-              <Button size="sm" variant="text" icon={SlidersHorizontal} aria-expanded={more} aria-controls="radar-more" onClick={() => setMore((x) => !x)} className="ml-auto">
+              <Segmented label={p.subs} value={form.tier} onChange={(tier) => set({ tier })} options={[{ id: '', label: 'Orice mărime' }, ...(meta?.tiers || []).map((x) => ({ id: x, label: TIER_LABELS[x] || x }))]} />
+              <Button size="sm" variant="text" icon={SlidersHorizontal} aria-expanded={more} aria-controls={`radar-more-${p.id}`} onClick={() => setMore((x) => !x)} className="ml-auto">
                 Mai multe opțiuni{extra ? ` (${extra})` : ''}
               </Button>
             </div>
@@ -91,11 +93,11 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
                 <input value={form.brand} maxLength={80} onChange={(e) => set({ brand: e.target.value })} placeholder="ex. Coca-Cola" className={FIELD} />
               </label>
             )}
-            <div id="radar-more" className={cx('grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] gap-3 rounded-2xl bg-surface-container-low p-3', more ? 'grid' : 'hidden')}>
+            <div id={`radar-more-${p.id}`} className={cx('grid-cols-[repeat(auto-fit,minmax(13rem,1fr))] gap-3 rounded-2xl bg-surface-container-low p-3', more ? 'grid' : 'hidden')}>
               <label className="block">
                 <span className="mb-1 block text-body-sm text-on-surface-variant">Seamănă cu talentul WBT</span>
-                <input value={form.like} maxLength={80} list="radar-like" onChange={(e) => set({ like: e.target.value })} placeholder="alege sau scrie un nume" className={FIELD} />
-                <datalist id="radar-like">{(meta?.like_talents || []).map((n) => <option key={n} value={n} />)}</datalist>
+                <input value={form.like} maxLength={80} list={`radar-like-${p.id}`} onChange={(e) => set({ like: e.target.value })} placeholder="alege sau scrie un nume" className={FIELD} />
+                <datalist id={`radar-like-${p.id}`}>{(meta?.like_talents || []).map((n) => <option key={n} value={n} />)}</datalist>
               </label>
               <label className="block">
                 <span className="mb-1 block text-body-sm text-on-surface-variant">Sau categoria unui brand</span>
@@ -107,9 +109,9 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
               <label className="block">
                 <span className="mb-1 block text-body-sm text-on-surface-variant">De unde</span>
                 <select value={form.source} onChange={(e) => set({ source: e.target.value })} className={FIELD}>
-                  <option value="both">Trenduri + colaborări din graf</option>
-                  <option value="search">Doar trenduri YouTube</option>
-                  <option value="graph">Doar colaborări din graf</option>
+                  <option value="both">{p.sources.both}</option>
+                  <option value="search">{p.sources.search}</option>
+                  <option value="graph">{p.sources.graph}</option>
                 </select>
               </label>
               <label className="block">
@@ -145,7 +147,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
           <section aria-label="Începe de aici">
             <h3 className="mb-2 text-title-sm text-on-surface">Începe de aici</h3>
             <ul role="list" className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,15rem),1fr))] gap-2">
-              {STARTS.map((s) => (
+              {startsFor(p).map((s) => (
                 <li key={s.title}>
                   <button type="button" onClick={() => onSearch({ ...EMPTY_FORM, ...s.params })} className="flex h-full w-full items-start gap-3 rounded-2xl border border-outline-variant/70 p-4 text-left transition-colors hover:bg-on-surface/[0.04]">
                     <Sparkles aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
@@ -161,7 +163,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
       {compared.length > 0 && (
         <div className="sticky bottom-0 z-20 flex justify-center pb-1">
           <div role="group" aria-label="Comparație" className="flex items-center gap-2 rounded-full bg-inverse-surface py-1.5 pl-4 pr-1.5 text-inverse-on-surface shadow-elevation-3">
-            <span role="status" className="text-label-lg">{compared.length === 1 ? 'Un canal ales, mai alege unul' : `${compared.length} canale alese`}</span>
+            <span role="status" className="text-label-lg">{compared.length === 1 ? `Un ${p.one} ales, mai alege unul` : `${compared.length} ${p.many} alese`}</span>
             <button type="button" onClick={onClearCompare} className="h-8 rounded-full px-3 text-label-lg hover:bg-inverse-on-surface/10">Golește</button>
             <button type="button" onClick={onShowCompare} disabled={compared.length < 2} className="inline-flex h-8 items-center gap-1.5 rounded-full bg-inverse-primary px-3 text-label-lg text-inverse-surface disabled:opacity-40">
               <Scale aria-hidden="true" className="h-4 w-4" /> Compară
@@ -174,12 +176,13 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
 }
 
 function Results({ result, fromAgent, statuses, onOpen, onSave, onAsk, compared, onCompare, focusChannel }) {
+  const p = usePlatform();
   const [sort, setSort] = useState({ key: 'score', dir: 'desc' });
   const [on, setOn] = useState([]);
   const [layout, setLayout] = useState('cards');
   const all = result.candidates;
   // Only the filters that would narrow this list, with how many channels each keeps.
-  const filters = FILTERS.map(([id, label, test]) => ({ id, label, test, n: all.filter(test).length })).filter((f) => f.n > 0 && f.n < all.length);
+  const filters = FILTERS.map(([id, label, test]) => ({ id, label: { long: p.formats[0], shorts: p.formats[1] }[id] || label, test, n: all.filter(test).length })).filter((f) => f.n > 0 && f.n < all.length);
   const list = useMemo(() => sortChannels(all.filter((c) => filters.every((f) => !on.includes(f.id) || f.test(c))), sort), [all, on, sort]);
   const full = compared.length >= MAX_COMPARE;
   const excluded = Object.entries(result.excluded || {}).filter(([k, n]) => n && EXCLUDED[k]).map(([k, n]) => `${n} ${EXCLUDED[k]}`);
@@ -194,19 +197,25 @@ function Results({ result, fromAgent, statuses, onOpen, onSave, onAsk, compared,
   }, [focusChannel]);
 
   if (!all.length) {
-    return <EmptyState icon={Search} title="Niciun canal potrivit">Încearcă altă mărime, altă nișă sau alte cuvinte.{excluded.length > 0 && ` Am scos ${excluded.join(', ')}.`}</EmptyState>;
+    return (
+      <>
+        {result.partial && <Notice>Listă parțială. {result.partial_reason}</Notice>}
+        <EmptyState icon={Search} title={`Niciun ${p.one} potrivit`}>Încearcă altă mărime, altă nișă sau alte cuvinte.{excluded.length > 0 && ` Am scos ${excluded.join(', ')}.`}</EmptyState>
+      </>
+    );
   }
   return (
     <section aria-label="Rezultate" className="space-y-3">
       <div>
         <h3 className="text-title-md text-on-surface">
-          {all.filter(isRecommended).length} de {result.mode === 'casting' ? 'propus' : 'contactat'} din {all.length} canale{fromAgent ? ', găsite de agent' : ''}
+          {all.filter(isRecommended).length} de {result.mode === 'casting' ? 'propus' : 'contactat'} din {all.length} {p.many}{fromAgent ? ', găsite de agent' : ''}
         </h3>
         <p className="text-body-sm text-on-surface-variant">
           {[describeSearch({ query: result.query, category: result.category, like: result.like?.name, tier: result.tier, brand: result.brand?.name }),
             result.n_read != null && `alese din ${result.n_read} citite`, excluded.length > 0 && `scoase: ${excluded.join(', ')}`].filter(Boolean).join(' · ')}
         </p>
       </div>
+      {result.partial && <Notice>Listă parțială. {result.partial_reason}</Notice>}
       <div className="flex flex-wrap items-center gap-1.5">
         {filters.map((f) => (
           <Chip key={f.id} selected={on.includes(f.id)} onClick={() => setOn((x) => (x.includes(f.id) ? x.filter((y) => y !== f.id) : [...x, f.id]))}>
@@ -217,15 +226,15 @@ function Results({ result, fromAgent, statuses, onOpen, onSave, onAsk, compared,
           <label>
             <span className="sr-only">Sortează după</span>
             <select value={sort.key} onChange={(e) => setSort({ key: e.target.value, dir: 'desc' })} className="h-9 rounded-full border border-outline bg-transparent px-3 text-label-lg text-on-surface">
-              {Object.entries(SORTS).map(([k, [label]]) => <option key={k} value={k}>Sortează: {label}</option>)}
+              {Object.keys(SORTS).map((k) => <option key={k} value={k}>Sortează: {sortLabel(k, p)}</option>)}
             </select>
           </label>
           <Segmented label="Afișare" value={layout} onChange={setLayout} options={[{ id: 'cards', label: 'Carduri', icon: LayoutGrid }, { id: 'table', label: 'Tabel', icon: Table2 }]} />
-          <Button size="sm" variant="text" icon={Download} onClick={() => downloadCsv(list)}>CSV</Button>
+          <Button size="sm" variant="text" icon={Download} onClick={() => downloadCsv(list, p)}>CSV</Button>
         </div>
       </div>
-      <p role="status" className="sr-only">{list.length} canale afișate, sortate după {SORTS[sort.key][0]}</p>
-      {list.length === 0 && <EmptyState icon={SlidersHorizontal} title="Niciun canal nu trece toate filtrele">Scoate unul dintre filtrele de mai sus.</EmptyState>}
+      <p role="status" className="sr-only">{list.length} {p.many} afișate, sortate după {sortLabel(sort.key, p)}</p>
+      {list.length === 0 && <EmptyState icon={SlidersHorizontal} title={`Niciun ${p.one} nu trece toate filtrele`}>Scoate unul dintre filtrele de mai sus.</EmptyState>}
       {list.length > 0 && layout === 'table' && (
         <ChannelTable list={list} sort={sort} onSort={setSort} statuses={statuses} onOpen={onOpen} onSave={onSave} compared={compared} onCompare={onCompare} compareFull={full} />
       )}

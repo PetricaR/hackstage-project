@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 5 |
+| `accounts.csv` | 4 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 5 |
@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 7 |
 | `people.csv` | 3 |
-| `relationships.csv` | 20 |
+| `relationships.csv` | 19 |
 | `songs.csv` | 1 |
 | `sources.csv` | 7 |
 | `talent_brand_history.csv` | 3 |
@@ -26,7 +26,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
+- `campaign:ionut-rusu-x-pate-ardealul` → `campaign:ionut-rusu-x-pate-ardealul` (campaign_key)
 - `campaign:GTU-RUSU-ARDEALUL` → `campaign:ionut-rusu-x-pate-ardealul` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
@@ -50,7 +51,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (1)
+## Added from the graph (5)
+- account instagram:ionutrusu for talent:ionut-rusu
+- account youtube:UCFNRjNWYjtahdVoxMzaXKNw for talent:ionut-rusu
+- account facebook:Ionut.Rusu.Comedy for talent:ionut-rusu
+- account tiktok:ionutrusu for talent:ionut-rusu
 - talent:ionut-rusu REPRESENTED_BY agency:wbt
 
 ## Entities added for referenced IDs
