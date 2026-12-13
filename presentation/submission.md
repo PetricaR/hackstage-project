@@ -28,10 +28,11 @@ Talent ranking is computed in code: category fit 50%, graph influence 25%, recen
 | Pick talent, avoid conflicts | Explained scores computed in code; recent work for a competitor removes a talent, with the reason |
 | Forecast results | Expected views as a P25–P75 range, from each creator's own posts |
 | Prove it worked | Campaign posts against the creator's normal, audience reaction from comments, awards and gaps. The verdict locks when the evidence is thin |
-| Sign new talent | YouTube and Instagram radars with four checks (activity, audience authenticity, brand safety, ad disclosure), a conflict check of one creator against every brand in the graph, a scouting pipeline and weekly changes; talents in the graph outside the roster |
+| Sign new talent | YouTube and Instagram radars with four checks (activity, audience authenticity, brand safety, ad disclosure), a conflict check of one creator against every brand in the graph, a Gemini filter that takes out TV shows, brands and compilations, a check for an existing agency, casting for a campaign, creators similar to a WBT talent, side-by-side comparison, a scouting pipeline and changes since the last read; talents in the graph outside the roster |
 | Coach creators | Gemini watches a creator's videos: what works, what to improve, ideas, brand fit; a check against Google's ABCD framework; a deck for the team, the creator or a brand |
 | Stay compliant | Flags collaborations that look unmarked as advertising (ANPC rules), for human review |
 | Keep what clients said | Brand feedback extracted from a message, confirmed by a person, kept private |
+| See how it got there | The agent's path on the graph with a note per node, the scouting pipeline as a layer over the graph, questions about a selected node, and briefs attached as PDF, image or text |
 | Report to clients | PowerPoint, Google Slides, A4 PDF, and campaign and brand dossiers with sources |
 
 ## Built with (Art. 5.2 disclosure)

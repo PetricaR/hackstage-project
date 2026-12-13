@@ -4,7 +4,7 @@ Team **Formare AI** · Challenge 3: **Brand Partnerships** · [repository root](
 
 | File | What it is |
 |---|---|
-| [WBT-Influence-Room-pitch.pdf](WBT-Influence-Room-pitch.pdf) | **The presentation** (PDF, 19 slides; slide 4 is the feature map) |
+| [WBT-Influence-Room-pitch.pdf](WBT-Influence-Room-pitch.pdf) | **The presentation** (PDF, 21 slides; slide 4 is the feature map) |
 | [WBT-Influence-Room-pitch.pptx](WBT-Influence-Room-pitch.pptx) | The same deck as editable PowerPoint, with speaker notes |
 | [submission.md](submission.md) | Description, feature list for WBT, "built with" disclosure (Art. 5.2), how to run |
 | [appendix/campaign-report-avon-colorup.pdf](appendix/campaign-report-avon-colorup.pdf) | A real report the app generated: the Avon "Color Up" campaign, from the facts ledger |

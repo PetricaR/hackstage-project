@@ -81,7 +81,7 @@
         ],
         [
           "Avoid conflicts",
-          "Checks exclusivity against competitors in the same subcategory",
+          "Checks competitors in the same subcategory, for one brand or all at once",
           "No surprises after the pitch"
         ],
         [
@@ -96,7 +96,7 @@
         ],
         [
           "Sign new talent",
-          "YouTube and Instagram radars, checks, scouting pipeline",
+          "YouTube and Instagram radars; flags creators who already have an agency",
           "Rising creators, seen early"
         ],
         [
@@ -263,9 +263,85 @@
         "One click: food creators with 1k–20k subscribers. 6 of the 10 channels read are worth contacting.",
         "Checks activity, audience, safety, ad labels, and conflicts with all graph brands.",
         "Growth trend and typical views, not just follower counts.",
-        "Then a pipeline from “new” to “signed”, with weekly changes. Names are blurred here."
+        "Then a pipeline from “new” to “signed”, with changes since the last read. Names are blurred here."
       ],
       "notes": "Works on YouTube and Instagram. Casting mode looks for creators for a brief and removes exclusivity conflicts. If asked: tested against WBT's own roster it did not match (the roster is not YouTube-first), so we validate it forward on real pipeline decisions."
+    },
+    {
+      "id": "s8e",
+      "layout": "table",
+      "kicker": "SIGN NEW TALENT · BEFORE THE FIRST CALL",
+      "title": "Seven questions a scout has to answer, checked by the radar",
+      "columns": [
+        "The scout's question",
+        "What the radar does",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Is this a real creator?",
+          "Gemini takes out TV shows, brands and compilations, with the reason",
+          "Only people you can sign or book"
+        ],
+        [
+          "Do they have an agency?",
+          "Looks in the graph, the description and the contact e-mail",
+          "No calls to talent already signed"
+        ],
+        [
+          "Who would they clash with?",
+          "On opening a channel, checks every brand in the graph",
+          "Exclusivity known before the offer"
+        ],
+        [
+          "Who fits this campaign?",
+          "Casting mode: recent work for a competitor removes a creator",
+          "Options beyond the roster"
+        ],
+        [
+          "Who is like our best talent?",
+          "Searches for creators similar to a chosen WBT talent",
+          "Repeats what already works"
+        ],
+        [
+          "Which one first?",
+          "Compares creators side by side: views, trend, checks, contact",
+          "A decision in one screen"
+        ],
+        [
+          "What changed since?",
+          "Re-reads followed creators; keeps notes, stages and a CSV export",
+          "No prospect is forgotten"
+        ]
+      ],
+      "source": "src/services/youtube_radar.py · instagram_radar.py · radar_prefilter.py",
+      "notes": "These are signals for a person, not verdicts. An agency is certain only when the graph or the profile names one; a management e-mail shows as 'possibly represented'. If no brand was seen in a creator's posts, the conflict check says 'unknown', not 'clear'. The prefilter was added on 13 Dec, after the radar screenshot on the previous slide was taken."
+    },
+    {
+      "id": "s8f",
+      "layout": "points",
+      "kicker": "SHOWS ITS WORK",
+      "title": "Every answer can be opened, followed on the graph and questioned",
+      "points": [
+        {
+          "title": "The agent's path",
+          "text": "Each step lights up its nodes on the graph, with a note on what the agent found there and what it took from it."
+        },
+        {
+          "title": "Dossiers",
+          "text": "One page per campaign or brand: team, results, talents, competitors, gaps and sources. Every name links back to the graph."
+        },
+        {
+          "title": "Prospects on the map",
+          "text": "The scouting pipeline can be laid over the graph, to see which brands and talents a prospect is close to."
+        },
+        {
+          "title": "Your own files",
+          "text": "Attach a brief as PDF, image or text, or select a node on the graph and ask about it."
+        }
+      ],
+      "source": "src/web/src/components — GraphPanel, NodeNote, DossierPanel, Composer",
+      "notes": "This is why a strategist can defend the answer in front of a client. The pipeline layer is only drawn over the graph: prospects are never written into the graph data."
     },
     {
       "id": "s8",

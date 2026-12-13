@@ -2,7 +2,7 @@
 
 The rules (Art. 5.6) give 4 minutes to present, then up to 3 minutes of questions. Scores: Impact 30%, Functionality 25%, Originality 20%, Applicability 15%, Presentation 10%. One judge is WBT's General Manager.
 
-**The plan:** about 1 minute of story, 2 minutes of live demo, 1 minute to close. Keep the deck open as the backup if the live demo fails: slides 6, 8 and 9 show the same run, and slides 10, 12 and 13 show the other live features.
+**The plan:** about 1 minute of story, 2 minutes of live demo, 1 minute to close. Keep the deck open as the backup if the live demo fails: slides 6, 8 and 9 show the same run, and slides 10, 12 and 13 show the other live features. Slides 14 and 15 are for questions about scouting and about trust in the answers.
 
 ## Script
 
@@ -18,8 +18,8 @@ The rules (Art. 5.6) give 4 minutes to present, then up to 3 minutes of question
 | 2:40 | 12 | "And it finds the next client. In 20 seconds it compares WBT with other agencies and names the brands to call: Dove, La Roche-Posay, Notino. It also warns that Xiaomi would clash with OPPO." |
 | 3:00 | 10 | "Did it work? Samsung with INNA: over 7 times her usual views, on three posts." |
 | 3:10 | 7 → 11 | "Why trust it? The model doesn't decide the ranking. Code does: 50% category fit, 25% influence, 15% recency, 10% audience. And when the evidence is thin, the answer is 'insufficient evidence'." |
-| 3:35 | 18 | "Next, we'd like to pilot this on three live WBT briefs and measure the time from brief to proposal." |
-| 3:50 | 19 | "WBT Influence Room: win it, plan it, prove it. Every number traceable. Thank you." |
+| 3:35 | 20 | "Next, we'd like to pilot this on three live WBT briefs and measure the time from brief to proposal." |
+| 3:50 | 21 | "WBT Influence Room: win it, plan it, prove it. Every number traceable. Thank you." |
 
 ## Likely questions
 
