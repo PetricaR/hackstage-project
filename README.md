@@ -2,7 +2,7 @@
 
 > **HACKSTAGE 2026** · Team **Formare AI** · Challenge 3: **Brand Partnerships**
 >
-> [**Pitch deck (PDF)**](presentation/WBT-Influence-Room-pitch.pdf) · [PowerPoint](presentation/WBT-Influence-Room-pitch.pptx) · [Demo](presentation/demo.md) · [Description and "built with"](presentation/submission.md) · [Sample report](presentation/appendix/campaign-report-avon-colorup.pdf) · [All hand-in files](presentation/README.md)
+> [**Pitch deck (PDF)**](presentation/WBT-Influence-Room-pitch.pdf) · [PowerPoint](presentation/WBT-Influence-Room-pitch.pptx) · [Demo](https://wbt-influence-room-166422313642.europe-west1.run.app/) · [Description and "built with"](presentation/submission.md) · [Sample report](presentation/appendix/campaign-report-avon-colorup.pdf) · [All hand-in files](presentation/README.md)
 
 An AI strategist for influencer marketing. It takes a brand brief through audit, influence mapping, talent selection, strategy and campaign planning, and grounds each step in a knowledge graph of the Romanian talent market.
 
