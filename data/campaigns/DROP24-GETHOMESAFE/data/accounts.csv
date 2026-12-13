@@ -1,0 +1,5 @@
+account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
+account:spotify:erika-isac,talent:erika-isac,spotify,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,76300,2026-12-10,third_party_tracker,https://www.viberate.com/artist/erika-isac/
+account:instagram:erikaaaisac,talent:erika-isac,instagram,erikaaaisac,https://www.instagram.com/erikaaaisac/,UNKNOWN,yes,225380,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:tiktok:erikaisac,talent:erika-isac,tiktok,erikaisac,https://www.tiktok.com/@erikaisac,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
+account:youtube:erikaisacmusic,talent:erika-isac,youtube,erikaisacmusic,https://www.youtube.com/channel/UCuYDs7jdglTrLBNyFgHY7ZA,UCuYDs7jdglTrLBNyFgHY7ZA,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json

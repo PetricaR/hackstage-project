@@ -1,0 +1,62 @@
+{
+  "campaign_id": "WBT-BEACH-PLEASE",
+  "campaign_title": "BEACH, PLEASE! Festival",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:24+00:00",
+  "interaction_id": "v1_ChdRc2NkYS1UdElMXzV2ZElQNktuRndBTRIXUXNjZGEtVHRJTF81dmRJUDZLbkZ3QU0",
+  "finished_at": "2026-12-12T22:24:14+00:00",
+  "elapsed_seconds": 589.7,
+  "status": "completed",
+  "chars": 79390,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "table_issues": {
+    "entities.csv": "header has 17 fields; mismatched rows: row 19: 18, row 20: 18, row 25: 18, row 28: 18, row 29: 18, row 30: 18, row 39: 18, row 42: 18, row 43: 18, row 45: 18",
+    "relationships.csv": "header has 12 fields; mismatched rows: row 7: 13, row 16: 13, row 17: 13, row 19: 13, row 20: 13",
+    "talents.csv": "header has 16 fields; mismatched rows: row 2: 17, row 5: 17, row 6: 17, row 8: 17, row 9: 17, row 11: 17, row 17: 17",
+    "events.csv": "header has 16 fields; mismatched rows: row 2: 17, row 3: 17, row 4: 17",
+    "timeline.csv": "header has 7 fields; mismatched rows: row 2: 8",
+    "kpis.csv": "header has 7 fields; mismatched rows: row 2: 8, row 3: 8, row 4: 8, row 5: 8",
+    "financials.csv": "header has 7 fields; mismatched rows: row 2: 8, row 3: 8, row 4: 8, row 6: 8",
+    "sources.csv": "header has 10 fields; mismatched rows: row 2: 11"
+  },
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 1
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:beach-please-festival",
+    "ids_mapped": 1,
+    "rows_excluded": 58,
+    "confidence_downgraded": 6,
+    "graph_enrichments": 33,
+    "entities_added": 13,
+    "unresolved_ids": [
+      "talent:asap-rocky",
+      "talent:playboi-carti",
+      "talent:tyla"
+    ],
+    "shape_repairs": []
+  }
+}

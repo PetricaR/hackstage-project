@@ -1,0 +1,50 @@
+{
+  "campaign_id": "GTU-GREBENISAN-ESTEE",
+  "campaign_title": "Carmen Grebenisan x Estee Lauder",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:26:00+00:00",
+  "interaction_id": "v1_ChYtc2tkYTZJZnM1emR1Z19XOS1YcEN3EhYtc2tkYTZJZnM1emR1Z19XOS1YcEN3",
+  "finished_at": "2026-12-12T22:34:47+00:00",
+  "elapsed_seconds": 527.7,
+  "status": "completed",
+  "chars": 58657,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "table_issues": {
+    "entities.csv": "header has 17 fields; mismatched rows: row 26: 18",
+    "timeline.csv": "header has 7 fields; mismatched rows: row 10: 8"
+  },
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 2
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:carmen-grebenisan-x-estee-lauder",
+    "ids_mapped": 2,
+    "rows_excluded": 21,
+    "confidence_downgraded": 5,
+    "graph_enrichments": 4,
+    "entities_added": 1,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

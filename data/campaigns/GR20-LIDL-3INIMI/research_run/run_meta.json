@@ -1,0 +1,46 @@
+{
+  "campaign_id": "GR20-LIDL-3INIMI",
+  "campaign_title": "În familie, facem mereu loc (Lidl, song „3 inimi”)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:35:03+00:00",
+  "interaction_id": "v1_ChdHc3dkYTczWktNSGJ2ZElQNk5LYTBBSRIXR3N3ZGE3M1pLTUhidmRJUDZOS2EwQUk",
+  "finished_at": "2026-12-12T22:45:58+00:00",
+  "elapsed_seconds": 654.8,
+  "status": "completed",
+  "chars": 86249,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 1,
+    "missing": 0,
+    "unreadable": 1
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi",
+    "ids_mapped": 2,
+    "rows_excluded": 5,
+    "confidence_downgraded": 14,
+    "graph_enrichments": 15,
+    "entities_added": 9,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

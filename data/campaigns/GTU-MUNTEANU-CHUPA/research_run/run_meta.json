@@ -1,0 +1,48 @@
+{
+  "campaign_id": "GTU-MUNTEANU-CHUPA",
+  "campaign_title": "Vlad & Cristi Munteanu x Chupa Chups",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:25:40+00:00",
+  "interaction_id": "v1_Chc1c2tkYTZQSEF2eTBrZFVQaHZPR3NBcxIXNXNrZGE2UEhBdnkwa2RVUGh2T0dzQXM",
+  "finished_at": "2026-12-12T22:34:22+00:00",
+  "elapsed_seconds": 522.6,
+  "status": "completed",
+  "chars": 57503,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 1
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:vlad-and-cristi-munteanu-x-chupa-chups",
+    "ids_mapped": 1,
+    "rows_excluded": 23,
+    "confidence_downgraded": 9,
+    "graph_enrichments": 0,
+    "entities_added": 0,
+    "unresolved_ids": [
+      "song:chupa-chups-jingle"
+    ],
+    "shape_repairs": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "campaign_id": "MMB26-ING-VUNK",
+  "campaign_title": "VUNK și ING – O prietenie și mai și",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:25+00:00",
+  "interaction_id": "v1_ChZROGNkYTk1cTEtdnN6d19PcXRpaENnEhZROGNkYTk1cTEtdnN6d19PcXRpaENn",
+  "finished_at": "2026-12-12T22:25:15+00:00",
+  "elapsed_seconds": 649.9,
+  "status": "completed",
+  "chars": 71029,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 2
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:vunk-si-ing-o-prietenie-si-mai-si",
+    "ids_mapped": 2,
+    "rows_excluded": 15,
+    "confidence_downgraded": 1,
+    "graph_enrichments": 0,
+    "entities_added": 0,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

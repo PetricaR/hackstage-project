@@ -1,0 +1,46 @@
+{
+  "campaign_id": "WBT-FUGITI",
+  "campaign_title": "Fugiți de acasă (YouTube series)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:24:02+00:00",
+  "interaction_id": "v1_ChdoTWtkYS1tYkU3aU4yOG9QOHB1NDZRbxIXaE1rZGEtbWJFN2lOMjhvUDhwdTQ2UW8",
+  "finished_at": "2026-12-12T22:33:25+00:00",
+  "elapsed_seconds": 562.7,
+  "status": "completed",
+  "chars": 82880,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 2,
+    "missing": 0,
+    "unreadable": 15
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:fugiti-de-acasa-youtube-series",
+    "ids_mapped": 1,
+    "rows_excluded": 24,
+    "confidence_downgraded": 35,
+    "graph_enrichments": 25,
+    "entities_added": 17,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

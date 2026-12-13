@@ -1,0 +1,46 @@
+{
+  "campaign_id": "GR23-BUZZHOUSE-S3",
+  "campaign_title": "Buzz House Summer Edition (third edition)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:36:22+00:00",
+  "interaction_id": "v1_ChdhTXdkYTdYTUhNVHNrZFVQcV9fVW9BcxIXYU13ZGE3WE1ITVRza2RVUHFfX1VvQXM",
+  "finished_at": "2026-12-12T22:45:20+00:00",
+  "elapsed_seconds": 538.3,
+  "status": "completed",
+  "chars": 74372,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 3
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:buzz-house-summer-edition-third-edition",
+    "ids_mapped": 1,
+    "rows_excluded": 5,
+    "confidence_downgraded": 2,
+    "graph_enrichments": 26,
+    "entities_added": 19,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

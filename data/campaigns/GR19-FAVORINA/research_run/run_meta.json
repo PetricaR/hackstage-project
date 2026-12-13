@@ -1,0 +1,51 @@
+{
+  "campaign_id": "GR19-FAVORINA",
+  "campaign_title": "De azi pâââână de Crăciun (Favorina Christmas)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:25+00:00",
+  "interaction_id": "v1_ChZRc2NkYV9TTUtmenNrZFVQaHNQTkVBEhZRc2NkYV9TTUtmenNrZFVQaHNQTkVB",
+  "finished_at": "2026-12-12T22:25:10+00:00",
+  "elapsed_seconds": 645.0,
+  "status": "completed",
+  "chars": 65410,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "table_issues": {
+    "sources.csv": "header has 10 fields; mismatched rows: row 5: 11"
+  },
+  "youtube_videos": {
+    "ok": 1,
+    "missing": 0,
+    "unreadable": 1
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:de-azi-paaaana-de-craciun-favorina-christmas",
+    "ids_mapped": 2,
+    "rows_excluded": 5,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 3,
+    "entities_added": 2,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

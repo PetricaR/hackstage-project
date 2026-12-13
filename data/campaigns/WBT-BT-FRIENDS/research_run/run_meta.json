@@ -1,0 +1,46 @@
+{
+  "campaign_id": "WBT-BT-FRIENDS",
+  "campaign_title": "Friends of BT",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:24+00:00",
+  "interaction_id": "v1_ChdRc2NkYTcyUEtkYTFrZFVQdFlIQzJBbxIXUXNjZGE3MlBLZGExa2RVUHRZSEMyQW8",
+  "finished_at": "2026-12-12T22:22:40+00:00",
+  "elapsed_seconds": 496.0,
+  "status": "completed",
+  "chars": 84076,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 6
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:friends-of-bt",
+    "ids_mapped": 1,
+    "rows_excluded": 22,
+    "confidence_downgraded": 6,
+    "graph_enrichments": 23,
+    "entities_added": 22,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

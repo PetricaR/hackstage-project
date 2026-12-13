@@ -1,0 +1,52 @@
+{
+  "campaign_id": "MMB26-MAGGI-UNTOLD",
+  "campaign_title": "Maggi Recovery Booth – The Day-After Soup",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:25+00:00",
+  "interaction_id": "v1_ChdRc2NkYTY3aUo4aVczYm9Qa0xPNS1BbxIXUXNjZGE2N2lKOGlXM2JvUGtMTzUtQW8",
+  "finished_at": "2026-12-12T22:23:35+00:00",
+  "elapsed_seconds": 550.9,
+  "status": "completed",
+  "chars": 57786,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "youtube_videos": {
+    "ok": 2,
+    "missing": 0,
+    "unreadable": 3
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:maggi-recovery-booth-the-day-after-soup",
+    "ids_mapped": 1,
+    "rows_excluded": 17,
+    "confidence_downgraded": 1,
+    "graph_enrichments": 0,
+    "entities_added": 0,
+    "unresolved_ids": [
+      "song:christian-thomson-de-deochi",
+      "song:christian-thomson-tu-esti-primavara-mea",
+      "song:christian-thomson-vara-nu-dorm"
+    ],
+    "shape_repairs": []
+  }
+}
