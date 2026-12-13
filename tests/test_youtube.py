@@ -467,7 +467,8 @@ def test_stream_reports_progress_then_result(api):
     assert evs[-1]["type"] == "result" and NEW_CH in {c["channel_id"] for c in evs[-1]["result"]["candidates"]}
     evs = _events(api.get("/api/radar/youtube/stream", params={"like": "Nimeni Cunoscut Xyz"}).text)
     assert evs[-1]["type"] == "error" and "Nu găsesc talentul" in evs[-1]["message"]
-    assert api.get("/api/radar/youtube", params={"k": 99}).status_code == 422
+    assert _events(api.get("/api/radar/youtube/stream", params={"category": "food", "source": "search", "k": 200}).text)[-1]["type"] == "result"
+    assert api.get("/api/radar/youtube", params={"k": 201}).status_code == 422
 
 
 def test_prefilter_is_on_by_default_and_can_be_turned_off(api, monkeypatch):

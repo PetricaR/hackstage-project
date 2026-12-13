@@ -118,7 +118,7 @@ export function SearchView({ meta, form, setForm, search, progress, result, from
               <label className="block">
                 <span className="mb-1 block text-body-sm text-on-surface-variant">Câte rezultate</span>
                 <select value={form.k} onChange={(e) => set({ k: Number(e.target.value) })} className={FIELD}>
-                  {[10, 15, 20].map((n) => <option key={n} value={n}>{n}</option>)}
+                  {[10, 15, 20, 50, 100, 200].map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
               </label>
               <label className="flex items-start gap-2 self-end pb-1 text-body-sm text-on-surface">

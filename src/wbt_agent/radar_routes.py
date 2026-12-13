@@ -105,7 +105,7 @@ class RadarParams(BaseModel):
     tier: Optional[Literal["emergent", "mid", "mare"]] = None
     brand: Optional[str] = Field(default=None, max_length=80)
     source: Literal["search", "graph", "both"] = "both"
-    k: int = Field(default=10, ge=1, le=20)
+    k: int = Field(default=10, ge=1, le=200)
     prefilter: bool = True
 
 

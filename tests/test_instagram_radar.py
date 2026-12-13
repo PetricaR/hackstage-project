@@ -398,7 +398,7 @@ def _events(text):
 
 
 def test_stream_reports_progress_then_result(api):
-    evs = _events(api.get("/api/radar/instagram/stream", params={"category": "food", "source": "search"}).text)
+    evs = _events(api.get("/api/radar/instagram/stream", params={"category": "food", "source": "search", "k": 200}).text)
     assert {e["stage"] for e in evs[:-1]} == {"find", "read", "filter", "check"} and all(e["done"] <= e["total"] for e in evs[:-1])
     assert evs[-1]["type"] == "result" and NEW in {c["channel_id"] for c in evs[-1]["result"]["candidates"]}
     evs = _events(api.get("/api/radar/instagram/stream", params={"like": "Nimeni Cunoscut Xyz"}).text)
