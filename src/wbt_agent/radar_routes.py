@@ -347,11 +347,20 @@ def put_prospect(channel_id: str, body: ProspectBody, platform: Platform = "yout
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
 
-class ConflictBody(BaseModel):
-    brand: str = Field(min_length=1, max_length=120)
+class AllConflictsBody(BaseModel):
     brand_ties: list[BrandTie] = Field(default_factory=list, max_length=prospects.MAX_TIES)
     talent_id: Optional[str] = Field(default=None, max_length=120)
     window_years: int = Field(default=1, ge=0, le=5)
+
+
+class ConflictBody(AllConflictsBody):
+    brand: str = Field(min_length=1, max_length=120)
+
+
+@router.post("/api/radar/conflicts")
+def radar_conflicts(body: AllConflictsBody) -> dict[str, Any]:
+    """The check of /api/radar/conflict against every graph brand at once. Reads nothing from YouTube or Instagram either."""
+    return get_kg().check_creator_all([t.model_dump() for t in body.brand_ties], body.talent_id, body.window_years)
 
 
 @router.post("/api/radar/conflict")

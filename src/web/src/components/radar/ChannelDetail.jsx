@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowLeft, ChevronDown, Copy, ExternalLink, Mail, MessageSquarePlus, Share2 } from 'lucide-react';
-import { checkCreatorConflict, fetchRadarChannel } from '../../lib/api.js';
+import { ArrowLeft, ChevronDown, Copy, ExternalLink, Mail, MessageSquarePlus, ScanSearch, Share2 } from 'lucide-react';
+import { checkAllConflicts, checkCreatorConflict, fetchRadarChannel } from '../../lib/api.js';
 import { Button, Spinner, cx } from '../ui.jsx';
 import { CHECKS, FIELD, brandTies, cadence, capital, compact, dateTime, day, daysAgo, duration, interactionsOf, nicheLabel, num, onInteractions, pct, postUrl, score100, usePlatform, versusTier } from './format.js';
 import { Avatar, CheckIcon, Decision, ErrorLine, PipelineSelect, Segmented, Stat, Trend, rangeNote } from './parts.jsx';
@@ -251,14 +251,62 @@ const VERDICT = {
   ok: ['green', (r) => `Niciun competitor al ${r.brand} printre brandurile văzute`],
 };
 
+const ALL = 'all'; // the automatic check: every graph brand at once
+const plural = (n, one, many) => `${n} ${n === 1 ? one : n % 100 === 0 || n % 100 > 19 ? `de ${many}` : many}`;
+const brandsN = (n) => plural(n, 'brand', 'branduri');
+
+/** The automatic check: which graph brands this creator clashes with, under the collaboration that causes it. A brand opens its own check. */
+function AllConflicts({ r, onPick }) {
+  const p = usePlatform();
+  const [tone, text] = {
+    conflict: ['red', `Conflict cu ${brandsN(r.n_conflict)} din ${r.brands_checked} verificate`],
+    warning: ['yellow', `Niciun conflict recent; colaborări mai vechi cu competitori ai ${r.n_warning === 1 ? 'unui brand' : brandsN(r.n_warning)}`],
+    ok: ['green', `Niciun conflict cu cele ${brandsN(r.brands_checked)} verificate`],
+    unknown: ['unknown', 'Nu am cu ce compara: nicio colaborare cu un brand din graf. Nu înseamnă că nu există conflicte'],
+  }[r.verdict];
+  const groups = (title, rows) => rows.length > 0 && (
+    <div>
+      <h4 className="text-label-lg text-on-surface-variant">{title}</h4>
+      <ul role="list" className="mt-1 space-y-3">
+        {rows.map((x) => (
+          <li key={x.brand_id}>
+            <p>
+              A lucrat cu <span className="font-medium">{x.brand}</span>
+              <span className="text-on-surface-variant"> · {[x.subcategory, x.last_year, x.sources.map((s) => (s === 'posts' ? 'din postări' : 'din graf')).join(' și ')].filter(Boolean).join(' · ')}</span>
+            </p>
+            <div className="mt-1 flex flex-wrap gap-1.5">
+              {x.blocks.map((b) => (
+                <button key={b.id} type="button" onClick={() => onPick(b.id)} aria-label={`Vezi verificarea pentru ${b.name}`}
+                  className="rounded-full border border-outline-variant px-2.5 py-0.5 text-label-md text-on-surface hover:bg-on-surface/8">{b.name}</button>
+              ))}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+  return (
+    <div className="space-y-3 text-body-sm text-on-surface">
+      <p className="flex items-start gap-2 text-body-md"><CheckIcon status={tone} />{text}</p>
+      {groups('În conflict cu', r.conflicts)}
+      {groups('De discutat: colaborări mai vechi', r.older)}
+      {r.brands_seen.length > 0 && <p className="text-on-surface-variant">Branduri din graf cu care a lucrat: {r.brands_seen.join(', ')}.</p>}
+      <p className="text-label-sm text-on-surface-variant">
+        Regula: {r.rule}. O colaborare cu un brand pe care graful nu-l are, una nedeclarată sau una din afara celor mai recente {p.uploads} nu apare aici.
+      </p>
+    </div>
+  );
+}
+
 /**
- * Would this creator clash with a brand: the competitors (same subcategory, another group) among the graph brands seen in the
+ * Would this creator clash with a brand, or (the button) with any brand of the graph: the competitors (same subcategory, another group) among the graph brands seen in the
  * posts read, and the graph's own ties when it knows the creator. Calls neither YouTube nor Instagram: the brands are on the page already.
  */
 function BrandConflict({ c, collabs, brands, initial }) {
   const p = usePlatform();
   const start = brands.find((b) => b.id === initial || b.name === initial)?.id || '';
   const [brand, setBrand] = useState(start);
+  const [run, setRun] = useState(0); // the button again: retries after an error
   const [state, setState] = useState({ busy: false, error: '', result: null });
   const ties = brandTies(c);
   const talentId = c.graph_match?.talent_id;
@@ -266,14 +314,16 @@ function BrandConflict({ c, collabs, brands, initial }) {
     if (!brand) return setState({ busy: false, error: '', result: null });
     const ctrl = new AbortController();
     setState((s) => ({ ...s, busy: true, error: '' }));
-    checkCreatorConflict({ brand, brandTies: ties, talentId, signal: ctrl.signal })
+    (brand === ALL ? checkAllConflicts({ brandTies: ties, talentId, signal: ctrl.signal }) : checkCreatorConflict({ brand, brandTies: ties, talentId, signal: ctrl.signal }))
       .then((result) => !ctrl.signal.aborted && setState({ busy: false, error: '', result }))
       .catch((e) => !ctrl.signal.aborted && setState({ busy: false, error: e.message, result: null }));
     return () => ctrl.abort();
-  }, [brand, c.channel_id, c.read_at]);
+  }, [brand, run, c.channel_id, c.read_at]);
 
   const groups = Object.entries(brands.reduce((acc, b) => ((acc[b.subcategory] ||= []).push(b), acc), {})).sort(([a], [b]) => a.localeCompare(b));
-  const r = state.result;
+  // By the shape of the result, not by `brand`: it changes one render before the new result is asked for.
+  const all = state.result?.brands_checked != null ? state.result : null;
+  const r = all ? null : state.result;
   const posts = r?.from_posts;
   const graph = r?.from_graph;
   const noCompetitors = r && r.n_competitors === 0;
@@ -294,26 +344,29 @@ function BrandConflict({ c, collabs, brands, initial }) {
   );
   return (
     <Section title="Conflict cu un brand"
-      aside={
+      aside={<>
+        <Button size="sm" variant="tonal" icon={ScanSearch} disabled={state.busy} onClick={() => { setBrand(ALL); setRun((n) => n + 1); }}>Verifică automat</Button>
         <label className="flex min-w-0 items-center gap-2 text-body-sm text-on-surface-variant">
           <span className="shrink-0">Pentru</span>
           <select value={brand} onChange={(e) => setBrand(e.target.value)} className={cx(FIELD, 'min-w-0 max-w-[16rem]')}>
             <option value="">alege un brand din graf…</option>
+            <option value={ALL}>toate brandurile din graf</option>
             {groups.map(([sub, bs]) => (
               <optgroup key={sub} label={sub}>{bs.map((b) => <option key={b.id} value={b.id}>{b.name}</option>)}</optgroup>
             ))}
           </select>
         </label>
-      }>
+      </>}>
       {!brand && (
         <p className="text-body-sm text-on-surface-variant">
-          Alege brandul campaniei: verific dacă {p.the} a lucrat recent cu un competitor al lui (aceeași subcategorie, alt grup).
+          Verifică automat toate brandurile din graf sau alege brandul campaniei: caut colaborări recente cu un competitor (aceeași subcategorie, alt grup).
           {' '}{ties.length ? `Din postările citite, ${ties.length === 1 ? 'un brand e' : `${new Set(ties.map((t) => t.brand_id)).size} branduri sunt`} în graf.` : 'În postările citite nu e niciun brand din graf.'}
           {talentId && ` Graful îl are deja ca talent (${c.graph_match.name}): adaug și legăturile de acolo.`}
         </p>
       )}
       {state.busy && <p role="status" className="flex items-center gap-2 text-body-sm text-on-surface-variant"><Spinner className="h-4 w-4 text-primary" /> Verific…</p>}
       <ErrorLine error={state.error} />
+      {all && !state.busy && <AllConflicts r={all} onPick={setBrand} />}
       {r && !state.busy && (
         <div className="space-y-3 text-body-sm text-on-surface">
           <p className="flex items-start gap-2 text-body-md"><CheckIcon status={tone} />{say(r)}</p>

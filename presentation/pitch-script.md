@@ -29,6 +29,9 @@ It can, in the wording. But every number comes from tools written in code: the s
 - Brand feedback stays private: it is never in git or in the graph.
 - The radar scores are not sold to clients until Meta and YouTube approve the API use. The request drafts are in `docs/operations/`.
 
+**"Your slide says 8,073 entities, but the app header says 2,675 nodes. Which is right?"**
+Both. 8,073 entities and 13,206 relations is the full set of graph tables. The app shows the 2,675 nodes and 7,841 relations it draws: it leaves out 1,060 social accounts, 1,003 audience snapshots and 3,335 of the 4,440 posts. Campaign effectiveness, rosters and discovery still read every post from the full tables. The 74 campaigns in the app are all campaigns in the graph; 46 of them are the ones we researched in depth.
+
 **"How good is the forecast?"**
 It was back-tested on 899 posts it had not seen, from 11 creators. A machine-learning model did not beat the creator's own history: the median error was 64% for the model and 58% for the creator's history, and 48% of the posts fell inside the P25–P75 range. So the app uses the simpler method, shows the P25–P75 range, and says this openly.
 

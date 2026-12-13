@@ -409,6 +409,58 @@ class KnowledgeGraph:
             "from_graph": graph,
         }
 
+    def check_creator_all(self, brand_ties: Iterable[dict], talent_id: str | None = None, window_years: int = 1) -> dict[str, Any]:
+        """`check_creator` against every graph brand that has a competitor, grouped by the brand that causes the clash:
+        "worked with Pepsi" → the brands it blocks. With no graph brand seen there is nothing to compare: "unknown", not "ok"."""
+        ties = list(brand_ties)
+        tid = talent_id if self.nodes.get(talent_id or "", {}).get("type") == "talent" else None
+        seen = {t.get("brand_id") for t in ties if self.nodes.get(t.get("brand_id"), {}).get("type") == "brand" and isinstance(t.get("year"), int)}
+        seen |= {e["o"] for e in self.out[tid] if e["pred"] in TIE_PREDS} if tid else set()
+        targets = [b for b, n in self.nodes.items() if n["type"] == "brand" and self.competitors(b)]
+        recent: dict[str, dict] = {}
+        older: dict[str, dict] = {}
+
+        def add(groups: dict[str, dict], rec: dict, source: str, target: str) -> None:
+            g = groups.setdefault(rec["brand_id"], {
+                "brand_id": rec["brand_id"], "brand": rec["brand"], "subcategory": self.props(rec["brand_id"]).get("subcategory"),
+                "last_year": None, "sources": [], "blocks": {}})
+            g["last_year"] = max((y for y in (g["last_year"], rec["years"][1]) if y is not None), default=None)
+            if source not in g["sources"]:
+                g["sources"].append(source)
+            g["blocks"][target] = self.name(target)
+
+        blocked, cautioned = set(), set()
+        for b in targets if seen else []:
+            res = self.check_creator(b, ties, tid, window_years)
+            posts, graph = res["from_posts"], res["from_graph"] or {}
+            if res["verdict"] == "conflict":
+                blocked.add(b)
+                for source, recs in (("posts", posts["conflicts"]), ("graph", graph.get("conflicts", []))):
+                    for rec in recs:
+                        add(recent, rec, source, b)
+            elif res["verdict"] == "warning":
+                cautioned.add(b)
+                for source, recs in (("posts", posts["older"]), ("graph", graph.get("older_or_same_group", []))):
+                    for rec in recs:
+                        if not rec.get("same_group"):
+                            add(older, rec, source, b)
+
+        def rows(groups: dict[str, dict]) -> list[dict]:
+            out = [{**g, "blocks": sorted(({"id": i, "name": n} for i, n in g["blocks"].items()), key=lambda x: x["name"].lower())} for g in groups.values()]
+            return sorted(out, key=lambda g: (-len(g["blocks"]), g["brand"].lower()))
+
+        return {
+            "status": "success",
+            "verdict": "unknown" if not seen else "conflict" if blocked else "warning" if cautioned else "ok",
+            "brands_checked": len(targets),
+            "brands_seen": sorted((self.name(b) for b in seen), key=str.lower),
+            "n_conflict": len(blocked),
+            "n_warning": len(cautioned),
+            "conflicts": rows(recent),
+            "older": rows(older),
+            "rule": f"colaborare cu un competitor din aceeași subcategorie în ultimii {window_years} ani față de {self.ref_year}",
+        }
+
     def prospect_layer(self, rows: Iterable[dict]) -> dict[str, Any]:
         """The radar's prospects as a layer over the graph, never part of it: a node each, tied to the graph's brands
         they were seen with, and to their own talent node when the graph already has them."""

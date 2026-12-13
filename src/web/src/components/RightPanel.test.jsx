@@ -33,6 +33,7 @@ vi.mock('../lib/api.js', () => ({
   })),
   saveProspect: vi.fn(async (cid, body) => ({ channel_id: cid, status: body.status, notes: [] })),
   checkCreatorConflict: vi.fn(),
+  checkAllConflicts: vi.fn(),
   fetchProspectLayer: vi.fn(async () => ({ nodes: [], edges: [], unplaced: 0 })),
 }));
 
@@ -173,6 +174,33 @@ describe('YoutubeRadar', () => {
     await user.click(screen.getByRole('button', { name: 'Arată pe graf' }));
     expect(api.saveProspect).toHaveBeenCalledWith('UCa', expect.objectContaining({ brand_ties: [{ brand_id: 'brand:pepsi', year: 2026, videos: 1 }] }), 'youtube');
     await waitFor(() => expect(onShowOnGraph).toHaveBeenCalledWith('UCa'));
+  });
+
+  it('checks every graph brand at once, and opens the check of one of them', async () => {
+    const user = userEvent.setup();
+    api.fetchRadarMeta.mockResolvedValueOnce({
+      statuses: ['nou'], categories: [], tiers: [], key_configured: true, brands: [{ id: 'brand:coca-cola', name: 'Coca-Cola', subcategory: 'soft drinks' }],
+    });
+    const base = { status: 'success', brands_checked: 117, n_conflict: 0, n_warning: 0, conflicts: [], older: [], brands_seen: [], rule: 'regula' };
+    api.fetchRadarChannel.mockResolvedValue(detail);
+    api.checkAllConflicts.mockRejectedValueOnce(new Error('Picat')).mockResolvedValueOnce({ ...base, verdict: 'unknown' }).mockResolvedValueOnce({
+      ...base, verdict: 'conflict', n_conflict: 1, brands_seen: ['Pepsi'],
+      conflicts: [{ brand_id: 'brand:pepsi', brand: 'Pepsi', subcategory: 'soft drinks', last_year: 2026, sources: ['posts'], blocks: [{ id: 'brand:coca-cola', name: 'Coca-Cola' }] }],
+    });
+    api.checkCreatorConflict.mockReturnValue(new Promise(() => {}));
+    render(<YoutubeRadar agentResult={result} onAsk={() => {}} />);
+    await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
+    const section = within(await screen.findByRole('region', { name: 'Conflict cu un brand' }));
+    const run = section.getByRole('button', { name: 'Verifică automat' });
+    await user.click(run);
+    expect(await section.findByText(/Picat/)).toBeInTheDocument();
+    await user.click(run); // again after an error; nothing seen is not "no conflict"
+    expect(await section.findByText(/Nu am cu ce compara/)).toBeInTheDocument();
+    await user.click(run);
+    expect(await section.findByText('Conflict cu 1 brand din 117 verificate')).toBeInTheDocument();
+    await user.click(section.getByRole('button', { name: 'Vezi verificarea pentru Coca-Cola' }));
+    expect(api.checkCreatorConflict).toHaveBeenLastCalledWith(expect.objectContaining({ brand: 'brand:coca-cola' }));
+    expect(section.getByRole('combobox')).toHaveValue('brand:coca-cola');
   });
 
   it('analyses the content, then makes a presentation only when asked', async () => {

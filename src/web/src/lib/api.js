@@ -345,6 +345,13 @@ export function checkCreatorConflict({ brand, brandTies, talentId, signal }) {
   });
 }
 
+/** The same check against every graph brand at once, grouped by the brand that causes the clash. */
+export function checkAllConflicts({ brandTies, talentId, signal }) {
+  return request('/api/radar/conflicts', {
+    method: 'POST', body: { brand_ties: brandTies || [], talent_id: talentId || null }, errorLabel: 'Verificarea conflictelor a eșuat', signal,
+  });
+}
+
 export const PROSPECTS_CSV_URL = `${API_BASE}/api/prospects/export.csv`;
 
 // A campaign's or a brand's dossier (kind: 'campaign' | 'brand').

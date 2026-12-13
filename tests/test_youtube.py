@@ -465,6 +465,8 @@ def test_conflict_route(api):
     assert r.status_code == 200 and r.json()["verdict"] == "conflict"
     assert api.post("/api/radar/conflict", json={"brand": "Nimic Xyz"}).status_code == 404
     assert api.post("/api/radar/conflict", json={"brand": "Coca-Cola", "brand_ties": [{"brand_id": "brand:pepsi", "year": 1}]}).status_code == 422
+    r = api.post("/api/radar/conflicts", json={"brand_ties": [{"brand_id": "brand:pepsi", "year": get_kg().ref_year}]})
+    assert r.status_code == 200 and r.json()["conflicts"][0]["brand"] == "Pepsi"
     brands = api.get("/api/radar/meta").json()["brands"]
     assert any(b["id"] == "brand:coca-cola" for b in brands) and all(b["subcategory"] for b in brands)
 

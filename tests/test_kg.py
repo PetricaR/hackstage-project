@@ -116,6 +116,22 @@ def test_creator_old_competitor_is_warning_and_graph_ties_count():
     assert kg.check_creator("brand inexistent", [])["status"] == "not_found"
 
 
+def test_creator_checked_against_every_brand():
+    kg = get_kg()
+    res = kg.check_creator_all([{"brand_id": "brand:pepsi", "year": kg.ref_year}])
+    assert res["verdict"] == "conflict" and res["brands_seen"] == ["Pepsi"]
+    assert [c["brand"] for c in res["conflicts"]] == ["Pepsi"]
+    # The same answer as asking brand by brand.
+    assert {b["id"] for b in res["conflicts"][0]["blocks"]} == set(kg.competitors("brand:pepsi"))
+    assert res["n_conflict"] == len(kg.competitors("brand:pepsi"))
+    old = kg.check_creator_all([{"brand_id": "brand:pepsi", "year": kg.ref_year - 4}])
+    assert old["verdict"] == "warning" and not old["conflicts"] and old["older"][0]["last_year"] == kg.ref_year - 4
+    # Nothing seen is not "no conflict"; a talent of the graph brings its own ties.
+    assert kg.check_creator_all([])["verdict"] == "unknown"
+    res = kg.check_creator_all([], kg.resolve("Alina Ceusan", "talent"))
+    assert res["verdict"] == "conflict" and any(b["name"] == "Motivi" for c in res["conflicts"] for b in c["blocks"])
+
+
 def test_prospect_layer_stays_outside_the_graph():
     kg = get_kg()
     n_nodes, n_edges = len(kg.nodes), len(kg.edges)
