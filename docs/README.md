@@ -25,7 +25,7 @@ For each stage of the software lifecycle, this page says where it lives in the r
 ```text
 pipelines/scrapers/ ──► data/talents/ ──┐
 pipelines/campaign_research/ ──► data/campaigns/ ──┼──► pipelines/graph/ ──► data/graph/ ──► src/wbt_agent (reads at runtime)
-data/graph_v1/ (legacy IDs) ────────────┘
+data/graph_old/ (legacy IDs) ───────────┘
 ```
 
 `data/` is committed, so every graph build and research run can be reviewed in a pull request. `var/` holds what the running app writes (sessions, caches, prospects, private brand feedback). It never goes into git.

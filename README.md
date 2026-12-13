@@ -1,14 +1,36 @@
 # WBT Influence Room
 
-> **HACKSTAGE 2026 hand-in:** the pitch deck, demo, submission texts and AI conversation history are in [`presentation/`](presentation/README.md).
+> **HACKSTAGE 2026** · Team **Formare AI** · Challenge 3: **Brand Partnerships**
+>
+> [**Pitch deck (PDF)**](presentation/WBT-Influence-Room-pitch.pdf) · [PowerPoint](presentation/WBT-Influence-Room-pitch.pptx) · [Demo](presentation/demo.md) · [Description and "built with"](presentation/submission.md) · [Sample report](presentation/appendix/campaign-report-avon-colorup.pdf) · [All hand-in files](presentation/README.md)
 
 An AI strategist for influencer marketing. It takes a brand brief through audit, influence mapping, talent selection, strategy and campaign planning, and grounds each step in a knowledge graph of the Romanian talent market.
 
-![WBT Influence Room: the campaign assistant on the left, the talent knowledge graph on the right](docs/images/influence-room.png)
+![A live run on a Garnier brief: the shortlist on the left, the agent's path in the middle, and the exclusivity conflict drawn in red on the graph](presentation/screenshots/02-shortlist-exclusivity.png)
 
-The chat is on the left and the graph is on the right. When the agent works on a brand or a talent, the graph focuses on it. The interface and the agent's answers are in Romanian.
+A live run on a Garnier brief: shortlist and exclusivity check in 48 seconds. The best match on paper is excluded for working with Bioderma, a skincare competitor, in 2025, and the graph draws the conflict in red. The interface and the agent's answers are in Romanian.
 
-## What it does
+## Demo
+
+![Recorded demo: from brief to shortlist, plan, forecast and exported deck](presentation/demo.gif)
+
+[`presentation/demo.md`](presentation/demo.md) describes each screen and has the messages to paste to repeat the run.
+
+## What WBT gets
+
+| WBT's job | What the Influence Room does |
+|---|---|
+| Win new business | Compares WBT with 5 competing agencies and lists brands to call, with the reason |
+| Answer a brief | Brief, audit, influence map, strategy and campaign plan in one conversation |
+| Pick talent | Scores the roster in code and explains every score |
+| Avoid conflicts | Checks competitors in the same subcategory, for one brand or for all at once |
+| Forecast results | Expected views as a P25–P75 range, from each creator's own posts |
+| Prove it worked | Compares campaign posts with the creator's usual views. With thin evidence, the verdict is "insufficient evidence" |
+| Sign new talent | YouTube and Instagram radars that flag creators who already have an agency |
+| Coach creators | Gemini watches a creator's videos and checks them against Google's ABCD framework |
+| Report to clients | PowerPoint, Google Slides, A4 PDF, and campaign and brand dossiers with sources |
+
+## The workflow
 
 The agent follows a seven-step workflow. It can also run a single step, such as an audit or a talent search.
 
@@ -24,7 +46,7 @@ The agent follows a seven-step workflow. It can also run a single step, such as 
 
 **Talent matching is computed in code, not by the model.** The score combines category fit (50%), PageRank in the graph (25%), recency (15%) and Instagram audience (10%). Talents who worked with a competitor in the same subcategory this year or last year are removed and listed separately with the reason.
 
-The agent uses the v3 graph in [`data/graph/`](data/graph): 2,420 entities (565 talents, 157 brands, 63 campaigns, 45 agencies, plus posts, deals, events, people and topics) and 7,149 relations. The screenshot shows the earlier, smaller version.
+The knowledge graph in [`data/graph/`](data/graph) has 8,719 entities and 15,422 relations: 695 talents, 209 brands, 94 campaigns and 77 agencies, plus posts, deals, events, people and topics. 46 of the campaigns were researched in depth. The app draws 3,304 of these entities, because it leaves out social accounts, audience snapshots and most posts. The screenshots were recorded before the last graph update, so their header shows fewer.
 
 ## How it works
 
@@ -60,7 +82,9 @@ The folders follow the lifecycle: design, then build, test and deploy. Data has 
 | [`tests/`](tests) | Test | Backend tests (pytest) |
 | [`.github/workflows/`](.github/workflows) | Test | CI: backend tests, UI tests and UI build on every pull request |
 | [`pipelines/*/deploy.sh`](pipelines/campaign_research/cloud_job) | Deploy | Cloud Run jobs for research and the Instagram scraper |
-| [`data/`](data) | Data | Versioned datasets: `campaigns/`, `talents/`, `graph/` (v3, current), `graph_v1/` (legacy) |
+| [`deploy/`](deploy) | Deploy | The app (API and UI) as a Cloud Run service |
+| [`presentation/`](presentation/README.md) | Hand-in | Pitch deck, demo, submission texts, AI conversation history and the scripts that rebuild the deck |
+| [`data/`](data) | Data | Versioned datasets: `campaigns/`, `talents/`, `graph/` (v3, current), `graph_old/` (legacy) |
 | `var/` | Run | Local runtime state: sessions, caches, prospects, private brand feedback. Not in git |
 
 ## Run it locally
