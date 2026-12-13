@@ -188,8 +188,8 @@ td code{font:12px "JetBrains Mono",ui-monospace,monospace}
     <p class="note" id="hint"></p>
     <p class="src" id="src"></p>
   </aside>
-  <section class="canvas" id="fig" aria-label="Knowledge graph canvas" data-view="cols">
-    <div class="views" role="group" aria-label="View"><button data-v="cols" aria-pressed="true">Columns</button><button data-v="map" aria-pressed="false">Map</button></div>
+  <section class="canvas" id="fig" aria-label="Knowledge graph canvas" data-view="map">
+    <div class="views" role="group" aria-label="View"><button data-v="map" aria-pressed="true">Map</button><button data-v="cols" aria-pressed="false">Columns</button></div>
     <div class="cols" id="cols"><div class="chead"><div class="ctitle"><h2>Talents, campaigns and brands · v3</h2><p id="csub"></p></div><div class="cheads" id="cheads"></div></div><svg id="csvg" role="img" aria-label="Every talent, campaign and brand with the relations between them"></svg></div>
     <svg id="svg" role="img" aria-labelledby="h1"></svg>
     <div class="ttl"><h1 id="h1">WBT talent knowledge graph v3</h1><div class="rule"></div><p id="sub"></p><span class="eng" id="eng"><i></i>Property graph v3</span></div>
@@ -314,7 +314,7 @@ const nEvidence = Object.values(EV).reduce((s, v) => s + v.length, 0);
 
 // ---------- state & controls ----------
 const defTypes = () => new Set(presentTypes.filter(t => t.on).map(t => t.k));
-const S = {types: defTypes(), high: false, preds: new Set(presentPreds.filter(k => predOf(k)[3])), minW: 0, current: false, hideIso: false, pics: false, view: 'cols', colsReady: false, sel: null, hover: null, depth: 1, more: new Set()};
+const S = {types: defTypes(), high: false, preds: new Set(presentPreds.filter(k => predOf(k)[3])), minW: 0, current: false, hideIso: false, pics: false, view: 'map', colsReady: false, sel: null, hover: null, depth: 1, more: new Set()};
 const edgeVis = e => S.types.has(e.source.type) && S.types.has(e.target.type) && S.preds.has(e.pred) &&
   (e.pred !== 'BRAND_TIE' || (e.p.weight ?? 0) >= S.minW - 1e-9) && (!S.current || !('recency' in e.p) || e.p.recency === 'current') && (!S.high || e.p.confidence === 'high');
 let visDeg = new Map();
@@ -399,7 +399,7 @@ const layout = () => {
   sim.force('collide', collide).tick(SETTLE);
   layoutCache.set(key, pool.map(n => [n, n.x, n.y]));
 };
-// the page opens on Columns: the map is laid out the first time it is shown, behind a short notice
+// the page opens on the Map: it is laid out right after the first paint, behind a short notice; until then nothing can be centred or labelled
 function ensureLayout(then) {
   if (laidOut) { then && then(); return; }
   fig.classList.add('loading');
@@ -431,6 +431,7 @@ zoom.on('start.fast', ev => { if (ev.sourceEvent && $('fastPan').checked) svg.cl
   .on('end.fast', () => svg.classed('moving', false));
 svg.call(zoom).on('dblclick.zoom', null);
 const fit = (dur = 600) => {
+  if (!laidOut) return;
   const vis = nodes.filter(n => n.vis); if (!vis.length) return;
   const x0 = d3.min(vis, n => n.x - n.r), x1 = d3.max(vis, n => n.x + n.r), y0 = d3.min(vis, n => n.y - n.r), y1 = d3.max(vis, n => n.y + n.r + 14);
   const W = fig.clientWidth, H = fig.clientHeight, top = W < 760 ? 120 : 160, pad = 40;
@@ -445,6 +446,7 @@ $('zFit').onclick = () => fit();
 // ---------- styling ----------
 let NB = new Set();
 function labels() {
+  if (!laidOut) return;
   const f = S.hover || S.sel, k = T.k, placed = [];
   const W = fig.clientWidth, H = fig.clientHeight;
   const cand = nodes.filter(n => n.vis && (n === f || (f ? NB.has(n) : n.r * k >= 6.5)))
@@ -533,6 +535,7 @@ const paintNode = n => {
 };
 gn.call(d3.drag().on('start', ev => ev.sourceEvent.stopPropagation()).on('drag', (ev, n) => { n.x = ev.x; n.y = ev.y; paintNode(n); hideTip(); }));
 const centerOn = n => {
+  if (!laidOut) return; // ensureLayout centres the selection once the map is ready
   const W = fig.clientWidth, H = fig.clientHeight, k = Math.max(T.k, 1.3);
   (reduce ? svg : svg.transition().duration(500)).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - k * n.x, H / 2 - k * n.y).scale(k));
 };
@@ -1000,7 +1003,7 @@ function setView(v) {
   else ensureLayout(() => { labels(); drawGroups(); S.sel ? centerOn(S.sel) : fit(0); });
 }
 document.querySelector('.views').addEventListener('click', ev => { const b = ev.target.closest('[data-v]'); if (b) setView(b.dataset.v); });
-drawCols(); S.colsReady = true; $('relayout').disabled = true;
+S.colsReady = true; setView(S.view);
 
 // ---------- boot ----------
 style(); renderInsp();
