@@ -1,4 +1,4 @@
-/* Copied from Voice-to-Whiteboard-App studio/src/engine/deckLayout.ts; changes: import path, WBT theme. */
+/* Copied from Voice-to-Whiteboard-App studio/src/engine/deckLayout.ts; changes: import path, WBT theme, Romanian headings. */
 /**
  * Where everything on a slide goes. `layoutSlide` turns a slide of the deck
  * into positioned elements (text boxes, shapes, a chart, a table) in inches on
@@ -420,7 +420,7 @@ function layoutChart(f: Frame, s: Slide) {
     const px = M + chartW + 0.35;
     const pw = SLIDE_W - M - px;
     f.shape({ name: 'Takeaways panel', shape: 'roundRect', x: px, y: top, w: pw, h: bottom - top, fill: t.soft, radius: 0.14 });
-    f.text({ name: 'Takeaways heading', text: 'KEY TAKEAWAYS', x: px + 0.3, y: top + 0.28, w: pw - 0.6, h: 0.3, max: 12, font: 'body', bold: true, color: t.primary, charSpacing: 2 });
+    f.text({ name: 'Takeaways heading', text: 'DE REȚINUT', x: px + 0.3, y: top + 0.28, w: pw - 0.6, h: 0.3, max: 12, font: 'body', bold: true, color: t.primary, charSpacing: 2 });
     const slotMax = (bottom - top - 0.9) / takeaways.length;
     const gw = glyphWidth('body', t, false);
     const size = Math.min(...takeaways.map((tk) => fitSize([tk], pw - 1.05, slotMax - 0.3, 16, 12, gw)));
@@ -563,7 +563,7 @@ function layoutClosing(f: Frame, s: Slide) {
     const heights = items.map((it) => Math.max(0.3, textHeight([it], tw, nsize, gw)));
     const panelH = Math.min(bottom - top + 0.1, 0.85 + heights.reduce((a, h) => a + h + 0.22, 0) + 0.1);
     f.shape({ name: 'Next steps panel', shape: 'roundRect', x: px, y: top - 0.1, w: pw, h: panelH, fill: t.onDark, transparency: 90, radius: 0.14 });
-    f.text({ name: 'Next steps heading', text: 'NEXT STEPS', x: px + 0.35, y: top + 0.18, w: pw - 0.7, h: 0.3, max: 12, font: 'body', bold: true, color: t.pop, charSpacing: 2 });
+    f.text({ name: 'Next steps heading', text: 'PAȘII URMĂTORI', x: px + 0.35, y: top + 0.18, w: pw - 0.7, h: 0.3, max: 12, font: 'body', bold: true, color: t.pop, charSpacing: 2 });
     let y = top + 0.68;
     next.forEach((p, i) => {
       f.shape({ name: `Next step ${i + 1} dot`, shape: 'ellipse', x: px + 0.37, y: y + (nsize / 72) * 0.6 - 0.07, w: 0.14, h: 0.14, fill: t.pop });

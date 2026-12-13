@@ -1,0 +1,21 @@
+source_id,relationship_type,target_id,role,properties,campaign_id,valid_from,valid_to,evidence_url,evidence_type,confidence,notes
+campaign:5gang-x-garnier-x-graure,FOR_BRAND,brand:garnier,main_sponsor,UNKNOWN,campaign:5gang-x-garnier-x-graure,2019-09-01,2020-09-21,https://globaltalentunited.com/campaigns/,agency_portfolio,CONFIRMED,Campaign ran from Sept 2019 to at least Sept 2020 based on content dates.
+campaign:5gang-x-garnier-x-graure,RUN_BY,company:l-oreal-romania,advertiser,UNKNOWN,campaign:5gang-x-garnier-x-graure,2019-09-01,2020-09-21,https://cegkereso.sziszi.ro/ceg/9638038-l-oreal-romania-srl,company_register,CONFIRMED,L'Oreal Romania SRL is the local legal entity for Garnier.
+agency:wbt,CREDITED_ON,campaign:5gang-x-garnier-x-graure,talent,UNKNOWN,campaign:5gang-x-garnier-x-graure,2019-09-01,2020-09-21,https://globaltalentunited.com/campaigns/,agency_portfolio,CONFIRMED,GTU (WBT) managed the endorsement deals.
+talent:5gang,PARTICIPATED_IN,campaign:5gang-x-garnier-x-graure,face_of_campaign,deliverables=promotional_videos;dedicated_website,campaign:5gang-x-garnier-x-graure,2019-09-01,2020-09-21,https://globaltalentunited.com/campaigns/,agency_portfolio,CONFIRMED,5Gang featured heavily in the back to school campaign.
+talent:selly,PARTICIPATED_IN,campaign:5gang-x-garnier-x-graure,content_creator,deliverables=youtube_videos,campaign:5gang-x-garnier-x-graure,2019-09-01,2020-09-21,https://www.youtube.com/watch?v=bOBW5o6xU6M,talent_post,CONFIRMED,Selly published the primary video asset.
+talent:graure,PARTICIPATED_IN,campaign:5gang-x-garnier-x-graure,ambassador,deliverables=custom_sneakers,campaign:5gang-x-garnier-x-graure,2019-09-01,2020-09-21,https://globaltalentunited.com/campaigns/,agency_portfolio,CONFIRMED,Graure provided custom sneaker artistry for the campaign prizes.
+talent:selly,REPRESENTED_BY,agency:wbt,UNKNOWN,exclusive=unknown,UNKNOWN,2018-12-10,UNKNOWN,https://www.dor.ro/selly-supreme/,news,CONFIRMED,Selly's endorsements managed by Global/GTU.
+talent:5gang,SIGNED_TO,company:global-records,UNKNOWN,UNKNOWN,UNKNOWN,2018-01-01,2021-12-31,https://www.dor.ro/selly-supreme/,news,CONFIRMED,Global Records manages 5GANG operations.
+brand:garnier,IN_GROUP,group:l-oreal,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://en.wikipedia.org/wiki/Garnier,news,CONFIRMED,Garnier was acquired by L'Oreal in 1965.
+talent:selly,HAS_ACCOUNT,account:youtube:selly,UNKNOWN,verified=yes,UNKNOWN,2011-10-07,UNKNOWN,https://www.wikidata.org/wiki/Q63877341,third_party_tracker,UNVERIFIED,Selly created his channel in 2011.
+talent:graure,HAS_ACCOUNT,account:instagram:graure,UNKNOWN,verified=unknown,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=KyAFu3PE6_8,talent_post,CONFIRMED,Instagram is the primary portfolio for Graure.
+talent:graure,WORKS_AT,company:l-oreal-romania,title=Digital Director,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://anchor.fm/s/f629d5a0/podcast/rss,news,CONFIRMED,Graure previously served as Digital Director for L'Oreal.
+talent:graure,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:5gang,HAS_ACCOUNT,account:youtube:5gang,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:youtube:graure,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:facebook:graureoctavian,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:tiktok:graure,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:instagram:selly,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:facebook:sellyoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:selly,HAS_ACCOUNT,account:tiktok:selly,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

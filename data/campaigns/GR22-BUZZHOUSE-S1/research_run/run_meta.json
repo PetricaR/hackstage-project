@@ -1,0 +1,52 @@
+{
+  "campaign_id": "GR22-BUZZHOUSE-S1",
+  "campaign_title": "Buzz House (summer 2022, first edition)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:35:41+00:00",
+  "interaction_id": "v1_ChdRTXdkYS1ucE02SDl2ZElQOWRHSHdRSRIXUU13ZGEtbnBNNkg5dmRJUDlkR0h3UUk",
+  "finished_at": "2026-12-12T22:46:59+00:00",
+  "elapsed_seconds": 677.2,
+  "status": "completed",
+  "chars": 88347,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "table_issues": {
+    "entities.csv": "header has 17 fields; mismatched rows: row 51: 18",
+    "timeline.csv": "header has 7 fields; mismatched rows: row 8: 9"
+  },
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 3
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:buzz-house-summer-2022-first-edition",
+    "ids_mapped": 1,
+    "rows_excluded": 8,
+    "confidence_downgraded": 6,
+    "graph_enrichments": 88,
+    "entities_added": 54,
+    "unresolved_ids": [
+      "brand:UNKNOWN"
+    ],
+    "shape_repairs": []
+  }
+}

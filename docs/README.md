@@ -5,7 +5,7 @@ For each stage of the software lifecycle, this page says where it lives in the r
 | Stage | Where | Command |
 |---|---|---|
 | 1. Plan | Issues and pull requests; scope and limits in the [README](../README.md#known-limits) | |
-| 2. Design | [`docs/design/`](design): [data model](design/data-model.md) (Romanian); architecture in the [README](../README.md#how-it-works) | |
+| 2. Design | [`docs/design/`](design): [data model](design/data-model.md) and [content analysis](design/content-analysis.md) (Romanian); architecture in the [README](../README.md#how-it-works) | |
 | 3. Build: app | [`src/wbt_agent/`](../src/wbt_agent) API and agent, [`src/services/`](../src/services) shared library, [`src/web/`](../src/web) UI, [`prompts/`](../prompts) | `make setup`, `make dev` |
 | 3. Build: data | [`pipelines/`](../pipelines) writes [`data/`](../data) | `make research CAMPAIGN=<id>`, `make graph` |
 | 4. Test | [`tests/`](../tests) backend, `src/web/src/**/*.test.*` UI, [CI](../.github/workflows/ci.yml) | `make test`, `make lint` |

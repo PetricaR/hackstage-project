@@ -325,3 +325,117 @@ def test_agent_tool_reports_missing_key(monkeypatch, ctx):
     monkeypatch.setattr("services.youtube_radar.YouTubeClient", lambda *a, **k: YouTubeClient(key=""))
     res = __import__("wbt_agent.tools.discovery_tools", fromlist=["x"]).youtube_radar(category="food", tool_context=ctx)
     assert res["status"] == "error" and "YOUTUBE_API_KEY" in res["error_message"]
+
+
+def test_card_stats_and_benchmarks(world):
+    res = _run(world, category="Food & drink")
+    c = _by_id(res)[NEW_CH]
+    st = c["stats"]
+    assert st["total_views"] == 900_000 and st["video_count"] == 120 and st["gap_days"] == 4.0
+    assert st["spark"][0] == 1500 and st["spark"][-1] == 3000 and len(st["spark"]) == 20  # oldest first
+    assert (st["views_low"], st["views_high"]) == (1500, 3000) and st["uploads_30d"] == 6
+    assert st["subs_change"] is None  # one read: nothing to compare with
+    assert not [k for k in c if k.startswith("_")] and not [k for k in c["checks"]["disclosure"] if k.startswith("_")]
+    assert res["benchmarks"] == {}  # fewer than four channels per tier: no median worth showing
+
+
+def test_subs_change_needs_a_day():
+    snap = lambda d, n: {"at": (NOW - timedelta(days=d)).isoformat(), "subs": n}
+    assert yr.subs_change([snap(0.2, 100), snap(0, 110)], NOW) is None
+    assert yr.subs_change([snap(10, 1000), snap(0, 1100)], NOW) == {"days": 10, "diff": 100, "ratio": 0.1}
+
+
+def test_reason_says_when_views_go_down(world):
+    world.videos[NEW_CH] = _videos("n", 25, 1200, 1500)
+    rec = _by_id(_run(world, category="Food & drink"))[NEW_CH]["recommendation"]
+    assert rec["decision"] == "Nu încă" and "scad (×0,80" in rec["reason"]  # not a channel to recruit now
+    rec = _by_id(_run(world, category="Food & drink", mode="casting"))[NEW_CH]["recommendation"]
+    assert rec["decision"] == "Propune" and "scad (×0,80)" in rec["reason"]  # fine for a brief, but said out loud
+
+
+def test_read_at_is_when_youtube_was_read(world):
+    _run(world, category="Food & drink")
+    later = YouTubeClient(key="test", session=world, clock=lambda: NOW + timedelta(days=2))
+    res = yr.radar(get_kg(), later, source="search", safety_fn=None, category="Food & drink")
+    assert _by_id(res)[NEW_CH]["read_at"] == NOW.isoformat()  # uploads come from the two-day-old cache
+
+
+def test_safety_answers_are_cached(world):
+    calls = []
+    fn = yr.cached_safety(_client(world), lambda t: calls.append(t) or [])
+    assert fn(["a"]) == [] and fn(["a"]) == [] and len(calls) == 1
+    broken = yr.cached_safety(_client(world), lambda t: None)
+    assert broken(["b"]) is None and broken(["b"]) is None  # no model: asked again next time
+
+
+@pytest.mark.parametrize("ref", [
+    NEW_CH, f"https://www.youtube.com/channel/{NEW_CH}/videos", "https://youtu.be/n00000000", "@gusturinoi", "https://www.youtube.com/@gusturinoi?si=x",
+    "https://youtube.com/c/gusturinoi",
+])
+def test_resolve_channel(world, ref, monkeypatch):
+    world.videos[NEW_CH][0]["id"] = "n0000000000"[:11]
+    world.videos[NEW_CH][0]["snippet"]["channelId"] = NEW_CH
+    monkeypatch.setattr(YouTubeClient, "channel_by_handle", lambda self, h: world.channels[NEW_CH] if h.lstrip("@") == "gusturinoi" else None)
+    ref = ref.replace("n00000000", "n0000000000"[:11])
+    assert yr.resolve_channel(_client(world), ref)["id"] == NEW_CH
+
+
+@pytest.mark.parametrize("ref", ["rețete de post", "https://www.youtube.com/watch?v=", "https://www.youtube.com/playlist?list=PL1", "@nimeni"])
+def test_resolve_channel_refuses_what_it_cannot_find(world, ref):
+    with pytest.raises(yr.YouTubeError):
+        yr.resolve_channel(_client(world), ref)
+
+
+def test_analyze_channel_detail(world):
+    res = yr.analyze_channel(get_kg(), NEW_CH, _client(world), safety_fn=None)
+    c, d = res["candidate"], res["detail"]
+    assert c["checks"]["safety"]["status"] == "unknown" and c["sources"] == ["Analizat direct"]
+    assert len(d["uploads"]) == 25 and sum(u["collab"] for u in d["uploads"]) == 2
+    assert [(f["label"], f["n"]) for f in d["formats"]] == [("Long-form", 25)]
+    assert sum(w["n"] for w in d["weekdays"]) == 25
+    assert {tuple(x["brands"]): x["marked"] for x in d["collabs"]} == {("Pepsi",): False, ("Lidl",): True}
+    own = yr.analyze_channel(get_kg(), WBT_CH, _client(world), safety_fn=None)["candidate"]
+    assert own["recommendation"]["decision"] == "În roster"
+
+
+@pytest.fixture
+def api(offline_radar, monkeypatch):
+    from fastapi.testclient import TestClient
+
+    from wbt_agent import radar_routes
+    from wbt_agent.app import app
+
+    monkeypatch.setattr(radar_routes, "_client", lambda: _client(offline_radar))
+    return TestClient(app)
+
+
+def _events(text):
+    return [json.loads(line[6:]) for line in text.splitlines() if line.startswith("data: ")]
+
+
+def test_stream_reports_progress_then_result(api):
+    r = api.get("/api/radar/youtube/stream", params={"category": "food", "source": "search"})
+    evs = _events(r.text)
+    assert {e["stage"] for e in evs[:-1]} == {"find", "read", "check"} and all(e["done"] <= e["total"] for e in evs[:-1])
+    assert evs[-1]["type"] == "result" and NEW_CH in {c["channel_id"] for c in evs[-1]["result"]["candidates"]}
+    evs = _events(api.get("/api/radar/youtube/stream", params={"like": "Nimeni Cunoscut Xyz"}).text)
+    assert evs[-1]["type"] == "error" and "Nu găsesc talentul" in evs[-1]["message"]
+    assert api.get("/api/radar/youtube", params={"k": 99}).status_code == 422
+
+
+def test_search_stops_when_nobody_waits(world):
+    def progress(stage, done, total):
+        if stage == "read":
+            raise yr.Cancelled
+    with pytest.raises(yr.Cancelled):
+        _run(world, category="Food & drink", progress=progress)
+    assert not any(ep == "commentThreads" for ep, _ in world.calls)
+
+
+def test_channel_route_and_first_figures_in_the_pipeline(api):
+    body = {"status": "de urmărit", "snapshot": {"name": "Gusturi Noi", "read_at": NOW.isoformat()}, "last_read": {"subs": 12000, "growth": 2.0, "x": 1}}
+    assert api.put(f"/api/prospects/{NEW_CH}", json=body).json()["last_read"]["subs"] == 12000
+    res = api.get("/api/radar/channel", params={"ref": NEW_CH}).json()
+    assert res["candidate"]["pipeline"]["status"] == "de urmărit" and res["prospect"]["notes"] == []
+    assert api.get("/api/radar/channel", params={"ref": "ceva fără sens"}).status_code == 400
+    assert "Ada Petcu" in api.get("/api/radar/meta").json()["like_talents"]

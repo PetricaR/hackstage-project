@@ -1,0 +1,48 @@
+{
+  "campaign_id": "IG26-BT-INCEPUTURI",
+  "campaign_title": "Susținem cele mai grele începuturi",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:24:23+00:00",
+  "interaction_id": "v1_ChdtY2tkYTVENE5aT0F4czBQcUpEOG9BaxIXbWNrZGE1RDROWk9BeHMwUHFKRDhvQWs",
+  "finished_at": "2026-12-12T22:34:01+00:00",
+  "elapsed_seconds": 578.6,
+  "status": "completed",
+  "chars": 56223,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 4
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:sustinem-cele-mai-grele-inceputuri",
+    "ids_mapped": 1,
+    "rows_excluded": 5,
+    "confidence_downgraded": 3,
+    "graph_enrichments": 15,
+    "entities_added": 19,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

@@ -9,7 +9,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Optional
 
-from wbt_agent import config, facts
+from wbt_agent import config, exports, facts
 from wbt_agent.kg import TIE_PREDS, WBT, get_kg
 from wbt_agent.market import get_market, median
 from wbt_agent.workflow import focus, get_workflow, set_step
@@ -60,7 +60,7 @@ def _model_view(f: dict[str, Any]) -> dict[str, Any]:
                                              "baseline_note", "link", "age_days", "url", "unverified_views")} for p in c.get("posts", [])][:15],
         },
         "awards": f.get("awards", []),
-        "audience_reaction": f.get("reaction"),
+        "audience_reaction": exports.reaction_summary(f.get("reaction")),
         "brand_feedback": [{x: fb.get(x) for x in ("what_worked", "what_did_not", "requests", "would_repeat", "rating", "quotes")} for fb in f.get("feedback", [])],
         "gaps": f.get("gaps", [])[:8],
         "method": f.get("method"),

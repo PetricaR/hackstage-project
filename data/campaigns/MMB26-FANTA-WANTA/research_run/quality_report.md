@@ -6,17 +6,17 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 3 |
+| `accounts.csv` | 4 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 5 |
-| `entities.csv` | 24 |
+| `entities.csv` | 26 |
 | `events.csv` | 0 |
 | `financials.csv` | 2 |
 | `gaps.csv` | 4 |
 | `kpis.csv` | 4 |
 | `people.csv` | 0 |
-| `relationships.csv` | 19 |
+| `relationships.csv` | 22 |
 | `songs.csv` | 2 |
 | `sources.csv` | 9 |
 | `talent_brand_history.csv` | 2 |
@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-FANTA-WANTA` → `campaign:wanta-fanta` (campaign_key)
+- `campaign:wanta-fanta` → `campaign:wanta-fanta` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - songs.csv: song:omule-esti-muritor (https://radiostats.com/track/9plgxnde/omule-esti-muritor?sou)
@@ -61,12 +62,20 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (1)
+## Added from the graph (7)
+- account youtube:MIRA... for talent:mira
+- account facebook:OficialMira for talent:mira
 - account instagram:mira for talent:mira (+followers)
+- account tiktok:mira for talent:mira
+- account youtube:mira for talent:mira
+- talent:mira REPRESENTED_BY agency:influence-room
+- talent:mira REPRESENTED_BY agency:it-girls-media
 
 ## Entities added for referenced IDs
-- award:mmb-2026-best-use-of-sound (from awards.csv)
-- song:wanta-fanta-mira (from songs.csv)
+- agency:influence-room (from graph)
+- agency:it-girls-media (from graph)
+- award:mmb-2026-best-use-of-sound (from graph)
+- song:wanta-fanta-mira (from graph)
 - song:wanta-fanta-wanta (from songs.csv)
 
 ## Referenced IDs not found anywhere (need a manual check)

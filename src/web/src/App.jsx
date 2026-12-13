@@ -902,10 +902,8 @@ export default function App() {
     return { id: steps[0]?.id || lastAgentMsg.id, live: Boolean(lastAgentMsg.streaming), steps };
   }, [lastAgentMsg?.tool_calls, lastAgentMsg?.streaming, lastAgentMsg?.graph_focus, lastAgentMsg?.id]);
 
-  // What the agent's last turn found: radar channels (for the "Radar YouTube" tab) and talent cards.
-  const radarFromAgent = lastAgentMsg?.youtube_candidates
-    ? { key: `${lastAgentMsg.id}:${lastAgentMsg.youtube_candidates.read_at}`, data: lastAgentMsg.youtube_candidates }
-    : null;
+  // What the agent's last turn found: radar channels (one result per radar tab) and talent cards.
+  const radarFromAgent = (data) => (data ? { key: `${lastAgentMsg.id}:${data.read_at}`, data } : null);
   const askAboutResult = useStableCallback((text) => {
     setComposerText(text);
     if (!isDesktop) setGraphOpen(false);
@@ -914,7 +912,8 @@ export default function App() {
   const rightPanelProps = {
     onSelect: setGraphSelection,
     trace,
-    radar: radarFromAgent,
+    radar: radarFromAgent(lastAgentMsg?.youtube_candidates),
+    instagram: radarFromAgent(lastAgentMsg?.instagram_candidates),
     talents: lastAgentMsg?.talents,
     dossier: lastAgentMsg?.dossier ? { key: `${lastAgentMsg.id}:${lastAgentMsg.dossier.kind}:${lastAgentMsg.dossier.id}`, ...lastAgentMsg.dossier } : null,
     onAsk: askAboutResult,

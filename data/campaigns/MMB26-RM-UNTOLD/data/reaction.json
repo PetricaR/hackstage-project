@@ -1,0 +1,52 @@
+{
+  "status": "date_insuficiente",
+  "n_comments": 3,
+  "min": 30,
+  "unclear": 0,
+  "unclassified": 0,
+  "dropped": {
+    "template": 0,
+    "same_person": 2,
+    "same_text": 0
+  },
+  "videos": [
+    {
+      "video": "ef5EGR7Mb8Q",
+      "reported": 0,
+      "disabled": false,
+      "truncated": false,
+      "read": 0
+    },
+    {
+      "video": "tiee4k5axS8",
+      "reported": 0,
+      "disabled": false,
+      "truncated": false,
+      "read": 0
+    },
+    {
+      "video": "PJjN1O8w9oA",
+      "reported": 4,
+      "disabled": false,
+      "truncated": false,
+      "read": 4
+    },
+    {
+      "video": "Ooed41tQGBc",
+      "reported": 1,
+      "disabled": false,
+      "truncated": false,
+      "read": 1
+    },
+    {
+      "video": "PQff7BGk4cU",
+      "reported": 0,
+      "disabled": false,
+      "truncated": false,
+      "read": 0
+    }
+  ],
+  "unavailable": [],
+  "method": "AI.CLASSIFY (gemini-3.8-flash) pe comentariile YouTube, un comentariu de persoană, fără răspunsuri, fără cele ale canalului și fără cele scrise după șablon",
+  "as_of": "2026-12-13"
+}

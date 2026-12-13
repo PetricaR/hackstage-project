@@ -1,5 +1,6 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
 account:spotify:inna,talent:inna,Spotify,UNKNOWN,UNKNOWN,UNKNOWN,yes,10000000,2026-12-12,brand_site,https://www.wizzair.com/en-gb/information-and-services/about-us/news/2026/06/12/wizz-away-singer-inna-launches-summer-s-anthem-inspired-by-spontaneous-travel
-account:instagram:inna,talent:inna,instagram,inna,https://www.instagram.com/inna/,UNKNOWN,yes,3600726,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
-account:tiktok:inna,talent:inna,tiktok,inna,https://www.tiktok.com/@inna,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
-account:youtube:inna,talent:inna,youtube,INNA,https://www.youtube.com/channel/UCr8RbU-D7iSvpy0ZO-AasoQ,UCr8RbU-D7iSvpy0ZO-AasoQ,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json
+account:instagram:inna,talent:inna,instagram,inna,https://www.instagram.com/inna/,212584977,yes,3600726,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:youtube:inna,talent:inna,youtube,INNA,https://www.youtube.com/channel/UCr8RbU-D7iSvpy0ZO-AasoQ,UCr8RbU-D7iSvpy0ZO-AasoQ,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:facebook:inna,talent:inna,facebook,Inna,https://www.facebook.com/Inna/,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:tiktok:inna,talent:inna,tiktok,inna,https://www.tiktok.com/@inna,6627048016098967558,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

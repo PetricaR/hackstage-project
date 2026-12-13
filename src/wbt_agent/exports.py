@@ -47,6 +47,45 @@ def _slide(i: int, layout: str, title: str, **kw) -> dict[str, Any]:
     return {"id": f"s{i}", "layout": layout, "title": title[:120], **{k: v for k, v in kw.items() if v not in (None, [], "")}}
 
 
+SENTIMENTS = (("pozitiv", "pozitive"), ("neutru", "neutre"), ("negativ", "negative"))
+SUBJECTS = (("brand sau campanie", "Despre brand sau campanie"), ("artist sau piesă", "Despre artist sau piesă"), ("altceva", "Altceva"))
+
+
+def reaction_summary(r: dict[str, Any] | None) -> dict[str, Any] | None:
+    """One wording of the audience reaction for chat, PDF, deck and dossier."""
+    if not r:
+        return None
+    n, status = int(r.get("n_comments") or 0), r.get("status")
+    src = r.get("source") or "postările campaniei"
+    if status == "ok":
+        sh = r.get("shares") or {}
+        head = f"{n} comentarii {src}: " + ", ".join(f"{sh[k] * 100:.0f}% {lbl}" for k, lbl in SENTIMENTS if k in sh) + "."
+    elif status == "date_insuficiente":
+        head = f"Date insuficiente: {'un comentariu clar' if n == 1 else f'{n} comentarii clare'} {src}, minimum {r.get('min') or 30}."
+    else:
+        head = "Comentariile nu au fost clasificate încă."
+    subjects = []
+    for k, lbl in SUBJECTS:
+        c = (r.get("by_subject") or {}).get(k) or {}
+        if sum(c.values()):
+            subjects.append({"subject": lbl, "n": sum(c.values()), **{s: int(c.get(s, 0)) for s, _ in SENTIMENTS}})
+    d = r.get("dropped") or {}
+    notes = []
+    if d.get("template"):
+        notes.append(f"{d['template']} comentarii scrise după șablon (concurs sau campanie de comentarii) au fost scoase")
+    if d.get("same_person") or d.get("same_text"):
+        notes.append(f"{int(d.get('same_person', 0)) + int(d.get('same_text', 0))} repetări ale aceleiași persoane sau ale aceluiași text au fost scoase")
+    if r.get("unclear"):
+        notes.append(f"{r['unclear']} comentarii neclare nu intră în procente")
+    closed = [v for v in r.get("videos") or [] if v.get("disabled")]
+    if closed:
+        notes.append(f"{len(closed)} din {len(r.get('videos') or [])} videoclipuri au comentariile închise")
+    if r.get("unavailable"):
+        notes.append(f"{len(r['unavailable'])} videoclipuri au comentariile închise sau indisponibile")
+    notes.append("reacția din comentarii nu e o dovadă a eficienței: arată tonul celor care au comentat, nu al întregului public")
+    return {"status": status, "headline": head, "subjects": subjects, "notes": notes, "method": r.get("method"), "as_of": r.get("as_of")}
+
+
 def deck_from_facts(f: dict[str, Any]) -> dict[str, Any]:
     """A DeckSpec (agent/src/deck-export/deck.ts) for a campaign's facts."""
     slides: list[dict[str, Any]] = []
@@ -93,6 +132,16 @@ def deck_from_facts(f: dict[str, Any]) -> dict[str, Any]:
         rows = [[str(x.get("talent") or ""), str(x.get("platform") or ""), fmt_int(x.get("p25")), fmt_int(x.get("estimate")), fmt_int(x.get("p75"))] for x in fc["items"][:MAX_ROWS]]
         slides.append(_slide(n(), "table", "Estimare înainte de lansare", kicker="ESTIMARE", columns=["Talent", "Platformă", "P25", "Estimare", "P75"], rows=rows,
                              source=f"Metoda: {fc.get('method')}"))
+    rs = reaction_summary(f.get("reaction"))
+    if rs and rs["status"] == "ok":
+        if rs["subjects"]:
+            slides.append(_slide(n(), "chart", "Reacția publicului", kicker="COMENTARII",
+                                 chart={"type": "bar", "categories": [x["subject"] for x in rs["subjects"]],
+                                        "series": [{"name": lbl.capitalize(), "values": [x[k] for x in rs["subjects"]]} for k, lbl in SENTIMENTS]},
+                                 takeaways=[rs["headline"], *rs["notes"][:2]], source=f"Metoda: {rs.get('method') or ''}"[:200],
+                                 notes=rs["notes"][-1]))
+        else:
+            slides.append(_slide(n(), "statement", rs["headline"], kicker="REACȚIA PUBLICULUI", notes="; ".join(rs["notes"])))
     if f.get("awards"):
         slides.append(_slide(n(), "points", "Recunoaștere", kicker="PREMII",
                              points=[{"title": f"{a.get('award_show') or ''} {a.get('year') or ''}".strip()[:70], "text": " · ".join(x for x in [a.get("category"), a.get("level"), a.get("result")] if x)[:220]} for a in f["awards"][:4]]))
@@ -204,11 +253,15 @@ def html_from_facts(f: dict[str, Any]) -> str:
         parts += ["<h2>Estimare înainte de lansare</h2>", _table(["Talent", "Platformă", "P25", "Estimare", "P75", "Postări folosite"],
                                                                  [[x.get("talent"), x.get("platform"), fmt_int(x.get("p25")), fmt_int(x.get("estimate")), fmt_int(x.get("p75")), x.get("n") or ""] for x in fc["items"]], numeric={2, 3, 4}),
                   f'<p class="small">Metoda: {_e(fc.get("method"))}</p>']
-    r = f.get("reaction") or {}
-    if r:
-        parts += ["<h2>Reacția publicului</h2>", f"<p>{_e(r.get('n_comments', 0))} comentarii. "
-                  + (", ".join(f"{_e(k2)}: {v2 * 100:.0f}%" for k2, v2 in (r.get("shares") or {}).items()) if r.get("status") == "ok"
-                     else "Date insuficiente (minimum 30 de comentarii pe postările campaniei)." if r.get("status") == "date_insuficiente" else "Comentariile nu au fost clasificate încă.") + "</p>"]
+    rs = reaction_summary(f.get("reaction"))
+    if rs:
+        parts += ["<h2>Reacția publicului</h2>", f"<p>{_e(rs['headline'])}</p>"]
+        if rs["subjects"]:
+            parts.append(_table(["Despre ce", "Comentarii", "Pozitive", "Neutre", "Negative"],
+                                [[x["subject"], x["n"], x["pozitiv"], x["neutru"], x["negativ"]] for x in rs["subjects"]], numeric={1, 2, 3, 4}))
+        parts.append('<ul class="small">' + "".join(f"<li>{_e(x)}</li>" for x in rs["notes"]) + "</ul>")
+        if rs.get("method"):
+            parts.append(f'<p class="small">Metoda: {_e(rs["method"])} · citit la {_e(rs.get("as_of") or "")}</p>')
     if f.get("awards"):
         parts += ["<h2>Premii</h2>", _table(["Gală", "An", "Categorie", "Nivel", "Rezultat"],
                                             [[_link(a.get("source_url"), a.get("award_show") or ""), a.get("year") or "", a.get("category") or "", a.get("level") or "", a.get("result") or ""] for a in f["awards"]])]

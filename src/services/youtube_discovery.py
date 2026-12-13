@@ -68,6 +68,26 @@ def iso_duration_s(d: str | None) -> int | None:
     return ((days * 24 + h) * 60 + mi) * 60 + s
 
 
+class _Reading:
+    """When the data of one block was really fetched: a cached answer can be up to 7 days old."""
+
+    def __init__(self, client: "YouTubeClient"):
+        self._client, self._oldest = client, None
+
+    def __enter__(self) -> "_Reading":
+        self._client._readings.append(self)
+        return self
+
+    def __exit__(self, *_exc) -> None:
+        self._client._readings.remove(self)
+
+    def note(self, t: datetime) -> None:
+        self._oldest = min(self._oldest or t, t)
+
+    def at(self, default: datetime) -> str:
+        return (self._oldest or default).isoformat()
+
+
 class YouTubeClient:
     def __init__(
         self,
@@ -86,6 +106,10 @@ class YouTubeClient:
         self.clock = clock
         self.spent = 0  # units spent by this client (this run)
         self.calls = 0
+        self._readings: list[_Reading] = []
+
+    def reading(self) -> _Reading:
+        return _Reading(self)
 
     # ------------------------------------------------------------------------------ plumbing
 
@@ -118,6 +142,8 @@ class YouTubeClient:
             hit = json.loads(path.read_text(encoding="utf-8"))
             fetched = parse_time(hit.get("fetched_at"))
             if fetched and self.clock() - fetched < timedelta(days=CACHE_DAYS):
+                for r in self._readings:
+                    r.note(fetched)
                 return hit["data"]
         self._charge(COST[endpoint])
         self.calls += 1

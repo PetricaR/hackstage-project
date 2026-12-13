@@ -1,0 +1,36 @@
+source_id,relationship_type,target_id,role,properties,campaign_id,valid_from,valid_to,evidence_url,evidence_type,confidence,notes
+campaign:friends-of-bt,FOR_BRAND,brand:banca-transilvania,main_sponsor,UNKNOWN,campaign:friends-of-bt,2020-11-18,2026-12-31,https://www.wbt.ro/projects,agency_portfolio,CONFIRMED,Main campaign owner
+campaign:friends-of-bt,RUN_BY,brand:banca-transilvania,advertiser,UNKNOWN,campaign:friends-of-bt,2020-11-18,2026-12-31,https://www.bancatransilvania.ro/Regulament-Campanie-BT-Pay-Invite-a-Friend.pdf,official_rules,CONFIRMED,Advertiser and organizer
+agency:wbt,CREDITED_ON,campaign:friends-of-bt,talent,UNKNOWN,campaign:friends-of-bt,2020-11-18,2026-12-31,https://www.wbt.ro/projects,agency_portfolio,CONFIRMED,Managed the talent network
+company:global-records,CREDITED_ON,campaign:friends-of-bt,talent,UNKNOWN,campaign:friends-of-bt,2020-11-18,2026-12-31,https://www.wbt.ro/projects,agency_portfolio,CONFIRMED,Listed in global records portfolio
+agency:vitrina-advertising,CREDITED_ON,campaign:friends-of-bt,experiential,UNKNOWN,campaign:friends-of-bt,2021-01-01,2021-12-31,https://vitrina.ro/en/2021-year-in-review-en/,agency_portfolio,CONFIRMED,Executed BT Wild Space
+talent:alina-ceusan,PARTICIPATED_IN,campaign:friends-of-bt,face_of_campaign,deliverables=social_posts;podcast_guest,campaign:friends-of-bt,2022-11-01,2026-12-31,https://www.concursuri.biz/concurs-banca-transilvania-alina-ceusan/,news,CONFIRMED,Lead ambassador
+talent:carmen-grebenisan,PARTICIPATED_IN,campaign:friends-of-bt,content_creator,deliverables=social_posts,campaign:friends-of-bt,2020-12-03,2025-10-31,https://www.bancatransilvania.ro/Regulament-Concurs-Carmen-Grebenisan.pdf,official_rules,CONFIRMED,Giveaway host
+talent:andi-moisescu,PARTICIPATED_IN,campaign:friends-of-bt,host/presenter,deliverables=podcast_host,campaign:friends-of-bt,2022-11-01,2026-11-30,https://www.youtube.com/watch?v=WV_45XnoVDE,brand_post,CONFIRMED,Host of BT Talks
+talent:jorge,PARTICIPATED_IN,campaign:friends-of-bt,host/presenter,deliverables=podcast_host,campaign:friends-of-bt,2023-08-01,2023-08-31,https://www.youtube.com/watch?v=-2Mo1PPwfe4,news,CONFIRMED,Host of podcast sponsored by BT
+talent:sebastian-dobrincu,PARTICIPATED_IN,campaign:friends-of-bt,guest,deliverables=podcast_guest,campaign:friends-of-bt,2023-08-01,2023-08-31,https://www.youtube.com/watch?v=-2Mo1PPwfe4,news,CONFIRMED,Guest on podcast
+talent:alina-ceusan,REPRESENTED_BY,agency:wbt,UNKNOWN,exclusive=yes,UNKNOWN,UNKNOWN,UNKNOWN,https://globaltalentunited.com/talents/alina-ceusan/,agency_portfolio,CONFIRMED,Managed by WBT
+person:ingrid-bianca-mihai,WORKS_AT,agency:wbt,UNKNOWN,title=booking agent,UNKNOWN,UNKNOWN,UNKNOWN,https://globaltalentunited.com/talents/alina-ceusan/,agency_portfolio,CONFIRMED,Agent for Alina
+person:sergiu-mircea,WORKS_AT,brand:banca-transilvania,UNKNOWN,title=Executive Director Marketing,UNKNOWN,UNKNOWN,UNKNOWN,https://www.revistabiz.ro/sergiu-mircea-banca-transilvania-la-intersectia-dintre-business-si-marketing/,news,CONFIRMED,CMO at BT
+person:catalin-caragea,WORKS_AT,brand:banca-transilvania,UNKNOWN,title=Deputy CEO Risk,UNKNOWN,UNKNOWN,UNKNOWN,https://elucidate.co/directory/person/catalin-caragea-01186422673a,news,CONFIRMED,Executive at BT
+person:ionut-stanimir,WORKS_AT,brand:bcr,UNKNOWN,title=Chief Brand Officer,UNKNOWN,UNKNOWN,UNKNOWN,https://www.zf.ro/banci-si-asigurari/romania-bancara-impartita-intre-doua-lumi-clienti-digitalizati-cei-23167646,news,CONFIRMED,Executive at BCR
+person:sergiu-mircea,CREDITED_PERSON_ON,campaign:friends-of-bt,UNKNOWN,role=decision_maker,campaign:friends-of-bt,2020-11-18,2026-12-31,https://www.revistabiz.ro/sergiu-mircea-banca-transilvania-la-intersectia-dintre-business-si-marketing/,news,CONFIRMED,Lead marketer for the bank
+brand:banca-transilvania,SPONSORS,festival:untold,UNKNOWN,level=UNKNOWN,campaign:friends-of-bt,2021-01-01,2026-12-31,https://vitrina.ro/en/2021-year-in-review-en/,agency_portfolio,CONFIRMED,Venue for BT Wild Space
+brand:banca-transilvania,SPONSORS,festival:electric-castle,UNKNOWN,level=UNKNOWN,campaign:friends-of-bt,2021-01-01,2021-12-31,https://vitrina.ro/en/2021-year-in-review-en/,agency_portfolio,CONFIRMED,Venue for BT Wild Space
+brand:banca-transilvania,SPONSORS,event:digital-divas-2023,UNKNOWN,level=UNKNOWN,UNKNOWN,2023-01-01,2023-12-31,https://luxury.ro/09/cei-mai-indragiti-creatori-au-fost-premiati-la-gala-digital-divas-awards-2023/,news,CONFIRMED,Sponsor of the event
+event:digital-divas-2023,ORGANIZED_BY,agency:evensys,UNKNOWN,UNKNOWN,UNKNOWN,2023-01-01,2023-12-31,https://luxury.ro/09/cei-mai-indragiti-creatori-au-fost-premiati-la-gala-digital-divas-awards-2023/,news,CONFIRMED,Organizer of the event
+talent:alina-ceusan,COLLABORATED_WITH,talent:carmen-grebenisan,UNKNOWN,context=content,UNKNOWN,UNKNOWN,UNKNOWN,https://2021.romaniancreativeweek.ro/en/advertising-en/content-creators-en/alina-ceusan-en/,news,CONFIRMED,Co-founders of INFSD
+talent:alina-ceusan,HAS_ACCOUNT,account:instagram:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.concursuri.biz/concurs-banca-transilvania-alina-ceusan/,news,CONFIRMED,Primary IG
+talent:alina-ceusan,HAS_ACCOUNT,account:youtube:aceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://vidiq.com/youtube-stats/channel/@aceusan/,third_party_tracker,CONFIRMED,Primary YT
+brand:banca-transilvania,HAS_ACCOUNT,account:instagram:banca_transilvania,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://bestdev.ro/search,news,CONFIRMED,Primary IG
+brand:bcr,COMPETES_WITH,brand:banca-transilvania,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.zf.ro/banci-si-asigurari/romania-bancara-impartita-intre-doua-lumi,news,CONFIRMED,Direct banking competitors
+brand:ing,COMPETES_WITH,brand:banca-transilvania,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.iqads.ro/articol/24903/6-ani-de-campanii-ing-cu-cap,news,CONFIRMED,Direct banking competitors
+brand:raiffeisen-bank,COMPETES_WITH,brand:banca-transilvania,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://ro.scribd.com/document/695646140/Regulamentul-Campaniei-Member-Get-Member,news,CONFIRMED,Direct banking competitors
+brand:dior-beauty,IN_GROUP,group:lvmh,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:handm,IN_GROUP,group:h-m-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:mac-cosmetics,IN_GROUP,group:the-estee-lauder-companies,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:kerastase,IN_GROUP,group:l-oreal,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:bcr,IN_GROUP,group:erste-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:ing,IN_GROUP,group:ing-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:raiffeisen-bank,IN_GROUP,group:raiffeisen-bank-international,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,CONFIRMED,Parent group
+brand:ing,CLIENT_OF,agency:cap,UNKNOWN,services=creative,UNKNOWN,2017-01-01,2023-12-31,https://www.iqads.ro/articol/24903/6-ani-de-campanii-ing-cu-cap,news,CONFIRMED,CAP managed ING retail account for 6 years

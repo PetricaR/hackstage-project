@@ -6,28 +6,29 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 4 |
+| `accounts.csv` | 6 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 4 |
-| `entities.csv` | 41 |
+| `entities.csv` | 46 |
 | `events.csv` | 1 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 3 |
 | `kpis.csv` | 0 |
 | `people.csv` | 3 |
-| `relationships.csv` | 30 |
+| `relationships.csv` | 33 |
 | `songs.csv` | 1 |
 | `sources.csv` | 7 |
-| `talent_brand_history.csv` | 13 |
+| `talent_brand_history.csv` | 16 |
 | `talents.csv` | 4 |
 | `timeline.csv` | 4 |
 
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-RM-UNTOLD` → `campaign:how-are-you-feeling-untold-cum-te-simti-untold` (campaign_key)
+- `campaign:how-are-you-feeling-untold-cum-te-simti-untold` → `campaign:how-are-you-feeling-untold-cum-te-simti-untold` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (6)
 - entities.csv: brand:avon (https://bookingagentinfo.com/celebrity/irina-rimes/endorseme)
@@ -62,19 +63,25 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (12)
+## Added from the graph (18)
 - account instagram:irinarimes for talent:irina-rimes (+followers)
-- account tiktok:irinarimes for talent:irina-rimes
 - account youtube:irinarimesofficial for talent:irina-rimes
+- account facebook:IrinaRimesOficial for talent:irina-rimes
+- account tiktok:irinarimes for talent:irina-rimes
 - talent:irina-rimes REPRESENTED_BY agency:wbt
 - talent:irina-rimes WORKED_WITH brand:banca-transilvania
-- talent:irina-rimes WORKED_WITH brand:lidl
-- talent:irina-rimes WORKED_WITH brand:iqos
 - talent:irina-rimes WORKED_WITH brand:daar-lab-created-diamonds
+- talent:irina-rimes WORKED_WITH brand:lidl
 - talent:irina-rimes WORKED_WITH brand:tuborg
 - talent:irina-rimes WORKED_WITH brand:emag
 - talent:irina-rimes WORKED_WITH brand:lego
+- talent:irina-rimes WORKED_WITH brand:iqos
+- talent:irina-rimes WORKED_WITH brand:spotify
+- talent:irina-rimes WORKED_WITH brand:regina-maria
+- account tiktok:mariusmoga for talent:marius-moga
 - account instagram:iammariusmoga for talent:marius-moga (+followers)
+- talent:marius-moga SIGNED_TO company:demoga-music
+- talent:marius-moga WORKED_WITH brand:regina-maria
 
 ## Entities added for referenced IDs
 - agency:wbt (from graph)
@@ -84,10 +91,15 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:iqos (from graph)
 - brand:lego (from graph)
 - brand:lidl (from graph)
+- brand:spotify (from graph)
 - brand:tuborg (from graph)
+- company:demoga-music (from graph)
+- group:banca-transilvania-group (from graph)
 - group:carlsberg-group (from graph)
+- group:daar (from graph)
 - group:philip-morris-international (from graph)
 - group:schwarz-group (from graph)
+- group:spotify (from graph)
 - group:the-coca-cola-company (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)

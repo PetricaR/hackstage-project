@@ -1,0 +1,29 @@
+source_id,relationship_type,target_id,role,properties,campaign_id,valid_from,valid_to,evidence_url,evidence_type,confidence,notes
+campaign:alina-ceusan-x-avon,FOR_BRAND,brand:avon,main_sponsor,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Campaign ran in Summer 2019
+campaign:alina-ceusan-x-avon,RUN_BY,company:avon-romania,advertiser,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Avon legal entity in Romania
+campaign:alina-ceusan-x-avon,RUN_BY,company:buzz-store-srl,organizer,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Buzzstore facilitated the 350 micro influencers
+agency:buzzstore,CREDITED_ON,campaign:alina-ceusan-x-avon,experiential,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Executed the WOM campaign
+agency:wbt,CREDITED_ON,campaign:alina-ceusan-x-avon,talent,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://globaltalentunited.com/campaigns/,agency_portfolio,CONFIRMED,Represented Alina Ceusan
+talent:alina-ceusan,PARTICIPATED_IN,campaign:alina-ceusan-x-avon,face_of_campaign,deliverables=YouTube Tutorial,UNKNOWN,2019-06-11,2019-07-16,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Starred in hero content video
+talent:roxana-minea,PARTICIPATED_IN,campaign:alina-ceusan-x-avon,content_creator,deliverables=Makeup demonstration,UNKNOWN,2019-06-11,2019-07-16,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Makeup artist in the hero video
+talent:alina-ceusan,WORKED_WITH,brand:sephora,campaign,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=9fetCmRFil8,talent_post,CONFIRMED,Multiple mentions and events across years
+talent:alina-ceusan,WORKED_WITH,brand:mac-cosmetics,event,UNKNOWN,UNKNOWN,2025-12-01,2025-12-31,https://www.youtube.com/watch?v=9fetCmRFil8,news,CONFIRMED,MAC and NISSA event
+talent:alina-ceusan,WORKED_WITH,brand:maybelline,sponsored_post,UNKNOWN,UNKNOWN,2024-08-01,2024-08-31,https://www.tiktok.com/@alinaceusan/video/7408134503694224672,talent_post,CONFIRMED,Paid TikTok post for brow gel
+talent:alina-ceusan,WORKED_WITH,brand:dior-beauty,sponsored_post,UNKNOWN,UNKNOWN,2025-10-30,2025-10-30,https://www.tiktok.com/@alinaceusan/video/7567179554280738070,talent_post,CONFIRMED,Dior Rose Star fragrance promo
+talent:alina-ceusan,WORKED_WITH,brand:rimmel-london,campaign,UNKNOWN,UNKNOWN,2019-04-16,2019-04-16,https://www.youtube.com/watch?v=0zVAVlCpohE,talent_post,CONFIRMED,YouTube review of Lasting Radiance
+talent:alina-ceusan,REPRESENTED_BY,agency:wbt,UNKNOWN,exclusive=unknown,UNKNOWN,UNKNOWN,UNKNOWN,https://globaltalentunited.com/talents/alina-ceusan/,agency_portfolio,CONFIRMED,Listed on roster
+talent:alina-ceusan,HAS_ACCOUNT,account:instagram:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.instagram.com/alinaceusan/,agency_portfolio,CONFIRMED,UNKNOWN
+brand:avon,HAS_ACCOUNT,account:youtube:avon-space,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,UNKNOWN
+brand:avon,CREATED,content:yt-4d3kkmngazw,UNKNOWN,UNKNOWN,campaign:alina-ceusan-x-avon,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Official campaign video
+content:yt-4d3kkmngazw,PROMOTES,brand:avon,UNKNOWN,promotion_type=brand_owned,UNKNOWN,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Posted on brand channel
+content:yt-4d3kkmngazw,PART_OF_CAMPAIGN,campaign:alina-ceusan-x-avon,UNKNOWN,UNKNOWN,UNKNOWN,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Core campaign asset
+person:stela-toderascu,WORKS_AT,company:avon-romania,UNKNOWN,title=Senior Manager Commercial Marketing,UNKNOWN,2019-01-01,2019-12-31,https://www.thewoman.ro/interviu-avon/,news,CONFIRMED,Employed during campaign year
+campaign:alina-ceusan-x-avon,IN_MARKET,market:ro,UNKNOWN,UNKNOWN,UNKNOWN,2019-06-11,2019-07-16,https://old.buzzstore.ro/campanii/avon-festivallook/,agency_portfolio,CONFIRMED,Executed in Romania
+talent:alina-ceusan,COLLABORATED_WITH,talent:roxana-minea,UNKNOWN,context=content,campaign:alina-ceusan-x-avon,2019-06-20,2019-06-20,https://www.youtube.com/watch?v=4D3kKmnGAzw,brand_post,CONFIRMED,Joint video tutorial
+talent:alina-ceusan,WON_AWARD,award:digital-divas-2023,UNKNOWN,result=win,UNKNOWN,2023-09-07,2023-09-07,https://digitaldivasawards.ro/the-digital-diva-of-the-year/,news,CONFIRMED,Gold Award winner
+brand:sephora,COMPETES_WITH,brand:avon,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,ESTIMATED,Both operate in cosmetics retail
+brand:mac-cosmetics,COMPETES_WITH,brand:avon,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,ESTIMATED,Both operate in cosmetics
+brand:maybelline,COMPETES_WITH,brand:avon,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,other,ESTIMATED,Both operate in mass cosmetics
+talent:alina-ceusan,HAS_ACCOUNT,account:youtube:aceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:facebook:alina.ceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:alina-ceusan,HAS_ACCOUNT,account:tiktok:alinaceusan,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN

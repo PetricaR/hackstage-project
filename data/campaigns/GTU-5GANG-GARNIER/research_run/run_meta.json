@@ -1,0 +1,46 @@
+{
+  "campaign_id": "GTU-5GANG-GARNIER",
+  "campaign_title": "5Gang x Garnier x Graure",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:25:20+00:00",
+  "interaction_id": "v1_Chcwc2tkYV9ITkJQeTBrZFVQaHZPR3NBcxIXMHNrZGFfSE5CUHkwa2RVUGh2T0dzQXM",
+  "finished_at": "2026-12-12T22:35:15+00:00",
+  "elapsed_seconds": 595.4,
+  "status": "completed",
+  "chars": 60931,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 3
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:5gang-x-garnier-x-graure",
+    "ids_mapped": 1,
+    "rows_excluded": 18,
+    "confidence_downgraded": 17,
+    "graph_enrichments": 14,
+    "entities_added": 15,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

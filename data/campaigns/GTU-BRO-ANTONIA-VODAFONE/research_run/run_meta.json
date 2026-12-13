@@ -1,0 +1,46 @@
+{
+  "campaign_id": "GTU-BRO-ANTONIA-VODAFONE",
+  "campaign_title": "BRomania x Antonia x Vodafone",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:24:42+00:00",
+  "interaction_id": "v1_ChdyTWtkYV9hTEktdjd4czBQZ2FUMWdBVRIXck1rZGFfYUxJLXY3eHMwUGdhVDFnQVU",
+  "finished_at": "2026-12-12T22:33:47+00:00",
+  "elapsed_seconds": 545.1,
+  "status": "completed",
+  "chars": 64779,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 6
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:bromania-x-antonia-x-vodafone",
+    "ids_mapped": 1,
+    "rows_excluded": 14,
+    "confidence_downgraded": 2,
+    "graph_enrichments": 16,
+    "entities_added": 16,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

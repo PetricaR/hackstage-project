@@ -1,0 +1,51 @@
+{
+  "campaign_id": "GR19-LIDL-POEM",
+  "campaign_title": "Viața de familie nu e cum te aștepți. E mai tare",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:25+00:00",
+  "interaction_id": "v1_ChdRc2NkYS1UU0xjdW9rZFVQOVl5bjRBdxIXUXNjZGEtVFNMY3Vva2RVUDlZeW40QXc",
+  "finished_at": "2026-12-12T22:23:19+00:00",
+  "elapsed_seconds": 534.6,
+  "status": "completed",
+  "chars": 70716,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "table_issues": {
+    "competitor_campaigns.csv": "header has 11 fields; mismatched rows: row 5: 10"
+  },
+  "youtube_videos": {
+    "ok": 1,
+    "missing": 0,
+    "unreadable": 4
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare",
+    "ids_mapped": 4,
+    "rows_excluded": 8,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 15,
+    "entities_added": 11,
+    "unresolved_ids": [
+      "market:si"
+    ],
+    "shape_repairs": []
+  }
+}

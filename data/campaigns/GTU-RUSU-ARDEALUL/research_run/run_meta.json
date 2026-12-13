@@ -1,0 +1,51 @@
+{
+  "campaign_id": "GTU-RUSU-ARDEALUL",
+  "campaign_title": "Ionut Rusu x Pate Ardealul",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:25:20+00:00",
+  "interaction_id": "v1_ChcwOGtkYThDOURNcURrZFVQdDUyeXFRcxIXMDhrZGE4QzlETXFEa2RVUHQ1MnlxUXM",
+  "finished_at": "2026-12-12T22:34:38+00:00",
+  "elapsed_seconds": 558.0,
+  "status": "completed",
+  "chars": 52584,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "table_issues": {
+    "relationships.csv": "header has 12 fields; mismatched rows: row 11: 11, row 12: 11, row 13: 11, row 17: 11, row 18: 11, row 19: 11"
+  },
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 5
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:ionut-rusu-x-pate-ardealul",
+    "ids_mapped": 1,
+    "rows_excluded": 10,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 1,
+    "entities_added": 1,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

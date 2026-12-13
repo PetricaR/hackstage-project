@@ -1,0 +1,46 @@
+{
+  "campaign_id": "GR22-BUZZHOUSE-W2",
+  "campaign_title": "Buzz House Winter Edition (second edition)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:35:40+00:00",
+  "interaction_id": "v1_ChdQOHdkYV9xU0VycmQ3TThQMTh5WjRRbxIXUDh3ZGFfcVNFcnJkN004UDE4eVo0UW8",
+  "finished_at": "2026-12-12T22:44:18+00:00",
+  "elapsed_seconds": 517.2,
+  "status": "completed",
+  "chars": 60838,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 1
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:buzz-house-winter-edition-second-edition",
+    "ids_mapped": 1,
+    "rows_excluded": 6,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 41,
+    "entities_added": 23,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

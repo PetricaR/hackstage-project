@@ -324,10 +324,12 @@ def render_markdown(wf: dict[str, Any]) -> str:
                 lines.append(f"| ~~{c['name']}~~ | {c.get('score')} | {', '.join(c.get('brands', []))} | conflict |")
             if data.get("shortlist"):
                 ext = data.get("external") or {}
-                lines += ["", f"**Shortlist:** {', '.join(ext[i]['name'] + ' (YouTube, din afara rosterului, de contactat)' if i in ext else kg.name(i) for i in data['shortlist'])}"]
+                where = {i: "Instagram" if i.startswith("instagram:") else "YouTube" for i in ext}
+                lines += ["", f"**Shortlist:** {', '.join(ext[i]['name'] + f' ({where[i]}, din afara rosterului, de contactat)' if i in ext else kg.name(i) for i in data['shortlist'])}"]
                 if ext:
-                    lines += ["", "_Talente externe găsite cu Radarul YouTube: scoruri calculate de WBT din date publice YouTube, nu de YouTube._",
-                              *[f"- [{x['name']}]({x['url']})" for x in ext.values()]]
+                    for site in sorted(set(where.values()), reverse=True):
+                        lines += ["", f"_Talente externe găsite cu Radarul {site}: scoruri calculate de WBT din date publice {site}, nu de {site}._"]
+                    lines += [*[f"- [{x['name']}]({x['url']})" for x in ext.values()]]
             lines.append("")
         elif data and sid != "report":
             lines += [_md_value({k: v for k, v in data.items() if k not in ("kg",)}), ""]

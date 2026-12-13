@@ -1,0 +1,48 @@
+{
+  "campaign_id": "WBT-IRINA-AVON",
+  "campaign_title": "IRINA RIMES X AVON (Brand Ambassador)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:24+00:00",
+  "interaction_id": "v1_ChdRc2NkYTZMdElNWDYyOG9Qdk9fdG9BURIXUXNjZGE2THRJTVg2MjhvUHZPX3RvQVE",
+  "finished_at": "2026-12-12T22:23:34+00:00",
+  "elapsed_seconds": 549.6,
+  "status": "completed",
+  "chars": 77909,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 6
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:irina-rimes-x-avon-brand-ambassador",
+    "ids_mapped": 1,
+    "rows_excluded": 19,
+    "confidence_downgraded": 3,
+    "graph_enrichments": 10,
+    "entities_added": 16,
+    "unresolved_ids": [
+      "talent:alex-cotoi"
+    ],
+    "shape_repairs": []
+  }
+}

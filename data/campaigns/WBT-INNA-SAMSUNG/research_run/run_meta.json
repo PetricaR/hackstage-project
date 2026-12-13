@@ -1,0 +1,48 @@
+{
+  "campaign_id": "WBT-INNA-SAMSUNG",
+  "campaign_title": "INNA X SAMSUNG (Brand Ambassador)",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:14:24+00:00",
+  "interaction_id": "v1_ChdRc2NkYV9IYkdMck1rZFVQanUzV3FBbxIXUXNjZGFfSGJHTHJNa2RVUGp1M1dxQW8",
+  "finished_at": "2026-12-12T22:23:47+00:00",
+  "elapsed_seconds": 563.0,
+  "status": "completed",
+  "chars": 66655,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [
+    "report/images/viz_02.png"
+  ],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 2
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:inna-x-samsung-brand-ambassador",
+    "ids_mapped": 1,
+    "rows_excluded": 8,
+    "confidence_downgraded": 0,
+    "graph_enrichments": 9,
+    "entities_added": 6,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

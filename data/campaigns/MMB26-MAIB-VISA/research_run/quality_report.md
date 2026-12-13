@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-MAIB-VISA` → `campaign:maib-visa-electric-spring` (campaign_key)
+- `campaign:maib-visa-electric-spring` → `campaign:maib-visa-electric-spring` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (5)
 - entities.csv: agency:uta (https://bookingagentinfo.com/celebrity/morten/)
@@ -101,8 +102,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (4)
+- account instagram:andrew_rayel for talent:andrew-rayel
+- account youtube:AndrewRayel for talent:andrew-rayel
+- account instagram:mortenofficial for talent:morten
+- account instagram:younamusic for talent:youna
 
 ## Entities added for referenced IDs
 - none

@@ -3,7 +3,8 @@
     python pipelines/campaign_research/cloud_job/launch.py                    # every campaign without a local data/campaigns/<id>/ folder
     python pipelines/campaign_research/cloud_job/launch.py --ids GR19-LIDL-POEM WBT-FUGITI
     python pipelines/campaign_research/cloud_job/launch.py --dry-run
-    python pipelines/campaign_research/cloud_job/launch.py --sync             # copy the bucket's folders back into data/campaigns/
+    python pipelines/campaign_research/cloud_job/launch.py --sync             # download campaigns that have no local folder yet
+    python pipelines/campaign_research/cloud_job/launch.py --sync --ids WBT-FUGITI   # download these, overwriting local files
 
 Tasks are safe to retry (see main.py). Outputs: gs://$BUCKET/data_campaigns/<campaign_id>/
 """
@@ -27,12 +28,9 @@ def main() -> int:
     ap.add_argument("--job", default="campaign-research")
     ap.add_argument("--bucket", default=None, help="default <project>-campaign-research")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--sync", action="store_true", help="download gs://<bucket>/data_campaigns into data/campaigns/")
+    ap.add_argument("--sync", action="store_true", help="download missing campaign folders (or --ids) into data/campaigns/")
     a = ap.parse_args()
     bucket = a.bucket or f"{a.project}-campaign-research"
-
-    if a.sync:
-        return subprocess.call(["gcloud", "storage", "rsync", "-r", f"gs://{bucket}/data_campaigns", str(DATA)])
 
     known = [r["campaign_id"] for r in csv.DictReader(open(DATA / "campaigns.csv", encoding="utf-8"))]
     ids = a.ids or [c for c in known if not (DATA / c).is_dir()]
@@ -43,6 +41,15 @@ def main() -> int:
     if not ids:
         print("Nothing to run")
         return 0
+    if a.sync:  # never touches existing local folders unless named in --ids: they hold manual curation
+        print(f"{len(ids)} campaigns:", " ".join(ids))
+        rc = 0
+        for c in ids:
+            if a.dry_run:
+                continue
+            (DATA / c).mkdir(parents=True, exist_ok=True)
+            rc |= subprocess.call(["gcloud", "storage", "rsync", "-r", f"gs://{bucket}/data_campaigns/{c}", str(DATA / c)])
+        return rc
     cmd = ["gcloud", "run", "jobs", "execute", a.job, "--project", a.project, "--region", a.region,
            "--tasks", str(len(ids)), "--update-env-vars", "^@^CAMPAIGN_IDS=" + ",".join(ids), "--async"]
     print(f"{len(ids)} campaigns:", " ".join(ids))

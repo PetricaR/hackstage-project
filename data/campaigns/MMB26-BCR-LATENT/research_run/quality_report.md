@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 0 |
+| `accounts.csv` | 1 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 2 |
@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 4 |
 | `kpis.csv` | 4 |
 | `people.csv` | 17 |
-| `relationships.csv` | 26 |
+| `relationships.csv` | 28 |
 | `songs.csv` | 2 |
 | `sources.csv` | 6 |
 | `talent_brand_history.csv` | 3 |
@@ -26,8 +26,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (3)
+- `campaign:latent-giving-a-generation-its-own-voice` → `campaign:latent-giving-a-generation-its-own-voice` (campaign_key)
 - `campaign:MMB26-BCR-LATENT` → `campaign:latent-giving-a-generation-its-own-voice` (campaign_key)
+- `company:multimedia-est` → `company:multi-media-est` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
 - none
@@ -82,8 +84,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (2)
+- account youtube:Cojo10KYU for talent:cojo
+- talent:cojo SIGNED_TO company:10kyu-studios
 
 ## Entities added for referenced IDs
 - none

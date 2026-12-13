@@ -244,6 +244,11 @@ Rules:
 - KPIs and financials: only figures of this campaign and this edition. No proxy figures from other years and no rows without a value (put those in `gaps.csv`). A shortlist has no Gold/Silver/Bronze level.
 - CREDITED_PERSON_ON: only people who worked on the campaign. Award jury members, speakers and executives who were not involved are not campaign participants; record them in `people.csv` with `campaign_role` = `jury` or `none`, and do not link them to the campaign.
 - Keep every award, nomination and shortlist mentioned in the Campaign Input, even if you only confirm it from that source.
+- **Minors:** pupils, school bands' individual members, and entrants or laureates of school or youth contests are usually minors. Record only counts (KPIs); never put their names in talents, people, accounts or any ID list. A school band may be recorded as a band, without member names.
+- **Brand history needs both names in one source.** Every `talent_brand_history` row needs a page that names this talent and this brand in the same partnership. The sponsor of a talent's show, festival or project is a brand of its own; check it, do not assume it is the campaign brand. A page that does not mention the talent (an awards list, a tracker you could not open) is no evidence.
+- **Who is in a video is what the video says.** The creator or performer of a video is the name in its title, description or credits. If the title names someone else (another stage name, another artist), use that name, not the one from an article.
+- **Programme campaigns** (mentorship programmes, school programmes, writing camps run over several years): record each edition or chapter separately with its own dates, participants and figures; never merge one edition's figures into another.
+- Copy credit lines with their official spelling; a misspelling in an awards list is never an alias.
 
 ## 7. ENTITY IDS AND DEDUPLICATION
 

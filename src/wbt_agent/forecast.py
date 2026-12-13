@@ -2,23 +2,30 @@
 
 The local method, which runs without BigQuery: a post's estimate is the median views of the creator's unpaid
 posts on that platform and format, with P25–P75 as the range. A BigQuery ML model (AI.PREDICT) may replace it
-only when it beats this method on the same held-out posts (bq_ml.py); `evaluate()` is that yardstick.
+only when it beats this method on the same held-out posts. pipelines/forecast/compare_ai_predict.py runs that
+test on `backtest_folds()`; on 2026-12-13 the model did not win, so the local method is the one in use.
 
 Views grow after publication, so history uses only posts read at least SETTLED_DAYS after they went out, when
 there are enough of them. Nothing here calls a model or the network.
 """
 from __future__ import annotations
 
+import json
+import math
 import re
 import statistics
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from functools import lru_cache
+from itertools import pairwise
 from typing import Any
 
+from services import paths
 from wbt_agent.kg import get_kg
 from wbt_agent.market import MIN_BASELINE, Market, Post, get_market, platform
 
 SETTLED_DAYS = 30
+FOLDS = (0.55, 0.70, 0.85, 1.0)
+COMPARISON = paths.DATA / "forecast" / "model_comparison.json"
 METHOD = ("Mediana vizualizărilor din postările neplătite ale creatorului, pe aceeași platformă și același format "
           f"(intervalul: P25–P75), doar postări citite la cel puțin {SETTLED_DAYS} de zile de la publicare când sunt "
           f"cel puțin {MIN_BASELINE}. Estimarea e pentru o postare; totalul livrabilului = estimarea × numărul de postări.")
@@ -126,35 +133,70 @@ def forecast(deliverables: list[dict[str, Any]], m: Market | None = None) -> dic
                           "n": e["n"], "same_format": e["same_format"], "settled": e["settled"]})
     total = {k: sum(x[k] for x in items) for k in ("p25", "estimate", "p75")} if items else None
     return {"method": METHOD, "method_id": "local_median", "items": items, "skipped": skipped, "total": total,
-            "evaluation": evaluate(), "as_of": datetime.now(UTC).date().isoformat()}
+            "evaluation": evaluate(), "model_comparison": model_comparison(), "as_of": datetime.now(UTC).date().isoformat()}
+
+
+def _features(p: Post, hist: list[Post]) -> dict[str, Any] | None:
+    """What was known about a post before it went out, in logs: the creator's history up to then."""
+    same = [h for h in hist if h.format_class == p.format_class]
+    use = same if len(same) >= MIN_BASELINE else hist
+    if len(use) < MIN_BASELINE:
+        return None
+    r = _range([h.views for h in use])
+    recent = sorted(hist, key=lambda h: h.published)[-5:]
+    return {"platform": p.platform, "format": p.format_class, "log_median": math.log(r["estimate"]),
+            "iqr": math.log(r["p75"]) - math.log(r["p25"]), "n_hist": len(use),
+            "log_recent": statistics.median(math.log(h.views) for h in recent),
+            "month": p.published.month, "age_days": p.age_days(), "label": math.log(p.views),
+            "_id": p.id, "_date": p.published.isoformat(), "_weekday": p.published.weekday(),
+            "_gap": (p.published - recent[-1].published).days, "_creator": p.creator, "_p25": r["p25"], "_p75": r["p75"]}
+
+
+@lru_cache(maxsize=1)
+def backtest_folds() -> list[dict[str, Any]]:
+    """Three splits in time over the settled, unpaid posts of every creator with enough history. Test posts
+    come after the cut and see only the history from before it, as when a campaign is planned."""
+    by: dict[tuple[str, str], list[Post]] = {}
+    for p in get_market().posts.values():
+        if (p.creator or "").startswith("talent:") and p.views and not p.paid and p.published and (p.age_days() or 0) >= SETTLED_DAYS:
+            by.setdefault((p.creator, p.platform), []).append(p)
+    rows = []
+    for ps in by.values():
+        for p in ps:
+            f = _features(p, [h for h in ps if h.published < p.published])
+            if f:
+                rows.append((p, ps, f))
+    rows.sort(key=lambda r: (r[0].published, r[0].id))
+    folds = []
+    for a, b in pairwise(FOLDS):
+        if not rows:
+            break
+        cut = rows[int(len(rows) * a)][0].published
+        end = rows[int(len(rows) * b)][0].published if b < 1 else date.max
+        test = [f for p, ps, _ in rows if cut <= p.published < end
+                and (f := _features(p, [h for h in ps if h.published < cut]))]
+        folds.append({"cut": cut.isoformat(), "train": [f for p, _, f in rows if p.published < cut], "test": test})
+    return folds
 
 
 @lru_cache(maxsize=1)
 def evaluate() -> dict[str, Any]:
-    """How the local method did on posts it had not seen: for every creator and platform, the latest post read
-    at least SETTLED_DAYS after it went out is predicted from the posts before it (a split in time)."""
-    m = get_market()
-    hits = 0
-    errors: list[float] = []
-    for (creator, plat), pids in m.by_creator.items():
-        if not creator.startswith("talent:"):
-            continue
-        dated = sorted((p for p in m.creator_posts(creator, plat) if p.published and (p.age_days() or 0) >= SETTLED_DAYS),
-                       key=lambda p: p.published)
-        if len(dated) <= MIN_BASELINE:
-            continue
-        test = dated[-1]
-        use, _ = _history(m, creator, plat, test.format_class, before=test.published)
-        vals = [p.views for p in use if p.views is not None]
-        if len(vals) < MIN_BASELINE or not test.views:
-            continue
-        r = _range(vals)
-        hits += r["p25"] <= test.views <= r["p75"]
-        errors.append(abs(r["estimate"] - test.views) / test.views)
-    if not errors:
+    """How the local method does on posts it has not seen (see backtest_folds)."""
+    test = [x for f in backtest_folds() for x in f["test"]]
+    if not test:
         return {"n": 0}
-    return {"n": len(errors), "in_range": round(hits / len(errors), 3), "median_abs_pct_error": round(statistics.median(errors), 3),
-            "how": "ultima postare a fiecărui creator, prezisă din postările de dinainte"}
+    return {"n": len(test), "creators": len({x["_creator"] for x in test}),
+            "in_range": round(sum(x["_p25"] <= math.exp(x["label"]) <= x["_p75"] for x in test) / len(test), 3),
+            "median_abs_pct_error": round(statistics.median(abs(math.exp(x["log_median"] - x["label"]) - 1) for x in test), 3),
+            "how": "trei împărțiri în timp: postările de după o dată, prezise doar din istoricul de dinainte"}
+
+
+def model_comparison() -> dict[str, Any] | None:
+    """The last AI.PREDICT vs local comparison (pipelines/forecast/compare_ai_predict.py), if it was run."""
+    try:
+        return json.loads(COMPARISON.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
 
 
 def platform_name(p: str) -> str:

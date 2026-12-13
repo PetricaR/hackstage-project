@@ -1,0 +1,46 @@
+{
+  "campaign_id": "GTU-MICUTZU-CATMOBILE",
+  "campaign_title": "Micutzu X CatMobile",
+  "agent": "deep-research-preview-04-2026",
+  "mode": "stream",
+  "started_at": "2026-12-12T22:24:42+00:00",
+  "interaction_id": "v1_ChdyTWtkYS1uVURMbTZrZFVQazg3bDRBTRIXck1rZGEtblVETG02a2RVUGs4N2w0QU0",
+  "finished_at": "2026-12-12T22:34:06+00:00",
+  "elapsed_seconds": 564.8,
+  "status": "completed",
+  "chars": 66306,
+  "tables": [
+    "accounts.csv",
+    "awards.csv",
+    "competitor_campaigns.csv",
+    "content.csv",
+    "entities.csv",
+    "events.csv",
+    "financials.csv",
+    "gaps.csv",
+    "kpis.csv",
+    "people.csv",
+    "relationships.csv",
+    "songs.csv",
+    "sources.csv",
+    "talent_brand_history.csv",
+    "talents.csv",
+    "timeline.csv"
+  ],
+  "images": [],
+  "youtube_videos": {
+    "ok": 0,
+    "missing": 0,
+    "unreadable": 4
+  },
+  "postprocess": {
+    "graph_campaign_id": "campaign:micutzu-x-catmobile",
+    "ids_mapped": 1,
+    "rows_excluded": 20,
+    "confidence_downgraded": 2,
+    "graph_enrichments": 4,
+    "entities_added": 1,
+    "unresolved_ids": [],
+    "shape_repairs": []
+  }
+}

@@ -26,8 +26,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (1)
+## IDs mapped to the existing graph (2)
 - `campaign:MMB26-LIDL-COOK` → `campaign:let-us-cook` (campaign_key)
+- `campaign:let-us-cook` → `campaign:let-us-cook` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (3)
 - entities.csv: talent:amy-claire (https://mocapp.net/in/amy-claire)
@@ -57,36 +58,38 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (3)
+- account youtube:balkandreea for talent:balkandreea
+- account tiktok:balkandreea for talent:balkandreea
+- account youtube:UNKNOWN for talent:dj-ma-ta
 
 ## Entities added for referenced IDs
-- award:mmb-2026-bronze (from awards.csv)
-- award:mmb-2026-silver (from awards.csv)
-- award:webstock-2026-bronze (from awards.csv)
-- award:webstock-2026-nom-content (from awards.csv)
-- award:webstock-2026-nom-social (from awards.csv)
+- award:mmb-2026-bronze (from graph)
+- award:mmb-2026-silver (from graph)
+- award:webstock-2026-bronze (from graph)
+- award:webstock-2026-nom-content (from graph)
+- award:webstock-2026-nom-social (from graph)
 - market:ro (standard market)
-- person:alex-jujan (from people.csv)
-- person:ana-puiu (from people.csv)
-- person:andrei-popa (from people.csv)
-- person:beatrice-pirtac (from people.csv)
-- person:cristina-stroiu (from people.csv)
-- person:denis-rusanovski (from people.csv)
-- person:elena-camelia-ene (from people.csv)
-- person:germina-ion (from people.csv)
-- person:ioana-alexandra-dumitrescu (from people.csv)
-- person:ioana-ciobanu (from people.csv)
-- person:ioana-munteanu (from people.csv)
-- person:lavinia-stroilescu (from people.csv)
-- person:mihai-feflea (from people.csv)
-- person:oana-radu (from people.csv)
-- person:radu-rebei (from people.csv)
-- person:raluca-ioana-nistor (from people.csv)
-- person:raluca-ioanovici (from people.csv)
-- person:stefan-derscariu (from people.csv)
-- person:stefania-grigorescu (from people.csv)
-- person:vlad-nicorici (from people.csv)
+- person:alex-jujan (from graph)
+- person:ana-puiu (from graph)
+- person:andrei-popa (from graph)
+- person:beatrice-pirtac (from graph)
+- person:cristina-stroiu (from graph)
+- person:denis-rusanovski (from graph)
+- person:elena-camelia-ene (from graph)
+- person:germina-ion (from graph)
+- person:ioana-alexandra-dumitrescu (from graph)
+- person:ioana-ciobanu (from graph)
+- person:ioana-munteanu (from graph)
+- person:lavinia-stroilescu (from graph)
+- person:mihai-feflea (from graph)
+- person:oana-radu (from graph)
+- person:radu-rebei (from graph)
+- person:raluca-ioana-nistor (from graph)
+- person:raluca-ioanovici (from graph)
+- person:stefan-derscariu (from graph)
+- person:stefania-grigorescu (from graph)
+- person:vlad-nicorici (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)
 - none

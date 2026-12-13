@@ -1,4 +1,5 @@
 account_id,owner_id,platform,handle,url,platform_id,verified,followers,followers_observed_at,metric_source,evidence_url
-account:youtube:mira,talent:mira,youtube,mira,https://www.youtube.com/@mira,UNKNOWN,yes,768000,2026-12-12,platform,https://www.youtube.com/watch?v=OMS7RHOkiSA
-account:tiktok:mira,talent:mira,tiktok,mira,https://www.tiktok.com/@mira,UNKNOWN,yes,UNKNOWN,2026-12-12,platform,https://www.youtube.com/watch?v=OMS7RHOkiSA
-account:instagram:mira,talent:mira,instagram,mira,https://www.instagram.com/mira/,UNKNOWN,yes,1433336,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:facebook:oficialmira,talent:mira,facebook,OficialMira,https://www.facebook.com/OficialMira,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:instagram:mira,talent:mira,instagram,mira,https://www.instagram.com/mira,211412065,yes,1433336,2026-12-08,platform,internal:graph/data/wbt/wbt_talent_social.csv
+account:tiktok:mira,talent:mira,tiktok,mira,https://www.tiktok.com/@mira,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json
+account:youtube:mira,talent:mira,youtube,mira,https://www.youtube.com/@mira,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json

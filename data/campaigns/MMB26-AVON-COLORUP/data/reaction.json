@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "n_comments": 180,
+  "min": 30,
+  "unclear": 6,
+  "unclassified": 0,
+  "counts": {
+    "pozitiv": 157,
+    "neutru": 15,
+    "negativ": 8
+  },
+  "shares": {
+    "pozitiv": 0.872,
+    "neutru": 0.083,
+    "negativ": 0.044
+  },
+  "by_subject": {
+    "artist sau piesă": {
+      "pozitiv": 97,
+      "neutru": 8,
+      "negativ": 4
+    },
+    "brand sau campanie": {
+      "pozitiv": 4,
+      "neutru": 3,
+      "negativ": 2
+    },
+    "altceva": {
+      "pozitiv": 56,
+      "negativ": 2,
+      "neutru": 4
+    }
+  },
+  "dropped": {
+    "template": 0,
+    "same_person": 42,
+    "same_text": 0
+  },
+  "videos": [
+    {
+      "video": "KjdKQbZ8O3A",
+      "reported": 182,
+      "disabled": false,
+      "truncated": false,
+      "read": 153
+    },
+    {
+      "video": "ZvTNv7JjRm8",
+      "reported": 89,
+      "disabled": false,
+      "truncated": false,
+      "read": 70
+    },
+    {
+      "video": "5acF37srDCc",
+      "reported": 6,
+      "disabled": false,
+      "truncated": false,
+      "read": 5
+    }
+  ],
+  "unavailable": [],
+  "method": "AI.CLASSIFY (gemini-3.8-flash) pe comentariile YouTube, un comentariu de persoană, fără răspunsuri, fără cele ale canalului și fără cele scrise după șablon",
+  "as_of": "2026-12-13"
+}

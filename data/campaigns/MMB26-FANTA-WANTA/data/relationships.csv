@@ -13,6 +13,9 @@ talent:mira,HAS_ACCOUNT,account:youtube:mira,UNKNOWN,verified=yes,UNKNOWN,UNKNOW
 talent:mira,HAS_ACCOUNT,account:tiktok:mira,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/watch?v=OMS7RHOkiSA,talent_post,CONFIRMED,UNKNOWN
 brand:fanta,IN_GROUP,group:the-coca-cola-company,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.coca-cola.com/us/en/brands/fanta,brand_site,CONFIRMED,UNKNOWN
 campaign:wanta-fanta,IN_MARKET,market:ro,UNKNOWN,UNKNOWN,campaign:wanta-fanta,2025-07-08,2025-07-27,https://www.coca-cola.com/ro/ro/offerings/fanta-wanta,brand_site,CONFIRMED,UNKNOWN
+talent:mira,REPRESENTED_BY,agency:influence-room,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://influenceroom.ro/mira/,agency_portfolio,CONFIRMED,from existing graph
+talent:mira,REPRESENTED_BY,agency:it-girls-media,UNKNOWN,UNKNOWN,UNKNOWN,2025-12-13,2026-11-09,https://www.instagram.com/itgirlsmedia/,agency_portfolio,CONFIRMED,from existing graph
+talent:mira,HAS_ACCOUNT,account:facebook:oficialmira,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 song:wanta-fanta-mira,USED_IN,campaign:wanta-fanta,campaign song,UNKNOWN,campaign:wanta-fanta,2025-07-08,2025-07-27,https://www.youtube.com/watch?v=OMS7RHOkiSA,talent_post,CONFIRMED,UNKNOWN
 talent:mira,PARTICIPATED_IN,campaign:wanta-fanta,ambassador; performer,deliverables=song;music video;limited-edition cans;Instagram giveaway,campaign:wanta-fanta,2025-07-08,2025-07-27,https://www.youtube.com/watch?v=OMS7RHOkiSA,talent_post,CONFIRMED,'Sunt noul ambasador Fanta'
 talent:mira,REPRESENTED_BY,agency:forward-agency,booking,exclusive=unknown,UNKNOWN,2023,UNKNOWN,https://www.youtube.com/watch?v=OMS7RHOkiSA,talent_post,CONFIRMED,Concert booking (booking@forward.ro); manager: Monica Munteanu per Wikipedia
