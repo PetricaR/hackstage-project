@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (5)
-- `campaign:maggi-recovery-booth-the-day-after-soup` → `campaign:maggi-recovery-booth-the-day-after-soup` (campaign_key)
 - `campaign:MMB26-MAGGI-UNTOLD` → `campaign:maggi-recovery-booth-the-day-after-soup` (campaign_key)
+- `campaign:maggi-recovery-booth-the-day-after-soup` → `campaign:maggi-recovery-booth-the-day-after-soup` (campaign_key)
 - `group:visa` → `group:visa-inc` (name/alias match)
 - `festival:untold-2025` → `event:untold-2025` (name/alias match)
 - `festival:untold-2024` → `event:untold-2024` (name/alias match)

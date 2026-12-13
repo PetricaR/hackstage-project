@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 2 |
-| `entities.csv` | 39 |
+| `entities.csv` | 37 |
 | `events.csv` | 1 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 3 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 33 |
 | `songs.csv` | 1 |
 | `sources.csv` | 5 |
-| `talent_brand_history.csv` | 10 |
+| `talent_brand_history.csv` | 9 |
 | `talents.csv` | 6 |
 | `timeline.csv` | 5 |
 
@@ -46,7 +46,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (15)
+## Added from the graph (14)
 - account instagram:deliric for talent:deliric
 - account youtube:deliricofficial for talent:deliric
 - account tiktok:deliric for talent:deliric
@@ -59,7 +59,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:inna WORKED_WITH brand:lidl
 - talent:inna WORKED_WITH brand:maybelline
 - talent:inna WORKED_WITH brand:coca-cola
-- talent:inna WORKED_WITH brand:pepsi
 - talent:inna WORKED_WITH brand:spotify
 - talent:inna WORKED_WITH brand:samsung
 
@@ -67,11 +66,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:coca-cola (from graph)
 - brand:lidl (from graph)
 - brand:maybelline (from graph)
-- brand:pepsi (from graph)
 - brand:philips (from graph)
 - brand:spotify (from graph)
 - group:l-oreal (from graph)
-- group:pepsico (from graph)
 - group:schwarz-group (from graph)
 - group:spotify (from graph)
 - group:the-coca-cola-company (from graph)

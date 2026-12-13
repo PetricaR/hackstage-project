@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 5 |
-| `entities.csv` | 62 |
+| `entities.csv` | 56 |
 | `events.csv` | 2 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 5 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 29 |
 | `songs.csv` | 2 |
 | `sources.csv` | 10 |
-| `talent_brand_history.csv` | 16 |
+| `talent_brand_history.csv` | 12 |
 | `talents.csv` | 4 |
 | `timeline.csv` | 6 |
 
@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (4)
-- `campaign:irina-rimes-x-avon-brand-ambassador` → `campaign:irina-rimes-x-avon-brand-ambassador` (campaign_key)
 - `campaign:WBT-IRINA-AVON` → `campaign:irina-rimes-x-avon-brand-ambassador` (campaign_key)
+- `campaign:irina-rimes-x-avon-brand-ambassador` → `campaign:irina-rimes-x-avon-brand-ambassador` (campaign_key)
 - `company:avon-cosmetics-romania` → `company:avon-romania` (name/alias match)
 - `agency:forward` → `agency:forward-agency` (name/alias match)
 
@@ -65,7 +65,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (16)
+## Added from the graph (12)
 - account instagram:irinarimes for talent:irina-rimes (+followers)
 - account youtube:irinarimesofficial for talent:irina-rimes
 - account facebook:IrinaRimesOficial for talent:irina-rimes
@@ -78,29 +78,19 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:irina-rimes WORKED_WITH brand:iqos
 - talent:irina-rimes WORKED_WITH brand:avon
 - talent:irina-rimes WORKED_WITH brand:spotify
-- talent:irina-rimes WORKED_WITH brand:zalando
-- talent:irina-rimes WORKED_WITH brand:moldtelecom
-- talent:irina-rimes WORKED_WITH brand:pepsi
-- talent:irina-rimes WORKED_WITH brand:garnier
 
 ## Entities added for referenced IDs
 - brand:banca-transilvania (from graph)
 - brand:daar (from graph)
 - brand:emag (from graph)
-- brand:garnier (from graph)
 - brand:iqos (from graph)
 - brand:lego (from graph)
-- brand:moldtelecom (from graph)
-- brand:pepsi (from graph)
 - brand:spotify (from graph)
 - brand:tuborg (from graph)
-- brand:zalando (from graph)
 - event:summer-well-2023 (from events.csv)
 - group:banca-transilvania-group (from graph)
 - group:carlsberg-group (from graph)
 - group:daar (from graph)
-- group:l-oreal (from graph)
-- group:pepsico (from graph)
 - group:philip-morris-international (from graph)
 - group:spotify (from graph)
 - person:alina-chicos (from graph)

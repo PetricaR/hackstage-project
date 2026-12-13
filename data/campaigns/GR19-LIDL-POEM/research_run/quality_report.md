@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 4 |
 | `content.csv` | 2 |
-| `entities.csv` | 67 |
+| `entities.csv` | 61 |
 | `events.csv` | 1 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 44 |
 | `songs.csv` | 2 |
 | `sources.csv` | 9 |
-| `talent_brand_history.csv` | 19 |
+| `talent_brand_history.csv` | 15 |
 | `talents.csv` | 2 |
 | `timeline.csv` | 7 |
 
@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (6)
-- `campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare` → `campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare` (campaign_key)
 - `campaign:GR19-LIDL-POEM` → `campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare` (campaign_key)
+- `campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare` → `campaign:viata-de-familie-nu-e-cum-te-astepti-e-mai-tare` (campaign_key)
 - `agency:loops-production` → `company:loops-production` (name/alias match)
 - `event:electric-castle-2019` → `festival:electric-castle` (name/alias match)
 - `agency:loops-production` → `company:loops-production` (alias)
@@ -51,7 +51,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - awards.csv: award not linked to this campaign or its brand/talents
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (23)
+## Added from the graph (19)
 - account instagram:irinarimes for talent:irina-rimes (+followers)
 - account youtube:irinarimesofficial for talent:irina-rimes
 - account facebook:IrinaRimesOficial for talent:irina-rimes
@@ -66,10 +66,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:irina-rimes WORKED_WITH brand:iqos
 - talent:irina-rimes WORKED_WITH brand:spotify
 - talent:irina-rimes WORKED_WITH brand:regina-maria
-- talent:irina-rimes WORKED_WITH brand:zalando
-- talent:irina-rimes WORKED_WITH brand:moldtelecom
-- talent:irina-rimes WORKED_WITH brand:pepsi
-- talent:irina-rimes WORKED_WITH brand:garnier
 - account instagram:themotans for talent:the-motans (+followers)
 - account youtube:UCVH4CfUtEZ6A0q2fJkOuCjw for talent:the-motans
 - account facebook:themotans for talent:the-motans
@@ -81,20 +77,14 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:banca-transilvania (from graph)
 - brand:daar (from graph)
 - brand:emag (from graph)
-- brand:garnier (from graph)
 - brand:iqos (from graph)
 - brand:lego (from graph)
-- brand:moldtelecom (from graph)
-- brand:pepsi (from graph)
 - brand:regina-maria (from graph)
 - brand:spotify (from graph)
 - brand:tuborg (from graph)
-- brand:zalando (from graph)
 - group:banca-transilvania-group (from graph)
 - group:carlsberg-group (from graph)
 - group:daar (from graph)
-- group:l-oreal (from graph)
-- group:pepsico (from graph)
 - group:philip-morris-international (from graph)
 - group:spotify (from graph)
 - market:ro (standard market)

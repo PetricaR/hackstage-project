@@ -5,8 +5,9 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { applyAgentEvent, createAgentMessage } from '../lib/events.js';
 import { AgentTrace } from './AgentTrace.jsx';
 import { RightPanel } from './RightPanel.jsx';
+import { InstagramRadar } from './InstagramRadar.jsx';
 import { YoutubeRadar } from './YoutubeRadar.jsx';
-import { isChannelRef, sortChannels, toCsv } from './radar/format.js';
+import { PLATFORMS, isChannelRef, sortChannels, toCsv } from './radar/format.js';
 import { axisTop } from './radar/parts.jsx';
 
 vi.mock('../lib/api.js', () => ({
@@ -242,7 +243,90 @@ describe('YoutubeRadar', () => {
   });
 });
 
+const reel = {
+  ...candidate, channel_id: 'gusturi.noi', handle: '@gusturi.noi', url: 'https://www.instagram.com/gusturi.noi/', format: 'Reels',
+  performance: { basis: 'views', views_per_sub: 0.3, engagement: 0.03, views_median: 4000, interactions_median: 120 },
+};
+const igResult = { ...result, candidates: [reel], partial: true, partial_reason: 'Limita orară Instagram e aproape atinsă.', disclaimer: 'Scoruri calculate de WBT, nu de Instagram.' };
+const igDetail = {
+  ...detail, candidate: reel,
+  detail: {
+    ...detail.detail, formats: [{ short: true, label: 'Reels', n: 2, views_median: 2000, engagement: 0.02, duration_median_s: null }],
+    uploads: detail.detail.uploads.map((u) => ({ ...u, duration_s: null, url: `https://www.instagram.com/p/${u.id}/` })),
+    collabs: detail.detail.collabs.map((u) => ({ ...u, url: `https://www.instagram.com/p/${u.id}/` })),
+  },
+};
+
+describe('InstagramRadar', () => {
+  beforeEach(() => localStorage.clear());
+
+  it('has its own tab, with its own dot, next to the YouTube one', async () => {
+    const user = userEvent.setup();
+    const view = render(<RightPanel mode="main" trace={null} radar={null} instagram={null} onAsk={() => {}} />);
+    view.rerender(<RightPanel mode="main" trace={null} radar={null} instagram={{ key: 'm1', data: igResult }} onAsk={() => {}} />);
+    const tab = screen.getByRole('tab', { name: /Radar Instagram/ });
+    expect(tab).toHaveTextContent('rezultate noi de la agent');
+    expect(screen.getByRole('tab', { name: /Radar YouTube/ })).not.toHaveTextContent('rezultate noi');
+    await user.click(tab);
+    expect(tab).toHaveAttribute('aria-selected', 'true');
+    const panel = screen.getByRole('tabpanel', { name: /Radar Instagram/ });
+    expect(await within(panel).findByRole('button', { name: 'Gusturi Noi' })).toBeInTheDocument();
+  });
+
+  it('speaks of accounts and followers, says the list is partial, and saves to the Instagram pipeline', async () => {
+    const user = userEvent.setup();
+    const onAsk = vi.fn();
+    render(<InstagramRadar agentResult={igResult} onAsk={onAsk} />);
+    const card = (await screen.findByRole('button', { name: 'Gusturi Noi' })).closest('article');
+    expect(screen.getByText(/Listă parțială\. Limita orară Instagram/)).toBeInTheDocument();
+    expect(screen.getByText('Scoruri calculate de WBT, nu de Instagram.')).toBeInTheDocument();
+    expect(within(card).getAllByText(/urmăritori/i).length).toBeGreaterThan(0);
+    expect(within(card).queryByText(/abonați/i)).toBeNull();
+    await user.selectOptions(within(card).getByRole('combobox'), 'de urmărit');
+    expect(api.saveProspect).toHaveBeenCalledWith('gusturi.noi', expect.objectContaining({
+      last_read: expect.objectContaining({ interactions_median: 120 }),
+    }), 'instagram');
+    await user.click(screen.getByRole('button', { name: 'Întreabă agentul despre „Gusturi Noi”' }));
+    expect(onAsk).toHaveBeenCalledWith(expect.stringContaining('instagram:gusturi.noi'));
+  });
+
+  it('opens an account without the content analysis the API cannot feed', async () => {
+    const user = userEvent.setup();
+    api.fetchRadarChannel.mockResolvedValue(igDetail);
+    render(<InstagramRadar agentResult={igResult} onAsk={() => {}} />);
+    await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
+    const collabs = await screen.findByRole('region', { name: 'Colaborări (1)' });
+    expect(within(collabs).getByRole('link', { name: /Plăcintă/ })).toHaveAttribute('href', 'https://www.instagram.com/p/v2/');
+    expect(api.fetchRadarChannel).toHaveBeenCalledWith('gusturi.noi', expect.objectContaining({ platform: 'instagram' }));
+    expect(screen.queryByRole('region', { name: 'Analiza conținutului' })).toBeNull();
+    expect(screen.queryByText('Durată')).toBeNull();
+  });
+
+  it('keeps its recent searches apart from YouTube', async () => {
+    const user = userEvent.setup();
+    api.searchRadar.mockResolvedValue(igResult);
+    render(<InstagramRadar onAsk={() => {}} />);
+    await user.click(screen.getByRole('button', { name: 'Mâncare' }));
+    await user.click(screen.getByRole('button', { name: 'Caută' }));
+    expect(await screen.findAllByRole('article')).toHaveLength(1);
+    expect(api.searchRadar).toHaveBeenCalledWith(expect.objectContaining({ category: 'food' }), expect.objectContaining({ platform: 'instagram' }));
+    expect(localStorage.getItem('wbt.radar.recent')).toBeNull();
+    expect(JSON.parse(localStorage.getItem('wbt.radar.recent.instagram'))).toMatchObject([{ params: { category: 'food' }, n: 1 }]);
+  });
+});
+
 describe('radar rules', () => {
+  it('tells an Instagram link from words to search for', () => {
+    for (const x of ['https://www.instagram.com/gusturi.noi/', 'instagram.com/a_b?igsh=x', '@a.b']) expect(isChannelRef(x, 'instagram')).toBe(true);
+    for (const x of ['rețete de post', '@gătit', 'a@b.ro', 'https://www.youtube.com/@a.b']) expect(isChannelRef(x, 'instagram')).toBe(false);
+  });
+  it('exports Instagram columns in Instagram words', () => {
+    const head = toCsv([reel], PLATFORMS.instagram).split('\r\n')[0];
+    expect(head).toContain('cont,link');
+    expect(head).toContain('urmăritori');
+    expect(head).toContain('interacțiuni tipice');
+    expect(head).not.toContain('abonați');
+  });
   it('tells a channel link from words to search for', () => {
     for (const x of ['https://www.youtube.com/@a.b', 'youtu.be/abcdefghijk', '@gătit', 'UCaaaaaaaaaaaaaaaaaaaaaa']) expect(isChannelRef(x)).toBe(true);
     for (const x of ['rețete de post', 'youtube', 'a@b.ro', '@ab']) expect(isChannelRef(x)).toBe(false);
@@ -285,4 +369,5 @@ it('keeps the radar result of a streamed turn', () => {
   const msg = applyAgentEvent(createAgentMessage('a'), { type: 'youtube_candidates', radar: result });
   expect(msg.youtube_candidates.candidates[0].name).toBe('Gusturi Noi');
   expect(applyAgentEvent(msg, { type: 'talents', talents: [{ id: 'talent:inna' }] }).talents).toHaveLength(1);
+  expect(applyAgentEvent(msg, { type: 'instagram_candidates', radar: igResult }).instagram_candidates.candidates[0].channel_id).toBe('gusturi.noi');
 });

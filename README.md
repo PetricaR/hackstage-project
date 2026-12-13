@@ -51,7 +51,7 @@ The folders follow the lifecycle: design, then build, test and deploy. Data has 
 |---|---|---|
 | [`docs/`](docs) | Plan and design | Architecture, [data model](docs/design/data-model.md) (Romanian), operations notes |
 | [`src/wbt_agent/`](src/wbt_agent) | Build | Agent backend. Start with [`agent.py`](src/wbt_agent/agent.py), [`workflow.py`](src/wbt_agent/workflow.py) and [`kg.py`](src/wbt_agent/kg.py) |
-| [`src/services/`](src/services) | Build | Shared library: campaign research, post-processing, YouTube radar, [repository paths](src/services/paths.py) |
+| [`src/services/`](src/services) | Build | Shared library: campaign research, post-processing, YouTube and Instagram radar, [repository paths](src/services/paths.py) |
 | [`src/web/`](src/web) | Build | React UI (unit tests sit next to the components) |
 | [`prompts/`](prompts) | Build | Prompts for the agent and for campaign research |
 | [`pipelines/`](pipelines) | Build (data) | Offline jobs that produce `data/`: campaign research, graph build, scrapers |

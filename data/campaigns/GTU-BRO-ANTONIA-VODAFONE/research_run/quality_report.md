@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 4 |
-| `entities.csv` | 43 |
+| `entities.csv` | 39 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 26 |
 | `songs.csv` | 0 |
 | `sources.csv` | 6 |
-| `talent_brand_history.csv` | 16 |
+| `talent_brand_history.csv` | 14 |
 | `talents.csv` | 3 |
 | `timeline.csv` | 5 |
 
@@ -54,17 +54,15 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (19)
+## Added from the graph (17)
 - account instagram:antonia for talent:antonia (+followers)
 - account youtube:antoniaofficial for talent:antonia
 - account facebook:AntoniaOfficial for talent:antonia
 - account tiktok:antonia for talent:antonia
-- talent:antonia WORKED_WITH brand:handm
 - talent:antonia WORKED_WITH brand:mac-cosmetics
 - talent:antonia WORKED_WITH brand:maybelline
 - talent:antonia WORKED_WITH brand:revolut
 - talent:antonia WORKED_WITH brand:rowenta
-- talent:antonia WORKED_WITH brand:sephora
 - talent:antonia WORKED_WITH brand:tefal
 - talent:antonia WORKED_WITH brand:honor
 - account instagram:bromania for talent:bromania (+followers)
@@ -79,20 +77,16 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:bcr (from graph)
 - brand:decathlon (from graph)
 - brand:frutti-fresh (from graph)
-- brand:handm (from graph)
 - brand:honor (from graph)
 - brand:mac-cosmetics (from graph)
 - brand:maybelline (from graph)
 - brand:revolut (from graph)
 - brand:rowenta (from graph)
-- brand:sephora (from graph)
 - brand:tefal (from graph)
 - group:erste-group (from graph)
 - group:groupe-seb (from graph)
-- group:h-m-group (from graph)
 - group:honor (from graph)
 - group:l-oreal (from graph)
-- group:lvmh (from graph)
 - group:the-estee-lauder-companies (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)

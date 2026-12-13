@@ -26,5 +26,5 @@ song:inna-bilet-doar-dus,Bilet doar dus,Song,UNKNOWN,UNKNOWN,INNA's Romanian-lan
 award:mmb-2026-bronze,MMB Music x Brands Awards 2026 - Bronze,Award,UNKNOWN,UNKNOWN,Bronze award for Best Brand Integration in Music Content,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/,award_credit,CONFIRMED
 market:ro,Romania,Market,UNKNOWN,UNKNOWN,Country,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
 market:ro-bucharest,Bucharest,Market,UNKNOWN,UNKNOWN,Capital City,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN
-brand:maybelline,Maybelline,Brand,UNKNOWN,UNKNOWN,Existing graph node,UNKNOWN,UNKNOWN,UNKNOWN,Beauty & personal care,cosmetics,group:l-oreal,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,CONFIRMED
-group:l-oreal,L'Oréal,BrandGroup,UNKNOWN,UNKNOWN,Existing graph node,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,CONFIRMED
+brand:maybelline,Maybelline,Brand,UNKNOWN,Maybelline,Cosmetics brand.,UNKNOWN,UNKNOWN,UNKNOWN,Beauty & personal care,cosmetics,group:l-oreal,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,CONFIRMED
+group:l-oreal,L'Oréal,BrandGroup,UNKNOWN,L'Oreal,Parent company of Maybelline.,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,CONFIRMED

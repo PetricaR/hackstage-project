@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 4 |
-| `entities.csv` | 60 |
+| `entities.csv` | 55 |
 | `events.csv` | 1 |
 | `financials.csv` | 2 |
 | `gaps.csv` | 3 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 58 |
 | `songs.csv` | 2 |
 | `sources.csv` | 6 |
-| `talent_brand_history.csv` | 21 |
+| `talent_brand_history.csv` | 18 |
 | `talents.csv` | 12 |
 | `timeline.csv` | 5 |
 
@@ -48,7 +48,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - awards.csv: award not linked to this campaign or its brand/talents
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (50)
+## Added from the graph (47)
 - talent:adi-istrate REPRESENTED_BY agency:wbt
 - account instagram:anaapetcu for talent:ana-petcu
 - account youtube:UCz0ZI__M_ZzhV2lX-1qpW1g for talent:ana-petcu
@@ -62,13 +62,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:cezara-cristescu WORKED_WITH brand:always
 - talent:cezara-cristescu WORKED_WITH brand:brd
 - talent:cezara-cristescu WORKED_WITH brand:byd
-- talent:cezara-cristescu WORKED_WITH brand:dior-beauty
 - talent:cezara-cristescu WORKED_WITH brand:kitkat
-- talent:cezara-cristescu WORKED_WITH brand:lamborghini
 - talent:cezara-cristescu WORKED_WITH brand:pantene
 - talent:cezara-cristescu WORKED_WITH brand:takko-fashion
 - talent:cezara-cristescu WORKED_WITH brand:victorias-secret
-- talent:cezara-cristescu WORKED_WITH brand:mac-cosmetics
 - account instagram:costimax23 for talent:costi-max
 - account youtube:UCx_B4Oc_4b2VKCu_RzGo7oQ for talent:costi-max
 - account tiktok:costimax23 for talent:costi-max
@@ -107,11 +104,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:byd (from graph)
 - brand:chilis (from graph)
 - brand:coca-cola (from graph)
-- brand:dior-beauty (from graph)
 - brand:hartia-elfi (from graph)
 - brand:kitkat (from graph)
-- brand:lamborghini (from graph)
-- brand:mac-cosmetics (from graph)
 - brand:pantene (from graph)
 - brand:shav (from graph)
 - brand:takko-fashion (from graph)
@@ -119,11 +113,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:xtb (from graph)
 - company:cat-music (from graph)
 - group:brinker-international (from graph)
-- group:lvmh (from graph)
 - group:nestle (from graph)
 - group:procter-gamble (from graph)
 - group:the-coca-cola-company (from graph)
-- group:the-estee-lauder-companies (from graph)
 - person:florin-babei (from people.csv)
 
 ## Referenced IDs not found anywhere (need a manual check)

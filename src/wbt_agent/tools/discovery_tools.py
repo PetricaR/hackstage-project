@@ -81,7 +81,7 @@ def instagram_radar(
     """Pas 4, în afara grafului. Caută pe Instagram creatori români noi: recrutare în roster sau casting pentru un brief.
 
     Același flux și același scor ca youtube_radar, cu datele pe care le dă API-ul oficial Meta: doar conturi Business și
-    Creator, ultimele 25 de postări, vizualizări doar la Reels (inclusiv cele plătite), fără comentarii și fără eticheta
+    Creator, ultimele 50 de postări, vizualizări doar la Reels (inclusiv cele plătite), fără comentarii și fără eticheta
     „Parteneriat plătit”. Candidații vin din etichetările din datele noastre și din Google. Durează 1–3 minute.
     Meta limitează citirile pe oră: `partial` = true înseamnă că lista e incompletă, spune-i utilizatorului.
 

@@ -10,10 +10,13 @@ event:untold-2024,ORGANIZED_BY,company:centrul-medical-unirea,UNKNOWN,UNKNOWN,ca
 person:greta-redeleanu,WORKS_AT,company:centrul-medical-unirea,UNKNOWN,title=Marketing Director,UNKNOWN,UNKNOWN,UNKNOWN,https://commawards.ro/castigatori-2026/,trade_press,CONFIRMED,UNKNOWN
 brand:regina-maria,COMPETES_WITH,brand:medlife,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.medlife.ro/comunicat-de-presa/medlife-sustine-starea-de-bine-la-festivalurile-verii-electric-castle-summer,news,CONFIRMED,Major local healthcare rivals diverging in festival strategy
 campaign:how-are-you-feeling-untold-cum-te-simti-untold,IN_MARKET,market:ro,UNKNOWN,UNKNOWN,campaign:how-are-you-feeling-untold-cum-te-simti-untold,2024-07-29,2024-08-29,https://hotnews.ro/cum-te-simti-untold-regina-maria-te-invita-sa-te-reconectezi-cu-emotiile-tale-1766688,news,CONFIRMED,UNKNOWN
-talent:irina-rimes,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:irina-rimes,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026-11-13,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:marius-moga,SIGNED_TO,company:demoga-music,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://ro.wikipedia.org/wiki/Marius_Moga,agency_portfolio,CONFIRMED,from existing graph
 talent:irina-rimes,HAS_ACCOUNT,account:instagram:irinarimes,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:irina-rimes,HAS_ACCOUNT,account:tiktok:irinarimes,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:irina-rimes,HAS_ACCOUNT,account:youtube:irinarimesofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:youtube:irinarimesofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:facebook:irinarimesoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:tiktok:irinarimes,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:marius-moga,HAS_ACCOUNT,account:tiktok:mariusmoga,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:marius-moga,HAS_ACCOUNT,account:instagram:iammariusmoga,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
 person:lidia-rusu,CREDITED_PERSON_ON,campaign:how-are-you-feeling-untold-cum-te-simti-untold,psychotherapist at the first-aid point,UNKNOWN,campaign:how-are-you-feeling-untold-cum-te-simti-untold,2024-07-29,2024-08-29,https://hotnews.ro/cum-te-simti-untold-regina-maria-te-invita-sa-te-reconectezi-cu-emotiile-tale-1766688,news,CONFIRMED,UNKNOWN
 person:lidia-rusu,WORKS_AT,company:centrul-medical-unirea,UNKNOWN,title=Psychotherapist,UNKNOWN,UNKNOWN,UNKNOWN,https://hotnews.ro/cum-te-simti-untold-regina-maria-te-invita-sa-te-reconectezi-cu-emotiile-tale-1766688,news,CONFIRMED,UNKNOWN

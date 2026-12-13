@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 5 |
-| `entities.csv` | 65 |
+| `entities.csv` | 59 |
 | `events.csv` | 0 |
 | `financials.csv` | 1 |
 | `gaps.csv` | 5 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 46 |
 | `songs.csv` | 1 |
 | `sources.csv` | 10 |
-| `talent_brand_history.csv` | 17 |
+| `talent_brand_history.csv` | 13 |
 | `talents.csv` | 8 |
 | `timeline.csv` | 6 |
 
@@ -101,7 +101,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (27)
+## Added from the graph (23)
 - account instagram:irinarimes for talent:irina-rimes (+followers)
 - account youtube:irinarimesofficial for talent:irina-rimes
 - account facebook:IrinaRimesOficial for talent:irina-rimes
@@ -115,10 +115,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:irina-rimes WORKED_WITH brand:iqos
 - talent:irina-rimes WORKED_WITH brand:spotify
 - talent:irina-rimes WORKED_WITH brand:regina-maria
-- talent:irina-rimes WORKED_WITH brand:zalando
-- talent:irina-rimes WORKED_WITH brand:moldtelecom
-- talent:irina-rimes WORKED_WITH brand:pepsi
-- talent:irina-rimes WORKED_WITH brand:garnier
 - account instagram:themotans for talent:the-motans (+followers)
 - account youtube:UCVH4CfUtEZ6A0q2fJkOuCjw for talent:the-motans
 - account facebook:themotans for talent:the-motans
@@ -138,21 +134,15 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:burn-energy (from graph)
 - brand:daar-lab-created-diamonds (from graph)
 - brand:emag (from graph)
-- brand:garnier (from graph)
 - brand:iqos (from graph)
 - brand:lego (from graph)
-- brand:moldtelecom (from graph)
-- brand:pepsi (from graph)
 - brand:regina-maria (from graph)
 - brand:spotify (from graph)
-- brand:zalando (from graph)
 - group:banca-transilvania-group (from graph)
 - group:carlsberg-group (from graph)
 - group:daar (from graph)
 - group:erste-group (from graph)
-- group:l-oreal (from graph)
 - group:monster-beverage (from graph)
-- group:pepsico (from graph)
 - group:philip-morris-international (from graph)
 - group:schwarz-group (from graph)
 - group:spotify (from graph)

@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 3 |
+| `accounts.csv` | 4 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 5 |
@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 1 |
 | `people.csv` | 6 |
-| `relationships.csv` | 22 |
+| `relationships.csv` | 23 |
 | `songs.csv` | 1 |
 | `sources.csv` | 12 |
 | `talent_brand_history.csv` | 9 |
@@ -47,10 +47,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: Global Records is the label, not the management agency
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (4)
+## Added from the graph (5)
 - account instagram:inna for talent:inna (+followers)
-- account tiktok:inna for talent:inna
 - account youtube:INNA for talent:inna
+- account facebook:Inna for talent:inna
+- account tiktok:inna for talent:inna
 - talent:inna WORKED_WITH brand:maybelline
 
 ## Entities added for referenced IDs

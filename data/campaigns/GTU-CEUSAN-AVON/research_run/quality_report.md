@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 3 |
 | `content.csv` | 1 |
-| `entities.csv` | 52 |
+| `entities.csv` | 42 |
 | `events.csv` | 2 |
 | `financials.csv` | 2 |
 | `gaps.csv` | 3 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 28 |
 | `songs.csv` | 0 |
 | `sources.csv` | 6 |
-| `talent_brand_history.csv` | 23 |
+| `talent_brand_history.csv` | 16 |
 | `talents.csv` | 2 |
 | `timeline.csv` | 7 |
 
@@ -48,49 +48,32 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (18)
+## Added from the graph (11)
 - account instagram:alinaceusan for talent:alina-ceusan (+followers)
 - account youtube:aceusan for talent:alina-ceusan
 - account facebook:alina.ceusan for talent:alina-ceusan
 - account tiktok:alinaceusan for talent:alina-ceusan
-- talent:alina-ceusan WORKED_WITH brand:daar-lab-created-diamonds
 - talent:alina-ceusan WORKED_WITH brand:diva-tv-channel
-- talent:alina-ceusan WORKED_WITH brand:handm
-- talent:alina-ceusan WORKED_WITH brand:mac-cosmetics
 - talent:alina-ceusan WORKED_WITH brand:mastercard
 - talent:alina-ceusan WORKED_WITH brand:motivi
 - talent:alina-ceusan WORKED_WITH brand:paw-patrol-spin-master
-- talent:alina-ceusan WORKED_WITH brand:rowenta
 - talent:alina-ceusan WORKED_WITH brand:schwarzkopf
-- talent:alina-ceusan WORKED_WITH brand:sephora
 - talent:alina-ceusan WORKED_WITH brand:emag
 - talent:alina-ceusan WORKED_WITH brand:pantene
-- talent:alina-ceusan WORKED_WITH brand:salvati-copiii-romania
-- talent:alina-ceusan WORKED_WITH brand:bioderma
 
 ## Entities added for referenced IDs
-- brand:bioderma (from graph)
-- brand:daar-lab-created-diamonds (from graph)
 - brand:diva-tv-channel (from graph)
 - brand:emag (from graph)
-- brand:handm (from graph)
 - brand:mastercard (from graph)
 - brand:pantene (from graph)
 - brand:paw-patrol-spin-master (from graph)
-- brand:rowenta (from graph)
-- brand:salvati-copiii-romania (from graph)
 - brand:schwarzkopf (from graph)
-- group:daar (from graph)
-- group:groupe-seb (from graph)
-- group:h-m-group (from graph)
 - group:henkel (from graph)
 - group:l-oreal (from graph)
 - group:lvmh (from graph)
 - group:mastercard-inc (from graph)
-- group:naos (from graph)
 - group:procter-gamble (from graph)
 - group:spin-master (from graph)
-- group:the-estee-lauder-companies (from graph)
 - person:roxana-minea (from people.csv)
 
 ## Referenced IDs not found anywhere (need a manual check)

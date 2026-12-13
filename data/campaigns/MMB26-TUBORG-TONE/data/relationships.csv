@@ -9,11 +9,21 @@ brand:tuborg,CLIENT_OF,agency:wefflermark,UNKNOWN,services=creative;pr;design,UN
 brand:tuborg,IN_GROUP,group:carlsberg-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://en.wikipedia.org/wiki/Tuborg_Brewery,other,CONFIRMED,UNKNOWN
 person:alina-bratu,WORKS_AT,agency:wefflermark,UNKNOWN,title=Founder,UNKNOWN,2016-01-01,UNKNOWN,https://www.revistabiz.ro/biz-25-ani-alina-bratu-wefflermark/,trade_press,CONFIRMED,UNKNOWN
 campaign:setting-the-tone-season-after-season,IN_MARKET,market:ro,UNKNOWN,UNKNOWN,campaign:setting-the-tone-season-after-season,2023-11-29,2026-12-31,https://www.forbes.ro/o-noua-campanie-tuborg-da-tonul-experientelor-memorabile-403745,news,CONFIRMED,UNKNOWN
-talent:graure,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2025,2025,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
+talent:andrei-niculae,REPRESENTED_BY,agency:influence-room,UNKNOWN,UNKNOWN,UNKNOWN,2026-12,2026-12,https://influenceroom.ro/andreiniculae/,agency_portfolio,CONFIRMED,from existing graph
+talent:graure,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,2025-02,https://globaltalentunited.com/talents/,agency_portfolio,CONFIRMED,from existing graph
 talent:irina-rimes,REPRESENTED_BY,agency:wbt,UNKNOWN,UNKNOWN,UNKNOWN,2018,2026,https://www.wbt.ro/portofolio,agency_portfolio,CONFIRMED,from existing graph
+talent:andrei-niculae,HAS_ACCOUNT,account:facebook:andreipebune,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:andrei-niculae,HAS_ACCOUNT,account:instagram:niculaeandrei,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:andrei-niculae,HAS_ACCOUNT,account:tiktok:niculae_andrei,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:andrei-niculae,HAS_ACCOUNT,account:youtube:ucxt42lg16fwzptjh6ftpepg,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:instagram:graure,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:youtube:graure,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:facebook:graureoctavian,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:graure,HAS_ACCOUNT,account:tiktok:graure,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 talent:irina-rimes,HAS_ACCOUNT,account:instagram:irinarimes,UNKNOWN,verified=yes,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/wbt_talent_social.csv,other,CONFIRMED,UNKNOWN
-talent:irina-rimes,HAS_ACCOUNT,account:tiktok:irinarimes,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
-talent:irina-rimes,HAS_ACCOUNT,account:youtube:irinarimesofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:graph/data/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:youtube:irinarimesofficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:facebook:irinarimesoficial,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
+talent:irina-rimes,HAS_ACCOUNT,account:tiktok:irinarimes,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 brand:tuborg,SPONSORS,event:caravana-tuborg-christmas-brew-2026,UNKNOWN,UNKNOWN,campaign:setting-the-tone-season-after-season,2026-12-05,UNKNOWN,https://iubimbrasovul.tv/caravana-tuborg-christmas-brew-soseste-in-brasov-o-sarbatoare-a-traditiilor-moderne/,news,CONFIRMED,UNKNOWN
 talent:irina-rimes,PERFORMED_AT,event:tuborg-christmas-brew-party-2026,headliner,UNKNOWN,campaign:setting-the-tone-season-after-season,2026-12-05,2026-12-05,https://www.iesim.ro/evenimente-bucuresti/event/concert-irina-rimes-tuborg-christmas-brew-party-300363?zile=2026-09-23,news,CONFIRMED,UNKNOWN
 talent:andrei-niculae,PERFORMED_AT,event:tuborg-christmas-brew-party-2026,dj,UNKNOWN,campaign:setting-the-tone-season-after-season,2026-12-05,2026-12-05,https://www.iesim.ro/evenimente-bucuresti/event/concert-irina-rimes-tuborg-christmas-brew-party-300363?zile=2026-09-23,news,CONFIRMED,UNKNOWN

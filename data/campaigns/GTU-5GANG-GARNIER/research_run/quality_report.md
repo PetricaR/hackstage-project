@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 2 |
-| `entities.csv` | 38 |
+| `entities.csv` | 37 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 20 |
 | `songs.csv` | 0 |
 | `sources.csv` | 7 |
-| `talent_brand_history.csv` | 21 |
+| `talent_brand_history.csv` | 20 |
 | `talents.csv` | 3 |
 | `timeline.csv` | 3 |
 
@@ -73,7 +73,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (21)
+## Added from the graph (20)
 - account youtube:5gang for talent:5gang
 - account instagram:graure for talent:graure
 - account youtube:graure for talent:graure
@@ -94,7 +94,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:selly WORKED_WITH brand:coca-cola
 - talent:selly WORKED_WITH brand:lidl
 - talent:selly WORKED_WITH brand:bubble-pop
-- talent:selly WORKED_WITH brand:puma
 
 ## Entities added for referenced IDs
 - brand:aqua-carpatica (from graph)
@@ -105,7 +104,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:hartia-elfi (from graph)
 - brand:lidl (from graph)
 - brand:mobilfox (from graph)
-- brand:puma (from graph)
 - brand:tohani (from graph)
 - brand:yabbadabbadoo (from graph)
 - group:british-american-tobacco (from graph)

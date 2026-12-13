@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 4 |
 | `content.csv` | 7 |
-| `entities.csv` | 68 |
+| `entities.csv` | 61 |
 | `events.csv` | 2 |
 | `financials.csv` | 3 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 49 |
 | `songs.csv` | 0 |
 | `sources.csv` | 21 |
-| `talent_brand_history.csv` | 28 |
+| `talent_brand_history.csv` | 21 |
 | `talents.csv` | 5 |
 | `timeline.csv` | 10 |
 
@@ -70,26 +70,19 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (41)
+## Added from the graph (34)
 - account instagram:alinaceusan for talent:alina-ceusan (+followers)
 - account youtube:aceusan for talent:alina-ceusan
 - account facebook:alina.ceusan for talent:alina-ceusan
 - account tiktok:alinaceusan for talent:alina-ceusan
 - talent:alina-ceusan WORKED_WITH brand:travel-matters-park-hyatt-maldives-hadahaa
-- talent:alina-ceusan WORKED_WITH brand:ludic-toys
 - talent:alina-ceusan WORKED_WITH brand:banca-transilvania
-- talent:alina-ceusan WORKED_WITH brand:daar-lab-created-diamonds
 - talent:alina-ceusan WORKED_WITH brand:diva-tv-channel
 - talent:alina-ceusan WORKED_WITH brand:mastercard
-- talent:alina-ceusan WORKED_WITH brand:maybelline
 - talent:alina-ceusan WORKED_WITH brand:paw-patrol-spin-master
-- talent:alina-ceusan WORKED_WITH brand:rowenta
 - talent:alina-ceusan WORKED_WITH brand:schwarzkopf
-- talent:alina-ceusan WORKED_WITH brand:sephora
 - talent:alina-ceusan WORKED_WITH brand:emag
 - talent:alina-ceusan WORKED_WITH brand:pantene
-- talent:alina-ceusan WORKED_WITH brand:salvati-copiii-romania
-- talent:alina-ceusan WORKED_WITH brand:bioderma
 - account instagram:grebenisancarmen for talent:carmen-grebenisan (+followers)
 - account youtube:Carmen-Grebenisan for talent:carmen-grebenisan
 - account facebook:grebenisancarmen for talent:carmen-grebenisan
@@ -116,21 +109,15 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Entities added for referenced IDs
 - agency:iconic-talents-united (from graph)
 - agency:influence-room (from graph)
-- brand:bioderma (from graph)
 - brand:daar (from graph)
-- brand:daar-lab-created-diamonds (from graph)
 - brand:diva-tv-channel (from graph)
 - brand:emag (from graph)
-- brand:ludic-toys (from graph)
 - brand:mastercard (from graph)
-- brand:maybelline (from graph)
 - brand:pantene (from graph)
 - brand:paw-patrol-spin-master (from graph)
 - brand:revolut (from graph)
 - brand:rowenta (from graph)
-- brand:salvati-copiii-romania (from graph)
 - brand:schwarzkopf (from graph)
-- brand:sephora (from graph)
 - brand:sinsay (from graph)
 - brand:travel-matters-park-hyatt-maldives-hadahaa (from graph)
 - brand:vinted (from graph)
@@ -142,7 +129,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - group:henkel (from graph)
 - group:lpp (from graph)
 - group:mastercard-inc (from graph)
-- group:naos (from graph)
 - group:procter-gamble (from graph)
 - group:spin-master (from graph)
 

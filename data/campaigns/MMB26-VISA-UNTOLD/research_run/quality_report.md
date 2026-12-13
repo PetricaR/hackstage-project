@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 2 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 8 |
-| `entities.csv` | 51 |
+| `entities.csv` | 49 |
 | `events.csv` | 3 |
 | `financials.csv` | 1 |
 | `gaps.csv` | 3 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 25 |
 | `songs.csv` | 1 |
 | `sources.csv` | 5 |
-| `talent_brand_history.csv` | 4 |
+| `talent_brand_history.csv` | 3 |
 | `talents.csv` | 8 |
 | `timeline.csv` | 5 |
 
@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (7)
-- `campaign:untold-creators-by-visa-from-first-step-to-mainstage` → `campaign:untold-creators-by-visa-from-first-step-to-mainstage` (campaign_key)
 - `campaign:MMB26-VISA-UNTOLD` → `campaign:untold-creators-by-visa-from-first-step-to-mainstage` (campaign_key)
+- `campaign:untold-creators-by-visa-from-first-step-to-mainstage` → `campaign:untold-creators-by-visa-from-first-step-to-mainstage` (campaign_key)
 - `brand:unicredit` → `brand:unicredit-bank` (name/alias match)
 - `talent:rares` → `talent:rares-maris` (name/alias match)
 - `company:overground-music` → `unclear:overground-music` (existing unclear: node)
@@ -38,10 +38,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (1)
 - entities.csv: talent:ashpot (https://music.youtube.com/search?q=%232025creators)
 
-## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (14 notes)
+## Automatic checks: YouTube pages and MMB credit line ("CHECK" needs a manual look) (15 notes)
 - `content:yt-sasac-mix`: date UNKNOWN → 2026-05-29
 - `content:yt-sima-mix`: date UNKNOWN → 2026-05-28
 - `content:yt-lorenzio-mix`: date UNKNOWN → 2026-05-28
+- CHECK `content:yt-lorenzio-mix`: "AFTERMATH - UNTOLD CREATORS BY VISA MIX 2026" does not name `talent:lorenzio` in its title, description or channel; probably another performer
 - `content:yt-gome-untold`: date 2025-09-01 → 2025-09-05
 - `content:yt-belle-live`: date 2025-10-01 → 2025-10-03
 - CHECK `talent:marius-moga` PARTICIPATED_IN: not in the official MMB credit line, needs its own source
@@ -117,7 +118,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (8)
+## Added from the graph (7)
 - account youtube:belle_music for talent:belle
 - account spotify:goldcher for talent:goldcher
 - account instagram:i_am_gome for talent:gome
@@ -125,17 +126,14 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - account instagram:iammariusmoga for talent:marius-moga (+followers)
 - talent:marius-moga WORKED_WITH brand:dedeman
 - talent:marius-moga WORKED_WITH brand:rospin
-- talent:marius-moga WORKED_WITH brand:honor
 
 ## Entities added for referenced IDs
 - award:mmb-2026-shortlist (from graph)
 - award:mmb-2026-silver (from graph)
 - brand:dedeman (from graph)
-- brand:honor (from graph)
 - brand:rospin (from graph)
 - event:creators-closing-party-2025 (from graph)
 - group:erste-group (from graph)
-- group:honor (from graph)
 - song:goldcher-irina-rimes-dudadu-flip (from graph)
 - talent:cojo (from graph)
 

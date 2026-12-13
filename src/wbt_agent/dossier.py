@@ -104,6 +104,15 @@ def campaign_dossier(campaign: str) -> dict[str, Any] | None:
             [f"[{p['platform']}]({p['url']})" if (p.get("url") or "").startswith("http") else p["platform"], _node(p.get("creator")), p.get("format"),
              "neverificat" if p.get("unverified_views") else exports.fmt_int(p.get("views")), exports.fmt_lift(p.get("lift")), p.get("link")] for p in c["posts"]]),
                 "", f"_{f['method']['lift']}_", ""]
+    rs = exports.reaction_summary(f.get("reaction"))
+    if rs:
+        eff += ["#### Reacția publicului", rs["headline"], ""]
+        if rs["subjects"]:
+            eff += [_md_table(["Despre ce", "Comentarii", "Pozitive", "Neutre", "Negative"],
+                              [[x["subject"], x["n"], x["pozitiv"], x["neutru"], x["negativ"]] for x in rs["subjects"]]), ""]
+        eff += [*[f"- {x}" for x in rs["notes"]], ""]
+        if rs.get("method"):
+            eff += [f"_Metoda: {rs['method']} · citit la {rs.get('as_of') or ''}_", ""]
     if k["unverified"]:
         eff += ["#### Nefolosite în calcule", *[f"- {u['kpi']}: {u['value']} ({u['confidence']})" for u in k["unverified"]]]
     chapters.append({"id": "eficienta", "title": "Eficiență", "markdown": "\n".join(eff) or "Fără KPI sau postări cu cifre în cercetare."})

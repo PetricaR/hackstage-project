@@ -5,7 +5,7 @@ WEB     := src/web
 export PATH := /opt/homebrew/bin:/usr/local/bin:$(PATH)
 
 .DEFAULT_GOAL := help
-.PHONY: help setup dev test test-api test-web lint build graph graph-page research deploy-research deploy-scraper
+.PHONY: help setup dev test test-api test-web lint build graph graph-page research deploy-app deploy-research deploy-scraper
 
 help:  ## List the targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  %-16s %s\n", $$1, $$2}'
@@ -46,6 +46,9 @@ research:  ## Deep-research one campaign locally: make research CAMPAIGN=MMB26-C
 	$(PY) pipelines/campaign_research/run_campaign_research.py --campaign-id $(CAMPAIGN)
 
 # ── Deploy (Google Cloud) ────────────────────────────────────────────────────
+deploy-app:  ## Build and deploy the app (API + UI) as the public Cloud Run service wbt-influence-room
+	bash deploy/deploy.sh
+
 deploy-research:  ## Build and deploy the campaign-research Cloud Run job
 	bash pipelines/campaign_research/cloud_job/deploy.sh
 

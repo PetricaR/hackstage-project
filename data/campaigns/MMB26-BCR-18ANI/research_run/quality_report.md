@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 2 |
+| `accounts.csv` | 3 |
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 3 |
@@ -16,20 +16,21 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 5 |
 | `people.csv` | 1 |
-| `relationships.csv` | 23 |
+| `relationships.csv` | 25 |
 | `songs.csv` | 2 |
 | `sources.csv` | 5 |
-| `talent_brand_history.csv` | 1 |
+| `talent_brand_history.csv` | 3 |
 | `talents.csv` | 2 |
 | `timeline.csv` | 2 |
 
 ## CSV repairs
 - none
 
-## IDs mapped to the existing graph (3)
+## IDs mapped to the existing graph (4)
 - `campaign:18-ani-the-parents-anthem-sung-for-their-kids` → `campaign:18-ani-the-parents-anthem-sung-for-their-kids` (campaign_key)
 - `campaign:MMB26-BCR-18ANI` → `campaign:18-ani-the-parents-anthem-sung-for-their-kids` (campaign_key)
 - `event:beach-please-2026` → `festival:beach-please` (name/alias match)
+- `campaign:untold-card-2024` → `campaign:untold-digital-and-physical-card` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
 - none
@@ -52,8 +53,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (6)
+- account youtube:Cojo10KYU for talent:cojo
+- talent:cojo REPRESENTED_BY company:10kyu-studios
+- talent:cojo WORKED_WITH brand:bcr
+- account youtube:TudorChirilaOnline for talent:tudor-chirila
+- account tiktok:tudorchirilauoficial for talent:tudor-chirila
+- talent:tudor-chirila WORKED_WITH brand:bcr
 
 ## Entities added for referenced IDs
 - group:raiffeisen-bank-international (from graph)

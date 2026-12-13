@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 1 |
-| `entities.csv` | 73 |
+| `entities.csv` | 62 |
 | `events.csv` | 1 |
 | `financials.csv` | 1 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 95 |
 | `songs.csv` | 0 |
 | `sources.csv` | 6 |
-| `talent_brand_history.csv` | 22 |
+| `talent_brand_history.csv` | 16 |
 | `talents.csv` | 17 |
 | `timeline.csv` | 5 |
 
@@ -44,7 +44,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (78)
+## Added from the graph (72)
 - talent:adi-istrate REPRESENTED_BY agency:wbt
 - talent:adi-istrate SIGNED_TO company:global-records
 - account instagram:anamariatrotea for talent:anamaria-trotea (+followers)
@@ -60,13 +60,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:cezara-cristescu WORKED_WITH brand:always
 - talent:cezara-cristescu WORKED_WITH brand:brd
 - talent:cezara-cristescu WORKED_WITH brand:byd
-- talent:cezara-cristescu WORKED_WITH brand:dior-beauty
 - talent:cezara-cristescu WORKED_WITH brand:kitkat
-- talent:cezara-cristescu WORKED_WITH brand:lamborghini
 - talent:cezara-cristescu WORKED_WITH brand:pantene
 - talent:cezara-cristescu WORKED_WITH brand:takko-fashion
 - talent:cezara-cristescu WORKED_WITH brand:victorias-secret
-- talent:cezara-cristescu WORKED_WITH brand:mac-cosmetics
 - account youtube:claudisky for talent:claudisky
 - account instagram:costimax23 for talent:costi-max
 - account youtube:UCx_B4Oc_4b2VKCu_RzGo7oQ for talent:costi-max
@@ -90,9 +87,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:erika-isac SIGNED_TO company:global-records
 - talent:erika-isac WORKED_WITH brand:nike
 - talent:erika-isac WORKED_WITH brand:coca-cola
-- talent:erika-isac WORKED_WITH brand:hbo
-- talent:erika-isac WORKED_WITH brand:banca-transilvania
-- talent:erika-isac WORKED_WITH brand:emag
 - account instagram:holymolly.guacamolly for talent:holy-molly
 - account youtube:UCzdJryaKfOpxiH3kYLNmAQQ for talent:holy-molly
 - account tiktok:ZMLJSKq2w for talent:holy-molly
@@ -129,18 +123,12 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - agency:influence-room (from graph)
 - agency:wbt (from graph)
 - brand:always (from graph)
-- brand:banca-transilvania (from graph)
 - brand:brd (from graph)
 - brand:byd (from graph)
 - brand:chilis (from graph)
 - brand:coca-cola (from graph)
-- brand:dior-beauty (from graph)
-- brand:emag (from graph)
 - brand:hartia-elfi (from graph)
-- brand:hbo (from graph)
 - brand:kitkat (from graph)
-- brand:lamborghini (from graph)
-- brand:mac-cosmetics (from graph)
 - brand:nike (from graph)
 - brand:pantene (from graph)
 - brand:shav (from graph)
@@ -149,16 +137,11 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:xtb (from graph)
 - company:cat-music (from graph)
 - company:roton-music (from graph)
-- group:banca-transilvania-group (from graph)
 - group:brinker-international (from graph)
-- group:lvmh (from graph)
 - group:nestle (from graph)
 - group:procter-gamble (from graph)
 - group:societe-generale (from graph)
 - group:the-coca-cola-company (from graph)
-- group:the-estee-lauder-companies (from graph)
-- group:volkswagen-group (from graph)
-- group:warner-bros-discovery (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)
 - none

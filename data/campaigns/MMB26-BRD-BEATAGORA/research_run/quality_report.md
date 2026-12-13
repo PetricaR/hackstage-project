@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (2)
-- `campaign:beatagora` → `campaign:beatagora` (campaign_key)
 - `campaign:MMB26-BRD-BEATAGORA` → `campaign:beatagora` (campaign_key)
+- `campaign:beatagora` → `campaign:beatagora` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
 - none

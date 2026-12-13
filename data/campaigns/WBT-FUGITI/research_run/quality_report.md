@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 8 |
-| `entities.csv` | 56 |
+| `entities.csv` | 55 |
 | `events.csv` | 3 |
 | `financials.csv` | 1 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 49 |
 | `songs.csv` | 2 |
 | `sources.csv` | 7 |
-| `talent_brand_history.csv` | 18 |
+| `talent_brand_history.csv` | 17 |
 | `talents.csv` | 24 |
 | `timeline.csv` | 8 |
 
@@ -99,7 +99,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (29)
+## Added from the graph (28)
 - account tiktok:bisoipetrut for talent:bisoi
 - account youtube:maimultBisoi for talent:bisoi
 - talent:bisoi REPRESENTED_BY agency:wbt
@@ -124,7 +124,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:selly WORKED_WITH brand:coca-cola
 - talent:selly WORKED_WITH brand:lidl
 - talent:selly WORKED_WITH brand:bubble-pop
-- talent:selly WORKED_WITH brand:puma
 - account instagram:tinaduceac for talent:tina-duceac
 - account tiktok:tinaduceac for talent:tina-duceac
 - talent:tina-duceac REPRESENTED_BY agency:wbt
@@ -141,7 +140,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:lidl (from graph)
 - brand:mobilfox (from graph)
 - brand:pilot-garage (from graph)
-- brand:puma (from graph)
 - brand:racebox-romania (from graph)
 - brand:shaormeria-baneasa (from graph)
 - brand:tohani (from graph)

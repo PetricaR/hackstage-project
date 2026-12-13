@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 0 |
 | `content.csv` | 13 |
-| `entities.csv` | 60 |
+| `entities.csv` | 55 |
 | `events.csv` | 0 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 54 |
 | `songs.csv` | 0 |
 | `sources.csv` | 5 |
-| `talent_brand_history.csv` | 23 |
+| `talent_brand_history.csv` | 20 |
 | `talents.csv` | 18 |
 | `timeline.csv` | 10 |
 
@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (2)
-- `campaign:GTU-LAURA-LIDL` → `campaign:laura-giurcanu-x-lidl-like-in-bucatarie` (campaign_key)
 - `campaign:laura-giurcanu-x-lidl-like-in-bucatarie` → `campaign:laura-giurcanu-x-lidl-like-in-bucatarie` (campaign_key)
+- `campaign:GTU-LAURA-LIDL` → `campaign:laura-giurcanu-x-lidl-like-in-bucatarie` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)
 - none
@@ -64,18 +64,16 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (38)
+## Added from the graph (35)
 - account instagram:antonia for talent:antonia (+followers)
 - account youtube:antoniaofficial for talent:antonia
 - account facebook:AntoniaOfficial for talent:antonia
 - account tiktok:antonia for talent:antonia
 - talent:antonia SIGNED_TO company:global-records
-- talent:antonia WORKED_WITH brand:handm
 - talent:antonia WORKED_WITH brand:mac-cosmetics
 - talent:antonia WORKED_WITH brand:maybelline
 - talent:antonia WORKED_WITH brand:revolut
 - talent:antonia WORKED_WITH brand:rowenta
-- talent:antonia WORKED_WITH brand:sephora
 - talent:antonia WORKED_WITH brand:tefal
 - talent:antonia WORKED_WITH brand:honor
 - account instagram:deliric for talent:deliric
@@ -102,7 +100,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:selly WORKED_WITH brand:banca-transilvania
 - talent:selly WORKED_WITH brand:lidl
 - talent:selly WORKED_WITH brand:bubble-pop
-- talent:selly WORKED_WITH brand:puma
 
 ## Entities added for referenced IDs
 - brand:aqua-carpatica (from graph)
@@ -110,26 +107,21 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:bubble-pop (from graph)
 - brand:elis-pavaje (from graph)
 - brand:emag (from graph)
-- brand:handm (from graph)
 - brand:hartia-elfi (from graph)
 - brand:honor (from graph)
 - brand:mac-cosmetics (from graph)
 - brand:maybelline (from graph)
 - brand:mobilfox (from graph)
 - brand:philips (from graph)
-- brand:puma (from graph)
 - brand:revolut (from graph)
 - brand:rowenta (from graph)
-- brand:sephora (from graph)
 - brand:tefal (from graph)
 - brand:tohani (from graph)
 - brand:yabbadabbadoo (from graph)
 - group:banca-transilvania-group (from graph)
 - group:groupe-seb (from graph)
-- group:h-m-group (from graph)
 - group:honor (from graph)
 - group:l-oreal (from graph)
-- group:lvmh (from graph)
 - group:the-estee-lauder-companies (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)

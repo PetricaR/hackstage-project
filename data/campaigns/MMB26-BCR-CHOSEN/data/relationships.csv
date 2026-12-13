@@ -1,10 +1,12 @@
 source_id,relationship_type,target_id,role,properties,campaign_id,valid_from,valid_to,evidence_url,evidence_type,confidence,notes
+agency:wavemaker,CREDITED_ON,campaign:chosen-to-be-believed,media,UNKNOWN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,https://goldendrum.com/showcase/0701014GD26-zbor-by-bcr,award_credit,CONFIRMED,Managed media buying and distribution
+company:multi-media-est,CREDITED_ON,campaign:chosen-to-be-believed,production,UNKNOWN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,https://goldendrum.com/showcase/0701014GD26-zbor-by-bcr,award_credit,CONFIRMED,UNKNOWN
 talent:tudor-chirila,REPRESENTED_BY,agency:agentia-de-vise,management,exclusive=yes,UNKNOWN,UNKNOWN,UNKNOWN,https://www.agentiadevise.ro/artists/tudor/,agency_portfolio,CONFIRMED,His own company
 brand:bcr,IN_GROUP,group:erste-group,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.bcr.ro,brand_site,CONFIRMED,UNKNOWN
 campaign:chosen-to-be-believed,IN_MARKET,market:ro,UNKNOWN,UNKNOWN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,https://www.bcr.ro/ro/campanii/generatii,brand_site,CONFIRMED,UNKNOWN
 brand:bcr,COMPETES_WITH,brand:banca-transilvania,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.bancatransilvania.ro,brand_site,CONFIRMED,Both operate in Romanian retail banking
 brand:bcr,COMPETES_WITH,brand:ing,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://ing.ro/informatii-utile/aniversare-30-de-ani,brand_site,CONFIRMED,Both operate in Romanian retail banking
-talent:tudor-chirila,HAS_ACCOUNT,account:youtube:tudorchirila,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,https://www.youtube.com/@TudorChirilaOnline/releases,other,UNVERIFIED,UNKNOWN
+talent:tudor-chirila,HAS_ACCOUNT,account:youtube:tudorchirilaonline,UNKNOWN,verified=UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,internal:data/graph/wbt/kg_bq/kg_graph.json,other,UNVERIFIED,UNKNOWN
 campaign:chosen-to-be-believed,FOR_BRAND,brand:bcr,main_sponsor,UNKNOWN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/,award_credit,CONFIRMED,MMB credit line
 talent:tudor-chirila,PARTICIPATED_IN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/,award_credit,CONFIRMED,MMB credit line; role not described publicly
 unclear:grf,CREDITED_ON,campaign:chosen-to-be-believed,pr,UNKNOWN,campaign:chosen-to-be-believed,UNKNOWN,UNKNOWN,https://musicxbrands.masteringthemusicbusiness.ro/winners-2026/,award_credit,CONFIRMED,MMB credit line; role inferred from the company profile

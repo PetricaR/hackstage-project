@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 0 |
 | `content.csv` | 1 |
-| `entities.csv` | 43 |
+| `entities.csv` | 40 |
 | `events.csv` | 0 |
 | `financials.csv` | 1 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 34 |
 | `songs.csv` | 3 |
 | `sources.csv` | 8 |
-| `talent_brand_history.csv` | 20 |
+| `talent_brand_history.csv` | 16 |
 | `talents.csv` | 4 |
 | `timeline.csv` | 3 |
 
@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (3)
-- `campaign:lidl-manifesto` → `campaign:lidl-manifesto` (campaign_key)
 - `campaign:WBT-LIDL-MANIFESTO` → `campaign:lidl-manifesto` (campaign_key)
+- `campaign:lidl-manifesto` → `campaign:lidl-manifesto` (campaign_key)
 - `brand:l-oreal-paris` → `brand:loreal-paris` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (7)
@@ -60,7 +60,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (26)
+## Added from the graph (22)
 - account instagram:alinaeremia for talent:alina-eremia (+followers)
 - account youtube:UCfuFmKmtny4iQmDK6wREP4w for talent:alina-eremia
 - account facebook:OfficialAlinaEremia for talent:alina-eremia
@@ -83,10 +83,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:irina-rimes WORKED_WITH brand:lego
 - talent:irina-rimes WORKED_WITH brand:spotify
 - talent:irina-rimes WORKED_WITH brand:regina-maria
-- talent:irina-rimes WORKED_WITH brand:zalando
-- talent:irina-rimes WORKED_WITH brand:moldtelecom
-- talent:irina-rimes WORKED_WITH brand:pepsi
-- talent:irina-rimes WORKED_WITH brand:garnier
 
 ## Entities added for referenced IDs
 - brand:banca-transilvania (from graph)
@@ -95,12 +91,9 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:daar-lab-created-diamonds (from graph)
 - brand:dyson (from graph)
 - brand:emag (from graph)
-- brand:garnier (from graph)
 - brand:lego (from graph)
-- brand:moldtelecom (from graph)
 - brand:regina-maria (from graph)
 - brand:tuborg (from graph)
-- brand:zalando (from graph)
 - group:banca-transilvania-group (from graph)
 - group:carlsberg-group (from graph)
 - group:daar (from graph)

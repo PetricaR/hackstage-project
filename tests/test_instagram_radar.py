@@ -10,7 +10,7 @@ import pytest
 from services import instagram_backtest
 from services import instagram_leads as leads
 from services import instagram_radar as ir
-from services.instagram_discovery import InstagramClient, InstagramError, MissingToken, RateLimited
+from services.instagram_discovery import POSTS_READ, InstagramClient, InstagramError, MissingToken, RateLimited
 from services.youtube_radar import Cancelled, GraphIndex, disclosure_check, snapshot_history
 from wbt_agent import prospects
 from wbt_agent.kg import get_kg
@@ -46,16 +46,16 @@ class World:
     def __init__(self):
         self.calls, self.left, self.percent = [], None, 10
         self.accounts = {
-            NEW: _account(NEW, "Gusturi Noi", 12_000, _posts("n", 25, 6000, 3000, extra={
+            NEW: _account(NEW, "Gusturi Noi", 12_000, _posts("n", POSTS_READ, 6000, 3000, extra={
                 0: {"caption": "Azi gătim rețeta preferată cu pepsi_romania. Cod reducere GUST10"},  # unmarked, competitor of Coca-Cola
                 1: {"caption": "#publicitate Produs oferit de Lidl, ingrediente pentru rețeta de azi"},
             }), bio="Rețete și gătit. Colaborări: colaborari@gusturinoi.ro București"),
-            WBT: _account(WBT, "Ada Petcu", 15_000, _posts("w", 25, 6000, 3000)),
-            COMP: _account(COMP, "Mira", 18_000, _posts("c", 25, 6000, 3000)),
-            FOREIGN: _account(FOREIGN, "Cooking USA", 15_000, _posts("f", 25, 6000, 3000, text="American recipes every week for the whole family"), bio="Texas"),
-            FAKE: _account(FAKE, "Rețete Rapide", 19_000, _posts("k", 25, 5000, 5000, likes=0.0003)),
-            FEED: _account(FEED, "Poze cu Gust", 10_000, _posts("p", 25, 8000, 4000, reels=False)),
-            SHOP: _account(SHOP, "Oale Bune", 9_000, _posts("s", 25, 3000, 3000), bio="Magazin online de oale. Livrare rapidă în România"),
+            WBT: _account(WBT, "Ada Petcu", 15_000, _posts("w", POSTS_READ, 6000, 3000)),
+            COMP: _account(COMP, "Mira", 18_000, _posts("c", POSTS_READ, 6000, 3000)),
+            FOREIGN: _account(FOREIGN, "Cooking USA", 15_000, _posts("f", POSTS_READ, 6000, 3000, text="American recipes every week for the whole family"), bio="Texas"),
+            FAKE: _account(FAKE, "Rețete Rapide", 19_000, _posts("k", POSTS_READ, 5000, 5000, likes=0.0003)),
+            FEED: _account(FEED, "Poze cu Gust", 10_000, _posts("p", POSTS_READ, 8000, 4000, reels=False)),
+            SHOP: _account(SHOP, "Oale Bune", 9_000, _posts("s", POSTS_READ, 3000, 3000), bio="Magazin online de oale. Livrare rapidă în România"),
         }
 
     def get(self, url, params=None, headers=None, timeout=None):
@@ -138,7 +138,7 @@ def test_growth_and_authenticity_without_comments(world):
 
 
 def test_viral_reel_does_not_count_as_growth(world):
-    world.accounts[NEW]["media"]["data"] = _posts("v", 25, 1000, 1000, extra={0: {"view_count": 90_000}})
+    world.accounts[NEW]["media"]["data"] = _posts("v", POSTS_READ, 1000, 1000, extra={0: {"view_count": 90_000}})
     g = _by_id(_run(world, category="food"))[NEW]["growth"]
     assert g["viral"]["views"] == 90_000 and g["ratio"] == 1.0
 
@@ -158,11 +158,11 @@ def test_hidden_likes_stay_unknown(world):
     assert c["growth"]["ratio"] is None  # not "no likes"
 
 
-def test_cadence_is_a_minimum_when_all_25_posts_are_recent(world):
+def test_cadence_is_a_minimum_when_every_post_read_is_recent(world):
     for i, post in enumerate(world.accounts[NEW]["media"]["data"]):
-        post["timestamp"] = (NOW - timedelta(days=1 + i * 0.9)).strftime("%Y-%m-%dT%H:%M:%S+0000")
+        post["timestamp"] = (NOW - timedelta(days=1 + i * 0.5)).strftime("%Y-%m-%dT%H:%M:%S+0000")
     st = _by_id(_run(world, category="food"))[NEW]["stats"]
-    assert st["uploads_30d"] == 25 and st["uploads_30d_capped"] is True
+    assert st["uploads_30d"] == POSTS_READ and st["uploads_30d_capped"] is True
 
 
 def test_weights_renormalize_when_data_missing(world):
@@ -199,8 +199,9 @@ def test_partial_result_at_the_hourly_limit(world):
 
 def test_stops_before_the_limit(world):
     world.percent = 97
-    res = _run(world, category="food")
-    assert len(world.calls) == 1 and res["partial"] is True and res["units_today"] == 97
+    with pytest.raises(RateLimited, match="peste o oră"):
+        _run(world, category="food")
+    assert len(world.calls) == 1
 
 
 def test_purge_after_30_days(world):
@@ -237,10 +238,10 @@ def test_leads_skip_paths_and_companies():
 
 
 def test_brand_in_a_handle():
-    post = ir.post_record({"id": "1", "caption": "Colaborare cu omv_romania la drum", "type": "FEED"})
+    post = ir.post_record({"id": "1", "caption": "Colaborare cu pepsi_romania la drum", "type": "FEED"})
     kg = get_kg()
     d = disclosure_check([post], GraphIndex(kg), kg.ref_year, text_of=ir.brand_text)
-    assert d["commercial"] == 1 and "OMV" in d["evidence"][0]
+    assert d["commercial"] == 1 and "Pepsi" in d["evidence"][0]
 
 
 @pytest.mark.parametrize("ref", [NEW, "@Gusturi.Noi", f"https://www.instagram.com/{NEW}/", f"instagram.com/{NEW}?igsh=x"])
@@ -258,8 +259,8 @@ def test_analyze_account_detail(world):
     res = ir.analyze_account(get_kg(), NEW, _client(world), safety_fn=None)
     c, d = res["candidate"], res["detail"]
     assert c["sources"] == ["Analizat direct"] and c["checks"]["safety"]["status"] == "unknown"
-    assert len(d["uploads"]) == 25 and all(u["url"].startswith("https://www.instagram.com/p/") for u in d["uploads"] + d["collabs"])
-    assert [(f["label"], f["n"]) for f in d["formats"]] == [("Reels", 25)]
+    assert len(d["uploads"]) == POSTS_READ and all(u["url"].startswith("https://www.instagram.com/p/") for u in d["uploads"] + d["collabs"])
+    assert [(f["label"], f["n"]) for f in d["formats"]] == [("Reels", POSTS_READ)]
     assert {tuple(x["brands"]): x["marked"] for x in d["collabs"]} == {("Pepsi",): False, ("Lidl",): True}
     own = ir.analyze_account(get_kg(), WBT, _client(world), safety_fn=None)["candidate"]
     assert own["recommendation"]["decision"] == "În roster"

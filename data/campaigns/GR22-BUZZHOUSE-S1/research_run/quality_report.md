@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 0 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 3 |
-| `entities.csv` | 119 |
+| `entities.csv` | 108 |
 | `events.csv` | 1 |
 | `financials.csv` | 2 |
 | `gaps.csv` | 3 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 130 |
 | `songs.csv` | 1 |
 | `sources.csv` | 9 |
-| `talent_brand_history.csv` | 67 |
+| `talent_brand_history.csv` | 51 |
 | `talents.csv` | 17 |
 | `timeline.csv` | 7 |
 
@@ -54,7 +54,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (133)
+## Added from the graph (117)
 - account instagram:iamvelea for talent:alex-velea
 - account youtube:AlexVelea for talent:alex-velea
 - account facebook:alexveleaonline for talent:alex-velea
@@ -69,36 +69,24 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - account tiktok:alinaceusan for talent:alina-ceusan
 - talent:alina-ceusan REPRESENTED_BY agency:wbt
 - talent:alina-ceusan WORKED_WITH brand:travel-matters-park-hyatt-maldives-hadahaa
-- talent:alina-ceusan WORKED_WITH brand:ludic-toys
 - talent:alina-ceusan WORKED_WITH brand:banca-transilvania
-- talent:alina-ceusan WORKED_WITH brand:daar-lab-created-diamonds
-- talent:alina-ceusan WORKED_WITH brand:dior-beauty
 - talent:alina-ceusan WORKED_WITH brand:diva-tv-channel
-- talent:alina-ceusan WORKED_WITH brand:handm
-- talent:alina-ceusan WORKED_WITH brand:mac-cosmetics
 - talent:alina-ceusan WORKED_WITH brand:mastercard
-- talent:alina-ceusan WORKED_WITH brand:maybelline
 - talent:alina-ceusan WORKED_WITH brand:motivi
 - talent:alina-ceusan WORKED_WITH brand:paw-patrol-spin-master
-- talent:alina-ceusan WORKED_WITH brand:rowenta
 - talent:alina-ceusan WORKED_WITH brand:schwarzkopf
-- talent:alina-ceusan WORKED_WITH brand:sephora
 - talent:alina-ceusan WORKED_WITH brand:emag
 - talent:alina-ceusan WORKED_WITH brand:pantene
-- talent:alina-ceusan WORKED_WITH brand:salvati-copiii-romania
-- talent:alina-ceusan WORKED_WITH brand:bioderma
 - account instagram:antonia for talent:antonia (+followers)
 - account youtube:antoniaofficial for talent:antonia
 - account facebook:AntoniaOfficial for talent:antonia
 - account tiktok:antonia for talent:antonia
 - talent:antonia REPRESENTED_BY agency:wbt
 - talent:antonia SIGNED_TO company:global-records
-- talent:antonia WORKED_WITH brand:handm
 - talent:antonia WORKED_WITH brand:mac-cosmetics
 - talent:antonia WORKED_WITH brand:maybelline
 - talent:antonia WORKED_WITH brand:revolut
 - talent:antonia WORKED_WITH brand:rowenta
-- talent:antonia WORKED_WITH brand:sephora
 - talent:antonia WORKED_WITH brand:tefal
 - account instagram:bromania for talent:bromania (+followers)
 - account youtube:BRomaniaNOW for talent:bromania
@@ -128,13 +116,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:cezara-cristescu WORKED_WITH brand:always
 - talent:cezara-cristescu WORKED_WITH brand:brd
 - talent:cezara-cristescu WORKED_WITH brand:byd
-- talent:cezara-cristescu WORKED_WITH brand:dior-beauty
 - talent:cezara-cristescu WORKED_WITH brand:kitkat
-- talent:cezara-cristescu WORKED_WITH brand:lamborghini
 - talent:cezara-cristescu WORKED_WITH brand:pantene
 - talent:cezara-cristescu WORKED_WITH brand:takko-fashion
 - talent:cezara-cristescu WORKED_WITH brand:victorias-secret
-- talent:cezara-cristescu WORKED_WITH brand:mac-cosmetics
 - account youtube:claudisky for talent:claudisky
 - account instagram:matrosdenis for talent:denis-matros
 - account tiktok:denismtr for talent:denis-matros
@@ -156,7 +141,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:inna WORKED_WITH brand:maybelline
 - talent:inna WORKED_WITH brand:huawei
 - talent:inna WORKED_WITH brand:coca-cola
-- talent:inna WORKED_WITH brand:pepsi
 - talent:inna WORKED_WITH brand:spotify
 - talent:inna WORKED_WITH brand:samsung
 - account instagram:av.jasminesaraj for talent:jasmine-saraj
@@ -201,17 +185,12 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:cartofisserie (from graph)
 - brand:coca-cola (from graph)
 - brand:daar (from graph)
-- brand:daar-lab-created-diamonds (from graph)
 - brand:decathlon (from graph)
-- brand:dior-beauty (from graph)
 - brand:diva-tv-channel (from graph)
 - brand:emag (from graph)
 - brand:frutti-fresh (from graph)
-- brand:handm (from graph)
 - brand:huawei (from graph)
 - brand:kitkat (from graph)
-- brand:lamborghini (from graph)
-- brand:ludic-toys (from graph)
 - brand:mac-cosmetics (from graph)
 - brand:mastercard (from graph)
 - brand:maybelline (from graph)
@@ -220,9 +199,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:paw-patrol-spin-master (from graph)
 - brand:revolut (from graph)
 - brand:rowenta (from graph)
-- brand:salvati-copiii-romania (from graph)
 - brand:schwarzkopf (from graph)
-- brand:sephora (from graph)
 - brand:sinsay (from graph)
 - brand:spotify (from graph)
 - brand:takko-fashion (from graph)
@@ -240,13 +217,10 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - group:daar (from graph)
 - group:erste-group (from graph)
 - group:groupe-seb (from graph)
-- group:h-m-group (from graph)
 - group:henkel (from graph)
 - group:l-oreal (from graph)
 - group:lpp (from graph)
-- group:lvmh (from graph)
 - group:mastercard-inc (from graph)
-- group:naos (from graph)
 - group:nestle (from graph)
 - group:procter-gamble (from graph)
 - group:schwarz-group (from graph)
@@ -255,7 +229,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - group:spotify (from graph)
 - group:the-coca-cola-company (from graph)
 - group:the-estee-lauder-companies (from graph)
-- group:volkswagen-group (from graph)
 - group:wizz-air-holdings (from graph)
 - talent:adi-istrate (from graph)
 

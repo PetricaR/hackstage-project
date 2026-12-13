@@ -36,6 +36,7 @@ from services.instagram_discovery import (
     POSTS_READ,
     InstagramClient,
     InstagramError,
+    MissingToken,
     RateLimited,
     TokenExpired,
     clean_handle,
@@ -440,6 +441,8 @@ def radar(
         try:
             with client.reading() as reading:
                 acc = client.profile(h)
+        except MissingToken:
+            raise
         except (RateLimited, TokenExpired) as exc:
             if not read:
                 raise
@@ -569,6 +572,8 @@ def roster_audit(kg, client: InstagramClient | None = None, max_new: int = DEEP_
             new += 1
         try:
             acc = client.profile(h)
+        except MissingToken:
+            raise
         except (RateLimited, TokenExpired) as exc:
             if not rows:
                 raise
@@ -614,6 +619,8 @@ def weekly(kg, client: InstagramClient | None = None) -> dict[str, Any]:
         try:
             with client.reading() as reading:
                 acc = client.profile(h)
+        except MissingToken:
+            raise
         except (RateLimited, TokenExpired) as exc:
             if not read:
                 raise
@@ -681,7 +688,7 @@ def warm(kg, client: InstagramClient | None = None, n: int = 400, wait_minutes: 
                 print(f"Limita Meta atinsă după {done} conturi; aștept {wait_minutes:g} minute.", flush=True)
                 sleep(wait_minutes * 60)
                 continue
-            except TokenExpired:
+            except (TokenExpired, MissingToken):
                 raise
             except InstagramError as exc:
                 logger.warning("instagram warm, @%s: %s", h, exc)

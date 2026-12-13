@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (2)
-- `campaign:MMB26-UNICREDIT-ECHOES` → `campaign:echoes-a-drum-and-bass-writing-camp` (campaign_key)
 - `campaign:echoes-a-drum-and-bass-writing-camp` → `campaign:echoes-a-drum-and-bass-writing-camp` (campaign_key)
+- `campaign:MMB26-UNICREDIT-ECHOES` → `campaign:echoes-a-drum-and-bass-writing-camp` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (5)
 - entities.csv: talent:blocksberg (https://www.viberate.com/artist/bianca-blocksberg/)

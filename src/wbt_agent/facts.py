@@ -12,6 +12,7 @@ Two kinds of campaign:
 from __future__ import annotations
 
 import csv
+import json
 import re
 from datetime import UTC, datetime
 from pathlib import Path
@@ -176,6 +177,26 @@ def reaction_facts(comments: list[str], classify: Classifier | None = None) -> d
     return {"status": "ok", "n_comments": len(comments), "counts": counts, "shares": {k: round(v / total, 3) for k, v in counts.items()}}
 
 
+REACTION_KEYS = ("status", "n_comments", "min", "unclear", "counts", "shares", "by_subject", "dropped", "videos", "unavailable", "method", "as_of")
+
+
+def campaign_reaction(key: str) -> dict[str, Any] | None:
+    """Counts written by pipelines/youtube/campaign_reaction.py; only aggregates, never comment texts or authors."""
+    path = config.CAMPAIGNS_DIR / key / "data" / "reaction.json"
+    if not path.exists():
+        return None
+    try:
+        r = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    out = {k: r[k] for k in REACTION_KEYS if k in r}  # n_comments counts clear comments only ("neclar" is in unclear)
+    if out.get("status") == "ok" and int(out.get("n_comments") or 0) < MIN_COMMENTS:
+        out["status"] = "date_insuficiente"  # the gate holds even if the file was written with a lower minimum
+    out.setdefault("min", MIN_COMMENTS)
+    out["source"] = "YouTube"
+    return out
+
+
 def campaign_comments(key: str) -> list[str]:
     """Comment texts on the campaign's own posts (services/youtube_comments.py writes them); no author names."""
     return [r["text"] for r in _read(config.CAMPAIGNS_DIR / key / "data" / "comments.csv") if r.get("text")]
@@ -256,7 +277,7 @@ def researched_campaign(campaign: str, *, classify: Classifier | None = None) ->
         "kpis": kpis,
         "content": content,
         "awards": awards,
-        "reaction": reaction_facts(campaign_comments(key) if key else [], classify),
+        "reaction": (campaign_reaction(key) if key else None) or reaction_facts(campaign_comments(key) if key else [], classify),
         "feedback": _feedback(brand_ids, cid),
         "gaps": gaps,
         "research_report": str(report_md.relative_to(config.ROOT)) if report_md and report_md.exists() else None,

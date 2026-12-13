@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (2)
-- `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` → `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` (campaign_key)
 - `campaign:GTU-IRINA-LAURA-TOORTITZI` → `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` (campaign_key)
+- `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` → `campaign:irina-deaconescu-x-laura-giurcanu-x-toortitzi` (campaign_key)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (3)
 - entities.csv: talent:laura-giurcanu (https://www.famousbirthdays.com/people/laura-giurcanu.html)

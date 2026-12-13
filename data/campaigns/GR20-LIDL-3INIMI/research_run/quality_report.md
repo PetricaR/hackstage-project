@@ -10,7 +10,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `awards.csv` | 1 |
 | `competitor_campaigns.csv` | 2 |
 | `content.csv` | 2 |
-| `entities.csv` | 66 |
+| `entities.csv` | 62 |
 | `events.csv` | 1 |
 | `financials.csv` | 0 |
 | `gaps.csv` | 4 |
@@ -19,7 +19,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `relationships.csv` | 50 |
 | `songs.csv` | 1 |
 | `sources.csv` | 8 |
-| `talent_brand_history.csv` | 19 |
+| `talent_brand_history.csv` | 16 |
 | `talents.csv` | 2 |
 | `timeline.csv` | 5 |
 
@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (3)
-- `campaign:GR20-LIDL-3INIMI` → `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` (campaign_key)
 - `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` → `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` (campaign_key)
+- `campaign:GR20-LIDL-3INIMI` → `campaign:in-familie-facem-mereu-loc-lidl-song-3-inimi` (campaign_key)
 - `company:ngm-production` → `agency:ngm-creative` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (14)
@@ -59,7 +59,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - relationships.csv: edge to an account that is not in accounts.csv (replaced by the graph account)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (22)
+## Added from the graph (19)
 - account instagram:carlasdreams for talent:carlas-dreams (+followers)
 - account youtube:CarlasDreamOfficial for talent:carlas-dreams
 - account facebook:carlasdreamss for talent:carlas-dreams
@@ -79,9 +79,6 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - talent:irina-rimes WORKED_WITH brand:lego
 - talent:irina-rimes WORKED_WITH brand:spotify
 - talent:irina-rimes WORKED_WITH brand:regina-maria
-- talent:irina-rimes WORKED_WITH brand:zalando
-- talent:irina-rimes WORKED_WITH brand:moldtelecom
-- talent:irina-rimes WORKED_WITH brand:garnier
 
 ## Entities added for referenced IDs
 - agency:wbt (from graph)
@@ -89,17 +86,13 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - brand:burn-energy (from graph)
 - brand:daar-lab-created-diamonds (from graph)
 - brand:emag (from graph)
-- brand:garnier (from graph)
 - brand:lego (from graph)
-- brand:moldtelecom (from graph)
 - brand:regina-maria (from graph)
 - brand:spotify (from graph)
 - brand:tuborg (from graph)
-- brand:zalando (from graph)
 - group:banca-transilvania-group (from graph)
 - group:carlsberg-group (from graph)
 - group:daar (from graph)
-- group:l-oreal (from graph)
 - group:monster-beverage (from graph)
 - group:spotify (from graph)
 

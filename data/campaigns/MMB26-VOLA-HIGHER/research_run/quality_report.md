@@ -61,11 +61,12 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (0)
-- none
+## Added from the graph (2)
+- account youtube:DimitrisBats for talent:dimitris-bats
+- account apple_music:Dimitri's Bats for talent:dimitris-bats
 
 ## Entities added for referenced IDs
-- none
+- person:radu-osaciuc (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)
-- person:radu-osaciuc
+- none

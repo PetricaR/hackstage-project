@@ -27,8 +27,8 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - none
 
 ## IDs mapped to the existing graph (3)
-- `campaign:MMB26-BCR-LATENT` → `campaign:latent-giving-a-generation-its-own-voice` (campaign_key)
 - `campaign:latent-giving-a-generation-its-own-voice` → `campaign:latent-giving-a-generation-its-own-voice` (campaign_key)
+- `campaign:MMB26-BCR-LATENT` → `campaign:latent-giving-a-generation-its-own-voice` (campaign_key)
 - `company:multimedia-est` → `company:multi-media-est` (name/alias match)
 
 ## Confidence downgraded to UNVERIFIED (third-party trackers) (0)

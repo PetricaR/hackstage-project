@@ -6,7 +6,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 
 | Table | Rows |
 |---|---:|
-| `accounts.csv` | 4 |
+| `accounts.csv` | 5 |
 | `awards.csv` | 3 |
 | `competitor_campaigns.csv` | 1 |
 | `content.csv` | 0 |
@@ -16,7 +16,7 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 | `gaps.csv` | 3 |
 | `kpis.csv` | 0 |
 | `people.csv` | 20 |
-| `relationships.csv` | 65 |
+| `relationships.csv` | 66 |
 | `songs.csv` | 0 |
 | `sources.csv` | 8 |
 | `talent_brand_history.csv` | 4 |
@@ -107,36 +107,38 @@ Generated automatically by `services/kg_postprocess.py`. Graph campaign ID: `cam
 - entities.csv: orphan context entity (referenced by no other row)
 - entities.csv: orphan context entity (referenced by no other row)
 
-## Added from the graph (5)
+## Added from the graph (7)
 - account instagram:raresmaris for talent:rares-maris (+followers)
+- account youtube:UC0fFhAcvNI5cRgZODXN_29Q for talent:rares-maris
+- account facebook:Raresmarisdarian for talent:rares-maris
 - account tiktok:marisrares for talent:rares-maris
-- account youtube:raresmaris for talent:rares-maris
+- account spotify:rareș for talent:rares-maris
 - talent:rares-maris REPRESENTED_BY agency:wbt
 - talent:rares-maris WORKED_WITH brand:the-coca-cola-company
 
 ## Entities added for referenced IDs
 - agency:wbt (from graph)
 - brand:the-coca-cola-company (from graph)
-- person:adriana-lungu (from people.csv)
-- person:alexandra-cotfas (from people.csv)
-- person:alexandru-lacatusu (from people.csv)
-- person:andra-balan (from people.csv)
-- person:andreea-cindea (from people.csv)
-- person:andreea-mitrica (from people.csv)
-- person:andrei-mihailescu (from people.csv)
-- person:bogdan-teodorescu (from people.csv)
-- person:denissa-mic (from people.csv)
-- person:elena-balan (from people.csv)
-- person:georgiana-lungu (from people.csv)
-- person:irina-matei (from people.csv)
-- person:iuliana-nedelcu (from people.csv)
-- person:laura-serban (from people.csv)
-- person:madalina-patachia (from people.csv)
-- person:mihaela-craciunescu (from people.csv)
-- person:mihaela-nita (from people.csv)
-- person:octavian-aftanasa (from people.csv)
-- person:sonia-ardelean (from people.csv)
-- person:tatiana-grigorescu (from people.csv)
+- person:adriana-lungu (from graph)
+- person:alexandra-cotfas (from graph)
+- person:alexandru-lacatusu (from graph)
+- person:andra-balan (from graph)
+- person:andreea-cindea (from graph)
+- person:andreea-mitrica (from graph)
+- person:andrei-mihailescu (from graph)
+- person:bogdan-teodorescu (from graph)
+- person:denissa-mic (from graph)
+- person:elena-balan (from graph)
+- person:georgiana-lungu (from graph)
+- person:irina-matei (from graph)
+- person:iuliana-nedelcu (from graph)
+- person:laura-serban (from graph)
+- person:madalina-patachia (from graph)
+- person:mihaela-craciunescu (from graph)
+- person:mihaela-nita (from graph)
+- person:octavian-aftanasa (from graph)
+- person:sonia-ardelean (from graph)
+- person:tatiana-grigorescu (from graph)
 
 ## Referenced IDs not found anywhere (need a manual check)
 - none

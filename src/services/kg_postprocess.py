@@ -212,6 +212,12 @@ def slug(s: str) -> str:
     return normalize(s).replace(" ", "-")
 
 
+# A news archive, author or tag listing page is not evidence of anything on it (".../page/78/", ".../author/x/page/156").
+LISTING_URL_RE = re.compile(r"/(?:page/\d+|author/[^/]+|tag/[^/]+|category/[^/]+)/?$", re.I)
+# Graph evidence that cannot carry a brand partnership alone: a tag or mention (L4), a name match (L2), a single unverified source.
+WEAK_PARTNERSHIP_LEVELS = ("L4", "L2", "UNVERIFIED")
+
+
 class GraphIndex:
     def __init__(self, path: Path = GRAPH_JSON, social_csv: Path = SOCIAL_CSV):
         self.ok = path.exists()
@@ -262,13 +268,16 @@ class GraphIndex:
         preds = set(preds)
         return [e for e in self.edges if e["s"] == nid and e["pred"] in preds]
 
-    def independent(self, e: dict, campaign_key: str) -> Optional[dict]:
+    def independent(self, e: dict, campaign_key: str, weak: tuple = ()) -> Optional[dict]:
         """The edge backed only by evidence this campaign may reuse, or None.
 
         The graph is also built from data/campaigns, so an edge may come from this very campaign (it would confirm
-        itself) or from one whose sources nobody checked yet (no research_run/curate_data.py)."""
+        itself) or from one whose sources nobody checked yet (no research_run/curate_data.py). `weak` lists evidence
+        levels that are not enough on their own (e.g. a tag or mention is not a partnership)."""
         lst = self.evidence.get(f"{e['s']}|{e['pred']}|{e['o']}") or []
         def ok(x):
+            if (weak and (x.get("evidence_level") or "").startswith(weak)) or LISTING_URL_RE.search(x.get("source_url") or ""):
+                return False
             m = re.match(r"data(?:_|/)campaigns/([^/]+)", x.get("origin") or "")
             return not m or (m.group(1) != campaign_key and (paths.CAMPAIGNS / m.group(1) / "research_run" / "curate_data.py").exists())
         good = [x for x in lst if ok(x)]
@@ -645,7 +654,7 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
             if (t, b) in tbh_pairs:
                 continue
             bn = graph.nodes.get(b, {})
-            e = graph.independent(e, campaign_key)
+            e = graph.independent(e, campaign_key, weak=WEAK_PARTNERSHIP_LEVELS)
             if not e:
                 continue
             bp, p, ev = bn.get("p") or {}, e["p"], e["ev"]
@@ -869,6 +878,11 @@ def _apply_youtube(tables: Dict[str, Table], videos: Dict[str, dict], campaign_i
         if r["entity_id"].split(":", 1)[0] in ("talent", "brand", "company", "agency", "festival"):
             names |= {normalize(n) for n in [r.get("name", "")] + (r.get("aliases") or "").split(";") if not _blank(n)}
     names = {n for n in names if len(n) > 2}
+    talent_names = {}  # talent ID -> normalized names, to check that the video names its performer
+    for r in tables["entities.csv"].rows:
+        if r["entity_id"].startswith("talent:"):
+            ns = {normalize(n) for n in [r.get("name", "")] + (r.get("aliases") or "").split(";") if not _blank(n)}
+            talent_names[r["entity_id"]] = {n for n in ns if len(n) > 1}
 
     def known(v: dict) -> bool:
         ch = f" {normalize(re.sub(r' - Topic$', '', v['channel']))} "
@@ -894,6 +908,11 @@ def _apply_youtube(tables: Dict[str, Table], videos: Dict[str, dict], campaign_i
         r.update(publication_date=v["published"] or r.get("publication_date") or U, views=v["views"] or U, metrics_checked_at=v["checked"])
         if not known(v):
             rep.youtube.append(f"CHECK `{r['content_id']}`: uploaded by \"{v['channel']}\", not a channel of this campaign's brand, talents or label")
+        creator = r.get("creator_id") or ""
+        if creator.startswith("talent:") and talent_names.get(creator):
+            page = f" {normalize(' '.join((v.get('title') or '', v.get('description') or '', v.get('channel') or '')))} "
+            if not any(f" {n} " in page for n in talent_names[creator]):
+                rep.youtube.append(f"CHECK `{r['content_id']}`: \"{v['title']}\" does not name `{creator}` in its title, description or channel; probably another performer")
     for r in tables["songs.csv"].rows if "songs.csv" in tables else []:
         v = videos.get(video_id(r.get("youtube_url")) or "", {})
         if v.get("status") == "missing":

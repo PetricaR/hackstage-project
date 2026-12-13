@@ -30,7 +30,7 @@ from services.paths import ROOT, VAR
 API = "https://graph.facebook.com/v27.0"
 CACHE_DAYS = 7
 KEEP_DAYS = 30  # same rule as the YouTube radar: what is not read again within 30 days is deleted
-POSTS_READ = 25  # latest posts per account
+POSTS_READ = 50  # latest posts per account, as many as YouTube uploads: one call either way
 NEEDED = ("instagram_basic", "instagram_manage_insights", "pages_show_list", "pages_read_engagement")
 PROFILE_FIELDS = "username,name,biography,website,followers_count,follows_count,media_count,profile_picture_url"
 MEDIA_FIELDS = "id,caption,permalink,timestamp,media_type,media_product_type,like_count,comments_count,view_count"
