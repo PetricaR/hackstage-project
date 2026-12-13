@@ -14,6 +14,7 @@ from wbt_agent.kg import get_kg
 from wbt_agent.workflow import STEPS, get_workflow, set_step
 
 UNKNOWN = {"", "unknown", "n/a", "none", "null"}
+EXCLUSIVITY_LABEL = {"ok": "fără conflict în graf", "warning": "atenție: istoric mai vechi", "unverified": "neverificat", "conflict": "conflict"}
 
 
 def _dump(items) -> list[dict]:
@@ -308,6 +309,7 @@ def render_markdown(wf: dict[str, Any]) -> str:
             a = data["kg"]
             lines += [
                 f"- Categorie: {a.get('category')} / {a.get('subcategory')}",
+                *(["- Client WBT: apare în graf, de confirmat intern"] if a.get("wbt_client") else []),
                 f"- Campanii: {', '.join(c['name'] for c in a.get('campaigns', [])) or '—'}",
                 f"- Talente: {', '.join(t['name'] for t in a.get('talents', [])[:10]) or '—'}",
                 f"- Agenții: {', '.join(x['name'] for x in a.get('agencies', [])) or '—'}",
@@ -319,7 +321,7 @@ def render_markdown(wf: dict[str, Any]) -> str:
                 lines += ["| Talent | Scor | Branduri | Exclusivitate |", "|---|---|---|---|"]
             for c in data.get("cards", []):
                 ex = c.get("exclusivity", {})
-                lines.append(f"| {c['name']} | {c.get('score')} | {', '.join(c.get('brands', [])[:4])} | {ex.get('status')} |")
+                lines.append(f"| {c['name']} | {c.get('score')} | {', '.join(c.get('brands', [])[:4])} | {EXCLUSIVITY_LABEL.get(ex.get('status'), ex.get('status'))} |")
             for c in data.get("excluded", []):
                 lines.append(f"| ~~{c['name']}~~ | {c.get('score')} | {', '.join(c.get('brands', []))} | conflict |")
             if data.get("shortlist"):

@@ -349,7 +349,8 @@ def discover_talents(
             if x and x.get("status") == "conflict":
                 excluded.append({"talent_id": r["talent_id"], "name": r["name"], "conflicts": x.get("conflicts", [])})
             else:
-                r["exclusivity"] = {"status": (x or {}).get("status", "ok"), "conflicts": (x or {}).get("conflicts", [])}
+                r["exclusivity"] = {"status": (x or {}).get("status", "ok"), "conflicts": (x or {}).get("conflicts", []),
+                                    "undated": (x or {}).get("undated", [])}
                 kept.append(r)
         rows = kept
     top = rows[:k]

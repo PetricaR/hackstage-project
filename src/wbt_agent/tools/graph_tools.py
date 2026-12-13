@@ -34,8 +34,9 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
         brand: Numele sau id-ul brandului. Lipsă = brandul din brief.
 
     Returns:
-        {"status", "brand", "category", "subcategory", "campaigns", "group_campaigns", "talents",
-        "agencies", "festivals", "competitors", ...}. "not_found" = brandul nu e în graf: spune-i utilizatorului; web_research doar dacă e nevoie.
+        {"status", "brand", "wbt_client", "category", "subcategory", "campaigns", "group_campaigns", "talents",
+        "agencies", "festivals", "competitors", ...}. `wbt_client` nenul = brandul apare drept client WBT: o spui prima,
+        cu data sursei și încrederea. "not_found" = brandul nu e în graf: spune-i utilizatorului; web_research doar dacă e nevoie.
     """
     kg = get_kg()
     brand = _brand_default(brand, tool_context)
@@ -47,7 +48,7 @@ def audit_brand(brand: Optional[str] = None, tool_context=None) -> dict[str, Any
             set_step(tool_context, "audit", status="running", summary="Brand absent din graf", data={"in_graph": False})
         return res
     bid = res["brand_id"]
-    summary = (
+    summary = ("client WBT · " if res["wbt_client"] else "") + (
         f"{len(res['campaigns'])} campanii proprii · {len(res['group_campaigns'])} în grup · "
         f"{res['n_talents']} talente ({res['n_wbt_talents']} WBT) · {len(res['agencies'])} agenții · "
         f"{len(res['competitors'])} competitori activi"
@@ -138,7 +139,8 @@ def match_talents(
 
     Scor: potrivire de categorie (legături ponderate cu branduri din aceeași subcategorie/categorie) 50%,
     PageRank 25%, recență 15%, audiență Instagram 10% (când lipsește, ponderile se renormalizează).
-    Talentele cu conflict (competitor în ultimii 2 ani) sunt scoase și listate separat.
+    Talentele cu conflict (competitor în ultimii 2 ani) sunt scoase și listate separat. `exclusivity.status` =
+    "unverified": a lucrat cu un competitor, dar graful nu știe anul (vezi `undated`); rămâne în listă doar condiționat.
 
     Args:
         brand: Brandul (lipsă = cel din brief).
@@ -165,7 +167,8 @@ def match_talents(
         for c in x["conflicts"]:
             conflict_edges.append({"s": x["talent_id"], "o": c["brand_id"], "pred": "CONFLICT"})
     for t in talents:
-        for h in (t.get("exclusivity") or {}).get("history", []):
+        ex = t.get("exclusivity") or {}
+        for h in [*ex.get("undated", []), *ex.get("history", [])]:
             conflict_edges.append({"s": t["talent_id"], "o": h["brand_id"], "pred": "HISTORY"})
     nodes = [*([bid] if bid else []), *[t["talent_id"] for t in talents], *[e["o"] for e in edges],
              *[x["talent_id"] for x in res["excluded_conflicts"]], *[e["o"] for e in conflict_edges]]
@@ -200,7 +203,8 @@ def check_exclusivity(talents: list[str], brand: Optional[str] = None, window_ye
     """Verifică dacă talentele pot lucra cu brandul fără conflict de exclusivitate.
 
     Conflict = a lucrat cu un competitor (aceeași subcategorie, alt grup) într-un an aflat la cel mult
-    `window_years` de anul de referință al grafului. Mai vechi = „atenție” (istoric). Graful are doar ani, nu luni.
+    `window_years` de anul de referință al grafului. Mai vechi = „atenție” (istoric). Competitor fără an în graf =
+    „neverificat”: poate fi în fereastră, deci nu e nici liber, nici conflict. Graful are doar ani, nu luni.
 
     Args:
         talents: Nume sau id-uri de talente.
@@ -208,7 +212,7 @@ def check_exclusivity(talents: list[str], brand: Optional[str] = None, window_ye
         window_years: Fereastra în ani (implicit 1).
 
     Returns:
-        {"status", "results": [{"talent", "status": ok|warning|conflict, "conflicts", "older_or_same_group"}]}.
+        {"status", "results": [{"talent", "status": ok|warning|unverified|conflict, "conflicts", "undated", "older_or_same_group"}]}.
     """
     kg = get_kg()
     brand = _brand_default(brand, tool_context)
@@ -224,7 +228,7 @@ def check_exclusivity(talents: list[str], brand: Optional[str] = None, window_ye
                 for c in r["conflicts"]:
                     conflicts.append({"s": r["talent_id"], "o": c["brand_id"], "pred": "CONFLICT"})
                     nodes.append(c["brand_id"])
-                for c in r["older_or_same_group"]:
+                for c in [*r["undated"], *r["older_or_same_group"]]:
                     if not c.get("same_group"):
                         conflicts.append({"s": r["talent_id"], "o": c["brand_id"], "pred": "HISTORY"})
                         nodes.append(c["brand_id"])

@@ -71,10 +71,11 @@ def brand_notes(kg: KnowledgeGraph, bid: str, filled: list[str]) -> dict[str, An
 
 
 def audit_notes(kg: KnowledgeGraph, res: dict[str, Any]) -> dict[str, Any]:
-    out, brand = _Notes(kg), res["brand"]
+    out, brand, client = _Notes(kg), res["brand"], res["wbt_client"]
     out.add(
         res["brand_id"],
-        [" · ".join(filter(None, [res["category"], res["subcategory"]])), res["group"] and f"Grup: {res['group']}",
+        [client and " ".join(filter(None, ["Apare drept client WBT", client["last_seen"] and f"(sursă din {client['last_seen']})"])),
+         " · ".join(filter(None, [res["category"], res["subcategory"]])), res["group"] and f"Grup: {res['group']}",
          f"{_n(len(res['campaigns']), 'campanie proprie', 'campanii proprii')}, {_n(res['n_talents'], 'talent', 'talente')}"],
         f"{_n(res['n_wbt_talents'], 'talent din rosterul WBT a', 'talente din rosterul WBT au')} deja istoric cu brandul",
     )
@@ -125,9 +126,11 @@ def match_notes(kg: KnowledgeGraph, res: dict[str, Any]) -> dict[str, Any]:
                 f"{_n(len(res['talents']), 'talent propus', 'talente propuse')}, {_n(len(excluded), 'exclus', 'excluse')} pentru conflict")
     linked: dict[str, list[str]] = {}
     for i, t in enumerate(res["talents"], 1):
-        history = (t.get("exclusivity") or {}).get("history") or []
+        ex = t.get("exclusivity") or {}
+        history, undated = ex.get("history") or [], ex.get("undated") or []
         out.add(t["talent_id"], [*[r[:1].upper() + r[1:] for r in t["reasons"]], _followers(t.get("audience"))],
-                f"Propus pe locul {i}, scor {round(t['score'] * 100)} din 100" + (f". Atenție, istoric cu {_past(history)}" if history else ""))
+                f"Propus pe locul {i}, scor {round(t['score'] * 100)} din 100"
+                + (f". Exclusivitate neverificată: {_past(undated)}" if undated else "") + (f". Atenție, istoric cu {_past(history)}" if history else ""))
         for b in t["brands"]:
             linked.setdefault(b["brand_id"], []).append(t["name"])
     blocked: dict[str, list[str]] = {}
@@ -142,26 +145,30 @@ def match_notes(kg: KnowledgeGraph, res: dict[str, Any]) -> dict[str, Any]:
     return out.pack([bid, *[t["talent_id"] for t in res["talents"][:3]], *[x["talent_id"] for x in excluded[:1]], *list(blocked)[:1]])
 
 
+EXCLUSIVITY = ("conflict", "unverified", "warning", "ok")  # worst first
+
+
 def exclusivity_notes(kg: KnowledgeGraph, res: dict[str, Any]) -> dict[str, Any]:
     out = _Notes(kg)
     rows = [r for r in res["results"] if r.get("talent_id")]
-    count = {s: sum(r["status"] == s for r in rows) for s in ("conflict", "warning", "ok")}
+    count = {s: sum(r["status"] == s for r in rows) for s in EXCLUSIVITY}
     out.add(res["brand_id"], [res["subcategory"], f"{_n(len(rows), 'talent verificat', 'talente verificate')}"],
-            f"{count['conflict']} în conflict, {count['warning']} cu atenționare, {count['ok']} fără probleme")
+            f"{count['conflict']} în conflict, " + (f"{count['unverified']} de verificat, " if count["unverified"] else "") + f"{count['warning']} cu atenționare, {count['ok']} fără probleme")
     rivals: dict[str, list[str]] = {}
     for r in rows:
         older = [c for c in r["older_or_same_group"] if not c.get("same_group")]
         out.add(
             r["talent_id"],
-            [r["conflicts"] and f"Recent cu un competitor: {_past(r['conflicts'])}", older and f"În trecut cu un competitor: {_past(older)}",
-             not r["conflicts"] and not older and "Nicio colaborare cu un competitor în graf"],
-            {"conflict": "Conflict de exclusivitate", "warning": "Se poate, dar verifică istoricul în contract", "ok": "Fără conflict în graf"}[r["status"]],
+            [r["conflicts"] and f"Recent cu un competitor: {_past(r['conflicts'])}",
+             r["undated"] and f"Cu un competitor, fără dată în graf: {_past(r['undated'])}", older and f"În trecut cu un competitor: {_past(older)}",
+             not r["conflicts"] and not r["undated"] and not older and "Nicio colaborare cu un competitor în graf"],
+            {"conflict": "Conflict de exclusivitate", "unverified": "Neverificat: confirmă data colaborării înainte să îl propui", "warning": "Se poate, dar verifică istoricul în contract", "ok": "Fără conflict în graf"}[r["status"]],
         )
-        for c in [*r["conflicts"], *older]:
+        for c in [*r["conflicts"], *r["undated"], *older]:
             rivals.setdefault(c["brand_id"], []).append(f"{r['talent']} ({_years(c['years'])})")
     for b, who in rivals.items():
         out.add(b, [f"A lucrat cu: {_names(who)}"], f"Competitor al {res['brand']} în {res['subcategory']}")
-    order = sorted(rows, key=lambda r: ("conflict", "warning", "ok").index(r["status"]))
+    order = sorted(rows, key=lambda r: EXCLUSIVITY.index(r["status"]))
     return out.pack([res["brand_id"], *[r["talent_id"] for r in order[:4]], *rivals])
 
 

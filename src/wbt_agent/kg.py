@@ -244,6 +244,21 @@ class KnowledgeGraph:
                 )
         return sorted(rows, key=lambda r: -r["weight"])
 
+    def wbt_client(self, brand_id: str) -> dict[str, Any] | None:
+        """The brand's CLIENT_OF tie to WBT, or None. The dates are those of the sources, not of a contract."""
+        for e in self.out[brand_id]:
+            if e["pred"] == "CLIENT_OF" and e["o"] == WBT:
+                p = e.get("p", {})
+                return {
+                    "first_seen": p.get("valid_from"),
+                    "last_seen": p.get("valid_to"),
+                    "confidence": p.get("confidence"),
+                    "n_sources": p.get("n_sources"),
+                    "evidence": self.edge_evidence(e, 2),
+                    "note": "Datele sunt ale surselor, nu ale unui contract: confirmă intern dacă relația e activă.",
+                }
+        return None
+
     def audit_brand(self, brand: str) -> dict[str, Any]:
         bid = self.resolve(brand, "brand")
         if not bid:
@@ -294,6 +309,7 @@ class KnowledgeGraph:
             "status": "success",
             "brand_id": bid,
             "brand": self.name(bid),
+            "wbt_client": self.wbt_client(bid),
             "category": p.get("category"),
             "subcategory": p.get("subcategory"),
             "industry": p.get("industry"),
@@ -320,7 +336,8 @@ class KnowledgeGraph:
 
     def check_exclusivity(self, talent_ids: Iterable[str], brand: str, window_years: int = 1, ref_year: int | None = None) -> dict[str, Any]:
         """A talent conflicts when they worked with a competitor (same subcategory, other group)
-        in a year within `window_years` of `ref_year`. The graph only knows years, not months."""
+        in a year within `window_years` of `ref_year`. The graph only knows years, not months.
+        A competitor tie without a year cannot be placed in or out of the window: "unverified", never "ok" or "warning"."""
         bid = self.resolve(brand, "brand")
         if not bid:
             return {"status": "not_found", "brand": brand}
@@ -333,7 +350,7 @@ class KnowledgeGraph:
             if not tid:
                 out.append({"talent": raw, "status": "not_found"})
                 continue
-            conflicts, notes = [], []
+            conflicts, notes, undated = [], [], []
             for e in self.out[tid]:
                 if e["pred"] not in TIE_PREDS:
                     continue
@@ -347,16 +364,17 @@ class KnowledgeGraph:
                         "route": p.get("routes"),
                         "evidence": self.edge_evidence(e, 2),
                     }
-                    (conflicts if y is not None and ref - y <= window_years else notes).append(rec)
+                    (undated if y is None else conflicts if ref - y <= window_years else notes).append(rec)
                 elif e["o"] in sibs:
                     notes.append({"brand_id": e["o"], "brand": self.name(e["o"]), "years": [_year_min(p), y], "same_group": True})
             out.append(
                 {
                     "talent_id": tid,
                     "talent": self.name(tid),
-                    # conflict: a competitor inside the window; warning: an older competitor tie
-                    "status": "conflict" if conflicts else ("warning" if any(not n.get("same_group") for n in notes) else "ok"),
+                    # conflict: a competitor inside the window; unverified: a competitor, year unknown; warning: an older competitor tie
+                    "status": "conflict" if conflicts else "unverified" if undated else "warning" if any(not n.get("same_group") for n in notes) else "ok",
                     "conflicts": conflicts,
+                    "undated": undated,
                     "older_or_same_group": notes,
                 }
             )
@@ -395,8 +413,9 @@ class KnowledgeGraph:
                 same_group.append(rec)
         tid = talent_id if talent_id in self.nodes and self.nodes[talent_id]["type"] == "talent" else None
         graph = self.check_exclusivity([tid], bid, window_years)["results"][0] if tid else None
-        status = "conflict" if conflicts or (graph or {}).get("status") == "conflict" else (
-            "warning" if older or (graph or {}).get("status") == "warning" else "ok")
+        in_graph = (graph or {}).get("status")
+        status = ("conflict" if conflicts or in_graph == "conflict" else "unverified" if in_graph == "unverified"
+                  else "warning" if older or in_graph == "warning" else "ok")
         return {
             "status": "success",
             "verdict": status,
@@ -419,6 +438,7 @@ class KnowledgeGraph:
         targets = [b for b, n in self.nodes.items() if n["type"] == "brand" and self.competitors(b)]
         recent: dict[str, dict] = {}
         older: dict[str, dict] = {}
+        undated: dict[str, dict] = {}
 
         def add(groups: dict[str, dict], rec: dict, source: str, target: str) -> None:
             g = groups.setdefault(rec["brand_id"], {
@@ -429,7 +449,7 @@ class KnowledgeGraph:
                 g["sources"].append(source)
             g["blocks"][target] = self.name(target)
 
-        blocked, cautioned = set(), set()
+        blocked, unverified, cautioned = set(), set(), set()
         for b in targets if seen else []:
             res = self.check_creator(b, ties, tid, window_years)
             posts, graph = res["from_posts"], res["from_graph"] or {}
@@ -438,8 +458,10 @@ class KnowledgeGraph:
                 for source, recs in (("posts", posts["conflicts"]), ("graph", graph.get("conflicts", []))):
                     for rec in recs:
                         add(recent, rec, source, b)
-            elif res["verdict"] == "warning":
-                cautioned.add(b)
+            elif res["verdict"] in ("unverified", "warning"):
+                (unverified if res["verdict"] == "unverified" else cautioned).add(b)
+                for rec in graph.get("undated", []):
+                    add(undated, rec, "graph", b)
                 for source, recs in (("posts", posts["older"]), ("graph", graph.get("older_or_same_group", []))):
                     for rec in recs:
                         if not rec.get("same_group"):
@@ -451,12 +473,14 @@ class KnowledgeGraph:
 
         return {
             "status": "success",
-            "verdict": "unknown" if not seen else "conflict" if blocked else "warning" if cautioned else "ok",
+            "verdict": "unknown" if not seen else "conflict" if blocked else "unverified" if unverified else "warning" if cautioned else "ok",
             "brands_checked": len(targets),
             "brands_seen": sorted((self.name(b) for b in seen), key=str.lower),
             "n_conflict": len(blocked),
+            "n_unverified": len(unverified),
             "n_warning": len(cautioned),
             "conflicts": rows(recent),
+            "undated": rows(undated),
             "older": rows(older),
             "rule": f"colaborare cu un competitor din aceeași subcategorie în ultimii {window_years} ani față de {self.ref_year}",
         }
@@ -589,6 +613,7 @@ class KnowledgeGraph:
                 s["exclusivity"] = {
                     "status": x.get("status", "ok"),
                     "conflicts": x.get("conflicts", []),
+                    "undated": x.get("undated", []),
                     "history": [n for n in x.get("older_or_same_group", []) if not n.get("same_group")],
                 }
             if exclude_conflicts:

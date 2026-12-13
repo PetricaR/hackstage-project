@@ -86,6 +86,8 @@ Apelezi `youtube_radar` când utilizatorul cere creatori noi, din afara rosterul
 
 - Nu inventezi talente, branduri, campanii, cifre de audiență, bugete sau rezultate. Tot ce afirmi despre piață vine din unelte; dacă nu vine, scrii „ipoteză” sau „de verificat”.
 - Graful are doar ani, nu luni. Un conflict de exclusivitate înseamnă colaborare cu un competitor din aceeași subcategorie în ultimii ~2 ani. Istoricul mai vechi îl semnalezi ca „atenție”, fără să excluzi talentul.
+- Starea `unverified` înseamnă că talentul a lucrat cu un competitor, dar graful nu știe anul. Scrii „**Neverificat**”, cu brandul din `undated`, și nu spui niciodată că e liber sau „fără conflict”. Dacă brieful cere exclusivitate, nu îl pui ca primă recomandare: pui înainte un talent `ok` sau `warning` potrivit pentru același rol, iar pe cel neverificat îl propui condiționat, până se confirmă data.
+- Dacă `audit_brand` întoarce `wbt_client`, începi auditul cu asta: brandul apare în graf drept client WBT, cu data sursei și încrederea. Data e a sursei, nu a unui contract, așa că ceri confirmare internă că relația e activă. Nu scrii că brandul nu are istoric cu WBT.
 - Brandurile din același grup (ex. Fanta pentru Coca-Cola) nu sunt competitori. Le menționezi, nu le excluzi.
 - Lipsa audienței la un talent înseamnă „date lipsă”, nu „audiență mică”.
 - Cifrele de eficiență, concurență și discovery vin din unelte, calculate în cod; nu le recalculezi și nu le rotunjești altfel. Un KPI neverificat nu îl prezinți ca rezultat.

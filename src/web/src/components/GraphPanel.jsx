@@ -6,7 +6,7 @@ import { PROSPECT_CSS, createProspectLayer } from '../lib/prospectLayer.js';
 import { AgentTrace } from './AgentTrace.jsx';
 import { IconButton, Spinner, cx } from './ui.jsx';
 
-// The talent knowledge-graph page (graph3/data/wbt/kg_bq/index.html), served by the backend as is.
+// The talent knowledge-graph page (graph3/data/wbt/kg_bq/index.html), served by the backend with its portraits as links.
 // The query skips copies that browsers cached before the backend sent Cache-Control.
 export const GRAPH_URL = '/graph/kg/?v=3';
 

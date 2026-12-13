@@ -25,6 +25,41 @@ def test_info_and_graph(client):
     assert client.get("/api/graph/node/brand:nu-exista").status_code == 404
 
 
+def test_graph_page_is_small_and_cached(client):
+    r = client.get("/graph/kg/")
+    assert r.status_code == 200 and r.headers["content-encoding"] == "gzip" and int(r.headers["content-length"]) < 1_500_000
+    assert "data:image/" not in r.text and '"talent:inna":"/api/graph/pic/talent%3Ainna"' in r.text
+    assert client.get("/api/graph/pic/talent%3Ainna").headers["content-type"].startswith("image/")
+    again = client.get("/graph/kg/", headers={"If-None-Match": r.headers["etag"]})
+    assert again.status_code == 304 and not again.content and again.headers["etag"] == r.headers["etag"]
+    assert client.get("/graph/kg/", headers={"If-None-Match": '"old"'}).status_code == 200
+    plain = client.get("/graph/kg/", headers={"Accept-Encoding": "identity"})
+    assert "content-encoding" not in plain.headers and plain.text == r.text
+
+
+def test_rebuilt_graph_page_is_served_at_once(client, tmp_path, monkeypatch):
+    page = tmp_path / "index.html"
+    monkeypatch.setattr(app_module.config, "GRAPH_PAGE", page)
+    page.write_text("v1", encoding="utf-8")
+    etag = client.get("/graph/kg/").headers["etag"]
+    page.write_text("v2 rebuilt", encoding="utf-8")
+    r = client.get("/graph/kg/", headers={"If-None-Match": etag})
+    assert r.status_code == 200 and r.text == "v2 rebuilt"
+
+
+def test_ui_files_are_compressed_and_cached(client, tmp_path, monkeypatch):
+    (tmp_path / "assets").mkdir()
+    (tmp_path / "index.html").write_text("<html></html>", encoding="utf-8")
+    (tmp_path / "assets" / "index-abc.js").write_text("let a = 1;\n" * 1000, encoding="utf-8")
+    monkeypatch.setattr(app_module.config, "UI_DIST", tmp_path)
+    js = client.get("/assets/index-abc.js")
+    assert js.headers["content-encoding"] == "gzip" and "immutable" in js.headers["cache-control"]
+    assert client.get("/assets/index-abc.js", headers={"If-None-Match": js.headers["etag"]}).status_code == 304
+    # The entry page, also when it stands in for an unknown path, is checked on every visit.
+    for path in ("/", "/index.html", "/assets/gone.js"):
+        assert client.get(path).headers["cache-control"] == "no-cache"
+
+
 def test_session_crud(client):
     sid = client.post("/api/agent/sessions").json()["session_id"]
     assert client.get(f"/api/agent/sessions/{sid}").json()["workflow"]["steps"]["brief"]["status"] == "todo"

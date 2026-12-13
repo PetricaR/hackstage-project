@@ -348,7 +348,7 @@ const gn = gN.selectAll('g').data(nodes).join('g').attr('class', 'node').attr('t
 gn.append('circle').attr('class', 'halo').attr('r', n => n.r + 4);
 gn.append('circle').attr('class', 'dot').attr('r', n => n.r).attr('fill', colorOf).attr('vector-effect', 'non-scaling-stroke');
 nodes.filter(n => n.pic).forEach(n => defs.append('clipPath').attr('id', 'cp' + n.i).append('circle').attr('r', n.r));
-const imgs = gn.filter(n => !!n.pic).append('image').attr('href', n => n.pic).attr('x', n => -n.r).attr('y', n => -n.r).attr('width', n => 2 * n.r).attr('height', n => 2 * n.r)
+const imgs = gn.filter(n => !!n.pic).append('image').attr('x', n => -n.r).attr('y', n => -n.r).attr('width', n => 2 * n.r).attr('height', n => 2 * n.r)
   .attr('preserveAspectRatio', 'xMidYMid slice').attr('clip-path', n => `url(#cp${n.i})`).style('display', 'none');
 gn.each(function (n) { n.el = this; }); eSel.each(function (e) { e.el = this; });
 const lbls = gn.append('text').attr('class', 'lbl').attr('text-anchor', 'middle').attr('y', n => n.r + 12).text(n => n.label.length > 28 ? n.label.slice(0, 26) + '…' : n.label);
@@ -854,7 +854,8 @@ $('minW').oninput = e => { S.minW = +e.target.value; $('wOut').textContent = S.m
 $('current').onchange = e => { S.current = e.target.checked; style(); drawGroups(); };
 $('highOnly').onchange = e => { S.high = e.target.checked; style(); drawGroups(); };
 $('hideIso').onchange = e => { S.hideIso = e.target.checked; style(); drawGroups(); fit(); };
-$('pics').onchange = e => { S.pics = e.target.checked; imgs.style('display', S.pics ? null : 'none'); };
+// The portraits get their address only when first shown: served by the app, each one is a request.
+$('pics').onchange = e => { S.pics = e.target.checked; if (S.pics) imgs.attr('href', n => n.pic); imgs.style('display', S.pics ? null : 'none'); };
 const setLinks = on => { $('links').checked = on; svg.classed('nolinks', !on); const b = $('zLinks'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.title = on ? 'Relations on: click to hide all lines (faster). Hovering or clicking a node still shows its own relations.' : 'Relations off: only the selected or hovered node shows its lines. Click to show all.'; };
 $('links').onchange = e => setLinks(e.target.checked);
 $('zLinks').onclick = () => setLinks(!$('links').checked);

@@ -23,7 +23,8 @@ COPY src/services src/services
 COPY prompts prompts
 COPY data data
 COPY --from=web /web/dist src/web/dist
-# Runtime state (sessions, caches, prospects, feedback) lives in var/: ephemeral on Cloud Run.
+# Runtime state (sessions, prospects, feedback) lives in var/: ephemeral on Cloud Run.
+# The API caches are in var/cache, a Cloud Storage volume mounted by deploy.sh.
 RUN mkdir -p var && chown -R nobody:nogroup var
 USER nobody
 EXPOSE 8080

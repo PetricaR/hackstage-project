@@ -40,6 +40,8 @@ SESSIONS_DIR = Path(os.environ.get("WBT_SESSIONS_DIR", paths.SESSIONS))
 EXPORTS_DIR = SESSIONS_DIR / "exports"
 # YouTube radar: API answers cached 7 days, deleted after 30 (YouTube API Services Developer Policies III.E.4).
 YT_CACHE_DIR = Path(os.environ.get("WBT_YT_CACHE_DIR", SESSIONS_DIR / "youtube_cache"))
+# 0 where the storage itself deletes what is over 30 days old (the Cloud Run bucket): the purge opens every file.
+CACHE_PURGE = os.environ.get("WBT_CACHE_PURGE", "1") == "1"
 YT_DAILY_UNITS = int(os.environ.get("WBT_YT_DAILY_UNITS", "8000"))  # of the project's 10,000 a day
 PROSPECTS_DIR = Path(os.environ.get("WBT_PROSPECTS_DIR", paths.PROSPECTS))  # private: in .gitignore
 UI_DIST = Path(os.environ.get("WBT_UI_DIST", paths.SRC / "web/dist"))

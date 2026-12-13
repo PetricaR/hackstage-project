@@ -9,15 +9,20 @@ from __future__ import annotations
 import base64
 import binascii
 import datetime as dt
+import gzip
+import hashlib
 import json
 import logging
 import re
 import time
 import uuid
 from functools import lru_cache
+from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
-from fastapi import APIRouter, FastAPI, HTTPException, Query
+from fastapi import APIRouter, FastAPI, HTTPException, Query, Request
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import FileResponse, JSONResponse, Response, StreamingResponse
 from pydantic import BaseModel, Field
 
@@ -86,6 +91,20 @@ def _check_sid(sid: str) -> str:
     return sid
 
 
+def _not_modified(request: Request, headers: Any) -> Response | None:
+    """A 304 when the browser already has this version (Starlette only does this for StaticFiles), else None."""
+    etag = headers["etag"].removeprefix("W/")
+    seen = [t.strip().removeprefix("W/") for t in request.headers.get("if-none-match", "").split(",")]
+    if etag not in seen and "*" not in seen:
+        return None
+    return Response(status_code=304, headers={k: headers[k] for k in ("etag", "cache-control", "vary") if k in headers})
+
+
+def _cached_file(request: Request, path: Path, cache_control: str) -> Response:
+    resp = FileResponse(path, stat_result=path.stat(), headers={"Cache-Control": cache_control, "Vary": "Accept-Encoding"})
+    return _not_modified(request, resp.headers) or resp
+
+
 # ── ADK runtime ─────────────────────────────────────────────────────────────
 
 
@@ -132,14 +151,15 @@ def _summarize(name: str, resp: dict[str, Any]) -> str:
         q = len(resp.get("open_questions") or [])
         return f"{q} întrebări deschise" if q else "brief complet"
     if name == "audit_brand":
-        return f"{len(resp.get('campaigns', []))} campanii · {resp.get('n_talents', 0)} talente · {len(resp.get('competitors', []))} competitori"
+        return ("client WBT · " if resp.get("wbt_client") else "") + f"{len(resp.get('campaigns', []))} campanii · {resp.get('n_talents', 0)} talente · {len(resp.get('competitors', []))} competitori"
     if name == "build_influence_map":
         return " · ".join(f"{len(v)} {k.split('_')[0]}" for k, v in (resp.get("vectors") or {}).items())
     if name == "match_talents":
         return f"{len(resp.get('talents', []))} propuse · {len(resp.get('excluded_conflicts', []))} conflicte"
     if name == "check_exclusivity":
         rs = resp.get("results", [])
-        return f"{sum(r.get('status') == 'conflict' for r in rs)} conflicte · {sum(r.get('status') == 'warning' for r in rs)} atenționări"
+        unverified = sum(r.get("status") == "unverified" for r in rs)
+        return f"{sum(r.get('status') == 'conflict' for r in rs)} conflicte · " + (f"{unverified} neverificate · " if unverified else "") + f"{sum(r.get('status') == 'warning' for r in rs)} atenționări"
     if name in ("youtube_radar", "instagram_radar"):
         cs = resp.get("candidates") or []
         rising = sum((c.get("growth_ratio") or 0) >= 1.1 for c in cs)
@@ -510,15 +530,42 @@ async def graph_pic(node_id: str) -> Response:
     return Response(base64.b64decode(m.group(2)), media_type=m.group(1), headers={"Cache-Control": "max-age=86400"})
 
 
+_EMBEDDED_PIC = re.compile(r'"([^"\\]+)": ?"data:image/[a-z+.-]+;base64,[A-Za-z0-9+/=]+"')
+
+
+@lru_cache(maxsize=1)
+def _graph_page(path: Path, mtime_ns: int, size: int) -> tuple[bytes, bytes, str]:
+    """The page as served: (html, gzipped html, etag). Keyed on mtime and size, so a rebuilt page is read again.
+
+    The file embeds every portrait, so that it also opens from disk. Here they become links to /api/graph/pic,
+    read only when shown: base64 photos hardly compress and were most of the download.
+    """
+    pics = get_kg().pics
+
+    def link(m: re.Match[str]) -> str:
+        node_id = m.group(1)
+        return f'"{node_id}":"/api/graph/pic/{quote(node_id)}"' if node_id in pics else m.group(0)
+
+    html = _EMBEDDED_PIC.sub(link, path.read_text(encoding="utf-8")).encode("utf-8")
+    return html, gzip.compress(html, 6, mtime=0), f'W/"{hashlib.sha256(html).hexdigest()[:32]}"'
+
+
 @router.get("/graph/kg", include_in_schema=False)
 @router.get("/graph/kg/", include_in_schema=False)
-async def graph_page() -> FileResponse:
-    """The knowledge-graph page exactly as pipelines/graph/build_kg3.py renders it."""
+def graph_page(request: Request) -> Response:  # not async: the first request compresses the page, off the event loop
+    """The knowledge-graph page rendered by pipelines/graph/build_kg3.py, with its portraits as links."""
     page = config.GRAPH_PAGE
     if not page.is_file():
         raise HTTPException(status_code=404, detail="Pagina grafului lipsește: rulează pipelines/graph/build_kg3.py --render-only.")
+    st = page.stat()
+    html, zipped, etag = _graph_page(page, st.st_mtime_ns, st.st_size)
     # no-cache: the browser asks each time (304 when unchanged), so a rebuilt graph shows up on reload.
-    return FileResponse(page, media_type="text/html; charset=utf-8", headers={"Cache-Control": "no-cache"})
+    headers = {"Cache-Control": "no-cache", "ETag": etag, "Vary": "Accept-Encoding"}
+    if cached := _not_modified(request, {k.lower(): v for k, v in headers.items()}):
+        return cached
+    if "gzip" in request.headers.get("accept-encoding", ""):
+        return Response(zipped, media_type="text/html; charset=utf-8", headers={**headers, "Content-Encoding": "gzip"})
+    return Response(html, media_type="text/html; charset=utf-8", headers=headers)
 
 
 @router.get("/api/dossier/asset/{key}/{name}")
@@ -572,22 +619,26 @@ async def healthz() -> dict[str, Any]:
 
 def create_app() -> FastAPI:
     app = FastAPI(title="WBT Influence Room agent", docs_url="/api/docs", openapi_url="/api/openapi.json")
+    # Leaves event streams alone (text/event-stream is excluded), so answers still arrive as they are written.
+    app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=6)
     app.include_router(router)
     from wbt_agent.radar_routes import router as radar_router
 
     app.include_router(radar_router)
 
     @app.get("/{path:path}", include_in_schema=False)
-    async def spa(path: str) -> Response:
+    async def spa(path: str, request: Request) -> Response:
         if path.startswith("api/"):
             return JSONResponse({"detail": "Not Found"}, status_code=404)
         dist = config.UI_DIST.resolve()
         target = (dist / path).resolve()
         if path and target.is_file() and dist in target.parents:
-            return FileResponse(target)
+            # Vite puts a content hash in the names under assets/: a new build has new names.
+            hashed = target.parent == dist / "assets"
+            return _cached_file(request, target, "public, max-age=31536000, immutable" if hashed else "no-cache")
         index = dist / "index.html"
         if index.is_file():
-            return FileResponse(index)
+            return _cached_file(request, index, "no-cache")
         return JSONResponse({"detail": "UI neconstruit: rulează `npm run build` în agent/ sau folosește Vite (:3001)."}, status_code=404)
 
     return app

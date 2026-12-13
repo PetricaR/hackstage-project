@@ -94,3 +94,16 @@ def test_match_notes_explain_proposals_and_exclusions():
     assert notes[res["talents"][0]["talent_id"]]["insight"].startswith("Propus pe locul 1")
     out = res["excluded_conflicts"][0]
     assert notes[out["talent_id"]]["insight"] == "Exclus: conflict cu " + ", ".join(c["brand"] for c in out["conflicts"])
+
+
+def test_unverified_exclusivity_and_wbt_client_reach_the_notes_and_the_trace():
+    from wbt_agent.app import _summarize
+
+    res = graph_tools.check_exclusivity(["Irina Rimes", "INNA", "The Motans"], "OPPO")
+    notes = res["_ui"]["graph_focus"]["notes"]
+    assert notes["talent:irina-rimes"]["insight"].startswith("Neverificat")
+    assert "1 de verificat" in notes["brand:oppo"]["insight"]
+    assert "1 neverificate" in _summarize("check_exclusivity", res)
+    audit = graph_tools.audit_brand("OPPO")
+    assert audit["_ui"]["graph_focus"]["notes"]["brand:oppo"]["found"][0] == "Apare drept client WBT (sursă din 2026-07-18)"
+    assert _summarize("audit_brand", audit).startswith("client WBT")

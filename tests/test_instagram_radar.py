@@ -214,10 +214,13 @@ def test_stops_before_the_limit(world):
     assert len(world.calls) == 1
 
 
-def test_purge_after_30_days(world):
+def test_purge_after_30_days(world, monkeypatch):
     c = _client(world)
     c.profile(NEW)
     assert _client(world, NOW + timedelta(days=29)).purge() == 0
+    monkeypatch.setattr("wbt_agent.config.CACHE_PURGE", False)  # the bucket deletes old files itself
+    assert _client(world, NOW + timedelta(days=31)).purge() == 0
+    monkeypatch.setattr("wbt_agent.config.CACHE_PURGE", True)
     assert _client(world, NOW + timedelta(days=31)).purge() == 1 and not list(c.cache_dir.glob(f"{NEW}*"))
 
 

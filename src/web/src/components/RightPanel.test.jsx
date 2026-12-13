@@ -188,6 +188,30 @@ describe('YoutubeRadar', () => {
     await waitFor(() => expect(onShowOnGraph).toHaveBeenCalledWith('UCa'));
   });
 
+  it('says "Neverificat" when the graph has a competitor without a year', async () => {
+    const user = userEvent.setup();
+    api.fetchRadarMeta.mockResolvedValueOnce({
+      statuses: ['nou'], categories: [], tiers: [], key_configured: true, brands: [{ id: 'brand:oppo', name: 'OPPO', subcategory: 'smartphones' }],
+    });
+    api.fetchRadarChannel.mockResolvedValue(detail);
+    api.checkAllConflicts.mockResolvedValueOnce({
+      status: 'success', verdict: 'unverified', brands_checked: 117, n_conflict: 0, n_unverified: 1, n_warning: 0, conflicts: [], older: [], brands_seen: ['Huawei'], rule: 'regula',
+      undated: [{ brand_id: 'brand:huawei', brand: 'Huawei', subcategory: 'smartphones', last_year: null, sources: ['graph'], blocks: [{ id: 'brand:oppo', name: 'OPPO' }] }],
+    });
+    api.checkCreatorConflict.mockResolvedValueOnce({
+      status: 'success', verdict: 'unverified', brand_id: 'brand:oppo', brand: 'OPPO', subcategory: 'smartphones', n_competitors: 4, rule: 'regula',
+      from_posts: { conflicts: [], older: [], same_group: [], brands_read: 0 },
+      from_graph: { talent: 'Irina Rimes', status: 'unverified', conflicts: [], older_or_same_group: [], undated: [{ brand_id: 'brand:huawei', brand: 'Huawei', years: [null, null] }] },
+    });
+    render(<YoutubeRadar agentResult={result} onAsk={() => {}} />);
+    await user.click(await screen.findByRole('button', { name: 'Gusturi Noi' }));
+    const section = within(await screen.findByRole('region', { name: 'Conflict cu un brand' }));
+    expect(await section.findByText(/Neverificat pentru 1 brand/)).toBeInTheDocument();
+    await user.click(section.getByRole('button', { name: 'Vezi verificarea pentru OPPO' }));
+    expect(await section.findByText(/Neverificat: a lucrat cu un competitor/)).toBeInTheDocument();
+    expect(section.getByText(/an necunoscut, de verificat/)).toBeInTheDocument();
+  });
+
   it('checks every graph brand by itself when a channel opens, and opens the check of one of them', async () => {
     const user = userEvent.setup();
     api.fetchRadarMeta.mockResolvedValueOnce({

@@ -30,6 +30,31 @@ def test_old_competitor_tie_is_warning_not_conflict():
     assert not res["conflicts"]
 
 
+def test_competitor_tie_without_a_year_is_unverified():
+    kg = get_kg()
+    res = kg.check_exclusivity(["Irina Rimes", "INNA"], "OPPO")["results"]
+    irina, inna = res
+    assert irina["status"] == "unverified" and not irina["conflicts"]
+    assert [c["brand"] for c in irina["undated"]] == ["Huawei"]
+    assert [c["brand"] for c in irina["older_or_same_group"]] == ["Samsung"]  # 2018: dated, so only history
+    assert inna["status"] == "conflict"  # a recent competitor still decides
+    top = next(t for t in kg.match_talents(brand="OPPO")["talents"] if t["name"] == "Irina Rimes")
+    assert top["exclusivity"]["status"] == "unverified" and top["exclusivity"]["undated"]
+    tid = kg.resolve("Irina Rimes", "talent")
+    assert kg.check_creator("OPPO", [], tid)["verdict"] == "unverified"
+    assert kg.check_creator("OPPO", [{"brand_id": "brand:samsung", "year": kg.ref_year}], tid)["verdict"] == "conflict"
+    every = kg.check_creator_all([], tid)
+    assert every["n_unverified"] > 0 and "Huawei" in [g["brand"] for g in every["undated"]]
+    assert all(g["last_year"] for g in every["older"])
+
+
+def test_audit_says_when_the_brand_is_a_wbt_client():
+    kg = get_kg()
+    client = kg.audit_brand("OPPO")["wbt_client"]
+    assert client["last_seen"] == "2026-07-18" and client["confidence"] == "medium"
+    assert kg.audit_brand("Samsung")["wbt_client"] is None
+
+
 def test_match_talents_explains_and_excludes_conflicts():
     kg = get_kg()
     res = kg.match_talents(brand="Coca-Cola", k=6)

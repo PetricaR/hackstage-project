@@ -105,7 +105,7 @@ class InstagramClient:
         # A pasted token often carries a trailing space: reads still work, the --extend-token exchange does not.
         self.token = (token if token is not None else os.environ.get("INSTAGRAM_TOKEN", "")).strip()
         self._ig_user_id = ig_user_id if ig_user_id is not None else os.environ.get("IG_USER_ID", "")
-        self.cache_dir = Path(cache_dir or VAR / "instagram_cache")
+        self.cache_dir = Path(cache_dir or os.environ.get("WBT_IG_CACHE_DIR") or VAR / "instagram_cache")
         self.session = session or requests.Session()
         self.clock = clock
         self.calls = 0
@@ -154,6 +154,10 @@ class InstagramClient:
 
     def purge(self) -> int:
         """Delete what was read over 30 days ago, quotes sent to the brand-safety check included. Returns how many files went."""
+        from wbt_agent import config
+
+        if not config.CACHE_PURGE:
+            return 0
         cutoff, n = self.clock() - timedelta(days=KEEP_DAYS), 0
         for p in [*self.cache_dir.glob("*.json"), *(self.cache_dir / "api").rglob("*.json")]:
             try:

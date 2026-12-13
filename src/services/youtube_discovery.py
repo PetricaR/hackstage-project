@@ -170,6 +170,10 @@ class YouTubeClient:
 
     def purge(self) -> int:
         """Delete cached API data older than 30 days. Returns how many files went."""
+        from wbt_agent import config
+
+        if not config.CACHE_PURGE:
+            return 0
         cutoff = self.clock() - timedelta(days=KEEP_DAYS)
         n = 0
         for p in (self.cache_dir / "api").rglob("*.json") if (self.cache_dir / "api").exists() else []:

@@ -247,6 +247,7 @@ function Body({ c, d, loading, benchmark, prospect, statuses, onSave, onNote, on
 const years = ([a, b]) => (a === b ? `${a}` : `${a}–${b}`);
 const VERDICT = {
   conflict: ['red', (r) => `Conflict cu ${r.brand}`],
+  unverified: ['unknown', () => 'Neverificat: a lucrat cu un competitor, dar graful nu știe când'],
   warning: ['yellow', () => 'Doar colaborări mai vechi cu competitori: de discutat cu brandul'],
   ok: ['green', (r) => `Niciun competitor al ${r.brand} printre brandurile văzute`],
 };
@@ -260,6 +261,7 @@ function AllConflicts({ r, onPick }) {
   const p = usePlatform();
   const [tone, text] = {
     conflict: ['red', `Conflict cu ${brandsN(r.n_conflict)} din ${r.brands_checked} verificate`],
+    unverified: ['unknown', `Neverificat pentru ${brandsN(r.n_unverified)}: a lucrat cu competitori, dar graful nu știe când`],
     warning: ['yellow', `Niciun conflict recent; colaborări mai vechi cu competitori ai ${r.n_warning === 1 ? 'unui brand' : brandsN(r.n_warning)}`],
     ok: ['green', `Niciun conflict cu cele ${brandsN(r.brands_checked)} verificate`],
     unknown: ['unknown', 'Nu am cu ce compara: nicio colaborare cu un brand din graf. Nu înseamnă că nu există conflicte'],
@@ -289,6 +291,7 @@ function AllConflicts({ r, onPick }) {
     <div className="space-y-3 text-body-sm text-on-surface">
       <p className="flex items-start gap-2 text-body-md"><CheckIcon status={tone} />{text}</p>
       {groups('În conflict cu', r.conflicts)}
+      {groups('Neverificat: colaborări fără dată', r.undated || [])}
       {groups('De discutat: colaborări mai vechi', r.older)}
       {r.brands_seen.length > 0 && <p className="text-on-surface-variant">Branduri din graf cu care a lucrat: {r.brands_seen.join(', ')}.</p>}
       <p className="text-label-sm text-on-surface-variant">
@@ -327,6 +330,7 @@ function BrandConflict({ c, collabs, brands, initial }) {
   const r = all ? null : state.result;
   const posts = r?.from_posts;
   const graph = r?.from_graph;
+  const undated = graph?.undated || [];
   const noCompetitors = r && r.n_competitors === 0;
   const [tone, say] = noCompetitors ? ['unknown', () => `Graful nu știe competitori ai ${r.brand} (${r.subcategory}): verificarea nu are cu ce compara`] : VERDICT[r?.verdict] || [];
   const videosOf = (name) => (collabs || []).filter((x) => x.brands.includes(name)).slice(0, 3);
@@ -380,13 +384,13 @@ function BrandConflict({ c, collabs, brands, initial }) {
               </ul>
             </div>
           )}
-          {graph && (graph.conflicts.length > 0 || graph.older_or_same_group.some((x) => !x.same_group)) && (
+          {graph && (graph.conflicts.length > 0 || undated.length > 0 || graph.older_or_same_group.some((x) => !x.same_group)) && (
             <div>
               <h4 className="text-label-lg text-on-surface-variant">Din graf ({graph.talent})</h4>
               <ul role="list" className="mt-1 space-y-2">
-                {[...graph.conflicts, ...graph.older_or_same_group.filter((x) => !x.same_group)].map((x) => (
+                {[...graph.conflicts, ...undated, ...graph.older_or_same_group.filter((x) => !x.same_group)].map((x) => (
                   <li key={`${x.brand_id}${x.years}`}>
-                    <p><span className="font-medium">{x.brand}</span> · {years(x.years.map((y) => y ?? '?'))}{!graph.conflicts.includes(x) && <span className="text-on-surface-variant"> · mai vechi de fereastra regulii</span>}</p>
+                    <p><span className="font-medium">{x.brand}</span> · {undated.includes(x) ? 'an necunoscut, de verificat' : years(x.years.map((y) => y ?? '?'))}{!graph.conflicts.includes(x) && !undated.includes(x) && <span className="text-on-surface-variant"> · mai vechi de fereastra regulii</span>}</p>
                     {x.evidence?.filter((e) => e.source_url).slice(0, 2).map((e) => (
                       <a key={e.source_url} href={e.source_url} target="_blank" rel="noopener noreferrer" className="block truncate text-on-surface-variant hover:text-primary hover:underline">{e.source_url.replace(/^https?:\/\//, '')}</a>
                     ))}
