@@ -4,7 +4,9 @@ A fixed workflow, not a free agent (docs/design/content-analysis.md):
 
 1. the channel's figures (youtube_radar.analyze_channel), computed in code;
 2. a sample that can be compared: above, around and under what is usual for the channel, a collaboration, the newest;
-3. the model watches each video (parallel, cached) and fills a schema, with moments;
+3. the model watches each video (parallel, cached) and fills a schema, with moments. Long videos use Gemini's agentic
+   processing: it moves along the timeline by itself and loads the parts it needs, so the end is seen too. Short ones are
+   read whole, at more frames a second. The same answer holds what it saw for Google's ABCD criteria (services/abcd.py);
 4. the model compares the readings; every claim must cite videos it has watched;
 5. checks in code: moments past the end, unknown videos and performance figures written by the model are dropped.
 
@@ -25,17 +27,20 @@ from typing import Any, Callable, Literal, Optional
 
 from pydantic import BaseModel, Field
 
+from services.abcd import AbcdSeen, clock, compare, evaluate, seconds
 from services.youtube_discovery import CACHE_DAYS, KEEP_DAYS, YouTubeClient, YouTubeError, parse_time
 from services.youtube_radar import GROWTH_FLOOR, MIN_AGE, analyze_channel, performance_signal, video_record
 
 logger = logging.getLogger(__name__)
 
-VERSION = 1  # of the saved analysis: raise it when a field is added or renamed, and older files are ignored
+VERSION = 2  # of the saved analysis: raise it when a field is added or renamed, and older files are ignored
 MAX_VIDEOS = 8
 MIN_VIDEOS = 3  # under this there is nothing to compare
-WATCH_MAX_S = 300  # a long video is watched up to here: the opening and the structure, at a bounded cost
+AGENTIC_FROM_S = 300  # Google's advice: static up to 5 minutes, agentic for longer videos
+STATIC_MAX_S = 300  # a long video read statically (a model without agentic processing) is watched up to here
+LENGTH_MAX_S = 3 * 3600  # longer is a recorded live stream
 WORKERS = 4
-CALL_TIMEOUT_MS = 180_000
+CALL_TIMEOUT_MS = 300_000
 ROLES = {"asked": "Cerut", "top": "Peste obișnuit", "weak": "Sub obișnuit", "typical": "Obișnuit", "collab": "Colaborare", "recent": "Cel mai nou"}
 
 Ask = Callable[[str, Any, type[BaseModel]], BaseModel]  # (system, contents, schema) -> parsed answer
@@ -67,6 +72,7 @@ class VideoReading(BaseModel):
     production: str = Field(description="Imagine, sunet, montaj, text pe ecran: o propoziție")
     tone: str = Field(description="Tonul, 2–5 cuvinte")
     call_to_action: Optional[str] = Field(None, description="Îndemnul către public, dacă există")
+    abcd: AbcdSeen = Field(description="Criteriile ABCD ale Google: doar ce se vede sau se aude, cu momentul exact")
     brands: list[BrandSpot] = Field(default_factory=list)
 
 
@@ -114,6 +120,7 @@ Compari videoclipurile peste obișnuit cu cele sub obișnuit și spui ce au dife
 - Compari doar videoclipuri de același format: un Short bun cu un Short slab, un Long-form bun cu unul slab. Nu spui că un format merge mai bine decât celălalt.
 - La `works`, verifici fiecare lucru și la clipurile „Sub obișnuit”. Dacă apare și acolo, e stilul canalului, nu o explicație: `missing_in` rămâne gol.
 - NU scrii cifre de performanță (vizualizări, procente, de câte ori, abonați): aplicația le pune lângă ideile tale.
+- `abcd` numără în câte videoclipuri bune și slabe e îndeplinit fiecare criteriu ABCD al Google. Un decalaj mare merită o idee la `works` sau o recomandare; un criteriu la fel de prezent în ambele nu explică nimic. Nu recomanzi ca soluție pentru rezultate un criteriu mai des întâlnit la clipurile slabe; îl poți propune doar pentru claritate și spui asta. ABCD e făcut pentru reclame: la conținut obișnuit e un ghid, nu o notă.
 - Recomandările sunt lucruri pe care creatorul le poate face la următorul videoclip, nu sfaturi generale („postează constant”).
 - La `brand_fit` descrii categorii de produse, nu promiți că un brand e interesat.
 """ + RULES
@@ -133,34 +140,46 @@ def _client():
     return genai.Client(http_options=types.HttpOptions(timeout=CALL_TIMEOUT_MS))
 
 
-def gemini(system: str, contents: Any, schema: type[BaseModel]) -> BaseModel:
-    """One structured answer. A second try covers a passing error or an answer that does not fit the schema."""
-    from google.genai import types
+def _code(exc: Exception) -> int | None:
+    return getattr(exc, "status_code", None) or getattr(exc, "code", None)
 
+
+def gemini(system: str, contents: Any, schema: type[BaseModel]) -> BaseModel:
+    """One structured answer. A second try covers a passing error or an answer that does not fit the schema.
+
+    The Interactions API, because agentic video exists only there. `store=False`: Google keeps no copy of the exchange.
+    """
     from wbt_agent import config
 
-    cfg = types.GenerateContentConfig(system_instruction=system, temperature=0.2, response_mime_type="application/json", response_schema=schema,
-                                      thinking_config=types.ThinkingConfig(thinking_level=config.THINKING))
     client = _client()
     for attempt in (1, 2):
         try:
-            resp = client.models.generate_content(model=config.TOOL_MODEL, contents=contents, config=cfg)
-            return resp.parsed if isinstance(resp.parsed, schema) else schema.model_validate_json(resp.text or "")
+            res = client.interactions.create(
+                model=config.TOOL_MODEL, system_instruction=system, input=contents, store=False,
+                generation_config={"thinking_level": config.THINKING.lower()},
+                response_format={"type": "text", "mime_type": "application/json", "schema": schema.model_json_schema()})
+            return schema.model_validate_json(res.output_text or "")
         except Exception as exc:  # noqa: BLE001
-            if attempt == 2 or getattr(exc, "code", None) in (400, 401, 403, 404):
+            if attempt == 2 or _code(exc) in (400, 401, 403, 404):
                 raise
             logger.warning("gemini, try again: %s", exc)
     raise AssertionError("unreachable")
 
 
-def _video_contents(v: dict) -> Any:
-    from google.genai import types
+def _processing(v: dict) -> str | dict:
+    """How Gemini reads the video. At the default 1 frame a second, the cuts of a Short fall between frames."""
+    if v["mode"] == "agentic":
+        return "agentic"
+    cut = {"end_offset": f"{v['watched_s']}s"} if v["watched_s"] < (v["duration_s"] or 0) else {}
+    return {"type": "static", "fps": 3 if v["watched_s"] <= 60 else 2 if v["watched_s"] <= 180 else 1, **cut}
 
-    part = types.Part(file_data=types.FileData(file_uri=f"https://www.youtube.com/watch?v={v['id']}"))
-    if v["watched_s"] < (v["duration_s"] or 0):
-        part.video_metadata = types.VideoMetadata(start_offset="0s", end_offset=f"{v['watched_s']}s")
-    cut = f" Vezi doar primele {v['watched_s']} secunde dintr-un videoclip de {v['duration_s']}: nu spui nimic despre final." if v["watched_s"] < (v["duration_s"] or 0) else ""
-    return types.Content(role="user", parts=[part, types.Part(text=f"Titlul (date): „{v['title']}”. Durata: {v['duration_s']} secunde.{cut}")])
+
+def _video_contents(v: dict) -> list[dict]:
+    cut = f" Vezi doar primele {v['watched_s']} secunde dintr-un videoclip de {v['duration_s']}: nu spui nimic despre final." if v["watched_s"] < (v["duration_s"] or 0) else (
+        " Parcurge tot videoclipul, inclusiv finalul, și uită-te atent la primele 5 secunde." if v["mode"] == "agentic" else "")
+    brand = f" Colaborare posibilă cu: {', '.join(v['brands'])}." if v.get("brands") else ""
+    return [{"type": "video", "uri": f"https://www.youtube.com/watch?v={v['id']}", "processing": _processing(v)},
+            {"type": "text", "text": f"Titlul (date): „{v['title']}”. Durata: {v['duration_s']} secunde.{cut}{brand}"}]
 
 
 # ------------------------------------------------------------------------------------------------ the sample
@@ -168,6 +187,10 @@ def _video_contents(v: dict) -> Any:
 def usual_views(uploads: list[dict], now: datetime) -> dict[bool, int | None]:
     """What a video of each format (True = Shorts) usually gets: the radar's own median, so one channel has one "usual"."""
     return {s: performance_signal(uploads, None, now, s)["views_median"] for s in (True, False)}
+
+
+def _mode(duration_s: int | None) -> dict[str, Any]:
+    return {"mode": "agentic" if (duration_s or 0) > AGENTIC_FROM_S else "static", "watched_s": duration_s or STATIC_MAX_S}
 
 
 def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dict | None = None, limit: int = MAX_VIDEOS) -> list[dict]:
@@ -188,9 +211,10 @@ def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dic
             "role": role, "role_label": ROLES[role], "collab": bool(u.get("collab")),
             # A video published yesterday is still collecting its views: no verdict on it yet.
             "lift": round(u["views"] / m, 2) if m and u["views"] is not None and mature(u) else None,
-            "watched_s": min(u["duration_s"] or WATCH_MAX_S, WATCH_MAX_S)}
+            **_mode(u["duration_s"])}
 
-    usable = [u for u in uploads if u["views"] is not None and u["duration_s"]]  # no duration: a live stream or a premiere
+    # No duration: a live stream or a premiere.
+    usable = [u for u in uploads if u["views"] is not None and u["duration_s"] and u["duration_s"] <= LENGTH_MAX_S]
     rated = [(u, u["views"] / med[u["short"]]) for u in usable if med[u["short"]] and mature(u)]
     by_lift = sorted(rated, key=lambda x: -x[1])
     out: dict[str, dict] = {}
@@ -220,15 +244,6 @@ def pick_videos(uploads: list[dict], now: datetime, main_short: bool, asked: dic
 
 # ------------------------------------------------------------------------------------------------ checks
 
-def seconds(at: str | None) -> int | None:
-    m = re.fullmatch(r"\s*(?:(\d{1,2}):)?(\d{1,3}):(\d{2})\s*", at or "")
-    return int(m.group(1) or 0) * 3600 + int(m.group(2)) * 60 + int(m.group(3)) if m else None
-
-
-def clock(s: int) -> str:
-    return f"{s // 60}:{s % 60:02d}"
-
-
 PERFORMANCE_RE = re.compile(
     r"(?!(?:2|4|8)K\b)\d[\d.,]*\s*(?:%|×|x\b|la sută|de ori\b|K\b|mii\b|mil\.|milioane?\b|(?:de )?(?:vizualizări|abonați|like-uri|aprecieri|comentarii|views)\b)"
     r"|\bretenți\w*|\brat[aăe]i? de click?\w*|\bCTR\b"
@@ -255,6 +270,7 @@ def check_reading(r: VideoReading, v: dict) -> tuple[dict, int]:
             else:
                 kept.append({**m, "at": clock(s), "s": s})
         d[key] = kept
+    d["abcd"] = evaluate(r.abcd, v["watched_s"])
     return d, dropped
 
 
@@ -319,11 +335,18 @@ def saved(client: YouTubeClient, cid: str, days: int = KEEP_DAYS) -> dict | None
 def _watch(client: YouTubeClient, v: dict, ask: Ask) -> dict:
     from wbt_agent import config
 
-    key = json.dumps([WATCH_PROMPT, VideoReading.model_json_schema(), config.TOOL_MODEL, v["id"], v["watched_s"]], ensure_ascii=False)
+    key = json.dumps([WATCH_PROMPT, VideoReading.model_json_schema(), config.TOOL_MODEL, v["id"], _processing(v), v.get("brands")], ensure_ascii=False)
     path = client.cache_dir / "api" / "content_reads" / f"{hashlib.sha256(key.encode()).hexdigest()[:24]}.json"
     raw = _read(path, client.clock(), KEEP_DAYS)
     if raw is None:
-        raw = ask(WATCH_PROMPT, _video_contents(v), VideoReading).model_dump()
+        try:
+            raw = ask(WATCH_PROMPT, _video_contents(v), VideoReading).model_dump()
+        except Exception as exc:  # noqa: BLE001
+            if v["mode"] != "agentic" or _code(exc) != 400:
+                raise
+            logger.warning("agentic video refused, reading the first %s s: %s", STATIC_MAX_S, exc)  # WBT_TOOL_MODEL can name a model without it
+            v |= {"mode": "static", "watched_s": STATIC_MAX_S}
+            return _watch(client, v, ask)
         _write(path, client.clock(), raw)
     reading, dropped = check_reading(VideoReading.model_validate(raw), v)
     return {"reading": reading, "dropped": dropped}
@@ -354,6 +377,9 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
     if len(picks) < MIN_VIDEOS:
         raise YouTubeError(f"Canalul are prea puține videoclipuri publice ca să le pot compara (minimum {MIN_VIDEOS}).")
 
+    promoted = {x["id"]: x["brands"] for x in d["collabs"] if x["brands"]}
+    for v in picks:
+        v["brands"] = promoted.get(v["id"], [])
     failed, dropped, done = [], 0, 0
     step("watch", 0, len(picks))
     pool = ThreadPoolExecutor(WORKERS)
@@ -385,10 +411,12 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
         "trend": trend_words(c["growth"]["ratio"]), "incarcari_pe_luna": c["growth"]["cadence_per_month"], "zile_de_la_ultima_incarcare": c["growth"]["last_upload_days"], "formate": formats,
         "colaborari": [{"titlu": x["title"], "branduri": x["brands"]} for x in d["collabs"][:8]],
     }
+    rated = [v for v in videos if v["lift"] is not None]
+    abcd = compare([v["reading"]["abcd"] for v in rated if v["lift"] > 1.15], [v["reading"]["abcd"] for v in rated if v["lift"] < 0.85])
     sheets = [{"cod": v["code"], "titlu": v["title"], "format": "Short" if v["short"] else "Long-form", "rol": v["role_label"], "fata_de_obisnuit": v["lift"],
                "durata_s": v["duration_s"], "urmarit_s": v["watched_s"], "fisa": v["reading"]} for v in videos]
     try:
-        raw = ask(SYNTH_PROMPT, json.dumps({"canal": facts, "videoclipuri": sheets}, ensure_ascii=False), Synthesis)
+        raw = ask(SYNTH_PROMPT, json.dumps({"canal": facts, "abcd": abcd, "videoclipuri": sheets}, ensure_ascii=False), Synthesis)
     except YouTubeError:
         raise
     except Exception as exc:  # noqa: BLE001
@@ -407,10 +435,36 @@ def analyze_content(kg, ref: str, client: YouTubeClient | None = None, ask: Ask 
                     "main_format": c["format"], "last_upload_days": c["growth"]["last_upload_days"], "last_upload": max((u["published"] for u in d["uploads"]), default=None),
                     "videos_read": c["videos_read"], "formats": formats},
         "families": c["families"], "brands": c["brands"], "recommendation": c["recommendation"], "is_wbt": c["is_wbt"],
-        "collabs": d["collabs"][:8], "videos": videos, "failed": failed, "dropped": dropped + lost, **findings,
+        "collabs": d["collabs"][:8], "videos": videos, "abcd": abcd, "failed": failed, "dropped": dropped + lost, **findings,
     }
     _write(_saved_path(client, c["channel_id"]), now, res)
     return res
+
+
+def check_video(ref: str, brand: str | None = None, client: YouTubeClient | None = None, ask: Ask = gemini) -> dict[str, Any]:
+    """One video on its own, an ad included: the reading and the ABCD criteria, without the channel around it."""
+    from services.youtube_check import video_id
+
+    client = client or YouTubeClient()
+    vid = video_id(ref) or (ref.strip() if re.fullmatch(r"[\w-]{11}", ref.strip()) else None)
+    if not vid:
+        raise YouTubeError("Nu recunosc videoclipul. Lipește un link YouTube de videoclip.")
+    found = client.videos([vid])
+    if not found:
+        raise YouTubeError("Videoclipul nu există sau e privat.")
+    v = video_record(found[0])
+    if not v["duration_s"] or v["duration_s"] > LENGTH_MAX_S:
+        raise YouTubeError("Pot citi doar videoclipuri publicate, de cel mult 3 ore (nu transmisiuni în direct).")
+    v |= _mode(v["duration_s"]) | {"brands": [brand.strip()[:60]] if brand and brand.strip() else []}
+    try:
+        got = _watch(client, v, ask)
+    except YouTubeError:
+        raise
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("video check %s: %s", vid, exc)
+        raise YouTubeError("Gemini nu a putut citi videoclipul. Încearcă din nou peste câteva minute.") from exc
+    return {"status": "success", "channel": (found[0].get("snippet") or {}).get("channelTitle"), "url": f"https://www.youtube.com/watch?v={vid}",
+            **{k: v[k] for k in ("id", "title", "published", "views", "likes", "comments", "duration_s", "watched_s", "mode", "short")}, "reading": got["reading"]}
 
 
 def latest_or_new(kg, ref: str, client: YouTubeClient | None = None, ask: Ask = gemini, **kw) -> dict[str, Any]:

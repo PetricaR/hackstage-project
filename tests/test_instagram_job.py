@@ -14,7 +14,7 @@ _spec.loader.exec_module(job)
 
 def profile(h):
     return {"handle": h, "ig_id": "1", "name": h, "biography": None, "website": None, "followers": 10, "following": 1, "posts_total": 1,
-            "posts": [{"id": "p", "url": "u", "type": "FEED", "published": None, "caption": "", "likes": None, "comments": 0, "views": None}]}
+            "posts": [{"id": "p", "url": "u", "type": "FEED", "published": "2026-12-07T15:06:41+0000", "caption": "", "likes": None, "comments": 0, "views": None}]}
 
 
 class Client:
@@ -78,3 +78,4 @@ def test_stops_after_ten_errors_in_a_row():
 def test_rows_match_the_table_schema():
     row, posts = job.to_rows("a", profile("a"), "2026-12-13T00:00:00+00:00")
     assert set(row) == {c[0] for c in job.SCHEMAS["ig_profiles"]} and set(posts[0]) == {c[0] for c in job.SCHEMAS["ig_posts"]}
+    assert posts[0]["published"] == "2026-12-07T15:06:41+00:00"

@@ -14,6 +14,7 @@ from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, Field
 
+from services.abcd import LETTERS
 from services.content_analysis import RULES, STALE_DAYS, Ask, clean_text, gemini
 from services.youtube_discovery import parse_time
 from services.youtube_radar import BUCHAREST, fold
@@ -25,9 +26,9 @@ logger = logging.getLogger(__name__)
 Audience = Literal["echipa", "creator", "brand"]
 AUDIENCES: dict[str, dict[str, Any]] = {
     "echipa": {"label": "echipa WBT", "goal": "Echipa decide dacă și cum lucrează cu creatorul și ce îi propune.",
-               "sections": ("pillars", "works", "videos", "limits", "recommendations", "ideas", "brand_fit")},
+               "sections": ("pillars", "works", "videos", "abcd", "limits", "recommendations", "ideas", "brand_fit")},
     "creator": {"label": "creator", "goal": "Creatorul află ce îi iese, ce poate îmbunătăți și ce filmează în continuare. Ton de colaborator, direct și respectuos; i te adresezi cu „tu”.",
-                "sections": ("pillars", "works", "videos", "limits", "recommendations", "ideas")},
+                "sections": ("pillars", "works", "videos", "abcd", "limits", "recommendations", "ideas")},
     # A brand sees the creator's work, not the agency's notes: no fixes, no grades, no comparison with the weak videos.
     "brand": {"label": "brand", "goal": "Un brand înțelege ce conținut face creatorul și cum ar putea apărea firesc în el. Nu promiți rezultate, disponibilitate sau preț.",
               "sections": ("pillars", "videos", "brand_fit", "ideas")},
@@ -91,7 +92,7 @@ def day(iso: str | None) -> str:
 def write_copy(a: dict[str, Any], audience: str, brand: str | None = None, ask: Ask = gemini) -> dict[str, Any]:
     """The story for one audience. Without the model the presentation is still made, with plain titles."""
     keys = AUDIENCES[audience]["sections"]
-    seen = {k: [{x: y for x, y in c.items() if x not in ("videos", "missing_in")} for c in a[k]] for k in keys if k != "videos"}
+    seen = {k: [{x: y for x, y in c.items() if x not in ("videos", "missing_in")} for c in a[k]] for k in keys if k not in ("videos", "abcd")}
     brief = {"public": AUDIENCES[audience]["label"], "scop": AUDIENCES[audience]["goal"], "brand": brand, "canal": a["name"], "trend": a["figures"]["trend"],
              "concluzie": a["headline"] if audience != "brand" else None, "rezumat": a["summary"] if audience != "brand" else None, "sectiuni": seen}
     try:
@@ -127,6 +128,33 @@ def _figures_title(f: dict[str, Any]) -> str:
         trend = f"dar ultima încărcare e din {day(f['last_upload'])}"
     what = "Un videoclip" if len(f["formats"]) < 2 else "Un Short" if f["main_format"] == "Shorts" else "Un videoclip long-form"
     return "Cifrele canalului" if n is None else f"{what} obișnuit strânge {fmt_int(n)} {'de ' if n % 100 >= 20 or n % 100 == 0 else ''}vizualizări" + (f", {trend}" if trend else "")
+
+
+ABCD_NOTE = ("ABCD (Atenție, Branding, Conexiune, Direcție) e cadrul Google pentru reclame video; la conținut obișnuit e un ghid, nu o notă. "
+             "Criterii adaptate din proiectul open-source ABCD Detector, verificate de WBT, nu un scor oficial Google.")
+
+
+def abcd_title(rows: list[dict]) -> str:
+    """What the criteria say about the two groups, in words the counts support."""
+    top = max((r for r in rows if r["gap"] is not None), key=lambda r: r["gap"], default=None)
+    if top and top["gap"] >= 0.5:
+        return f"ABCD: „{top['label']}” apare mai des la clipurile peste obișnuit"
+    if top:
+        return "ABCD: clipurile bune și cele slabe bifează cam aceleași criterii"
+    return "Criteriile ABCD ale Google, pe videoclipurile comparate"
+
+
+def abcd_line(e: dict[str, Any]) -> str:
+    return " · ".join(f"{x['label']} {x['met']}/{x['of']}" if x["of"] else f"{x['label']} nu se aplică" for x in e["letters"])
+
+
+def abcd_rows(a: dict[str, Any], limit: int = 20) -> list[list[str]]:
+    def share(x: list[int]) -> str:
+        return f"{x[0]} din {x[1]}" if x[1] else "—"
+    return [[LETTERS[r["letter"]], r["label"], share(r["good"]), share(r["weak"])] for r in a["abcd"][:limit]]
+
+
+ABCD_COLUMNS = ["Literă", "Criteriu", "Peste obișnuit", "Sub obișnuit"]
 
 
 def _proof(c: dict, videos: dict[str, dict], n: int = 2) -> str:
@@ -172,6 +200,10 @@ def build_deck(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
         {"label": "Trend", "value": times(f["growth_ratio"]), "note": "față de încărcările dinainte", **({"delta": f["trend"], "trend": trend} if trend else {})},
         {"label": "Engagement", "value": pct(f["engagement"]), "note": "like-uri și comentarii / vizualizări"}])
     for key in sections:
+        if key == "abcd":
+            if a["abcd"]:
+                add("table", abcd_title(a["abcd"]), kicker="Cadrul ABCD al Google", columns=ABCD_COLUMNS, rows=abcd_rows(a, 8), source=src_ai, notes=ABCD_NOTE)
+            continue
         if key != "videos":
             cards(key)
             continue
@@ -238,7 +270,12 @@ def build_page(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
                 lift = f"{times(v['lift'])} față de obișnuit" if v["lift"] is not None else "prea nou ca să fie comparat"
                 parts.append(f'<div class="video"><img src="https://i.ytimg.com/vi/{_e(v["id"])}/mqdefault.jpg" alt=""><div><h3>{link(v["id"])}</h3>'
                              f'<p class="small">{_e(v["role_label"]) + " · " if graded else ""}{fmt_int(v["views"])} vizualizări{" · " + _e(lift) if graded else ""} · {day(v["published"])}{_e(cut)}</p>'
-                             f'<p><b>Deschidere{" (" + _e(r["hook_strength"]) + ")" if graded else ""}:</b> {_e(r["hook"])}</p>{moments}</div></div>')
+                             f'<p><b>Deschidere{" (" + _e(r["hook_strength"]) + ")" if graded else ""}:</b> {_e(r["hook"])}</p>{moments}'
+                             + (f'<p class="small">ABCD: {_e(abcd_line(r["abcd"]))}</p>' if graded else "") + "</div></div>")
+            continue
+        if key == "abcd":
+            if a["abcd"]:
+                parts += [f"<h2>{_e(abcd_title(a['abcd']))}</h2>", _table(ABCD_COLUMNS, abcd_rows(a)), f'<p class="small">{_e(ABCD_NOTE)}</p>']
             continue
         if not a[key]:
             continue
@@ -253,7 +290,7 @@ def build_page(a: dict[str, Any], audience: str, copy: dict[str, Any], brand: st
             [_link(f"https://www.youtube.com/watch?v={c['id']}", tidy(c["title"], 60)), ", ".join(c["brands"]), day(c["published"]), _Raw(fmt_int(c["views"]))] for c in a["collabs"] if c["brands"]])]
     parts += ["<h2>Pașii următori</h2>", "<ul>" + "".join(f"<li><b>{_e(s['title'])}</b>{': ' + _e(s['text']) if s['text'] else ''}</li>" for s in copy["next_steps"]) + "</ul>",
               "<h2>Cum a fost făcută analiza</h2>", f'<p class="small">Cifrele: YouTube Data API, citite la {day(a["read_at"])}; trendul și comparațiile cu mediana sunt calculate de WBT, nu de YouTube. '
-              f'{len(vids)} videoclipuri au fost urmărite de {_e(a["model"])} la {day(a["analyzed_at"])}; din cele lungi, doar primele 5 minute. {SMALL_SAMPLE} Observațiile sunt generate automat{": verifică-le înainte de a le trimite mai departe" if audience == "echipa" else ""}.</p>']
+              f'{len(vids)} videoclipuri au fost urmărite de {_e(a["model"])} la {day(a["analyzed_at"])}. {SMALL_SAMPLE} Observațiile sunt generate automat{": verifică-le înainte de a le trimite mai departe" if audience == "echipa" else ""}.</p>']
     return ('<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><title>' + _e(a["name"]) + " · analiză de conținut</title><style>" + PAGE_CSS + "</style></head><body>"
             '<div class="noprint"><button onclick="window.print()">Salvează ca PDF</button></div><div class="wrap">' + "".join(parts) + "</div></body></html>")
 

@@ -42,12 +42,12 @@ gcloud secrets add-iam-policy-binding GEMINI_API_KEY --member "serviceAccount:$S
 
 # Minimal build context (never ships .env or the venv)
 CTX="$(mktemp -d)"; trap 'rm -rf "$CTX"' EXIT
-mkdir -p "$CTX"/{src/services,data/campaigns,data/graph_v1/wbt/kg_bq,cloud_job}
+mkdir -p "$CTX"/{src/services,data/campaigns,data/graph_old/wbt/kg_bq,cloud_job}
 cp src/services/__init__.py src/services/paths.py src/services/campaign_research_service.py src/services/kg_postprocess.py src/services/youtube_check.py "$CTX/src/services/"
 cp -R prompts "$CTX/"
 cp data/campaigns/campaigns.csv data/campaigns/mmb_2026_awards.csv "$CTX/data/campaigns/"
-cp data/graph_v1/wbt/kg_bq/kg_graph.json "$CTX/data/graph_v1/wbt/kg_bq/"
-cp data/graph_v1/wbt/wbt_talent_social.csv "$CTX/data/graph_v1/wbt/"
+cp data/graph_old/wbt/kg_bq/kg_graph.json "$CTX/data/graph_old/wbt/kg_bq/"
+cp data/graph_old/wbt/wbt_talent_social.csv "$CTX/data/graph_old/wbt/"
 cp pipelines/campaign_research/cloud_job/main.py pipelines/campaign_research/cloud_job/requirements.txt "$CTX/cloud_job/"
 cp pipelines/campaign_research/cloud_job/Dockerfile "$CTX/Dockerfile"
 gcloud builds submit "$CTX" --tag "$IMAGE" --project "$PROJECT_ID"

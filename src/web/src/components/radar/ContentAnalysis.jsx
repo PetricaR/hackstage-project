@@ -48,7 +48,7 @@ export function ContentAnalysis({ channelId, onNotify }) {
           <h3 className="text-title-sm text-on-surface">Analiza conținutului</h3>
           <p className="text-body-sm text-on-surface-variant">
             {analysis ? `${analysis.videos.length} videoclipuri urmărite de ${analysis.model} · ${dateTime(analysis.analyzed_at)}`
-              : 'Gemini urmărește până la 8 videoclipuri, bune și slabe, și spune ce le deosebește. Durează 1–2 minute.'}
+              : 'Gemini urmărește până la 8 videoclipuri, bune și slabe, și spune ce le deosebește. Durează 1–3 minute.'}
           </p>
         </div>
         {run.busy ? <Button variant="text" size="sm" onClick={() => abortRef.current?.abort()}>Oprește</Button>
@@ -84,6 +84,7 @@ function Findings({ a }) {
         <Claims title="Recomandări" items={a.recommendations} byId={byId} />
         <Claims title="Idei de videoclipuri" items={a.ideas} byId={byId} note={(c) => `${c.format} · primele secunde: ${c.hook}`} />
       </div>
+      {a.abcd?.length > 0 && <More label="Criteriile ABCD ale Google"><Abcd rows={a.abcd} /></More>}
       <More label="Temele canalului și potrivirea cu branduri">
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,19rem),1fr))] gap-x-6 gap-y-5">
           <Claims title="Temele canalului" items={a.pillars} byId={byId} />
@@ -123,6 +124,62 @@ function Claims({ title, items, byId, note }) {
   );
 }
 
+const LETTERS = { A: 'Atenție', B: 'Branding', C: 'Conexiune', D: 'Direcție' };
+const share = ([met, of]) => (of ? `${met} din ${of}` : '–');
+
+/** Each criterion in the videos above and under what is usual. */
+function Abcd({ rows }) {
+  const sorted = [...rows].sort((x, y) => x.letter.localeCompare(y.letter)); // stable: the widest gap stays first in its letter
+  return (
+    <div className="max-w-[48rem] text-body-sm text-on-surface-variant">
+      <table className="w-full">
+        <caption className="sr-only">Câte videoclipuri îndeplinesc fiecare criteriu ABCD</caption>
+        <thead>
+          <tr className="border-b border-outline-variant text-left text-label-md">
+            <th scope="col" className="py-2 pr-3 font-medium">Criteriu</th>
+            <th scope="col" className="py-2 pr-3 font-medium">Peste obișnuit</th>
+            <th scope="col" className="py-2 font-medium">Sub obișnuit</th>
+          </tr>
+        </thead>
+        {Object.entries(LETTERS).map(([letter, label]) => {
+          const mine = sorted.filter((r) => r.letter === letter);
+          return (
+            <tbody key={letter}>
+              <tr><th scope="rowgroup" colSpan={3} className="pb-1 pt-3 text-left text-label-lg text-primary">{label}{!mine.length && <span className="font-normal text-on-surface-variant"> · nu se aplică: niciun brand promovat în clipurile comparate</span>}</th></tr>
+              {mine.map((r) => (
+                <tr key={r.key} className="border-b border-outline-variant/50">
+                  <th scope="row" className="py-1.5 pr-3 text-left font-normal text-on-surface">{r.label}{Math.abs(r.gap || 0) >= 0.5 && <span className="ml-2 whitespace-nowrap rounded-md bg-primary-container px-1.5 py-0.5 text-label-sm text-on-primary-container">diferență mare</span>}</th>
+                  <td className="whitespace-nowrap py-1.5 pr-3 tabular-nums">{share(r.good)}</td>
+                  <td className="whitespace-nowrap py-1.5 tabular-nums">{share(r.weak)}</td>
+                </tr>
+              ))}
+            </tbody>
+          );
+        })}
+      </table>
+      <p className="mt-2 text-label-sm">ABCD e cadrul Google pentru reclame video; la conținut obișnuit e un ghid, nu o notă. Evaluare WBT cu Gemini, nu un scor oficial Google.</p>
+    </div>
+  );
+}
+
+function VideoAbcd({ id, abcd }) {
+  return (
+    <details>
+      <summary className="cursor-pointer text-on-surface-variant hover:text-on-surface">
+        <span className="text-on-surface">ABCD:</span> {abcd.letters.map((x) => `${x.label} ${x.of ? `${x.met}/${x.of}` : 'nu se aplică'}`).join(' · ')}
+      </summary>
+      <ul role="list" className="mt-1 space-y-1 pl-4">
+        {abcd.criteria.map((c) => (
+          <li key={c.key}>
+            <span className="text-on-surface">{c.met ? 'Da' : c.met === false ? 'Nu' : 'Neverificabil'} · {c.label}</span>
+            {c.at && <> <a href={watchUrl(id, c.s)} target="_blank" rel="noopener noreferrer" className="tabular-nums text-primary hover:underline">{c.at}</a></>} {c.evidence}
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
 function More({ label, children }) {
   return (
     <details className="group/m">
@@ -153,6 +210,8 @@ function Watched({ v }) {
             {ms.map((m, i) => <React.Fragment key={m.at + m.text}>{i > 0 && ' '}<a href={watchUrl(v.id, m.s)} target="_blank" rel="noopener noreferrer" className="tabular-nums text-primary hover:underline">{m.at}</a> {m.text}</React.Fragment>)}
           </p>
         ))}
+        {r.abcd?.brand && <p><span className="text-on-surface">Pare promovat:</span> {r.abcd.brand}</p>}
+        {r.abcd && <VideoAbcd id={v.id} abcd={r.abcd} />}
       </div>
     </li>
   );

@@ -7,8 +7,8 @@ RUN pip install -r requirements.txt
 COPY src/services/__init__.py src/services/paths.py src/services/campaign_research_service.py src/services/kg_postprocess.py src/services/youtube_check.py src/services/
 COPY prompts/ prompts/
 COPY data/campaigns/campaigns.csv data/campaigns/mmb_2026_awards.csv data/campaigns/
-COPY data/graph_v1/wbt/kg_bq/kg_graph.json data/graph_v1/wbt/kg_bq/
-COPY data/graph_v1/wbt/wbt_talent_social.csv data/graph_v1/wbt/
+COPY data/graph_old/wbt/kg_bq/kg_graph.json data/graph_old/wbt/kg_bq/
+COPY data/graph_old/wbt/wbt_talent_social.csv data/graph_old/wbt/
 COPY cloud_job/main.py .
 RUN chown -R nobody /app
 USER nobody

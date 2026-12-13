@@ -22,7 +22,8 @@ def _model_view(a: dict[str, Any]) -> dict[str, Any]:
         "figures": a["figures"], "inactive_days": a["figures"]["last_upload_days"] if (a["figures"]["last_upload_days"] or 0) > STALE_DAYS else None, "headline": a["headline"], "summary": a["summary"],
         **{k: claims(k) for k in ("pillars", "works", "limits", "recommendations", "ideas", "brand_fit")},
         "videos": [{"title": v["title"], "role": v["role_label"], "views": v["views"], "lift": v["lift"], "hook": v["reading"]["hook"], "hook_strength": v["reading"]["hook_strength"],
-                    "watched_s": v["watched_s"], "duration_s": v["duration_s"]} for v in a["videos"]],
+                    "abcd": v["reading"]["abcd"]["letters"], "watched_s": v["watched_s"], "duration_s": v["duration_s"]} for v in a["videos"]],
+        "abcd": a["abcd"],
         "not_watched": [x["title"] for x in a["failed"]], "note": f"{len(a['videos'])} videoclipuri urmărite: observații, nu dovezi de cauzalitate.",
     }
 
@@ -51,6 +52,30 @@ async def analyze_content(channel: str, refresh: bool = False) -> dict[str, Any]
         return _model_view(await asyncio.to_thread(run if fresh else latest_or_new, get_kg(), ref))
     except YouTubeError as exc:
         return {"status": "error", "error_message": str(exc)}
+
+
+async def check_video_abcd(video: str, brand: Optional[str] = None) -> dict[str, Any]:
+    """Verifică UN videoclip YouTube după cadrul ABCD al Google pentru reclame (Atenție, Branding, Conexiune, Direcție):
+    ce criterii îndeplinește, la ce moment și ce lipsește. Potrivit pentru o reclamă sau o colaborare. 30–90 de secunde.
+
+    Args:
+        video: Link YouTube de videoclip (public).
+        brand: Brandul promovat, dacă utilizatorul îl spune. Fără el, Gemini îl recunoaște dacă e promovat vizibil.
+
+    Returns:
+        {"status", "title", "brand", "letters": [{letter, label, met, of}], "criteria": [{label, met, at, evidence}], ...}.
+        `of` = 0 la Branding: nu se promovează nimic. `met` = null: neverificabil.
+    """
+    from services.content_analysis import check_video
+    from services.youtube_discovery import YouTubeError
+
+    try:
+        res = await asyncio.to_thread(check_video, video, brand)
+    except YouTubeError as exc:
+        return {"status": "error", "error_message": str(exc)}
+    r = res.pop("reading")
+    return res | r["abcd"] | {"summary": r["summary"], "hook": r["hook"], "strengths": r["strengths"], "weaknesses": r["weaknesses"],
+                              "note": "Evaluare WBT cu Gemini după criteriile ABCD, nu un scor oficial Google."}
 
 
 async def content_presentation(channel: str, audience: str = "echipa", brand: Optional[str] = None) -> dict[str, Any]:

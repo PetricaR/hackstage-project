@@ -27,6 +27,7 @@ import io
 import json
 import re
 import unicodedata
+from collections import Counter
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
@@ -377,6 +378,8 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
     if not raw_dir.exists():
         raise FileNotFoundError(f"No raw tables in {raw_dir}")
     graph = graph or GraphIndex()
+    if not graph.ok:  # without it IDs stay unaligned and valid relations are dropped as "another campaign"
+        raise FileNotFoundError(f"Graph not found: {GRAPH_JSON}")
     rep = Report()
     tables = load_tables(raw_dir, rep)
     ents = tables.setdefault("entities.csv", Table(SCHEMA["entities.csv"][:]))
@@ -439,7 +442,10 @@ def postprocess(out_dir: Path, campaign_key: str, graph: Optional[GraphIndex] = 
     ents.rows = list(merged.values())
     rels.rows = list({tuple(r.get(h) for h in ("source_id", "relationship_type", "target_id", "role")): r
                       for r in rels.rows}.values())
-    campaign_id = campaign_gid or next(iter(agent_campaign_ids))
+    campaign_id = campaign_gid
+    if not campaign_id:  # not in the graph: the ID the agent used for this campaign (the most frequent one)
+        used = Counter(r.get("campaign_id", "") for r in rels.rows if (r.get("campaign_id") or "").startswith("campaign:"))
+        campaign_id = used.most_common(1)[0][0] if used else f"campaign:{campaign_key}"
 
     # 3. Confidence downgrade ---------------------------------------------------
     for name, t in tables.items():

@@ -46,6 +46,7 @@ TOOL_LABELS = {
     "youtube_radar": ("Radar YouTube", "talents"),
     "prospect_update": ("Pipeline scouting", "talents"),
     "analyze_content": ("Analiză de conținut", "talents"),
+    "check_video_abcd": ("Verificare ABCD", "talents"),
     "content_presentation": ("Prezentare de conținut", "export"),
     "set_shortlist": ("Shortlist final", "talents"),
     "save_strategy": ("Strategie", "strategy"),
@@ -151,6 +152,8 @@ def _summarize(name: str, resp: dict[str, Any]) -> str:
         return f"{p.get('name') or p.get('channel_id')}: {p.get('status')}"
     if name == "analyze_content":
         return f"{len(resp.get('videos') or [])} videoclipuri urmărite · {len(resp.get('recommendations') or [])} recomandări · {len(resp.get('ideas') or [])} idei"
+    if name == "check_video_abcd":
+        return " · ".join(f"{x['label']} {x['met']}/{x['of']}" if x["of"] else f"{x['label']}: nu se aplică" for x in resp.get("letters") or [])
     if name == "content_presentation":
         return f"Prezentare de {len(resp.get('slides') or [])} slide-uri + PDF" + (" · posibil conflict" if resp.get("warning") else "")
     if name == "forecast_campaign":

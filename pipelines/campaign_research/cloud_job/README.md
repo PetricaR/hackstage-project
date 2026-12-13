@@ -10,7 +10,7 @@ Gemini Deep Research for the campaigns in `data/campaigns/campaigns.csv`, one Cl
 bash pipelines/campaign_research/cloud_job/deploy.sh                      # build + create/update the job (re-run after code/prompt/graph changes)
 python pipelines/campaign_research/cloud_job/launch.py                    # every campaign without a local data/campaigns/<id>/ folder
 python pipelines/campaign_research/cloud_job/launch.py --ids GR19-LIDL-POEM WBT-FUGITI
-python pipelines/campaign_research/cloud_job/launch.py --sync             # bucket -> data/campaigns/
+python pipelines/campaign_research/cloud_job/launch.py --sync             # bucket -> data/campaigns/ (only campaigns missing locally)
 ```
 
 Retries are safe: a task downloads its folder from the bucket first; a completed campaign is skipped,

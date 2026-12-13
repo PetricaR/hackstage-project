@@ -37,7 +37,8 @@ def parse_page(page: str) -> Dict[str, str]:
     if details >= 0:
         block = page[details:]
         views = _field(block, "viewCount")
-        if _field(block, "channelId"):
+        # A partial page (cloud IPs get these) has the channelId but no author/date: not a successful read.
+        if _field(block, "channelId") and _field(block, "author") and _field(page, "publishDate"):
             return {"status": "ok", "title": _field(block, "title"), "channel": _field(block, "author"),
                     "channel_id": _field(block, "channelId"), "published": _field(page, "publishDate")[:10],
                     "views": views if views.isdigit() else "", "description": _field(block, "shortDescription")[:3000]}
@@ -66,7 +67,8 @@ def check_videos(texts: Iterable[str], run_dir: Path) -> Dict[str, Dict[str, str
     path = run_dir / CACHE_NAME
     cache = load_cache(run_dir)
     for vid in sorted({v for t in texts for v in VIDEO_RE.findall(t)}):
-        if cache.get(vid, {}).get("status") in ("ok", "missing"):
+        seen = cache.get(vid, {})
+        if seen.get("status") == "missing" or (seen.get("status") == "ok" and seen.get("channel") and seen.get("published")):
             continue
         cache[vid] = fetch(vid) | {"checked": date.today().isoformat()}
         time.sleep(1)

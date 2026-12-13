@@ -13,6 +13,7 @@ import json
 import os
 import sys
 import time
+from datetime import datetime
 from typing import Any, Callable
 
 from services import instagram_discovery as ig
@@ -34,13 +35,18 @@ def log(severity: str, message: str, **fields: Any) -> None:
     print(json.dumps({"severity": severity, "message": message, **fields}, ensure_ascii=False), flush=True)
 
 
+def bq_time(s: str | None) -> str | None:
+    """Meta writes 2026-12-07T15:06:41+0000; BigQuery wants the offset as +00:00."""
+    return datetime.fromisoformat(s).isoformat() if s else None
+
+
 def to_rows(handle: str, profile: dict | None, fetched_at: str) -> tuple[dict, list[dict]]:
     if profile is None:
         return {"handle": handle, "status": "unreadable", "fetched_at": fetched_at}, []
     row = {"handle": handle, "status": "ok", "username": profile["handle"], "fetched_at": fetched_at,
            **{k: profile[k] for k in ("ig_id", "name", "biography", "website", "followers", "following", "posts_total")}}
-    posts = [{"handle": handle, "post_id": p["id"], "fetched_at": fetched_at,
-              **{k: p[k] for k in ("url", "type", "published", "caption", "likes", "comments", "views")}} for p in profile["posts"]]
+    posts = [{"handle": handle, "post_id": p["id"], "fetched_at": fetched_at, "published": bq_time(p["published"]),
+              **{k: p[k] for k in ("url", "type", "caption", "likes", "comments", "views")}} for p in profile["posts"]]
     return row, posts
 
 

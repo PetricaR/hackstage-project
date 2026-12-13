@@ -8,27 +8,56 @@ import re
 import pytest
 from tests.test_youtube import NEW_CH, NOW, WBT_CH, _client, _events, _videos, offline_radar, world  # noqa: F401  (fixtures)
 
+from services import abcd
 from services import content_analysis as ca
 from services.youtube_discovery import YouTubeError
 from wbt_agent import config, content_deck
 from wbt_agent.kg import get_kg
 
 
+def seen(brand=None, elements=(), **over):
+    """What the model saw: everything there from the first second, except what `over` changes."""
+    checks = {k: {"met": True, "at": "0:01", "evidence": "se vede"} for _, k, _, _ in abcd.SEEN}
+    return abcd.AbcdSeen(**(checks | over), promoted_brand=brand, brand_elements=[{"kind": k, "at": at} for k, at in elements])
+
+
+def test_abcd_rules_are_applied_in_code():
+    no = {"met": False, "at": None, "evidence": "lipsește"}
+    e = abcd.evaluate(seen(early_face={"met": True, "at": "0:05", "evidence": "fața"}, people={"met": True, "at": "9:00", "evidence": "oameni"}, on_screen_text=no), 60)
+    got = {c["key"]: c["met"] for c in e["criteria"]}
+    assert got["early_face"] is False and got["people"] is None  # later than the first 5 seconds; a moment past the end
+    assert "text_matches_speech" not in got and "product_used" not in got
+    assert next(x for x in e["letters"] if x["letter"] == "B")["of"] == 0  # nothing promoted: not a zero
+    ad = abcd.evaluate(seen("Lidl", [("nume rostit", "0:02"), ("produs sau ambalaj", "0:10"), ("logo sau nume pe ecran", "0:11"), ("produs sau ambalaj", "0:30")]), 60)
+    got = {c["key"]: c["met"] for c in ad["criteria"]}
+    assert (got["early_brand"], got["spoken_brand"], got["two_ways"], got["three_times"]) == (False, True, True, False)  # heard early, seen later; 0:10 and 0:11 are one shot
+
+
+def test_abcd_compares_groups_only_with_two_videos_on_each_side():
+    good, weak = abcd.evaluate(seen(), 60), abcd.evaluate(seen(spoken_cta={"met": False, "at": None, "evidence": "-"}), 60)
+    top = abcd.compare([good, good], [weak, weak])[0]
+    assert (top["key"], top["good"], top["weak"], top["gap"]) == ("spoken_cta", [2, 2], [0, 2], 1.0)
+    assert all(r["gap"] is None for r in abcd.compare([good], [weak, weak]))
+
+
 class FakeModel:
     """Answers each schema; `watched` counts the videos it was shown."""
 
-    def __init__(self, broken=(), **synthesis):
+    def __init__(self, broken=(), no_agentic=False, **synthesis):
+        self.no_agentic = no_agentic
         self.watched, self.broken, self.synthesis, self.sheets = [], broken, synthesis, None
 
     def __call__(self, system, contents, schema):
         if schema is ca.VideoReading:
-            vid = contents.parts[0].file_data.file_uri.split("v=")[1]
-            self.watched.append(contents.parts[0])
+            vid = contents[0]["uri"].split("v=")[1]
+            self.watched.append(contents[0])
+            if contents[0]["processing"] == "agentic" and self.no_agentic:
+                raise type("Refused", (Exception,), {"status_code": 400})("agentic not supported")
             if vid in self.broken:
                 raise RuntimeError("video blocked")
             return ca.VideoReading(summary="O rețetă.", topic="cină", hook="Arată farfuria gata.", hook_type="rezultatul final", hook_strength="puternic",
                                    structure=[{"at": "0:00", "text": "Farfuria"}, {"at": "59:00", "text": "Inventat"}], strengths=[{"at": "0:03", "text": "Ritm bun"}],
-                                   weaknesses=[{"at": "fără", "text": "Sunet slab"}], production="Lumină caldă", tone="cald", brands=[])
+                                   weaknesses=[{"at": "fără", "text": "Sunet slab"}], production="Lumină caldă", tone="cald", brands=[], abcd=seen())
         if schema is ca.Synthesis:
             self.sheets = json.loads(contents)["videoclipuri"]
             weak = [s["cod"] for s in self.sheets if s["rol"] == "Sub obișnuit"]
@@ -69,7 +98,23 @@ def test_sample_compares_good_and_weak_videos(varied):
     assert roles["01"][0] == "collab" and roles["00"] == ("recent", None)  # published today: no verdict on its views
     assert len(a["videos"]) <= ca.MAX_VIDEOS
     assert a["figures"]["views_median"] == a["figures"]["formats"][0]["views_usual"] == 3000  # one "usual" everywhere
-    assert {p.video_metadata.end_offset for p in ask.watched} == {f"{ca.WATCH_MAX_S}s"}  # 9 minutes long: only the opening is paid for
+    assert {p["processing"] for p in ask.watched} == {"agentic"} and all(v["watched_s"] == v["duration_s"] for v in a["videos"])  # 9 minutes long: seen to the end
+
+
+def test_a_model_without_agentic_video_reads_the_opening(varied):
+    ask = FakeModel(no_agentic=True)
+    a = _run(varied, ask)
+    assert {v["watched_s"] for v in a["videos"]} == {ca.STATIC_MAX_S} and ask.watched[-1]["processing"]["end_offset"] == "300s"
+    short = {"id": "x", "title": "t", "duration_s": 30, **ca._mode(30)}
+    assert ca._processing(short) == {"type": "static", "fps": 3}  # all of it, at more frames a second
+
+
+def test_one_video_is_checked_on_its_own(varied):
+    vid = varied.videos[NEW_CH][3]["id"] = "singleVideo"
+    v = ca.check_video(f"https://www.youtube.com/watch?v={vid}", " Lidl ", _client(varied), FakeModel())
+    assert v["id"] == vid and v["reading"]["abcd"]["letters"][0]["met"] > 0
+    with pytest.raises(YouTubeError, match="Nu recunosc"):
+        ca.check_video("https://example.com/", None, _client(varied), FakeModel())
 
 
 def test_good_and_weak_videos_of_the_same_format_are_compared():
@@ -135,9 +180,9 @@ def test_saved_analysis_is_purged_with_the_youtube_cache(varied):
     with pytest.raises(YouTubeError):
         ca.saved(client, "../../etc")
     path = ca._saved_path(client, NEW_CH)
-    path.write_text(path.read_text().replace('"version": 1', '"version": 0'))
+    path.write_text(path.read_text().replace('"version": 2', '"version": 0'))
     assert ca.saved(client, NEW_CH) is None  # written by an older release: made again, not misread
-    path.write_text(path.read_text().replace('"version": 0', '"version": 1'))
+    path.write_text(path.read_text().replace('"version": 0', '"version": 2'))
     client.clock = lambda: NOW + ca.timedelta(days=31)
     assert ca.saved(client, NEW_CH) is None
     client.purge()
@@ -154,12 +199,13 @@ def test_presentation_by_audience(varied):
     deck = _deck(team)
     assert deck["theme"] == "wbt" and {s["layout"] for s in deck["slides"]} <= {"title", "statement", "kpis", "points", "chart", "table", "closing"}
     assert "Sunetul e slab" in json.dumps(deck, ensure_ascii=False)
+    assert any("ABCD" in s["title"] for s in deck["slides"])
     assert "300%" not in json.dumps(deck) and content_deck.DEFAULT_TITLES["works"] in team["slides"]  # the model's figure is refused
     model = FakeModel()
     brand = content_deck.present(get_kg(), a, "brand", "Coca-Cola", ask=model)
     page = (config.EXPORTS_DIR / brand["pdf_url"].rsplit("/", 1)[1]).read_text(encoding="utf-8")
     for text in (json.dumps(_deck(brand), ensure_ascii=False), page, json.dumps(model.brief, ensure_ascii=False)):
-        assert "Sub obișnuit" not in text and "puternic" not in text and "verifică-le" not in text
+        assert "ABCD" not in text and "Sub obișnuit" not in text and "puternic" not in text and "verifică-le" not in text
         assert "Sunetul e slab" not in text and "Se aude ecou" not in text  # a brand does not get the notes for the creator
     assert "Coca-Cola" in page and re.fullmatch(r"/api/exports/[a-z0-9-]+\.deck\.json", brand["deck_url"])
     with pytest.raises(ValueError):

@@ -146,10 +146,12 @@ describe('YoutubeRadar', () => {
   it('analyses the content, then makes a presentation only when asked', async () => {
     const user = userEvent.setup();
     const claim = { title: 'Deschide cu farfuria', text: 'Apare prima.', videos: ['v1'] };
-    const reading = { hook: 'Farfuria gata', hook_strength: 'puternic', strengths: [{ at: '0:03', s: 3, text: 'Ritm bun' }], weaknesses: [] };
+    const reading = { hook: 'Farfuria gata', hook_strength: 'puternic', strengths: [{ at: '0:03', s: 3, text: 'Ritm bun' }], weaknesses: [],
+      abcd: { letters: [{ letter: 'A', label: 'Atenție', met: 1, of: 2 }, { letter: 'B', label: 'Branding', met: 0, of: 0 }], criteria: [{ letter: 'A', key: 'people', label: 'Cadre strânse', met: true, s: 7, at: '0:07', evidence: 'Farfuria' }] } };
     const analysis = {
       channel_id: 'UCa', name: 'Gusturi Noi', model: 'gemini-4-neon', analyzed_at: '2026-12-13T10:00:00Z', headline: 'Rețetele simple merg', summary: 'Canal de rețete.',
       pillars: [claim], works: [{ ...claim, sets_apart: false }], limits: [claim], recommendations: [claim], ideas: [{ ...claim, hook: 'Farfuria', format: 'Short' }], brand_fit: [claim], failed: [],
+      abcd: [{ letter: 'A', key: 'tight_framing', label: 'Cadre strânse', good: [3, 3], weak: [1, 3], gap: 0.67 }],
       videos: [{ id: 'v1', title: 'Ciorbă #reteta', role: 'weak', role_label: 'Sub obișnuit', views: 100, lift: 0.4, watched_s: 300, duration_s: 600, reading }],
     };
     let call;
@@ -168,6 +170,8 @@ describe('YoutubeRadar', () => {
     expect(box.getByText('Rețetele simple merg')).toBeInTheDocument();
     expect(box.getByText(/e stilul canalului/)).toBeInTheDocument(); // also seen in weak videos: not an explanation
     expect(box.getByRole('link', { name: '0:03', hidden: true })).toHaveAttribute('href', 'https://www.youtube.com/watch?v=v1&t=3s');
+    expect(box.getByRole('row', { name: /Cadre strânse.*diferență mare.*3 din 3.*1 din 3/, hidden: true })).toBeInTheDocument();
+    expect(box.getByText(/Atenție 1\/2 · Branding nu se aplică/)).toBeInTheDocument(); // nothing promoted: not a zero
     expect(api.createContentPresentation).not.toHaveBeenCalled();
     await user.click(box.getByRole('radio', { name: 'Brand' }));
     await user.type(box.getByRole('textbox', { name: /Brandul/ }), 'Coca-Cola');

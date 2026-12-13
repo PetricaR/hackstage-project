@@ -1,5 +1,5 @@
 """Agent tools, grouped by workflow step."""
-from wbt_agent.tools.content_tools import analyze_content, content_presentation
+from wbt_agent.tools.content_tools import analyze_content, check_video_abcd, content_presentation
 from wbt_agent.tools.discovery_tools import prospect_update, youtube_radar
 from wbt_agent.tools.brief import extract_brief, refine_brief, save_step_notes, update_brief, workflow_status
 from wbt_agent.tools.graph_tools import (
@@ -32,6 +32,7 @@ WORKFLOW_TOOLS = [
     youtube_radar,
     prospect_update,
     analyze_content,
+    check_video_abcd,
     content_presentation,
     set_shortlist,
     save_strategy,

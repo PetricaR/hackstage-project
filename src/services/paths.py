@@ -2,7 +2,7 @@
 
     src/        application code (wbt_agent, services, web)
     pipelines/  offline jobs that produce data (research, graph build, scrapers)
-    data/       versioned datasets (campaigns, talents, graph, graph_v1)
+    data/       versioned datasets (campaigns, talents, graph, graph_old)
     prompts/    prompts for the agent and the research pipeline
     var/        local runtime state, never committed (sessions, prospects, feedback)
 """
@@ -18,7 +18,7 @@ DATA = ROOT / "data"
 CAMPAIGNS = DATA / "campaigns"
 TALENTS = DATA / "talents"
 GRAPH = DATA / "graph"          # current knowledge graph (v3), built by pipelines/graph
-GRAPH_V1 = DATA / "graph_v1"    # earlier graph; still the source of IDs for the research post-processing
+GRAPH_V1 = DATA / "graph_old"   # earlier graph; still the source of IDs for the research post-processing
 
 VAR = ROOT / "var"
 SESSIONS = VAR / "sessions"
